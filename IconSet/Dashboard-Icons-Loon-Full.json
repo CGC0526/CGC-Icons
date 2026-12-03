@@ -342,6 +342,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/aliexpress.png"
     },
     {
+      "name": "alist.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/alist.png"
+    },
+    {
       "name": "aliyun.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/aliyun.png"
     },
@@ -404,6 +408,14 @@
     {
       "name": "amcrest.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/amcrest.png"
+    },
+    {
+      "name": "amd-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/amd-light.png"
+    },
+    {
+      "name": "amd.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/amd.png"
     },
     {
       "name": "ami-alt-light.png",
@@ -580,6 +592,10 @@
     {
       "name": "apache-airflow.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/apache-airflow.png"
+    },
+    {
+      "name": "apache-answer.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/apache-answer.png"
     },
     {
       "name": "apache-cassandra.png",
@@ -772,6 +788,10 @@
     {
       "name": "arcane.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/arcane.png"
+    },
+    {
+      "name": "arch-linux.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/arch-linux.png"
     },
     {
       "name": "archidekt.png",
@@ -1378,6 +1398,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/babybuddy.png"
     },
     {
+      "name": "backblaze.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/backblaze.png"
+    },
+    {
       "name": "backrest-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/backrest-dark.png"
     },
@@ -1770,6 +1794,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bitmagnet.png"
     },
     {
+      "name": "bitwarden.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bitwarden.png"
+    },
+    {
       "name": "bitwig-studio-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bitwig-studio-dark.png"
     },
@@ -1954,6 +1982,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/borg-ui.png"
     },
     {
+      "name": "borg.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/borg.png"
+    },
+    {
       "name": "borgitory.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/borgitory.png"
     },
@@ -1976,6 +2008,10 @@
     {
       "name": "boundary.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/boundary.png"
+    },
+    {
+      "name": "box.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/box.png"
     },
     {
       "name": "boxarr.png",
@@ -2040,6 +2076,10 @@
     {
       "name": "brocade.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/brocade.png"
+    },
+    {
+      "name": "brother.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/brother.png"
     },
     {
       "name": "browserless-light.png",
@@ -2142,6 +2182,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/buzz.png"
     },
     {
+      "name": "byparr.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/byparr.png"
+    },
+    {
       "name": "bytestash.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bytestash.png"
     },
@@ -2180,6 +2224,14 @@
     {
       "name": "cairn.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cairn.png"
+    },
+    {
+      "name": "cal-com-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cal-com-light.png"
+    },
+    {
+      "name": "cal-com.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cal-com.png"
     },
     {
       "name": "calckey.png",
@@ -2434,6 +2486,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chess.png"
     },
     {
+      "name": "chevereto.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chevereto.png"
+    },
+    {
       "name": "chhoto-url.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chhoto-url.png"
     },
@@ -2480,6 +2536,10 @@
     {
       "name": "chrome-dev.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chrome-dev.png"
+    },
+    {
+      "name": "chrome-devtools.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chrome-devtools.png"
     },
     {
       "name": "chrome-remote-desktop.png",
@@ -2746,6 +2806,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cockpit-cms.png"
     },
     {
+      "name": "cockpit-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cockpit-light.png"
+    },
+    {
+      "name": "cockpit.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cockpit.png"
+    },
+    {
       "name": "code-cademy-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/code-cademy-dark.png"
     },
@@ -2994,6 +3062,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/couchpotato.png"
     },
     {
+      "name": "counter-analytics.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/counter-analytics.png"
+    },
+    {
       "name": "counter-strike-2.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/counter-strike-2.png"
     },
@@ -3188,6 +3260,10 @@
     {
       "name": "csv.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/csv.png"
+    },
+    {
+      "name": "ctfreak.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ctfreak.png"
     },
     {
       "name": "ctrader-dark.png",
@@ -3682,6 +3758,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/discord.png"
     },
     {
+      "name": "discourse-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/discourse-light.png"
+    },
+    {
+      "name": "discourse.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/discourse.png"
+    },
+    {
       "name": "diskover.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/diskover.png"
     },
@@ -4058,6 +4142,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dropbox.png"
     },
     {
+      "name": "dropout-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dropout-light.png"
+    },
+    {
+      "name": "dropout.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dropout.png"
+    },
+    {
       "name": "droppy-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/droppy-dark.png"
     },
@@ -4074,6 +4166,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dtop.png"
     },
     {
+      "name": "dub-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dub-light.png"
+    },
+    {
+      "name": "dub.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dub.png"
+    },
+    {
       "name": "duckdns-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/duckdns-light.png"
     },
@@ -4088,6 +4188,10 @@
     {
       "name": "dufs.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dufs.png"
+    },
+    {
+      "name": "dumbassets.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dumbassets.png"
     },
     {
       "name": "dumbpad.png",
@@ -4276,6 +4380,10 @@
     {
       "name": "electron.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/electron.png"
+    },
+    {
+      "name": "electronic-arts.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/electronic-arts.png"
     },
     {
       "name": "electrum.png",
@@ -4596,6 +4704,10 @@
     {
       "name": "eweka.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/eweka.png"
+    },
+    {
+      "name": "excalidraw.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/excalidraw.png"
     },
     {
       "name": "exe.png",
@@ -5098,6 +5210,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flightaware.png"
     },
     {
+      "name": "flightradar24-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flightradar24-light.png"
+    },
+    {
+      "name": "flightradar24.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flightradar24.png"
+    },
+    {
       "name": "floatplane.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/floatplane.png"
     },
@@ -5386,6 +5506,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/freshrss.png"
     },
     {
+      "name": "friendica.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/friendica.png"
+    },
+    {
       "name": "frigate-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/frigate-light.png"
     },
@@ -5546,6 +5670,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gatsby.png"
     },
     {
+      "name": "gatus.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gatus.png"
+    },
+    {
       "name": "gboard.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gboard.png"
     },
@@ -5634,6 +5762,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ghost.png"
     },
     {
+      "name": "ghostfolio.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ghostfolio.png"
+    },
+    {
       "name": "ghostty.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ghostty.png"
     },
@@ -5690,6 +5822,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github-kawaii.png"
     },
     {
+      "name": "github-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github-light.png"
+    },
+    {
+      "name": "github.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github.png"
+    },
+    {
       "name": "gitlab.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gitlab.png"
     },
@@ -5732,6 +5872,10 @@
     {
       "name": "gluetun.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gluetun.png"
+    },
+    {
+      "name": "gmail.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gmail.png"
     },
     {
       "name": "gnext.png",
@@ -5926,6 +6070,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-domains.png"
     },
     {
+      "name": "google-drive.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-drive.png"
+    },
+    {
       "name": "google-earth.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-earth.png"
     },
@@ -5980,6 +6128,10 @@
     {
       "name": "google-meet.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-meet.png"
+    },
+    {
+      "name": "google-messages.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-messages.png"
     },
     {
       "name": "google-news.png",
@@ -6274,6 +6426,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/habitica.png"
     },
     {
+      "name": "hacker-news.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hacker-news.png"
+    },
+    {
       "name": "haiku-wordmark-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/haiku-wordmark-dark.png"
     },
@@ -6348,6 +6504,14 @@
     {
       "name": "hashicorp-terraform.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hashicorp-terraform.png"
+    },
+    {
+      "name": "hashicorp-vagrant.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hashicorp-vagrant.png"
+    },
+    {
+      "name": "hashicorp-vault.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hashicorp-vault.png"
     },
     {
       "name": "hashicorp-waypoint.png",
@@ -6710,6 +6874,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/home-assistant-time-machine.png"
     },
     {
+      "name": "home-assistant.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/home-assistant.png"
+    },
+    {
       "name": "homebox.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homebox.png"
     },
@@ -6850,6 +7018,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hubitat.png"
     },
     {
+      "name": "hubzilla.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hubzilla.png"
+    },
+    {
       "name": "hudu.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hudu.png"
     },
@@ -6872,6 +7044,10 @@
     {
       "name": "hulu.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hulu.png"
+    },
+    {
+      "name": "humhub.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/humhub.png"
     },
     {
       "name": "huntarr.png",
@@ -7074,6 +7250,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/immich-public-proxy.png"
     },
     {
+      "name": "immich.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/immich.png"
+    },
+    {
       "name": "incus.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/incus.png"
     },
@@ -7148,6 +7328,10 @@
     {
       "name": "infor-xa.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/infor-xa.png"
+    },
+    {
+      "name": "inoreader.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/inoreader.png"
     },
     {
       "name": "insanelymac.png",
@@ -7272,6 +7456,14 @@
     {
       "name": "isc-bind9.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/isc-bind9.png"
+    },
+    {
+      "name": "isc-kea-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/isc-kea-light.png"
+    },
+    {
+      "name": "isc-kea.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/isc-kea.png"
     },
     {
       "name": "ispconfig.png",
@@ -7708,6 +7900,10 @@
     {
       "name": "keeper-security.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/keeper-security.png"
+    },
+    {
+      "name": "keila.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/keila.png"
     },
     {
       "name": "kerberos.png",
@@ -8302,6 +8498,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/librey.png"
     },
     {
+      "name": "librum.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/librum.png"
+    },
+    {
       "name": "lichess-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lichess-dark.png"
     },
@@ -8376,6 +8576,10 @@
     {
       "name": "linkding.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linkding.png"
+    },
+    {
+      "name": "linkedin.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linkedin.png"
     },
     {
       "name": "linkstack.png",
@@ -8682,6 +8886,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailbox.png"
     },
     {
+      "name": "mailchimp-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailchimp-light.png"
+    },
+    {
+      "name": "mailchimp.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailchimp.png"
+    },
+    {
       "name": "mailcow.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailcow.png"
     },
@@ -8694,8 +8906,16 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailfence.png"
     },
     {
+      "name": "mailgun.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailgun.png"
+    },
+    {
       "name": "mailhog.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailhog.png"
+    },
+    {
+      "name": "mailjet.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailjet.png"
     },
     {
       "name": "mailpit.png",
@@ -8902,6 +9122,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mattermost.png"
     },
     {
+      "name": "mautic.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mautic.png"
+    },
+    {
       "name": "max.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/max.png"
     },
@@ -8988,6 +9212,14 @@
     {
       "name": "mediux.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mediux.png"
+    },
+    {
+      "name": "medusa-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/medusa-light.png"
+    },
+    {
+      "name": "medusa.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/medusa.png"
     },
     {
       "name": "mega-nz-dark.png",
@@ -9126,6 +9358,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-365.png"
     },
     {
+      "name": "microsoft-access.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-access.png"
+    },
+    {
       "name": "microsoft-azure.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-azure.png"
     },
@@ -9222,8 +9458,16 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-visio.png"
     },
     {
+      "name": "microsoft-windows.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-windows.png"
+    },
+    {
       "name": "microsoft-word.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-word.png"
+    },
+    {
+      "name": "microsoft.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft.png"
     },
     {
       "name": "midarr.png",
@@ -9334,6 +9578,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mitra.png"
     },
     {
+      "name": "mixpost.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mixpost.png"
+    },
+    {
       "name": "mkdocs-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mkdocs-light.png"
     },
@@ -9368,6 +9616,10 @@
     {
       "name": "mobilizon-logo.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mobilizon-logo.png"
+    },
+    {
+      "name": "mobilizon.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mobilizon.png"
     },
     {
       "name": "mobioffice.png",
@@ -9560,6 +9812,10 @@
     {
       "name": "mpm.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mpm.png"
+    },
+    {
+      "name": "mqtt.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mqtt.png"
     },
     {
       "name": "msi.png",
@@ -10078,6 +10334,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nextexplorer.png"
     },
     {
+      "name": "nextflux-dark.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nextflux-dark.png"
+    },
+    {
+      "name": "nextflux.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nextflux.png"
+    },
+    {
       "name": "nextjs-kawaii.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nextjs-kawaii.png"
     },
@@ -10266,6 +10530,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nomie.png"
     },
     {
+      "name": "nordvpn.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nordvpn.png"
+    },
+    {
       "name": "nostalgiatv.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nostalgiatv.png"
     },
@@ -10302,8 +10570,16 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion-calendar.png"
     },
     {
+      "name": "notion-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion-light.png"
+    },
+    {
       "name": "notion-mail.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion-mail.png"
+    },
+    {
+      "name": "notion.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion.png"
     },
     {
       "name": "novapdf.png",
@@ -10490,6 +10766,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/octop.png"
     },
     {
+      "name": "octoprint.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/octoprint.png"
+    },
+    {
       "name": "ocular.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ocular.png"
     },
@@ -10644,6 +10924,10 @@
     {
       "name": "omnisight.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/omnisight.png"
+    },
+    {
+      "name": "omnivore.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/omnivore.png"
     },
     {
       "name": "onedev-light.png",
@@ -10982,6 +11266,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openvas.png"
     },
     {
+      "name": "openvpn.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openvpn.png"
+    },
+    {
       "name": "openwebrx-plus-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openwebrx-plus-dark.png"
     },
@@ -11128,6 +11416,14 @@
     {
       "name": "overclockers.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/overclockers.png"
+    },
+    {
+      "name": "overleaf.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/overleaf.png"
+    },
+    {
+      "name": "overseerr.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/overseerr.png"
     },
     {
       "name": "overwatch-2-icon-light.png",
@@ -11278,6 +11574,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/papercut.png"
     },
     {
+      "name": "paperless-ai.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/paperless-ai.png"
+    },
+    {
       "name": "paperless-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/paperless-dark.png"
     },
@@ -11336,6 +11636,10 @@
     {
       "name": "paramount-plus.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/paramount-plus.png"
+    },
+    {
+      "name": "parseable.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/parseable.png"
     },
     {
       "name": "part-db-light.png",
@@ -11626,6 +11930,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/photonix.png"
     },
     {
+      "name": "photopea.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/photopea.png"
+    },
+    {
       "name": "photoprism-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/photoprism-light.png"
     },
@@ -11766,6 +12074,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pinia.png"
     },
     {
+      "name": "pinkary.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pinkary.png"
+    },
+    {
       "name": "pinry.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pinry.png"
     },
@@ -11866,6 +12178,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex-alt.png"
     },
     {
+      "name": "plex-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex-light.png"
+    },
+    {
       "name": "plex-meta-manager-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex-meta-manager-light.png"
     },
@@ -11876,6 +12192,10 @@
     {
       "name": "plex-rewind.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex-rewind.png"
+    },
+    {
+      "name": "plex.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex.png"
     },
     {
       "name": "plexdrive.png",
@@ -11910,6 +12230,22 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pluto-tv.png"
     },
     {
+      "name": "pocket-casts-dark.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pocket-casts-dark.png"
+    },
+    {
+      "name": "pocket-casts.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pocket-casts.png"
+    },
+    {
+      "name": "pocket-id-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pocket-id-light.png"
+    },
+    {
+      "name": "pocket-id.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pocket-id.png"
+    },
+    {
       "name": "pocketbase-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pocketbase-dark.png"
     },
@@ -11920,6 +12256,14 @@
     {
       "name": "pocketsmith.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pocketsmith.png"
+    },
+    {
+      "name": "podfetch-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/podfetch-light.png"
+    },
+    {
+      "name": "podfetch.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/podfetch.png"
     },
     {
       "name": "podgrab.png",
@@ -12234,6 +12578,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prometheus-node-exporter.png"
     },
     {
+      "name": "prometheus.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prometheus.png"
+    },
+    {
       "name": "proton-calendar.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/proton-calendar.png"
     },
@@ -12334,6 +12682,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prtg.png"
     },
     {
+      "name": "prunemate.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prunemate.png"
+    },
+    {
       "name": "prusa-research.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prusa-research.png"
     },
@@ -12416,6 +12768,10 @@
     {
       "name": "pushfish.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pushfish.png"
+    },
+    {
+      "name": "pushover.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pushover.png"
     },
     {
       "name": "puter-dark.png",
@@ -14038,6 +14394,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/restic.png"
     },
     {
+      "name": "restreamer.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/restreamer.png"
+    },
+    {
       "name": "retriever.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/retriever.png"
     },
@@ -14104,6 +14464,14 @@
     {
       "name": "ripe.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ripe.png"
+    },
+    {
+      "name": "riverside-fm-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/riverside-fm-light.png"
+    },
+    {
+      "name": "riverside-fm.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/riverside-fm.png"
     },
     {
       "name": "robinhood.png",
@@ -14316,6 +14684,10 @@
     {
       "name": "rumble.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/rumble.png"
+    },
+    {
+      "name": "rundeck.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/rundeck.png"
     },
     {
       "name": "rundfunkarr.png",
@@ -14646,6 +15018,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/self-hosted-gateway.png"
     },
     {
+      "name": "selfh-st-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/selfh-st-light.png"
+    },
+    {
+      "name": "selfh-st.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/selfh-st.png"
+    },
+    {
       "name": "selfhosted-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/selfhosted-light.png"
     },
@@ -14850,6 +15230,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/shokoanime.png"
     },
     {
+      "name": "shopify.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/shopify.png"
+    },
+    {
       "name": "shortcut.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/shortcut.png"
     },
@@ -14876,6 +15260,10 @@
     {
       "name": "siglent.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/siglent.png"
+    },
+    {
+      "name": "signal.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/signal.png"
     },
     {
       "name": "signaturepdf.png",
@@ -15006,6 +15394,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/slaanesh.png"
     },
     {
+      "name": "slack.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/slack.png"
+    },
+    {
       "name": "slash-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/slash-light.png"
     },
@@ -15058,6 +15450,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapcast.png"
     },
     {
+      "name": "snapchat-dark.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapchat-dark.png"
+    },
+    {
+      "name": "snapchat.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapchat.png"
+    },
+    {
       "name": "snapdrop.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapdrop.png"
     },
@@ -15100,6 +15500,10 @@
     {
       "name": "snowshare.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snowshare.png"
+    },
+    {
+      "name": "socialhome.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/socialhome.png"
     },
     {
       "name": "sodola.png",
@@ -15156,6 +15560,10 @@
     {
       "name": "solus.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/solus.png"
+    },
+    {
+      "name": "sonarqube.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sonarqube.png"
     },
     {
       "name": "sonarr-4k.png",
@@ -15430,6 +15838,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stalwart.png"
     },
     {
+      "name": "standard-notes.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/standard-notes.png"
+    },
+    {
       "name": "stardew-valley-icon-transparent.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stardew-valley-icon-transparent.png"
     },
@@ -15494,6 +15906,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/steam.png"
     },
     {
+      "name": "step-ca.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/step-ca.png"
+    },
+    {
       "name": "stirling-pdf.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stirling-pdf.png"
     },
@@ -15512,6 +15928,10 @@
     {
       "name": "storm.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/storm.png"
+    },
+    {
+      "name": "stormkit.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stormkit.png"
     },
     {
       "name": "storyteller.png",
@@ -15576,6 +15996,10 @@
     {
       "name": "stump-alt.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stump-alt.png"
+    },
+    {
+      "name": "stump.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stump.png"
     },
     {
       "name": "sub-store.png",
@@ -15752,6 +16176,14 @@
     {
       "name": "sympa.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sympa.png"
+    },
+    {
+      "name": "synapse-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/synapse-light.png"
+    },
+    {
+      "name": "synapse.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/synapse.png"
     },
     {
       "name": "syncany.png",
@@ -15968,6 +16400,10 @@
     {
       "name": "tasmota.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tasmota.png"
+    },
+    {
+      "name": "tautulli.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tautulli.png"
     },
     {
       "name": "tdarr-white.png",
@@ -16626,6 +17062,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/touitomamout.png"
     },
     {
+      "name": "tp-link.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tp-link.png"
+    },
+    {
       "name": "tpdb.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tpdb.png"
     },
@@ -16806,6 +17246,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tuliprox.png"
     },
     {
+      "name": "tumblr.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tumblr.png"
+    },
+    {
       "name": "tunarr.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tunarr.png"
     },
@@ -16844,6 +17288,10 @@
     {
       "name": "tuya-smart-inc.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tuya-smart-inc.png"
+    },
+    {
+      "name": "tvdb.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tvdb.png"
     },
     {
       "name": "tvheadend.png",
@@ -16924,6 +17372,10 @@
     {
       "name": "ubiquiti-networks.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ubiquiti-networks.png"
+    },
+    {
+      "name": "ubiquiti-unifi.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ubiquiti-unifi.png"
     },
     {
       "name": "ubiquiti.png",
@@ -17162,6 +17614,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/valheim.png"
     },
     {
+      "name": "valkey.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/valkey.png"
+    },
+    {
       "name": "valorant-champions-2022.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/valorant-champions-2022.png"
     },
@@ -17284,6 +17740,14 @@
     {
       "name": "victorialogs.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/victorialogs.png"
+    },
+    {
+      "name": "victoriametrics-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/victoriametrics-light.png"
+    },
+    {
+      "name": "victoriametrics.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/victoriametrics.png"
     },
     {
       "name": "victron-energy.png",
@@ -17474,6 +17938,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/voidauth.png"
     },
     {
+      "name": "voilib.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/voilib.png"
+    },
+    {
       "name": "voip-info.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/voip-info.png"
     },
@@ -17494,12 +17962,24 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/volla.png"
     },
     {
+      "name": "voltaserve-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/voltaserve-light.png"
+    },
+    {
+      "name": "voltaserve.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/voltaserve.png"
+    },
+    {
       "name": "volumio-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/volumio-light.png"
     },
     {
       "name": "volumio.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/volumio.png"
+    },
+    {
+      "name": "voron.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/voron.png"
     },
     {
       "name": "vouchervault.png",
@@ -17938,6 +18418,14 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wikimedia.png"
     },
     {
+      "name": "wikipedia-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wikipedia-light.png"
+    },
+    {
+      "name": "wikipedia.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wikipedia.png"
+    },
+    {
       "name": "willow.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/willow.png"
     },
@@ -18082,6 +18570,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wooting.png"
     },
     {
+      "name": "wordpress.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wordpress.png"
+    },
+    {
       "name": "workadventure.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/workadventure.png"
     },
@@ -18118,8 +18610,20 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wudup.png"
     },
     {
+      "name": "x-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/x-light.png"
+    },
+    {
+      "name": "x.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/x.png"
+    },
+    {
       "name": "xbackbone.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/xbackbone.png"
+    },
+    {
+      "name": "xbox-game-pass.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/xbox-game-pass.png"
     },
     {
       "name": "xbox.png",
@@ -18394,6 +18898,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/z-wave-js-ui.png"
     },
     {
+      "name": "zabbix.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zabbix.png"
+    },
+    {
       "name": "zabka.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zabka.png"
     },
@@ -18548,6 +19056,10 @@
     {
       "name": "zoom-alt.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zoom-alt.png"
+    },
+    {
+      "name": "zoom.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zoom.png"
     },
     {
       "name": "zoraxy.png",

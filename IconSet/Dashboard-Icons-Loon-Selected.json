@@ -134,6 +134,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dropbox.png"
     },
     {
+      "name": "electronic-arts.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/electronic-arts.png"
+    },
+    {
       "name": "emby.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/emby.png"
     },
@@ -178,8 +182,20 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github-copilot.png"
     },
     {
+      "name": "github-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github-light.png"
+    },
+    {
+      "name": "github.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github.png"
+    },
+    {
       "name": "gitlab.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gitlab.png"
+    },
+    {
+      "name": "gmail.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gmail.png"
     },
     {
       "name": "google-calendar.png",
@@ -196,6 +212,10 @@
     {
       "name": "google-docs.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-docs.png"
+    },
+    {
+      "name": "google-drive.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-drive.png"
     },
     {
       "name": "google-earth.png",
@@ -306,6 +326,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linear.png"
     },
     {
+      "name": "linkedin.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linkedin.png"
+    },
+    {
       "name": "mastodon.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mastodon.png"
     },
@@ -362,6 +386,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-word.png"
     },
     {
+      "name": "microsoft.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft.png"
+    },
+    {
       "name": "midjourney-light.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/midjourney-light.png"
     },
@@ -394,6 +422,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nintendo-switch.png"
     },
     {
+      "name": "nordvpn.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nordvpn.png"
+    },
+    {
       "name": "notebook-lm-dark.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notebook-lm-dark.png"
     },
@@ -406,8 +438,16 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion-calendar.png"
     },
     {
+      "name": "notion-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion-light.png"
+    },
+    {
       "name": "notion-mail.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion-mail.png"
+    },
+    {
+      "name": "notion.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion.png"
     },
     {
       "name": "obsidian.png",
@@ -442,6 +482,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openstreetmap.png"
     },
     {
+      "name": "openvpn.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openvpn.png"
+    },
+    {
       "name": "paypal.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/paypal.png"
     },
@@ -456,6 +500,10 @@
     {
       "name": "playstation.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/playstation.png"
+    },
+    {
+      "name": "plex.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex.png"
     },
     {
       "name": "prime-video-alt.png",
@@ -510,8 +558,24 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/safari.png"
     },
     {
+      "name": "signal.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/signal.png"
+    },
+    {
       "name": "skype.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/skype.png"
+    },
+    {
+      "name": "slack.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/slack.png"
+    },
+    {
+      "name": "snapchat-dark.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapchat-dark.png"
+    },
+    {
+      "name": "snapchat.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapchat.png"
     },
     {
       "name": "soundcloud-dark.png",
@@ -598,6 +662,10 @@
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/todoist.png"
     },
     {
+      "name": "tumblr.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tumblr.png"
+    },
+    {
       "name": "twitch.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/twitch.png"
     },
@@ -628,6 +696,18 @@
     {
       "name": "wireguard.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireguard.png"
+    },
+    {
+      "name": "x-light.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/x-light.png"
+    },
+    {
+      "name": "x.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/x.png"
+    },
+    {
+      "name": "xbox-game-pass.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/xbox-game-pass.png"
     },
     {
       "name": "xbox.png",
@@ -668,6 +748,10 @@
     {
       "name": "zoom-alt.png",
       "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zoom-alt.png"
+    },
+    {
+      "name": "zoom.png",
+      "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zoom.png"
     }
   ],
   "description": "Curated Homarr Dashboard Icons for common Loon/Surge policy groups; PNG served via jsDelivr."
