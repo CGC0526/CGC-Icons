@@ -11,7 +11,7 @@
 
 ## 应用图标库
 
-独立的 Qure 风格应用图标，523 个应用或服务，共 656 张。
+独立的应用图标库，523 个应用或服务、723 张图标，兼顾浅色和深色界面。
 
 - [复制应用图标库 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json)
 - [预览与来源](IconSet/Qure-Color-Apps/README.md)
