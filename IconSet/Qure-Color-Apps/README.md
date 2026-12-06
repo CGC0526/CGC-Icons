@@ -16,10 +16,14 @@
 | 游戏动漫 | 18 |
 | 生活健康 | 15 |
 
-以 Qure 的透明背景、轻渐变和品牌标识为主要视觉方向。部分常用应用另有渐变底板、浅底彩标或不同字标/配色；提供多款的应用同时附一张按来源保留基本配色的品牌标识，ChatGPT 包含纯黑原标。这里的「原始配色」指原标识配色，不一定是 App Store 的启动图标构图。标注「字标」或「字标底板」的独立款有些是自行排版的简称，不是官方 App 图标。海外/国内按主要面向用途分组，不是实际可用地区的声明，也不是应用排名。
+以 Qure 的透明背景、轻渐变和品牌标识为主要视觉方向。部分常用应用另有渐变底板、浅底彩标或不同字标/配色；提供多款的应用同时附一张按来源保留基本配色的品牌标识，ChatGPT 包含纯黑原标。这里的「原始配色」指原标识配色，不一定是 App Store 的启动图标构图。主款优先使用图案，不用方底简称代替图标。无可核验原标的条目用明确注明的自制功能图案；有出处的品牌原色版本仍保留。少量字标仅作为可选款。海外/国内按主要面向用途分组，不是实际可用地区的声明，也不是应用排名。
 
 风格参考：[Koolson / Qure](https://github.com/Koolson/Qure)，未将 Qure 原图另行存入仓库。新增款的品牌轮廓来源包括 [Simple Icons](https://github.com/simple-icons/simple-icons)、[Lobe Icons](https://github.com/lobehub/lobe-icons)、[Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)、[Tabler Icons](https://github.com/tabler/tabler-icons) 、[Devicon](https://github.com/devicons/devicon) 和 [theSVG](https://github.com/GLINCKER/thesvg)，各项来源见 Sources.json，项目许可证附在 Licenses/。商标属于各权利人，项目许可不代表获得商标使用权或官方背书。
 
 Apple 的 [Spring Loaded 款](https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png) 直接引用 [shindgew / WHATSINStash](https://github.com/shindgew/WHATSINStash) 的原始 PNG，不修改、不重新托管。
 
 小尺寸复核分别检查浅色和深色底。对 12 张对比偏弱的主款重新校色或强化轮廓，未改对应原始配色款。Firefox 和 Edge 各自的同应用条目已归为不同款式，保留两张图和原有文件地址。
+
+图案版参考 [Koolson / Qure](https://github.com/Koolson/Qure) 的透明留白与渐变，以及 [WHATSINStash](https://github.com/shindgew/WHATSINStash)、[IconLibrary](https://github.com/sooyaaabo/IconLibrary) 与 [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) 对品牌图案的处理方式。部分功能图案由 [Lucide](https://lucide.dev/) 0.468.0 矢量重绘，许可见 Licenses/。Logo 参考图未复制进本仓库；其中非官方设计在 Sources.json 中标明。
+
+本轮以同一张 PNG 在浅色与深色背景上对照。透明图案主款不会另拆为两个库；此前的原始配色备选、Apple Spring Loaded 和 ChatGPT 纯黑原标不改。

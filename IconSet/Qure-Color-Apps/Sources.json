@@ -13,7 +13,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://wechat.design/tool/brand",
-      "brand_guidelines": "https://wechat.design/brand/main-brand"
+      "brand_guidelines": "https://wechat.design/brand/main-brand",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "WeChat",
@@ -63,7 +64,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QQ.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qq.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "QQ",
@@ -98,7 +100,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Weibo.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/weibo.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Weibo",
@@ -268,25 +271,29 @@
     },
     {
       "app": "TencentMeeting",
-      "name": "腾讯会议 VooV · 字标底板",
+      "name": "腾讯会议 VooV",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TencentMeeting.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "independent graphic adaptation",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "WeCom",
-      "name": "企业微信 WeCom · 字标底板",
+      "name": "企业微信 WeCom",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WeCom.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "independent graphic adaptation",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Telegram",
@@ -298,7 +305,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://telegram.org/tour/screenshots"
+      "brand_source": "https://telegram.org/tour/screenshots",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Telegram",
@@ -347,7 +355,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://discord.com/branding",
-      "brand_guidelines": "https://discord.com/branding"
+      "brand_guidelines": "https://discord.com/branding",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Discord",
@@ -542,7 +551,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://about.meta.com/brand/resources/instagram",
-      "brand_guidelines": "https://about.meta.com/brand/resources/instagram"
+      "brand_guidelines": "https://about.meta.com/brand/resources/instagram",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Instagram",
@@ -800,7 +810,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/bilibili.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://www.bilibili.com"
+      "brand_source": "https://www.bilibili.com",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Bilibili",
@@ -859,7 +870,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://tiktok.com"
+      "brand_source": "https://tiktok.com",
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Douyin",
@@ -926,14 +938,16 @@
     },
     {
       "app": "iQIYI",
-      "name": "爱奇艺 iQIYI · 字标底板",
+      "name": "爱奇艺 iQIYI",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/iQIYI.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/IQIYI.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "TencentVideo",
@@ -948,36 +962,42 @@
     },
     {
       "app": "Youku",
-      "name": "优酷 Youku · 字标底板",
+      "name": "优酷 Youku",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Youku.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/YoukuVideo.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "MangoTV",
-      "name": "芒果TV Mango TV · 字标底板",
+      "name": "芒果TV Mango TV",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/MangoTV.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MangoTV.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "WeTV",
-      "name": "WeTV · 字标底板",
+      "name": "WeTV",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WeTV.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "independent graphic adaptation",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "NetEaseMusic",
@@ -1028,14 +1048,16 @@
     },
     {
       "app": "Ximalaya",
-      "name": "喜马拉雅 Ximalaya · 字标底板",
+      "name": "喜马拉雅 Ximalaya",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Ximalaya.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/HimalayaFM.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "YouTube",
@@ -1048,7 +1070,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "brand_guidelines": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors"
+      "brand_guidelines": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "YouTube",
@@ -1108,7 +1131,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TikTok.png",
       "source": "independent-design",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained. Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "TikTok",
@@ -1156,7 +1180,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://brand.netflix.com/en/assets/logos",
-      "brand_guidelines": "https://brand.netflix.com/en/assets/logos"
+      "brand_guidelines": "https://brand.netflix.com/en/assets/logos",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Netflix",
@@ -1204,7 +1229,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/DisneyPlus.png",
       "source": "https://thesvg.org/icons/disneyplus/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "DisneyPlus",
@@ -1270,7 +1296,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Hulu.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/hulu.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "HBO",
@@ -1369,7 +1396,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
-      "brand_guidelines": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo"
+      "brand_guidelines": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Spotify",
@@ -1432,7 +1460,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/appletv.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://en.wikipedia.org/wiki/File:Apple_TV_(logo).svg"
+      "brand_source": "https://en.wikipedia.org/wiki/File:Apple_TV_(logo).svg",
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Deezer",
@@ -1455,7 +1484,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tidal.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://tidal.com/press"
+      "brand_source": "https://tidal.com/press",
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "SoundCloud",
@@ -1602,7 +1632,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://www.roblox.com",
-      "brand_guidelines": "https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Community-Usage-Guidelines"
+      "brand_guidelines": "https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Community-Usage-Guidelines",
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "HoYoverse",
@@ -1618,14 +1649,16 @@
     },
     {
       "app": "Bahamut",
-      "name": "巴哈姆特动画疯 · 字标底板",
+      "name": "巴哈姆特动画疯",
       "group": "游戏动漫",
       "region": "海外",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Bahamut.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flame.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Alipay",
@@ -1689,7 +1722,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/taobao.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://www.alibabagroup.com/en/ir/reports"
+      "brand_source": "https://www.alibabagroup.com/en/ir/reports",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Taobao",
@@ -1717,25 +1751,29 @@
     },
     {
       "app": "JD",
-      "name": "京东 JD.com · 字标底板",
+      "name": "京东 JD.com",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/JD.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/JingDong.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Pinduoduo",
-      "name": "拼多多 Pinduoduo · 字标底板",
+      "name": "拼多多 Pinduoduo",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Pinduoduo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/PinDuoDuo.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Meituan",
@@ -1775,58 +1813,68 @@
     },
     {
       "app": "Dianping",
-      "name": "大众点评 Dianping · 字标底板",
+      "name": "大众点评 Dianping",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Dianping.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/DianPing.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Eleme",
-      "name": "饿了么 Ele.me · 字标底板",
+      "name": "饿了么 Ele.me",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Eleme.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Eleme.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "DiDi",
-      "name": "滴滴出行 DiDi · 字标底板",
+      "name": "滴滴出行 DiDi",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/DiDi.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/DiDi.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Amap",
-      "name": "高德地图 Amap · 字标底板",
+      "name": "高德地图 Amap",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Amap.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Amap.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "BaiduMaps",
-      "name": "百度地图 Baidu Maps · 字标底板",
+      "name": "百度地图 Baidu Maps",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BaiduMaps.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduMap.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Ctrip",
@@ -1841,25 +1889,29 @@
     },
     {
       "app": "Railway",
-      "name": "铁路12306 · 字标底板",
+      "name": "铁路12306",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Railway.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Railway12306.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Xianyu",
-      "name": "闲鱼 Xianyu · 字标底板",
+      "name": "闲鱼 Xianyu",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xianyu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Goofish.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Amazon",
@@ -1918,7 +1970,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://assets.uber.com/d/k4nuxdZ8MC7E/logos/collection/151",
-      "brand_guidelines": "https://assets.uber.com/d/k4nuxdZ8MC7E/user-guide#/user-guide/terms-of-use"
+      "brand_guidelines": "https://assets.uber.com/d/k4nuxdZ8MC7E/user-guide#/user-guide/terms-of-use",
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Airbnb",
@@ -2156,7 +2209,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/apple.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://www.apple.com"
+      "brand_source": "https://www.apple.com",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "Apple",
@@ -2360,7 +2414,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/notion.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://www.notion.so"
+      "brand_source": "https://www.notion.so",
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Notion",
@@ -2466,7 +2521,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://github.com/logos",
-      "brand_guidelines": "https://github.com/logos"
+      "brand_guidelines": "https://github.com/logos",
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "GitHub",
@@ -2593,47 +2649,55 @@
     },
     {
       "app": "BaiduNetdisk",
-      "name": "百度网盘 Baidu Netdisk · 字标底板",
+      "name": "百度网盘 Baidu Netdisk",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduNetDisk.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "AliyunDrive",
-      "name": "阿里云盘 Aliyun Drive · 字标底板",
+      "name": "阿里云盘 Aliyun Drive",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/AliyunDrive.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Alipan-01.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Quark",
-      "name": "夸克 Quark · 字标底板",
+      "name": "夸克 Quark",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Quark.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/QuarkBrowser.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "WPS",
-      "name": "WPS Office · 字标底板",
+      "name": "WPS Office",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WPS.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/WPS_Office.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "UCBrowser",
@@ -2655,7 +2719,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChatGPT.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/openai.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "ChatGPT",
@@ -2865,7 +2930,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Perplexity.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/perplexity-color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Perplexity",
@@ -2943,7 +3009,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/midjourney.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Suno",
@@ -3219,7 +3286,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Jimeng.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/jimeng-color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "CapCut",
@@ -3230,7 +3298,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CapCut.png",
       "source": "https://thesvg.org/icons/capcut/mono.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "CapCut",
@@ -3256,157 +3325,185 @@
     },
     {
       "app": "Tmall",
-      "name": "天猫 Tmall · 字标底板",
+      "name": "天猫 Tmall",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Tmall.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "independent graphic adaptation",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "MeituanDelivery",
-      "name": "美团外卖 · 字标底板",
+      "name": "美团外卖",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/MeituanDelivery.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MeituanTakeaway.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Cainiao",
-      "name": "菜鸟 · 字标底板",
+      "name": "菜鸟",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Cainiao.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/CaiNiao.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "SFExpress",
-      "name": "顺丰速运 SF Express · 字标底板",
+      "name": "顺丰速运 SF Express",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/SFExpress.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/fast-forward.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "DepponExpress",
-      "name": "德邦快递 · 字标底板",
+      "name": "德邦快递",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/DepponExpress.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/truck.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Freshippo",
-      "name": "盒马 · 字标底板",
+      "name": "盒马",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Freshippo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Freshippo.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Suning",
-      "name": "苏宁易购 · 字标底板",
+      "name": "苏宁易购",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Suning.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shopping-cart.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Vipshop",
-      "name": "唯品会 · 字标底板",
+      "name": "唯品会",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Vipshop.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/gem.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Dewu",
-      "name": "得物 Poizon · 字标底板",
+      "name": "得物 Poizon",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Dewu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/scan-line.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Zhuanzhuan",
-      "name": "转转 · 字标底板",
+      "name": "转转",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/repeat-2.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "SMZDM",
-      "name": "什么值得买 · 字标底板",
+      "name": "什么值得买",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/SMZDM.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/tags.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Fliggy",
-      "name": "飞猪旅行 · 字标底板",
+      "name": "飞猪旅行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Fliggy.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/TaobaoTravel.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Qunar",
-      "name": "去哪儿旅行 · 字标底板",
+      "name": "去哪儿旅行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Qunar.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/QunarTravel.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "TongchengTravel",
-      "name": "同程旅行 · 字标底板",
+      "name": "同程旅行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TongchengTravel.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/TongchengTravel.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "AirChina",
@@ -3439,260 +3536,307 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChinaEastern.png",
       "source": "https://thesvg.org/icons/china-eastern-airlines/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "HainanAirlines",
-      "name": "海南航空 · 字标底板",
+      "name": "海南航空",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HainanAirlines.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/plane-takeoff.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "SpringAirlines",
-      "name": "春秋航空 · 字标底板",
+      "name": "春秋航空",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/SpringAirlines.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/plane.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CAAC",
-      "name": "航旅纵横 · 字标底板",
+      "name": "航旅纵横",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CAAC.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Umetrip.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "HelloBike",
-      "name": "哈啰出行 · 字标底板",
+      "name": "哈啰出行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HelloBike.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/bike.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Huolala",
-      "name": "货拉拉 · 字标底板",
+      "name": "货拉拉",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Huolala.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/truck.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "SogouIME",
-      "name": "搜狗输入法 · 字标底板",
+      "name": "搜狗输入法",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/SogouIME.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/keyboard-music.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BaiduIME",
-      "name": "百度输入法 · 字标底板",
+      "name": "百度输入法",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BaiduIME.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/keyboard.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "iFlytekIME",
-      "name": "讯飞输入法 · 字标底板",
+      "name": "讯飞输入法",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/iFlytekIME.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/audio-lines.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "WeChatIME",
-      "name": "微信输入法 · 字标底板",
+      "name": "微信输入法",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WeChatIME.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/keyboard.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TencentDocs",
-      "name": "腾讯文档 · 字标底板",
+      "name": "腾讯文档",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TencentDocs.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/TencentDocs.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "KingsoftDocs",
-      "name": "金山文档 · 字标底板",
+      "name": "金山文档",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/KingsoftDocs.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/KDocs.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Shimo",
-      "name": "石墨文档 · 字标底板",
+      "name": "石墨文档",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Shimo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/file-pen-line.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Yuque",
-      "name": "语雀 · 字标底板",
+      "name": "语雀",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Yuque.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/bird.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "YoudaoNote",
-      "name": "有道云笔记 · 字标底板",
+      "name": "有道云笔记",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/YoudaoNote.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/notebook-pen.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Wolai",
-      "name": "我来 wolai · 字标底板",
+      "name": "我来 wolai",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Wolai.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/WoLai.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Nutstore",
-      "name": "坚果云 · 字标底板",
+      "name": "坚果云",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Nutstore.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/nut.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "115Drive",
-      "name": "115 网盘 · 字标底板",
+      "name": "115 网盘",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/115Drive.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/hard-drive.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ChinaMobileCloud",
-      "name": "中国移动云盘 · 字标底板",
+      "name": "中国移动云盘",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cloud-upload.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TianyiCloudDisk",
-      "name": "天翼云盘 · 字标底板",
+      "name": "天翼云盘",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cloud-download.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TencentWeiyun",
-      "name": "腾讯微云 · 字标底板",
+      "name": "腾讯微云",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TencentWeiyun.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cloud.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Xunlei",
-      "name": "迅雷 · 字标底板",
+      "name": "迅雷",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xunlei.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ThunderCloudDisk.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Alist",
-      "name": "AList · 字标底板",
+      "name": "AList",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Alist.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/AList.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Flomo",
-      "name": "flomo 浮墨笔记 · 字标底板",
+      "name": "flomo 浮墨笔记",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Flomo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/sticky-note.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "DidaTodo",
@@ -3708,1037 +3852,1225 @@
     },
     {
       "app": "QQMail",
-      "name": "QQ 邮箱 · 字标底板",
+      "name": "QQ 邮箱",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QQMail.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mail.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "NetEaseMail",
-      "name": "网易邮箱大师 · 字标底板",
+      "name": "网易邮箱大师",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/NetEaseMail.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mails.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Foxmail",
-      "name": "Foxmail · 字标底板",
+      "name": "Foxmail",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Foxmail.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mail-check.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Xuexitong",
-      "name": "学习通 · 字标底板",
+      "name": "学习通",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xuexitong.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/notebook-tabs.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Yuketang",
-      "name": "雨课堂 · 字标底板",
+      "name": "雨课堂",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Yuketang.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/umbrella.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ChineseMOOC",
-      "name": "中国大学 MOOC · 字标底板",
+      "name": "中国大学 MOOC",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChineseMOOC.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/graduation-cap.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Zuoyebang",
-      "name": "作业帮 · 字标底板",
+      "name": "作业帮",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Zuoyebang.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/pencil-ruler.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Xueersi",
-      "name": "学而思 · 字标底板",
+      "name": "学而思",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xueersi.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/brain-circuit.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Yuanfudao",
-      "name": "猿辅导 · 字标底板",
+      "name": "猿辅导",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Yuanfudao.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-open-check.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "YoudaoDict",
-      "name": "网易有道词典 · 字标底板",
+      "name": "网易有道词典",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/YoudaoDict.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-a.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BaiduTranslate",
-      "name": "百度翻译 · 字标底板",
+      "name": "百度翻译",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BaiduTranslate.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/languages.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TencentTranslator",
-      "name": "腾讯翻译君 · 字标底板",
+      "name": "腾讯翻译君",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TencentTranslator.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/messages-square.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "WeRead",
-      "name": "微信读书 · 字标底板",
+      "name": "微信读书",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WeRead.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-open.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "QQRead",
-      "name": "QQ 阅读 · 字标底板",
+      "name": "QQ 阅读",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QQRead.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-headphones.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "QidianReader",
-      "name": "起点读书 · 字标底板",
+      "name": "起点读书",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QidianReader.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/feather.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "FanqieNovel",
-      "name": "番茄免费小说 · 字标底板",
+      "name": "番茄免费小说",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/FanqieNovel.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/FanqieNovel.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "QimaoNovel",
-      "name": "七猫免费小说 · 字标底板",
+      "name": "七猫免费小说",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QimaoNovel.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cat.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Dedao",
-      "name": "得到 · 字标底板",
+      "name": "得到",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Dedao.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/lightbulb.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "KuaikanComic",
-      "name": "快看漫画 · 字标底板",
+      "name": "快看漫画",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/KuaikanComic.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/panels-top-left.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TencentComic",
-      "name": "腾讯动漫 · 字标底板",
+      "name": "腾讯动漫",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TencentComic.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/panels-top-left.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "MiguVideo",
-      "name": "咪咕视频 · 字标底板",
+      "name": "咪咕视频",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/MiguVideo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clapperboard.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CCTV",
-      "name": "央视频 · 字标底板",
+      "name": "央视频",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CCTV.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/video.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CCTVNews",
-      "name": "央视新闻 · 字标底板",
+      "name": "央视新闻",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CCTVNews.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/radio.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ThePaper",
-      "name": "澎湃新闻 · 字标底板",
+      "name": "澎湃新闻",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ThePaper.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/newspaper.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "PeopleDaily",
-      "name": "人民日报 · 字标底板",
+      "name": "人民日报",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/PeopleDaily.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/scroll-text.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "XinhuaNews",
-      "name": "新华社 · 字标底板",
+      "name": "新华社",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/XinhuaNews.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/radio-tower.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Toutiao",
-      "name": "今日头条 · 字标底板",
+      "name": "今日头条",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Toutiao.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flame.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "SinaNews",
-      "name": "新浪新闻 · 字标底板",
+      "name": "新浪新闻",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/SinaNews.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/rss.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TencentNews",
-      "name": "腾讯新闻 · 字标底板",
+      "name": "腾讯新闻",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TencentNews.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/panels-top-left.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "NetEaseNews",
-      "name": "网易新闻 · 字标底板",
+      "name": "网易新闻",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/NetEaseNews.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/newspaper.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Zaker",
-      "name": "ZAKER · 字标底板",
+      "name": "ZAKER",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Zaker.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/square-activity.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Kugou",
-      "name": "酷狗音乐 · 字标底板",
+      "name": "酷狗音乐",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Kugou.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/dog.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Kuwo",
-      "name": "酷我音乐 · 字标底板",
+      "name": "酷我音乐",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Kuwo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/disc-3.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "QishuiMusic",
-      "name": "汽水音乐 · 字标底板",
+      "name": "汽水音乐",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QishuiMusic.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/SodaMusic.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "LycheeFM",
-      "name": "荔枝 FM · 字标底板",
+      "name": "荔枝 FM",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/LycheeFM.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/audio-waveform.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Xiaoyuzhou",
-      "name": "小宇宙播客 · 字标底板",
+      "name": "小宇宙播客",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xiaoyuzhou.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/CosmosFM.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "QingtingFM",
-      "name": "蜻蜓 FM · 字标底板",
+      "name": "蜻蜓 FM",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/QingtingFM.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/antenna.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Douyu",
-      "name": "斗鱼 · 字标底板",
+      "name": "斗鱼",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Douyu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/fish.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Huya",
-      "name": "虎牙直播 · 字标底板",
+      "name": "虎牙直播",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Huya.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/paw-print.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "DouyinHuoles",
-      "name": "抖音火山版 · 字标底板",
+      "name": "抖音火山版",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/DouyinHuoles.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flame.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "XiguaVideo",
-      "name": "西瓜视频 · 字标底板",
+      "name": "西瓜视频",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/XiguaVideo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/citrus.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "AcFun",
-      "name": "AcFun · 字标底板",
+      "name": "AcFun",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/AcFun.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/smile.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Meitu",
-      "name": "美图秀秀 · 字标底板",
+      "name": "美图秀秀",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Meitu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/sparkle.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BeautyCam",
-      "name": "美颜相机 BeautyCam · 字标底板",
+      "name": "美颜相机 BeautyCam",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BeautyCam.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/camera.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Xingtu",
-      "name": "醒图 · 字标底板",
+      "name": "醒图",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xingtu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/wand-sparkles.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Ulike",
-      "name": "轻颜相机 Ulike · 字标底板",
+      "name": "轻颜相机 Ulike",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Ulike.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/aperture.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "WutaCamera",
-      "name": "无他相机 · 字标底板",
+      "name": "无他相机",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WutaCamera.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/scan-face.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "MojiWeather",
-      "name": "墨迹天气 · 字标底板",
+      "name": "墨迹天气",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/MojiWeather.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cloud-sun.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CaiyunWeather",
-      "name": "彩云天气 · 字标底板",
+      "name": "彩云天气",
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CaiyunWeather.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ColorfulCloudsWeather.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Keep",
-      "name": "Keep 运动 · 字标底板",
+      "name": "Keep 运动",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Keep.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/activity.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "HuaweiHealth",
-      "name": "华为运动健康 · 字标底板",
+      "name": "华为运动健康",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HuaweiHealth.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/heart-pulse.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BoheHealth",
-      "name": "薄荷健康 · 字标底板",
+      "name": "薄荷健康",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BoheHealth.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/leaf.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "DingXiangDoctor",
-      "name": "丁香医生 · 字标底板",
+      "name": "丁香医生",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/DingXiangDoctor.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/stethoscope.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "PingAnHealth",
-      "name": "平安健康 · 字标底板",
+      "name": "平安健康",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/PingAnHealth.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shield-plus.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "AliHealth",
-      "name": "阿里健康 · 字标底板",
+      "name": "阿里健康",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/AliHealth.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/pill.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "JDHealth",
-      "name": "京东健康 · 字标底板",
+      "name": "京东健康",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/JDHealth.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cross.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ICBC",
-      "name": "中国工商银行 · 字标底板",
+      "name": "中国工商银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ICBC.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/landmark.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CCB",
-      "name": "中国建设银行 · 字标底板",
+      "name": "中国建设银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CCB.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/columns-3.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ABC",
-      "name": "中国农业银行 · 字标底板",
+      "name": "中国农业银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ABC.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/wheat.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BOC",
-      "name": "中国银行 · 字标底板",
+      "name": "中国银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BOC.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/circle-dollar-sign.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CMB",
-      "name": "招商银行 · 字标底板",
+      "name": "招商银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CMB.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/ship-wheel.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CITICBank",
-      "name": "中信银行 · 字标底板",
+      "name": "中信银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CITICBank.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shield-check.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CIBBank",
-      "name": "兴业银行 · 字标底板",
+      "name": "兴业银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CIBBank.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/orbit.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "PSBC",
-      "name": "中国邮政储蓄银行 · 字标底板",
+      "name": "中国邮政储蓄银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/PSBC.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mailbox.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "SPDB",
-      "name": "浦发银行 · 字标底板",
+      "name": "浦发银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/SPDB.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/waves.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "CGB",
-      "name": "广发银行 · 字标底板",
+      "name": "广发银行",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/CGB.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/circle-dot.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "UnionPay",
-      "name": "云闪付 UnionPay · 字标底板",
+      "name": "云闪付 UnionPay",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/UnionPay.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/credit-card.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Tonghuashun",
-      "name": "同花顺 · 字标底板",
+      "name": "同花顺",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Tonghuashun.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/chart-candlestick.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Xueqiu",
-      "name": "雪球 · 字标底板",
+      "name": "雪球",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Xueqiu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/XueQiu.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Futu",
-      "name": "富途牛牛 · 字标底板",
+      "name": "富途牛牛",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Futu.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/chart-line.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TigerBrokers",
-      "name": "老虎证券 · 字标底板",
+      "name": "老虎证券",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TigerBrokers.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/chart-no-axes-combined.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "NationalTax",
-      "name": "个人所得税 · 字标底板",
+      "name": "个人所得税",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/NationalTax.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/receipt-text.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ChinaMobile",
-      "name": "中国移动 · 字标底板",
+      "name": "中国移动",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaMobile.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "ChinaUnicom",
-      "name": "中国联通 · 字标底板",
+      "name": "中国联通",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChinaUnicom.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaUnicom.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "ChinaTelecom",
-      "name": "中国电信 · 字标底板",
+      "name": "中国电信",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChinaTelecom.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaTelecom.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "Traffic12123",
-      "name": "交管12123 · 字标底板",
+      "name": "交管12123",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Traffic12123.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/gauge.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "StateGrid",
-      "name": "网上国网 · 字标底板",
+      "name": "网上国网",
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/StateGrid.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/plug-zap.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "GameForPeace",
-      "name": "和平精英 · 字标底板",
+      "name": "和平精英",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/GameForPeace.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/crosshair.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "HonorOfKings",
-      "name": "王者荣耀 · 字标底板",
+      "name": "王者荣耀",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HonorOfKings.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/crown.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "GenshinImpact",
-      "name": "原神 Genshin Impact · 字标底板",
+      "name": "原神 Genshin Impact",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/GenshinImpact.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/sparkles.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "HonkaiStarRail",
-      "name": "崩坏：星穹铁道 · 字标底板",
+      "name": "崩坏：星穹铁道",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HonkaiStarRail.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/train-front.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "ZenlessZoneZero",
-      "name": "绝区零 · 字标底板",
+      "name": "绝区零",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ZenlessZoneZero.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/zap.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "WutheringWaves",
-      "name": "鸣潮 Wuthering Waves · 字标底板",
+      "name": "鸣潮 Wuthering Waves",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/WutheringWaves.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/waves.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Arknights",
-      "name": "明日方舟 Arknights · 字标底板",
+      "name": "明日方舟 Arknights",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Arknights.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/radio-tower.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "IdentityV",
-      "name": "第五人格 · 字标底板",
+      "name": "第五人格",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/IdentityV.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/fingerprint.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "TapTap",
-      "name": "TapTap · 字标底板",
+      "name": "TapTap",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TapTap.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/gamepad-2.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "4399",
-      "name": "4399 游戏盒 · 字标底板",
+      "name": "4399 游戏盒",
       "group": "游戏动漫",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/4399.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/joystick.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "MiHome",
-      "name": "米家 Mi Home · 字标底板",
+      "name": "米家 Mi Home",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/MiHome.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/house-plug.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "HuaweiSmartLife",
-      "name": "华为智慧生活 · 字标底板",
+      "name": "华为智慧生活",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HuaweiSmartLife.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/wifi.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "HuaweiAppGallery",
-      "name": "华为应用市场 · 字标底板",
+      "name": "华为应用市场",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HuaweiAppGallery.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shopping-bag.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BYD",
-      "name": "比亚迪汽车 · 字标底板",
+      "name": "比亚迪汽车",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BYD.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/battery-charging.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "NIO",
-      "name": "蔚来 NIO · 字标底板",
+      "name": "蔚来 NIO",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/NIO.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/car-front.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "LiAuto",
-      "name": "理想汽车 · 字标底板",
+      "name": "理想汽车",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/LiAuto.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/battery-full.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "XPeng",
-      "name": "小鹏汽车 · 字标底板",
+      "name": "小鹏汽车",
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/XPeng.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/car.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "XiaomiAuto",
@@ -4754,113 +5086,133 @@
     },
     {
       "app": "BaiduTieba",
-      "name": "百度贴吧 · 字标底板",
+      "name": "百度贴吧",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BaiduTieba.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/message-circle.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Soul",
-      "name": "Soul · 字标底板",
+      "name": "Soul",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Soul.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/orbit.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Momo",
-      "name": "陌陌 Momo · 字标底板",
+      "name": "陌陌 Momo",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Momo.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/map-pin.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Tantan",
-      "name": "探探 · 字标底板",
+      "name": "探探",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Tantan.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/heart-handshake.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "YY",
-      "name": "YY 直播 · 字标底板",
+      "name": "YY 直播",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/YY.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mic-vocal.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Kook",
-      "name": "KOOK · 字标底板",
+      "name": "KOOK",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Kook.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/headset.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Heybox",
-      "name": "小黑盒 · 字标底板",
+      "name": "小黑盒",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Heybox.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/XiaoHeiHe.png",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "根据该品牌图案独立绘制的透明矢量款；未直接复制参考 PNG。",
+      "design_family": "visual-identity-redraw"
     },
     {
       "app": "XiaomiCommunity",
-      "name": "小米社区 · 字标底板",
+      "name": "小米社区",
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/XiaomiCommunity.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/users-round.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Coolapk",
-      "name": "酷安 Coolapk · 字标底板",
+      "name": "酷安 Coolapk",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Coolapk.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/infinity.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "AppShare",
-      "name": "AppShare · 字标底板",
+      "name": "AppShare",
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/AppShare.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/share-2.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Aliyun",
@@ -4887,25 +5239,29 @@
     },
     {
       "app": "HuaweiCloud",
-      "name": "华为云 · 字标底板",
+      "name": "华为云",
       "group": "AI",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HuaweiCloud.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cloud-lightning.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "BaiduCloud",
-      "name": "百度智能云 · 字标底板",
+      "name": "百度智能云",
       "group": "AI",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/BaiduCloud.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cloud-cog.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Volcengine",
@@ -4949,7 +5305,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TraeCN.png",
       "source": "https://thesvg.org/icons/trae/color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "LingYi",
@@ -4960,7 +5317,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/LingYi.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/yi-color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "ModelScope",
@@ -4975,14 +5333,16 @@
     },
     {
       "app": "TongyiLingma",
-      "name": "通义灵码 · 字标底板",
+      "name": "通义灵码",
       "group": "AI",
       "region": "国内",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TongyiLingma.png",
-      "source": "independent-design",
-      "method": "wordmark",
-      "size": 320
+      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/command.svg",
+      "method": "pictogram",
+      "size": 320,
+      "treatment": "透明图案主款，按 Qure 风格重绘；视觉识别图案，不冒充官方原版。",
+      "design_family": "editorial-pictogram"
     },
     {
       "app": "Skype",
@@ -5015,7 +5375,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Wire.png",
       "source": "https://thesvg.org/icons/wire/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Session",
@@ -5026,7 +5387,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Session.png",
       "source": "https://thesvg.org/icons/session/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Threema",
@@ -5037,7 +5399,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Threema.png",
       "source": "https://thesvg.org/icons/threema/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Element",
@@ -5099,7 +5462,8 @@
       "source_specific_license": {
         "type": "custom",
         "url": "https://www.cisco.com/c/en/us/about/legal/trademarks.html"
-      }
+      },
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Teamviewer",
@@ -5110,7 +5474,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Teamviewer.png",
       "source": "https://thesvg.org/icons/teamviewer/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Anydesk",
@@ -5231,7 +5596,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Swarm.png",
       "source": "https://thesvg.org/icons/swarm/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Yelp",
@@ -5264,7 +5630,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Nextdoor.png",
       "source": "https://thesvg.org/icons/nextdoor/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Quora",
@@ -5286,7 +5653,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Tumblr.png",
       "source": "https://thesvg.org/icons/tumblr/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Flickr",
@@ -5341,7 +5709,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Vsco.png",
       "source": "https://thesvg.org/icons/vsco/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Imgur",
@@ -5363,7 +5732,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/9gag.png",
       "source": "https://thesvg.org/icons/9gag/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Clubhouse",
@@ -5374,7 +5744,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Clubhouse.png",
       "source": "https://thesvg.org/icons/clubhouse/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "YoutubeKids",
@@ -5451,7 +5822,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Plex.png",
       "source": "https://thesvg.org/icons/plex/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Qure 风格的 Plex 斜箭头识别主款，不再以难辨字样为中心。"
     },
     {
       "app": "Jellyfin",
@@ -5517,7 +5889,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Jellyseerr.png",
       "source": "https://thesvg.org/icons/jellyseerr/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Mpv",
@@ -5528,7 +5901,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Mpv.png",
       "source": "https://thesvg.org/icons/mpv/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Handbrake",
@@ -5562,7 +5936,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Streamlabs.png",
       "source": "https://thesvg.org/icons/streamlabs/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Xsplit",
@@ -5683,7 +6058,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Pandora.png",
       "source": "https://thesvg.org/icons/pandora/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Bandcamp",
@@ -5705,7 +6081,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Beatport.png",
       "source": "https://thesvg.org/icons/beatport/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Audiomack",
@@ -5727,7 +6104,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Genius.png",
       "source": "https://thesvg.org/icons/genius/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Songkick",
@@ -5760,7 +6138,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Qobuz.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qobuz.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Mixcloud",
@@ -5771,7 +6150,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Mixcloud.png",
       "source": "https://thesvg.org/icons/mixcloud/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Reverbnation",
@@ -5827,7 +6207,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Nba.png",
       "source": "https://thesvg.org/icons/nba/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Mlb",
@@ -5838,7 +6219,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Mlb.png",
       "source": "https://thesvg.org/icons/mlb/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Nhl",
@@ -5849,7 +6231,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Nhl.png",
       "source": "https://thesvg.org/icons/nhl/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Fifa",
@@ -5882,7 +6265,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Nbc.png",
       "source": "https://thesvg.org/icons/nbc/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Cbs",
@@ -5893,7 +6277,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Cbs.png",
       "source": "https://thesvg.org/icons/cbs/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Cnn",
@@ -5948,7 +6333,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/GoogleSlides.png",
       "source": "https://thesvg.org/icons/google-slides/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "GoogleForms",
@@ -5970,7 +6356,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/GoogleKeep.png",
       "source": "https://thesvg.org/icons/google-keep/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "GoogleTasks",
@@ -6136,7 +6523,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Safari.png",
       "source": "https://thesvg.org/icons/safari/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained."
     },
     {
       "app": "MicrosoftEdge",
@@ -6269,7 +6657,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Kagi.png",
       "source": "https://thesvg.org/icons/kagi/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "YahooBadge",
@@ -6456,7 +6845,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Basecamp.png",
       "source": "https://thesvg.org/icons/basecamp/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Everhour",
@@ -6467,7 +6857,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Everhour.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/everhour.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Clockify",
@@ -6500,7 +6891,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Toggl.png",
       "source": "https://thesvg.org/icons/toggl/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Calendly",
@@ -6522,7 +6914,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Caldotcom.png",
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/caldotcom.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Things",
@@ -6599,7 +6992,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Ifttt.png",
       "source": "https://thesvg.org/icons/ifttt/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "N8n",
@@ -6610,7 +7004,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/N8n.png",
       "source": "https://thesvg.org/icons/n8n/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Make",
@@ -6643,7 +7038,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Buffer.png",
       "source": "https://thesvg.org/icons/buffer/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "SocialBlade",
@@ -6698,7 +7094,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Sketch.png",
       "source": "https://thesvg.org/icons/sketch/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "AffinityDesigner",
@@ -6772,7 +7169,8 @@
       "brand_source": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
       "source_specific_license": {
         "type": "CC-BY-SA-3.0"
-      }
+      },
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Blender",
@@ -6817,7 +7215,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Squarespace.png",
       "source": "https://thesvg.org/icons/squarespace/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Wix",
@@ -6850,7 +7249,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Miro.png",
       "source": "https://thesvg.org/icons/miro/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Mural",
@@ -6883,7 +7283,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Lucid.png",
       "source": "https://thesvg.org/icons/lucid/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Spark",
@@ -6905,7 +7306,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/DavinciResolve.png",
       "source": "https://thesvg.org/icons/davinci-resolve/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Kdenlive",
@@ -6960,7 +7362,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Unsplash.png",
       "source": "https://thesvg.org/icons/unsplash/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Pexels",
@@ -7048,7 +7451,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Deepl.png",
       "source": "https://thesvg.org/icons/deepl/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Anki",
@@ -7086,7 +7490,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Kahoot.png",
       "source": "https://thesvg.org/icons/kahoot/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "KhanAcademy",
@@ -7119,7 +7524,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Udemy.png",
       "source": "https://thesvg.org/icons/udemy/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Edx",
@@ -7130,7 +7536,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Edx.png",
       "source": "https://thesvg.org/icons/edx/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "保留品牌原字形，仅重新校准渐变与深浅背景对比。"
     },
     {
       "app": "Poe",
@@ -7152,7 +7559,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Phind.png",
       "source": "https://thesvg.org/icons/phind/mono.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "HuggingFace",
@@ -7163,7 +7571,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/HuggingFace.png",
       "source": "https://thesvg.org/icons/hugging-face/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Civitai",
@@ -7185,7 +7594,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Openrouter.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/openrouter-color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "TogetherAi",
@@ -7275,7 +7685,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Ollama.png",
       "source": "https://thesvg.org/icons/ollama/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "LmStudio",
@@ -7286,7 +7697,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/LmStudio.png",
       "source": "https://thesvg.org/icons/lm-studio/mono.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained. Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Jan",
@@ -7297,7 +7709,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Jan.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/jan.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Anythingllm",
@@ -7308,7 +7721,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Anythingllm.png",
       "source": "https://thesvg.org/icons/anythingllm/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Optical size calibrated at 24/32 px against pictorial Qure references; original shape, aspect ratio and brand colors maintained. Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Dify",
@@ -7352,7 +7766,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Comfyui.png",
       "source": "https://thesvg.org/icons/comfyui/color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "InvokeAi",
@@ -7363,7 +7778,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/InvokeAi.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/invoke-ai.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Ideogram",
@@ -7374,7 +7790,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Ideogram.png",
       "source": "https://thesvg.org/icons/ideogram/mono.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Runway",
@@ -7385,7 +7802,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Runway.png",
       "source": "https://thesvg.org/icons/runway/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Pika",
@@ -7396,7 +7814,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Pika.png",
       "source": "https://thesvg.org/icons/pika/mono.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Alexa",
@@ -7407,7 +7826,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Alexa.png",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/alexa.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical."
     },
     {
       "app": "Alibaba",
