@@ -42,6 +42,102 @@
       "code": "TH",
       "refined": "Flags/TH.png",
       "reference_filename": "Thailand.png"
+    },
+    {
+      "name": "Australia.png",
+      "code": "AU",
+      "refined": "Flags/AU.png",
+      "reference_filename": "Australia.png"
+    },
+    {
+      "name": "Brazil.png",
+      "code": "BR",
+      "refined": "Flags/BR.png",
+      "reference_filename": "Brazil.png"
+    },
+    {
+      "name": "China.png",
+      "code": "CN",
+      "refined": "Flags/CN.png",
+      "reference_filename": "China.png"
+    },
+    {
+      "name": "European_Union.png",
+      "code": "EU",
+      "refined": "Flags/EU.png",
+      "reference_filename": "European_Union.png"
+    },
+    {
+      "name": "Germany.png",
+      "code": "DE",
+      "refined": "Flags/DE.png",
+      "reference_filename": "Germany.png"
+    },
+    {
+      "name": "Hong_Kong.png",
+      "code": "HK",
+      "refined": "Flags/HK.png",
+      "reference_filename": "Hong_Kong.png"
+    },
+    {
+      "name": "India.png",
+      "code": "IN",
+      "refined": "Flags/IN.png",
+      "reference_filename": "India.png"
+    },
+    {
+      "name": "Korea.png",
+      "code": "KR",
+      "refined": "Flags/KR.png",
+      "reference_filename": "Korea.png"
+    },
+    {
+      "name": "Macao.png",
+      "code": "MO",
+      "refined": "Flags/MO.png",
+      "reference_filename": "Macao.png"
+    },
+    {
+      "name": "Malaysia.png",
+      "code": "MY",
+      "refined": "Flags/MY.png",
+      "reference_filename": "Malaysia.png"
+    },
+    {
+      "name": "Philippines.png",
+      "code": "PH",
+      "refined": "Flags/PH.png",
+      "reference_filename": "Philippines.png"
+    },
+    {
+      "name": "Singapore.png",
+      "code": "SG",
+      "refined": "Flags/SG.png",
+      "reference_filename": "Singapore.png"
+    },
+    {
+      "name": "Turkey.png",
+      "code": "TR",
+      "refined": "Flags/TR.png",
+      "reference_filename": "Turkey.png"
+    },
+    {
+      "name": "United_Kingdom.png",
+      "code": "GB",
+      "refined": "Flags/GB.png",
+      "reference_filename": "United_Kingdom.png"
+    },
+    {
+      "name": "United_Nations.png",
+      "code": "UN",
+      "refined": "Flags/UN.png",
+      "reference_filename": "United_Nations.png"
+    },
+    {
+      "name": "United_States.png",
+      "code": "US",
+      "refined": "Flags/US.png",
+      "reference_filename": "United_States.png"
     }
   ]
 }
