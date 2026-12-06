@@ -8,4 +8,4 @@
 
 新增部分包含 228 个 ISO 3166-1 地区条目和 19 个额外地区或组织条目。合计覆盖全部 249 个 ISO 3166-1 条目；部分地区沿用同一面旗。ISO 或地区代码用于图标索引；某些图案是来源项目采用的地区表示，不均为独立的官方旗帜。
 
-新增图标按原版 144 × 144 透明画布、圆角、留白和垂直渐变重绘。尼泊尔保留非矩形旗形。不是 Qure 官方扩展，复杂徽章细节保留各自图案。新增底图来自 [lipis / flag-icons](https://github.com/lipis/flag-icons/tree/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3)，适用附带的 [MIT 许可](LICENSE-flag-icons)。
+新增图标按原版 144 × 144 透明画布、圆角、留白和垂直渐变重绘。圆角外轮廓以原版旗面校准；同色旗面的深浅与渐变重新校色，部分细徽章做了局部清晰度调整。尼泊尔保留非矩形旗形。不是 Qure 官方扩展，复杂徽章细节保留各自图案。新增底图来自 [lipis / flag-icons](https://github.com/lipis/flag-icons/tree/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3)，适用附带的 [MIT 许可](LICENSE-flag-icons)。
