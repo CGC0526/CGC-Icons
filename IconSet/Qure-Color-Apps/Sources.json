@@ -5668,19 +5668,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "source": "https://apps.apple.com/cn/app/id6737597349",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
       "store_reference": {
-        "name": "DeepSeek - AI Assistant",
-        "store": "us",
+        "name": "DeepSeek - AI 智能助手",
+        "developer": "杭州深度求索人工智能基础技术研究有限公司",
+        "bundle": "com.deepseek.chat",
         "id": 6737597349,
-        "page": "https://apps.apple.com/us/app/id6737597349",
         "version": "2.10.1",
+        "page": "https://apps.apple.com/cn/app/id6737597349",
+        "store": "cn",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek.png",
-      "size": 512
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/DeepSeek.png",
+      "size": 512,
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "DeepSeek",
@@ -5758,11 +5766,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/qwen-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id6466733523",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Qwen.png",
+      "size": 512,
+      "store_reference": {
+        "name": "千问 - 阿里AI助手",
+        "developer": "Shanghai Zhixin Puhui Technology Co., Ltd.",
+        "bundle": "com.aliyun.ios.tongyi",
+        "id": 6466733523,
+        "version": "7.8.2",
+        "page": "https://apps.apple.com/cn/app/id6466733523",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/93/fd/c093fdfe-8632-df57-00bf-6d98a5469ac4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Qwen",
@@ -5820,7 +5844,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "name": "Kimi",
+        "developer": "Moonshot AI",
+        "bundle": "com.moonshot.kimichat",
+        "id": 6474233312,
+        "version": "3.2.2",
+        "page": "https://apps.apple.com/cn/app/id6474233312",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/56/66/f85666f2-ecb3-9245-99da-a53054507464/AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "官方 K 字与蓝点和现款相符；参考带现行官方角标质感，未拿来替换干净的品牌主标。"
     },
     {
       "app": "Kimi",
@@ -5874,11 +5909,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/doubao-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Doubao.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id6459478672",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Doubao.png",
+      "size": 512,
+      "store_reference": {
+        "name": "豆包 - 生活工作 AI 助手",
+        "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+        "bundle": "com.bot.doubao",
+        "id": 6459478672,
+        "version": "16.0.0",
+        "page": "https://apps.apple.com/cn/app/id6459478672",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/ee/99/ddee9947-4675-c455-22e8-13d699a59d94/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Doubao",
@@ -5919,7 +5970,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Yuanbao.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "name": "元宝-腾讯全能AI助手",
+        "developer": "Tencent Technology (Shenzhen) Company Limited",
+        "bundle": "com.tencent.hunyuan.app.chat",
+        "id": 6480446430,
+        "version": "2.96.0",
+        "page": "https://apps.apple.com/cn/app/id6480446430",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/d7/9e/bed79eca-e950-4451-9b34-caf0cc3e8d46/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "官方绿色轮廓与黑眼白脸细节均已呈现，保留现款边距。"
     },
     {
       "app": "Yuanbao",
@@ -5956,11 +6018,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/wenxin-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Wenxin.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id6446882473",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Wenxin.png",
+      "size": 512,
+      "store_reference": {
+        "name": "文心 - 百度旗下全能AI助手",
+        "developer": "Beijing Baidu Netcom Science & Technology Co.,Ltd",
+        "bundle": "com.baidu.baidunewapp",
+        "id": 6446882473,
+        "version": "5.23.0",
+        "page": "https://apps.apple.com/cn/app/id6446882473",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/a5/e5/5ba5e5c3-803c-96b2-4a80-347d0c641a35/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "ChatGLM",
@@ -7006,12 +7084,28 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/ticktick.svg",
-      "method": "redrawn",
+      "source": "https://apps.apple.com/us/app/id626144601",
+      "method": "store-artwork-adapted",
       "brand_source": "https://ticktick.com",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DidaTodo.png",
-      "size": 512
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/DidaTodo.png",
+      "size": 512,
+      "store_reference": {
+        "name": "TickTick:To-Do List & Calendar",
+        "developer": "Appest Limited",
+        "bundle": "com.TickTick.task",
+        "id": 626144601,
+        "version": "8.3.10",
+        "page": "https://apps.apple.com/us/app/id626144601",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/b3/8b/7eb38b09-24c2-c4df-99cc-5f9f0b3c28e0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "QQMail",
@@ -9694,12 +9788,28 @@
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/xiaomi.svg",
-      "method": "redrawn",
+      "source": "https://apps.apple.com/cn/app/id6473663234",
+      "method": "store-artwork-adapted",
       "brand_source": "https://www.mi.com/global",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/XiaomiAuto.png",
-      "size": 512
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/XiaomiAuto.png",
+      "size": 512,
+      "store_reference": {
+        "name": "小米汽车",
+        "developer": "Xiaomi EV Technology Co., Ltd.",
+        "bundle": "com.mi.car.mobile",
+        "id": 6473663234,
+        "version": "2.11.0",
+        "page": "https://apps.apple.com/cn/app/id6473663234",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/6e/16/cb6e169c-e104-ef89-81b7-a4963dd1016a/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "BaiduTieba",
@@ -10197,11 +10307,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/wire/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Wire.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id930944768",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Wire.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Wire • Secure Messenger",
+        "developer": "Wire Swiss GmbH",
+        "bundle": "com.wearezeta.zclient.ios",
+        "id": 930944768,
+        "version": "4.32.0",
+        "page": "https://apps.apple.com/us/app/id930944768",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/6d/87/d06d8752-49d6-f722-6118-ae00bcc27820/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Session",
@@ -10233,11 +10359,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/element/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Element.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1631335820",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Element.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Element X - Secure Chat & Call",
+        "developer": "Vector Creations Limited",
+        "bundle": "io.element.elementx",
+        "id": 1631335820,
+        "version": "26.11.3",
+        "page": "https://apps.apple.com/us/app/id1631335820",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/51/98/9e519863-13ee-9734-2c80-fc414570e565/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Matrix",
@@ -10257,11 +10399,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/zulip/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Zulip.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1203036395",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Zulip.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Zulip",
+        "developer": "Kandra Labs, Inc.",
+        "bundle": "org.zulip.Zulip",
+        "id": 1203036395,
+        "version": "30.0.275",
+        "page": "https://apps.apple.com/us/app/id1203036395",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/7d/3e/077d3e8a-bbad-e98a-dd58-a5788afe4b5c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Mattermost",
@@ -10269,11 +10427,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/mattermost/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Mattermost.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1257222717",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Mattermost.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Mattermost",
+        "developer": "Mattermost, Inc.",
+        "bundle": "com.mattermost.rn",
+        "id": 1257222717,
+        "version": "2.46.1",
+        "page": "https://apps.apple.com/us/app/id1257222717",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d5/3e/bcd53e03-a11f-375b-7bbc-7c74d8e238e9/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Webex",
@@ -10281,13 +10455,29 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/webex.svg",
-      "method": "redrawn",
+      "source": "https://apps.apple.com/us/app/id833967564",
+      "method": "store-artwork-adapted",
       "brand_source": "https://github.com/momentum-design/momentum-ui/blob/970c5bec962a3f72e17e0b7ed69f2c38d298c405/icons-rebrand/svg/webex-helix-filled.svg",
       "brand_guidelines": "https://resources.webex.com/webex/brand-exchange-collection",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Webex.png",
-      "size": 512
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Webex.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Webex",
+        "developer": "Cisco",
+        "bundle": "com.cisco.squared",
+        "id": 833967564,
+        "version": "46.11.3",
+        "page": "https://apps.apple.com/us/app/id833967564",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/57/ab/5757abbf-3bf0-1587-f356-03c300cabe44/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Teamviewer",
@@ -10383,7 +10573,12 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
-      "size": 512
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg",
+        "url": "https://raw.githubusercontent.com/jitsi/jitsi-meet/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg"
+      },
+      "original_review": "发布方源码是含 Jitsi 字样的水印；当前只留山羊图形。水印不替代独立图案。"
     },
     {
       "app": "GoogleMeet",
@@ -10443,11 +10638,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/swarm/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Swarm.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id870161082",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Swarm.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Swarm: Check In, Explore, Map",
+        "developer": "Foursquare Labs, Inc.",
+        "bundle": "com.foursquare.robin",
+        "id": 870161082,
+        "version": "7.0.44",
+        "page": "https://apps.apple.com/us/app/id870161082",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/bd/a2/c0bda27f-96b1-f317-ca70-87b2f7e2447f/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Yelp",
@@ -10690,11 +10901,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/9gag/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/9gag.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id545551605",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/9gag.png",
+      "size": 512,
+      "store_reference": {
+        "name": "9GAG: Best LOL Pics & GIFs",
+        "developer": "9GAG",
+        "bundle": "com.9gag.ios.mobile",
+        "id": 545551605,
+        "version": "8.30.19",
+        "page": "https://apps.apple.com/us/app/id545551605",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/86/42/1b8642d6-07ac-82fa-6d30-1ea32d3d1491/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Clubhouse",
@@ -10702,11 +10929,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/clubhouse/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Clubhouse.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1503133294",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Clubhouse.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Clubhouse",
+        "developer": "Alpha Exploration Co.",
+        "bundle": "co.alphaexploration.clubhouse",
+        "id": 1503133294,
+        "version": "26.12.01",
+        "page": "https://apps.apple.com/us/app/id1503133294",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/8c/46/9d8c46cf-cc51-1c8e-3cda-d12c6a64eb25/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "YoutubeKids",
@@ -10954,11 +11197,16 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/stremio/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Stremio.png",
-      "size": 512
+      "source": "https://github.com/Stremio/stremio-brand/blob/3f3743087b11e81374cf943aaf1e041af1c97ee3/logos/SVG/stremio-logo-icon-only-fullcolor.svg",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Stremio.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://github.com/Stremio/stremio-brand/blob/3f3743087b11e81374cf943aaf1e041af1c97ee3/logos/SVG/stremio-logo-icon-only-fullcolor.svg",
+        "url": "https://raw.githubusercontent.com/Stremio/stremio-brand/3f3743087b11e81374cf943aaf1e041af1c97ee3/logos/SVG/stremio-logo-icon-only-fullcolor.svg"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Jellyseerr",
@@ -10978,11 +11226,16 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/mpv/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Mpv.png",
-      "size": 512
+      "source": "https://github.com/mpv-player/mpv/blob/da400ed3a9b54408d1b5112855a7281380a1ef52/etc/mpv.svg",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Mpv.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://github.com/mpv-player/mpv/blob/da400ed3a9b54408d1b5112855a7281380a1ef52/etc/mpv.svg",
+        "url": "https://raw.githubusercontent.com/mpv-player/mpv/da400ed3a9b54408d1b5112855a7281380a1ef52/etc/mpv.svg"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Handbrake",
@@ -11014,11 +11267,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/streamlabs/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Streamlabs.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1294578643",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Streamlabs.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Streamlabs: Live Streaming App",
+        "developer": "Streamlabs",
+        "bundle": "com.streamlabs",
+        "id": 1294578643,
+        "version": "5.1.4",
+        "page": "https://apps.apple.com/us/app/id1294578643",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/d2/15/add21593-39d0-c89f-9296-6038ec512959/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Xsplit",
@@ -11050,11 +11319,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/loom/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Loom.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1474480829",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Loom.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Loom: Screen Recorder",
+        "developer": "Loom, Inc",
+        "bundle": "com.loom.LoomApp",
+        "id": 1474480829,
+        "version": "1997.0.0",
+        "page": "https://apps.apple.com/us/app/id1474480829",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/51/cf/7151cf9b-5562-f7c5-07ec-2f0f04894f08/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "ApplePodcasts",
@@ -11169,11 +11454,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/castbox/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Castbox.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1243410543",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Castbox.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Podcast App & Player - Castbox",
+        "developer": "Guru Network Limited",
+        "bundle": "fm.castbox.audiobook.radio.podcast",
+        "id": 1243410543,
+        "version": "10.32.1",
+        "page": "https://apps.apple.com/us/app/id1243410543",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/3b/75/cc3b75b3-e08a-f92c-295d-499117730b49/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "PodcastAddict",
@@ -11343,11 +11644,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/mixcloud/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Mixcloud.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id401206431",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Mixcloud.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Mixcloud: Music, Mixes & Radio",
+        "developer": "Mixcloud",
+        "bundle": "com.mixcloud.iphone",
+        "id": 401206431,
+        "version": "47.3.0",
+        "page": "https://apps.apple.com/us/app/id401206431",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/5a/f8/955af89d-319e-ef41-dccf-5ea2c0dee248/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Reverbnation",
@@ -11412,11 +11729,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/nba/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Nba.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id484672289",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Nba.png",
+      "size": 512,
+      "store_reference": {
+        "name": "NBA: Live Games & Scores",
+        "developer": "NBA MEDIA VENTURES, LLC",
+        "bundle": "com.nbaimd.gametime.universal",
+        "id": 484672289,
+        "version": "120748",
+        "page": "https://apps.apple.com/us/app/id484672289",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/4b/26/034b263e-4da7-3d46-d82f-d6d88679ff7d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Mlb",
@@ -11424,11 +11757,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/mlb/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Mlb.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id493619333",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Mlb.png",
+      "size": 512,
+      "store_reference": {
+        "name": "MLB",
+        "developer": "MLB",
+        "bundle": "com.mlb.AtBatUniversal",
+        "id": 493619333,
+        "version": "26.23.0",
+        "page": "https://apps.apple.com/us/app/id493619333",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/59/65/04596521-bad7-2296-c46c-cd527cc5ce42/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Nhl",
@@ -11436,11 +11785,27 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/nhl/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Nhl.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id465092669",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Nhl.png",
+      "size": 512,
+      "store_reference": {
+        "name": "NHL",
+        "developer": "NHL Interactive Cyberenterprises, LLC",
+        "bundle": "com.nhl.gc1112.free",
+        "id": 465092669,
+        "version": "17.2.1",
+        "page": "https://apps.apple.com/us/app/id465092669",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/1a/87/ea1a87a9-971b-deef-7029-626886488977/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Fifa",
@@ -11464,7 +11829,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/F1.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "name": "Formula 1®",
+        "developer": "Formula One Digital Media Limited",
+        "bundle": "com.fodmltd.OfficialF1",
+        "id": 835022598,
+        "version": "13.29.0",
+        "page": "https://apps.apple.com/us/app/id835022598",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/a3/4f/6ca34f7b-5175-e841-b8f4-d06f5474b6ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "官方切角赛车标与现款一致；不强制把白色方底放进主图。"
     },
     {
       "app": "Nbc",
@@ -11833,7 +12209,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Opera.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "name": "Opera Browser with VPN",
+        "developer": "Opera Norway AS",
+        "bundle": "com.opera.OperaTouch",
+        "id": 1411869974,
+        "version": "6.8.4",
+        "page": "https://apps.apple.com/us/app/id1411869974",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/b1/81/d3b18189-79ef-d40f-2f92-ab449c2c3451/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "官方红色渐变 O 与现款一致；保留当前透明外边。"
     },
     {
       "app": "OperaGx",
@@ -11968,11 +12355,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/vivaldi-badge/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/VivaldiBadge.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1633234600",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/VivaldiBadge.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Vivaldi Powerful Web Browser",
+        "developer": "Vivaldi Technologies",
+        "bundle": "com.vivaldi.browser",
+        "id": 1633234600,
+        "version": "8.3.4193.26",
+        "page": "https://apps.apple.com/us/app/id1633234600",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/f1/99/b6f19925-15cb-4ddf-cc11-e9527d0bb7d5/AppIcon-Final-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Arc",
@@ -12056,11 +12459,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/ecosia/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Ecosia.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id670881887",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Ecosia.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Ecosia: Search to plant trees",
+        "developer": "Ecosia GmbH",
+        "bundle": "com.ecosia.ecosiaapp",
+        "id": 670881887,
+        "version": "12.7.1",
+        "page": "https://apps.apple.com/us/app/id670881887",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/5b/de/975bde4a-4c94-bb13-880a-20d00f478b0c/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Startpage",
@@ -12393,11 +12812,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/basecamp/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Basecamp.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1015603248",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Basecamp.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Basecamp - Project Management",
+        "developer": "37signals LLC",
+        "bundle": "com.basecamp.bc3-ios",
+        "id": 1015603248,
+        "version": "5.1.8",
+        "page": "https://apps.apple.com/us/app/id1015603248",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/31/18/3a3118b9-9779-77b1-153c-6c7694dd8f65/basecamp-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Everhour",
@@ -12441,11 +12876,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/toggl/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Toggl.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id6746402581",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Toggl.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Toggl: Track Time & Plan Work",
+        "developer": "Toggl OÜ",
+        "bundle": "com.toggl.focus",
+        "id": 6746402581,
+        "version": "3.1.10",
+        "page": "https://apps.apple.com/us/app/id6746402581",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/f7/ff/dff7ffc4-a8c5-b136-da82-7fdaee132d4c/app-icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Calendly",
@@ -12453,11 +12904,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/calendly/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Calendly.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1451094657",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Calendly.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Calendly: Meeting Scheduling",
+        "developer": "Calendly",
+        "bundle": "com.calendly.Calendly",
+        "id": 1451094657,
+        "version": "4.8.0",
+        "page": "https://apps.apple.com/us/app/id1451094657",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/74/41/f9744134-8772-8145-03c4-d97445d57d24/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Caldotcom",
@@ -12477,11 +12944,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/things/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Things.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id904237743",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Things.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Things 3",
+        "developer": "Cultured Code GmbH & Co. KG",
+        "bundle": "com.culturedcode.ThingsiPhone",
+        "id": 904237743,
+        "version": "3.25.3",
+        "page": "https://apps.apple.com/us/app/id904237743",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Linear",
@@ -12489,11 +12972,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/linear/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Linear.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1645587184",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Linear.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Linear Mobile",
+        "developer": "Linear",
+        "bundle": "com.linear.ios",
+        "id": 1645587184,
+        "version": "1.111.1",
+        "page": "https://apps.apple.com/us/app/id1645587184",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/93/cd/9593cd2c-f345-023e-ca4f-22a35a3f6847/Linear-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Shortcut",
@@ -12597,11 +13096,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/buffer/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Buffer.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id490474324",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Buffer.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Buffer: Plan & Schedule Posts",
+        "developer": "Buffer, Inc.",
+        "bundle": "com.buffer.buffer",
+        "id": 490474324,
+        "version": "16.2.3",
+        "page": "https://apps.apple.com/us/app/id490474324",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/18/cf/b718cf31-13a9-41fc-bfd3-4d8dc17d99cf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "SocialBlade",
@@ -12755,12 +13270,17 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/inkscape.svg",
-      "method": "redrawn",
+      "source": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
+      "method": "official-brand-artwork-adapted",
       "brand_source": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Inkscape.png",
-      "size": 512
+      "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Inkscape.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
+        "url": "https://media.inkscape.org/media/resources/file/inkscape.svg"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Blender",
@@ -12804,11 +13324,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/squarespace/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Squarespace.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1361797894",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Squarespace.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Squarespace: Run your business",
+        "developer": "Squarespace, Inc.",
+        "bundle": "com.squarespace.squarespaceapp",
+        "id": 1361797894,
+        "version": "2.141.0",
+        "page": "https://apps.apple.com/us/app/id1361797894",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/48/bf/bb48bf34-67b5-2218-dfe8-2e12c03cd650/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Wix",
@@ -12820,7 +13356,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Wix.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "name": "Wix - Website Builder",
+        "developer": "Wix.com Inc.",
+        "bundle": "com.wix.admin",
+        "id": 1545924344,
+        "version": "2.134778.0",
+        "page": "https://apps.apple.com/us/app/id1545924344",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/ec/f4/a1ecf489-6989-7922-b564-ec509c025b93/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "核对商店黑色文字商标及当前同一品牌识别；未采用单一应用底板。"
     },
     {
       "app": "Carrd",
@@ -12840,11 +13387,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/miro/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Miro.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1180074773",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Miro.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Miro: your visual workspace",
+        "developer": "RealtimeBoard Inc.",
+        "bundle": "com.realtimeboard.rtbPhone",
+        "id": 1180074773,
+        "version": "3.25.30241513",
+        "page": "https://apps.apple.com/us/app/id1180074773",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/d4/7f/62d47f66-8d24-35f6-6b90-6d75ab22e945/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Mural",
@@ -12852,11 +13415,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/mural/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Mural.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1156631145",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Mural.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Mural - Visual Collaboration",
+        "developer": "Tactivos Inc.",
+        "bundle": "co.mural.iOS",
+        "id": 1156631145,
+        "version": "6.0.1",
+        "page": "https://apps.apple.com/us/app/id1156631145",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/f8/b8/3df8b8e7-1d71-bf63-0bb2-c1d56562481a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Diagramsdotnet",
@@ -12864,11 +13443,16 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/diagramsdotnet/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet.png",
-      "size": 512
+      "source": "https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg",
+        "url": "https://raw.githubusercontent.com/jgraph/drawio/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Lucid",
@@ -12924,11 +13508,16 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/photopea/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Photopea.png",
-      "size": 512
+      "source": "https://github.com/photopea/photopea/blob/d5c532e8ad8ece246e2ea8646aac7df768407c64/logo.svg",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Photopea.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://github.com/photopea/photopea/blob/d5c532e8ad8ece246e2ea8646aac7df768407c64/logo.svg",
+        "url": "https://raw.githubusercontent.com/photopea/photopea/d5c532e8ad8ece246e2ea8646aac7df768407c64/logo.svg"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Pixlr",
@@ -13024,7 +13613,12 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Overleaf.png",
-      "size": 512
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://www.overleaf.com/for/press/media-resources",
+        "url": "https://images.ctfassets.net/nrgyaltdicpt/451Wbu94Q1X3M5QIk74QLL/08e42061e965fb152a329ded74cdc3ce/overleaf-o-logo-primary.svg"
+      },
+      "original_review": "核对官方媒体包叶片构形；保留现有独立标记。"
     },
     {
       "app": "Grammarly",
@@ -13056,11 +13650,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/deepl/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Deepl.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1552407475",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Deepl.png",
+      "size": 512,
+      "store_reference": {
+        "name": "DeepL Translate",
+        "developer": "DeepL SE",
+        "bundle": "com.linguee.DeepLMobileTranslator",
+        "id": 1552407475,
+        "version": "26.60",
+        "page": "https://apps.apple.com/us/app/id1552407475",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/77/55/bd775584-81db-af3e-b693-171feeb3e149/LiquidGlass-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Anki",
@@ -13082,11 +13692,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/quizlet/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Quizlet.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id546473125",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Quizlet.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Quizlet: More than Flashcards",
+        "developer": "Quizlet Inc",
+        "bundle": "com.quizlet.quizlet",
+        "id": 546473125,
+        "version": "10.63.1",
+        "page": "https://apps.apple.com/us/app/id546473125",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/25/13/46251397-8fac-072f-0f9a-38062c63c4fc/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Kahoot",
@@ -13118,11 +13744,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/coursera/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Coursera.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id736535961",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Coursera.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Coursera: Grow your career",
+        "developer": "Coursera",
+        "bundle": "org.coursera.coursera",
+        "id": 736535961,
+        "version": "9.3.0",
+        "page": "https://apps.apple.com/us/app/id736535961",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/12/a2/6e12a270-bbf6-c86b-a268-6fc9e3a0e068/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Udemy",
@@ -13130,11 +13772,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/udemy/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Udemy.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id562413829",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Udemy.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Udemy: Build Career Skills",
+        "developer": "Udemy",
+        "bundle": "com.udemy",
+        "id": 562413829,
+        "version": "8.122.0",
+        "page": "https://apps.apple.com/us/app/id562413829",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/8f/ff/c68fffb7-4b03-a3db-0d8e-98c97f42b088/MainApp-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Edx",
@@ -13372,11 +14030,16 @@
       "group": "AI",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/open-webui/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/OpenWebui.png",
-      "size": 512
+      "source": "https://docs.openwebui.com/brand/#icon",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/OpenWebui.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://docs.openwebui.com/brand/#icon",
+        "url": "https://docs.openwebui.com/assets/files/open-webui-icon-115aa34b938cd4b21063a0a1da4c06e0.png"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Librechat",
@@ -13432,16 +14095,27 @@
       "group": "AI",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/runway/default.svg",
-      "method": "redrawn",
-      "treatment": "Balanced primary artwork tones for white and charcoal backgrounds using one transparent asset, preserving the original geometry and keeping brand hues where practical. 统一硬边圆角不加描边；不改变已定的内部构形。",
+      "source": "https://apps.apple.com/us/app/id1665024375",
+      "method": "store-artwork-adapted",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Runway.png",
-      "size": 512
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Runway.png",
+      "size": 512,
+      "store_reference": {
+        "name": "Runway: AI Image & Video",
+        "developer": "runwayml",
+        "bundle": "com.runwayml.mobiletest",
+        "id": 1665024375,
+        "version": "108.0.0",
+        "page": "https://apps.apple.com/us/app/id1665024375",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/7c/ba/3f7cba9e-5c13-147b-5ce1-350d1da03bc2/runway-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "对照产品原图并修正主图。"
     },
     {
       "app": "Pika",
@@ -13489,7 +14163,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Target.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "name": "Target: Shop. Style. Save.",
+        "developer": "Target",
+        "bundle": "com.target.Target",
+        "id": 297430070,
+        "version": "2026.44.0",
+        "page": "https://apps.apple.com/us/app/id297430070",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/36/51/0e365168-537a-6c36-29fc-f5faed8b810b/2026_Holiday_AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "original_review": "官方商店图带节日纹样；保留几何同心环的常规版本，不把活动图作为长期主图。"
     },
     {
       "app": "Costco",
