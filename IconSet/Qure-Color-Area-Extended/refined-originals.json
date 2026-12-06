@@ -1,0 +1,41 @@
+{
+  "style_reference": "https://github.com/Koolson/Qure",
+  "variants": [
+    {
+      "name": "Canada.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Canada.png",
+      "code": "CA",
+      "refined": "Flags/CA.png"
+    },
+    {
+      "name": "Egypt.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Egypt.png",
+      "code": "EG",
+      "refined": "Flags/EG.png"
+    },
+    {
+      "name": "Finland.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Finland.png",
+      "code": "FI",
+      "refined": "Flags/FI.png"
+    },
+    {
+      "name": "France.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/France.png",
+      "code": "FR",
+      "refined": "Flags/FR.png"
+    },
+    {
+      "name": "Japan.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png",
+      "code": "JP",
+      "refined": "Flags/JP.png"
+    },
+    {
+      "name": "Russia.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Russia.png",
+      "code": "RU",
+      "refined": "Flags/RU.png"
+    }
+  ]
+}
