@@ -1,0 +1,1490 @@
+{
+  "source_revision": "4612960fd030e9e37648ec0f0cd19a663e27831e",
+  "added_count": 247,
+  "flags": [
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "iso": true,
+      "source": "flags/4x3/ad.svg"
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "iso": true,
+      "source": "flags/4x3/ae.svg"
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "iso": true,
+      "source": "flags/4x3/af.svg"
+    },
+    {
+      "code": "AG",
+      "name": "Antigua and Barbuda",
+      "iso": true,
+      "source": "flags/4x3/ag.svg"
+    },
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "iso": true,
+      "source": "flags/4x3/ai.svg"
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "iso": true,
+      "source": "flags/4x3/al.svg"
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "iso": true,
+      "source": "flags/4x3/am.svg"
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "iso": true,
+      "source": "flags/4x3/ao.svg"
+    },
+    {
+      "code": "AQ",
+      "name": "Antarctica",
+      "iso": true,
+      "source": "flags/4x3/aq.svg"
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "iso": true,
+      "source": "flags/4x3/ar.svg"
+    },
+    {
+      "code": "ARAB",
+      "name": "League of Arab States",
+      "iso": false,
+      "source": "flags/4x3/arab.svg"
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "iso": true,
+      "source": "flags/4x3/as.svg"
+    },
+    {
+      "code": "ASEAN",
+      "name": "Association of Southeast Asian Nations",
+      "iso": false,
+      "source": "flags/4x3/asean.svg"
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "iso": true,
+      "source": "flags/4x3/at.svg"
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "iso": true,
+      "source": "flags/4x3/aw.svg"
+    },
+    {
+      "code": "AX",
+      "name": "Aland Islands",
+      "iso": true,
+      "source": "flags/4x3/ax.svg"
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "iso": true,
+      "source": "flags/4x3/az.svg"
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "iso": true,
+      "source": "flags/4x3/ba.svg"
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "iso": true,
+      "source": "flags/4x3/bb.svg"
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "iso": true,
+      "source": "flags/4x3/bd.svg"
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "iso": true,
+      "source": "flags/4x3/be.svg"
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "iso": true,
+      "source": "flags/4x3/bf.svg"
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "iso": true,
+      "source": "flags/4x3/bg.svg"
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "iso": true,
+      "source": "flags/4x3/bh.svg"
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "iso": true,
+      "source": "flags/4x3/bi.svg"
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "iso": true,
+      "source": "flags/4x3/bj.svg"
+    },
+    {
+      "code": "BL",
+      "name": "Saint Barthélemy",
+      "iso": true,
+      "source": "flags/4x3/bl.svg"
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "iso": true,
+      "source": "flags/4x3/bm.svg"
+    },
+    {
+      "code": "BN",
+      "name": "Brunei Darussalam",
+      "iso": true,
+      "source": "flags/4x3/bn.svg"
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "iso": true,
+      "source": "flags/4x3/bo.svg"
+    },
+    {
+      "code": "BQ",
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "iso": true,
+      "source": "flags/4x3/bq.svg"
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "iso": true,
+      "source": "flags/4x3/bs.svg"
+    },
+    {
+      "code": "BT",
+      "name": "Bhutan",
+      "iso": true,
+      "source": "flags/4x3/bt.svg"
+    },
+    {
+      "code": "BV",
+      "name": "Bouvet Island",
+      "iso": true,
+      "source": "flags/4x3/bv.svg"
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "iso": true,
+      "source": "flags/4x3/bw.svg"
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "iso": true,
+      "source": "flags/4x3/by.svg"
+    },
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "iso": true,
+      "source": "flags/4x3/bz.svg"
+    },
+    {
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "iso": true,
+      "source": "flags/4x3/cc.svg"
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of the Congo",
+      "iso": true,
+      "source": "flags/4x3/cd.svg"
+    },
+    {
+      "code": "CEFTA",
+      "name": "Central European Free Trade Agreement",
+      "iso": false,
+      "source": "flags/4x3/cefta.svg"
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "iso": true,
+      "source": "flags/4x3/cf.svg"
+    },
+    {
+      "code": "CG",
+      "name": "Republic of the Congo",
+      "iso": true,
+      "source": "flags/4x3/cg.svg"
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "iso": true,
+      "source": "flags/4x3/ch.svg"
+    },
+    {
+      "code": "CI",
+      "name": "Côte d'Ivoire",
+      "iso": true,
+      "source": "flags/4x3/ci.svg"
+    },
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "iso": true,
+      "source": "flags/4x3/ck.svg"
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "iso": true,
+      "source": "flags/4x3/cl.svg"
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "iso": true,
+      "source": "flags/4x3/cm.svg"
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "iso": true,
+      "source": "flags/4x3/co.svg"
+    },
+    {
+      "code": "CP",
+      "name": "Clipperton Island",
+      "iso": false,
+      "source": "flags/4x3/cp.svg"
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "iso": true,
+      "source": "flags/4x3/cr.svg"
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "iso": true,
+      "source": "flags/4x3/cu.svg"
+    },
+    {
+      "code": "CV",
+      "name": "Cabo Verde",
+      "iso": true,
+      "source": "flags/4x3/cv.svg"
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "iso": true,
+      "source": "flags/4x3/cw.svg"
+    },
+    {
+      "code": "CX",
+      "name": "Christmas Island",
+      "iso": true,
+      "source": "flags/4x3/cx.svg"
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "iso": true,
+      "source": "flags/4x3/cy.svg"
+    },
+    {
+      "code": "CZ",
+      "name": "Czech Republic",
+      "iso": true,
+      "source": "flags/4x3/cz.svg"
+    },
+    {
+      "code": "DG",
+      "name": "Diego Garcia",
+      "iso": false,
+      "source": "flags/4x3/dg.svg"
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "iso": true,
+      "source": "flags/4x3/dj.svg"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "iso": true,
+      "source": "flags/4x3/dk.svg"
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "iso": true,
+      "source": "flags/4x3/dm.svg"
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "iso": true,
+      "source": "flags/4x3/do.svg"
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "iso": true,
+      "source": "flags/4x3/dz.svg"
+    },
+    {
+      "code": "EAC",
+      "name": "East African Community",
+      "iso": false,
+      "source": "flags/4x3/eac.svg"
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "iso": true,
+      "source": "flags/4x3/ec.svg"
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "iso": true,
+      "source": "flags/4x3/ee.svg"
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "iso": true,
+      "source": "flags/4x3/eh.svg"
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "iso": true,
+      "source": "flags/4x3/er.svg"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "iso": true,
+      "source": "flags/4x3/es.svg"
+    },
+    {
+      "code": "ES-CT",
+      "name": "Catalonia",
+      "iso": false,
+      "source": "flags/4x3/es-ct.svg"
+    },
+    {
+      "code": "ES-GA",
+      "name": "Galicia",
+      "iso": false,
+      "source": "flags/4x3/es-ga.svg"
+    },
+    {
+      "code": "ES-PV",
+      "name": "Basque Country",
+      "iso": false,
+      "source": "flags/4x3/es-pv.svg"
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "iso": true,
+      "source": "flags/4x3/et.svg"
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "iso": true,
+      "source": "flags/4x3/fj.svg"
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands",
+      "iso": true,
+      "source": "flags/4x3/fk.svg"
+    },
+    {
+      "code": "FM",
+      "name": "Federated States of Micronesia",
+      "iso": true,
+      "source": "flags/4x3/fm.svg"
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "iso": true,
+      "source": "flags/4x3/fo.svg"
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "iso": true,
+      "source": "flags/4x3/ga.svg"
+    },
+    {
+      "code": "GB-ENG",
+      "name": "England",
+      "iso": false,
+      "source": "flags/4x3/gb-eng.svg"
+    },
+    {
+      "code": "GB-NIR",
+      "name": "Northern Ireland",
+      "iso": false,
+      "source": "flags/4x3/gb-nir.svg"
+    },
+    {
+      "code": "GB-SCT",
+      "name": "Scotland",
+      "iso": false,
+      "source": "flags/4x3/gb-sct.svg"
+    },
+    {
+      "code": "GB-WLS",
+      "name": "Wales",
+      "iso": false,
+      "source": "flags/4x3/gb-wls.svg"
+    },
+    {
+      "code": "GD",
+      "name": "Grenada",
+      "iso": true,
+      "source": "flags/4x3/gd.svg"
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "iso": true,
+      "source": "flags/4x3/ge.svg"
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "iso": true,
+      "source": "flags/4x3/gf.svg"
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "iso": true,
+      "source": "flags/4x3/gg.svg"
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "iso": true,
+      "source": "flags/4x3/gh.svg"
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "iso": true,
+      "source": "flags/4x3/gi.svg"
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "iso": true,
+      "source": "flags/4x3/gl.svg"
+    },
+    {
+      "code": "GM",
+      "name": "Gambia",
+      "iso": true,
+      "source": "flags/4x3/gm.svg"
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "iso": true,
+      "source": "flags/4x3/gn.svg"
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "iso": true,
+      "source": "flags/4x3/gp.svg"
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "iso": true,
+      "source": "flags/4x3/gq.svg"
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "iso": true,
+      "source": "flags/4x3/gr.svg"
+    },
+    {
+      "code": "GS",
+      "name": "South Georgia and the South Sandwich Islands",
+      "iso": true,
+      "source": "flags/4x3/gs.svg"
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "iso": true,
+      "source": "flags/4x3/gt.svg"
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "iso": true,
+      "source": "flags/4x3/gu.svg"
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "iso": true,
+      "source": "flags/4x3/gw.svg"
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "iso": true,
+      "source": "flags/4x3/gy.svg"
+    },
+    {
+      "code": "HM",
+      "name": "Heard Island and McDonald Islands",
+      "iso": true,
+      "source": "flags/4x3/hm.svg"
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "iso": true,
+      "source": "flags/4x3/hn.svg"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "iso": true,
+      "source": "flags/4x3/hr.svg"
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "iso": true,
+      "source": "flags/4x3/ht.svg"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "iso": true,
+      "source": "flags/4x3/hu.svg"
+    },
+    {
+      "code": "IC",
+      "name": "Canary Islands",
+      "iso": false,
+      "source": "flags/4x3/ic.svg"
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "iso": true,
+      "source": "flags/4x3/id.svg"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "iso": true,
+      "source": "flags/4x3/ie.svg"
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "iso": true,
+      "source": "flags/4x3/il.svg"
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "iso": true,
+      "source": "flags/4x3/im.svg"
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "iso": true,
+      "source": "flags/4x3/io.svg"
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "iso": true,
+      "source": "flags/4x3/iq.svg"
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "iso": true,
+      "source": "flags/4x3/ir.svg"
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "iso": true,
+      "source": "flags/4x3/is.svg"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "iso": true,
+      "source": "flags/4x3/it.svg"
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "iso": true,
+      "source": "flags/4x3/je.svg"
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "iso": true,
+      "source": "flags/4x3/jm.svg"
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "iso": true,
+      "source": "flags/4x3/jo.svg"
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "iso": true,
+      "source": "flags/4x3/ke.svg"
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "iso": true,
+      "source": "flags/4x3/kg.svg"
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "iso": true,
+      "source": "flags/4x3/kh.svg"
+    },
+    {
+      "code": "KI",
+      "name": "Kiribati",
+      "iso": true,
+      "source": "flags/4x3/ki.svg"
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "iso": true,
+      "source": "flags/4x3/km.svg"
+    },
+    {
+      "code": "KN",
+      "name": "Saint Kitts and Nevis",
+      "iso": true,
+      "source": "flags/4x3/kn.svg"
+    },
+    {
+      "code": "KP",
+      "name": "North Korea",
+      "iso": true,
+      "source": "flags/4x3/kp.svg"
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "iso": true,
+      "source": "flags/4x3/kw.svg"
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "iso": true,
+      "source": "flags/4x3/ky.svg"
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "iso": true,
+      "source": "flags/4x3/kz.svg"
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "iso": true,
+      "source": "flags/4x3/la.svg"
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "iso": true,
+      "source": "flags/4x3/lb.svg"
+    },
+    {
+      "code": "LC",
+      "name": "Saint Lucia",
+      "iso": true,
+      "source": "flags/4x3/lc.svg"
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "iso": true,
+      "source": "flags/4x3/li.svg"
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "iso": true,
+      "source": "flags/4x3/lk.svg"
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "iso": true,
+      "source": "flags/4x3/lr.svg"
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "iso": true,
+      "source": "flags/4x3/ls.svg"
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "iso": true,
+      "source": "flags/4x3/lt.svg"
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "iso": true,
+      "source": "flags/4x3/lu.svg"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "iso": true,
+      "source": "flags/4x3/lv.svg"
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "iso": true,
+      "source": "flags/4x3/ly.svg"
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "iso": true,
+      "source": "flags/4x3/ma.svg"
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "iso": true,
+      "source": "flags/4x3/mc.svg"
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "iso": true,
+      "source": "flags/4x3/md.svg"
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "iso": true,
+      "source": "flags/4x3/me.svg"
+    },
+    {
+      "code": "MF",
+      "name": "Saint Martin",
+      "iso": true,
+      "source": "flags/4x3/mf.svg"
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "iso": true,
+      "source": "flags/4x3/mg.svg"
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "iso": true,
+      "source": "flags/4x3/mh.svg"
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "iso": true,
+      "source": "flags/4x3/mk.svg"
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "iso": true,
+      "source": "flags/4x3/ml.svg"
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar",
+      "iso": true,
+      "source": "flags/4x3/mm.svg"
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "iso": true,
+      "source": "flags/4x3/mn.svg"
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "iso": true,
+      "source": "flags/4x3/mp.svg"
+    },
+    {
+      "code": "MQ",
+      "name": "Martinique",
+      "iso": true,
+      "source": "flags/4x3/mq.svg"
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "iso": true,
+      "source": "flags/4x3/mr.svg"
+    },
+    {
+      "code": "MS",
+      "name": "Montserrat",
+      "iso": true,
+      "source": "flags/4x3/ms.svg"
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "iso": true,
+      "source": "flags/4x3/mt.svg"
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "iso": true,
+      "source": "flags/4x3/mu.svg"
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "iso": true,
+      "source": "flags/4x3/mv.svg"
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "iso": true,
+      "source": "flags/4x3/mw.svg"
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "iso": true,
+      "source": "flags/4x3/mx.svg"
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "iso": true,
+      "source": "flags/4x3/mz.svg"
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "iso": true,
+      "source": "flags/4x3/na.svg"
+    },
+    {
+      "code": "NC",
+      "name": "New Caledonia",
+      "iso": true,
+      "source": "flags/4x3/nc.svg"
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "iso": true,
+      "source": "flags/4x3/ne.svg"
+    },
+    {
+      "code": "NF",
+      "name": "Norfolk Island",
+      "iso": true,
+      "source": "flags/4x3/nf.svg"
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "iso": true,
+      "source": "flags/4x3/ng.svg"
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "iso": true,
+      "source": "flags/4x3/ni.svg"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "iso": true,
+      "source": "flags/4x3/nl.svg"
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "iso": true,
+      "source": "flags/4x3/no.svg"
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "iso": true,
+      "source": "flags/4x3/np.svg"
+    },
+    {
+      "code": "NR",
+      "name": "Nauru",
+      "iso": true,
+      "source": "flags/4x3/nr.svg"
+    },
+    {
+      "code": "NU",
+      "name": "Niue",
+      "iso": true,
+      "source": "flags/4x3/nu.svg"
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "iso": true,
+      "source": "flags/4x3/nz.svg"
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "iso": true,
+      "source": "flags/4x3/om.svg"
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "iso": true,
+      "source": "flags/4x3/pa.svg"
+    },
+    {
+      "code": "PC",
+      "name": "Pacific Community",
+      "iso": false,
+      "source": "flags/4x3/pc.svg"
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "iso": true,
+      "source": "flags/4x3/pe.svg"
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "iso": true,
+      "source": "flags/4x3/pf.svg"
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "iso": true,
+      "source": "flags/4x3/pg.svg"
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "iso": true,
+      "source": "flags/4x3/pk.svg"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "iso": true,
+      "source": "flags/4x3/pl.svg"
+    },
+    {
+      "code": "PM",
+      "name": "Saint Pierre and Miquelon",
+      "iso": true,
+      "source": "flags/4x3/pm.svg"
+    },
+    {
+      "code": "PN",
+      "name": "Pitcairn",
+      "iso": true,
+      "source": "flags/4x3/pn.svg"
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "iso": true,
+      "source": "flags/4x3/pr.svg"
+    },
+    {
+      "code": "PS",
+      "name": "State of Palestine",
+      "iso": true,
+      "source": "flags/4x3/ps.svg"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "iso": true,
+      "source": "flags/4x3/pt.svg"
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "iso": true,
+      "source": "flags/4x3/pw.svg"
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "iso": true,
+      "source": "flags/4x3/py.svg"
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "iso": true,
+      "source": "flags/4x3/qa.svg"
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "iso": true,
+      "source": "flags/4x3/re.svg"
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "iso": true,
+      "source": "flags/4x3/ro.svg"
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "iso": true,
+      "source": "flags/4x3/rs.svg"
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "iso": true,
+      "source": "flags/4x3/rw.svg"
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "iso": true,
+      "source": "flags/4x3/sa.svg"
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "iso": true,
+      "source": "flags/4x3/sb.svg"
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "iso": true,
+      "source": "flags/4x3/sc.svg"
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "iso": true,
+      "source": "flags/4x3/sd.svg"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "iso": true,
+      "source": "flags/4x3/se.svg"
+    },
+    {
+      "code": "SH",
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso": true,
+      "source": "flags/4x3/sh.svg"
+    },
+    {
+      "code": "SH-AC",
+      "name": "Ascension Island",
+      "iso": false,
+      "source": "flags/4x3/sh-ac.svg"
+    },
+    {
+      "code": "SH-HL",
+      "name": "Saint Helena",
+      "iso": false,
+      "source": "flags/4x3/sh-hl.svg"
+    },
+    {
+      "code": "SH-TA",
+      "name": "Tristan da Cunha",
+      "iso": false,
+      "source": "flags/4x3/sh-ta.svg"
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "iso": true,
+      "source": "flags/4x3/si.svg"
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard and Jan Mayen",
+      "iso": true,
+      "source": "flags/4x3/sj.svg"
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "iso": true,
+      "source": "flags/4x3/sk.svg"
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "iso": true,
+      "source": "flags/4x3/sl.svg"
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "iso": true,
+      "source": "flags/4x3/sm.svg"
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "iso": true,
+      "source": "flags/4x3/sn.svg"
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "iso": true,
+      "source": "flags/4x3/so.svg"
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "iso": true,
+      "source": "flags/4x3/sr.svg"
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "iso": true,
+      "source": "flags/4x3/ss.svg"
+    },
+    {
+      "code": "ST",
+      "name": "Sao Tome and Principe",
+      "iso": true,
+      "source": "flags/4x3/st.svg"
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "iso": true,
+      "source": "flags/4x3/sv.svg"
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten",
+      "iso": true,
+      "source": "flags/4x3/sx.svg"
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "iso": true,
+      "source": "flags/4x3/sy.svg"
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "iso": true,
+      "source": "flags/4x3/sz.svg"
+    },
+    {
+      "code": "TC",
+      "name": "Turks and Caicos Islands",
+      "iso": true,
+      "source": "flags/4x3/tc.svg"
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "iso": true,
+      "source": "flags/4x3/td.svg"
+    },
+    {
+      "code": "TF",
+      "name": "French Southern Territories",
+      "iso": true,
+      "source": "flags/4x3/tf.svg"
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "iso": true,
+      "source": "flags/4x3/tg.svg"
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "iso": true,
+      "source": "flags/4x3/tj.svg"
+    },
+    {
+      "code": "TK",
+      "name": "Tokelau",
+      "iso": true,
+      "source": "flags/4x3/tk.svg"
+    },
+    {
+      "code": "TL",
+      "name": "Timor-Leste",
+      "iso": true,
+      "source": "flags/4x3/tl.svg"
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "iso": true,
+      "source": "flags/4x3/tm.svg"
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "iso": true,
+      "source": "flags/4x3/tn.svg"
+    },
+    {
+      "code": "TO",
+      "name": "Tonga",
+      "iso": true,
+      "source": "flags/4x3/to.svg"
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad and Tobago",
+      "iso": true,
+      "source": "flags/4x3/tt.svg"
+    },
+    {
+      "code": "TV",
+      "name": "Tuvalu",
+      "iso": true,
+      "source": "flags/4x3/tv.svg"
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "iso": true,
+      "source": "flags/4x3/tw.svg"
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "iso": true,
+      "source": "flags/4x3/tz.svg"
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "iso": true,
+      "source": "flags/4x3/ua.svg"
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "iso": true,
+      "source": "flags/4x3/ug.svg"
+    },
+    {
+      "code": "UM",
+      "name": "United States Minor Outlying Islands",
+      "iso": true,
+      "source": "flags/4x3/um.svg"
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "iso": true,
+      "source": "flags/4x3/uy.svg"
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "iso": true,
+      "source": "flags/4x3/uz.svg"
+    },
+    {
+      "code": "VA",
+      "name": "Holy See",
+      "iso": true,
+      "source": "flags/4x3/va.svg"
+    },
+    {
+      "code": "VC",
+      "name": "Saint Vincent and the Grenadines",
+      "iso": true,
+      "source": "flags/4x3/vc.svg"
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "iso": true,
+      "source": "flags/4x3/ve.svg"
+    },
+    {
+      "code": "VG",
+      "name": "Virgin Islands (British)",
+      "iso": true,
+      "source": "flags/4x3/vg.svg"
+    },
+    {
+      "code": "VI",
+      "name": "Virgin Islands (U.S.)",
+      "iso": true,
+      "source": "flags/4x3/vi.svg"
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "iso": true,
+      "source": "flags/4x3/vn.svg"
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "iso": true,
+      "source": "flags/4x3/vu.svg"
+    },
+    {
+      "code": "WF",
+      "name": "Wallis and Futuna",
+      "iso": true,
+      "source": "flags/4x3/wf.svg"
+    },
+    {
+      "code": "WS",
+      "name": "Samoa",
+      "iso": true,
+      "source": "flags/4x3/ws.svg"
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "iso": false,
+      "source": "flags/4x3/xk.svg"
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "iso": true,
+      "source": "flags/4x3/ye.svg"
+    },
+    {
+      "code": "YT",
+      "name": "Mayotte",
+      "iso": true,
+      "source": "flags/4x3/yt.svg"
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "iso": true,
+      "source": "flags/4x3/za.svg"
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "iso": true,
+      "source": "flags/4x3/zm.svg"
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "iso": true,
+      "source": "flags/4x3/zw.svg"
+    }
+  ],
+  "original_qure_count": 23,
+  "total_flags": 270
+}
