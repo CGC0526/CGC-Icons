@@ -1,6 +1,6 @@
 # CGC Icons
 
-当前仅维护地区旗帜图标集：**270 张**（16 张 Qure 原图 + 7 张原有旗面的独立精修版 + 247 张新增）。旗面之外的地图、字母徽标与旧 Dashboard 图标不在当前版本内。
+地区旗帜图标集：**270 张**（16 张 Qure 原图 + 7 张原有旗面的独立精修版 + 247 张新增）。旗面之外的地图、字母徽标与旧 Dashboard 图标不在当前版本内。
 
 - [Loon 一键导入](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FFlags.json)
 - [复制图标集 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Flags.json)
@@ -8,3 +8,10 @@
 - [来源、授权与覆盖说明](IconSet/Qure-Color-Area-Extended/README.md)
 
 此前使用 Dashboard 精选版或完整版的配置需更换图标集地址。
+
+## 应用图标库
+
+独立的 Qure 风格应用图标，525 个应用或服务，共 655 张。
+
+- [复制应用图标库 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json)
+- [预览与来源](IconSet/Qure-Color-Apps/README.md)
