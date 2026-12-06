@@ -2191,6 +2191,17 @@
       "brand_source": "https://www.apple.com"
     },
     {
+      "app": "Apple",
+      "name": "Apple · Spring Loaded",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "spring-loaded",
+      "url": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
+      "source": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
+      "method": "referenced",
+      "size": 1024
+    },
+    {
       "app": "iCloud",
       "name": "iCloud",
       "group": "办公工具",
