@@ -8,10 +8,12 @@
 
 主图及备选统一校准留白、视觉尺寸、透明边缘。在浅色与深色界面均能辨认才选择去底；对黑白品牌的部分无底款使用石墨灰，同时保留纯黑或旧底板选项。有底板的统一圆角，不虚化，不加装饰描边。仓库源图主要为 512 × 512 PNG；保留个别原版既有尺寸与指定外链。正式订阅链接固定，图片以提交版本固化以避免误读旧缓存。
 
-284 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
+334 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
 
 设计参考 [Koolson / Qure](https://github.com/Koolson/Qure)。另参考 [Simple Icons](https://github.com/simple-icons/simple-icons)、[Lobe Icons](https://github.com/lobehub/lobe-icons)、[Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)、[Tabler Icons](https://github.com/tabler/tabler-icons)、[Devicon](https://github.com/devicons/devicon)、[theSVG](https://github.com/GLINCKER/thesvg)、[IconLibrary](https://github.com/sooyaaabo/IconLibrary) 和 [Lucide](https://lucide.dev/)；按条目列出来源，适用许可证见 Licenses/。Apple [Spring Loaded](https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png) 仍直接引用 [WHATSINStash](https://github.com/shindgew/WHATSINStash) 原图，不重托管。
 
 本轮复审：用 119 项已核实的商店或品牌官方图案替换通用线稿；3 项已换原图的百度条目修正了旧来源字段。微博三款保留眼白、瞳孔与白色高光。阿里健康未取得当前可核实原图，暂从导入索引移出，旧文件仍保留。[详细来源](Sources.json)。
 
 全库原图复核首批：新增核实产品身份并存档 78 款 App Store 原图来源，以其修正 42 款；其他新找到原图的条目与尚未找到可靠原图的条目仍在复核，不视为全部验收。
+
+全库原图复核第二批：新增 50 款首方来源；对照官方原图精修 43 款主图。未用企业通用图、跳转页面图标或配套应用替代原品牌。参照官方应用和品牌资产分别记录，首方来源数不等于全库逐版验收数。
