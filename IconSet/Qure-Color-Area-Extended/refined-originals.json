@@ -3,45 +3,45 @@
   "variants": [
     {
       "name": "Canada.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Canada.png",
       "code": "CA",
-      "refined": "Flags/CA.png"
+      "refined": "Flags/CA.png",
+      "reference_filename": "Canada.png"
     },
     {
       "name": "Egypt.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Egypt.png",
       "code": "EG",
-      "refined": "Flags/EG.png"
+      "refined": "Flags/EG.png",
+      "reference_filename": "Egypt.png"
     },
     {
       "name": "Finland.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Finland.png",
       "code": "FI",
-      "refined": "Flags/FI.png"
+      "refined": "Flags/FI.png",
+      "reference_filename": "Finland.png"
     },
     {
       "name": "France.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/France.png",
       "code": "FR",
-      "refined": "Flags/FR.png"
+      "refined": "Flags/FR.png",
+      "reference_filename": "France.png"
     },
     {
       "name": "Japan.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png",
       "code": "JP",
-      "refined": "Flags/JP.png"
+      "refined": "Flags/JP.png",
+      "reference_filename": "Japan.png"
     },
     {
       "name": "Russia.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Russia.png",
       "code": "RU",
-      "refined": "Flags/RU.png"
+      "refined": "Flags/RU.png",
+      "reference_filename": "Russia.png"
     },
     {
       "name": "Thailand.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Thailand.png",
       "code": "TH",
-      "refined": "Flags/TH.png"
+      "refined": "Flags/TH.png",
+      "reference_filename": "Thailand.png"
     }
   ]
 }

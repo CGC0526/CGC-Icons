@@ -2,8 +2,8 @@
 
 当前仅维护地区旗帜图标集：**270 张**（16 张 Qure 原图 + 7 张原有旗面的独立精修版 + 247 张新增）。旗面之外的地图、字母徽标与旧 Dashboard 图标不在当前版本内。
 
-- [Loon 一键导入](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FIconSet%2FQure-Color-Area-Extended%2FFlags.json)
-- [复制图标集 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Area-Extended/Flags.json)
+- [Loon 一键导入](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FFlags.json)
+- [复制图标集 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Flags.json)
 - [新增旗帜预览](IconSet/Qure-Color-Area-Extended/Preview.jpg)
 - [来源、授权与覆盖说明](IconSet/Qure-Color-Area-Extended/README.md)
 
