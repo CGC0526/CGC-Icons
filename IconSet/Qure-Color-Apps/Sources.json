@@ -1,6 +1,6 @@
 {
   "canvas_local_px": 320,
-  "primary_apps": 525,
+  "primary_apps": 523,
   "icons": [
     {
       "app": "WeChat",
@@ -581,7 +581,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://www.meta.com/brand/resources/instagram/threads",
-      "brand_guidelines": "https://www.meta.com/brand/resources/instagram/threads"
+      "brand_guidelines": "https://www.meta.com/brand/resources/instagram/threads",
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Threads",
@@ -620,7 +621,8 @@
       "method": "redrawn",
       "size": 320,
       "brand_source": "https://x.com",
-      "brand_guidelines": "https://about.x.com/en/who-we-are/brand-toolkit"
+      "brand_guidelines": "https://about.x.com/en/who-we-are/brand-toolkit",
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "X",
@@ -1988,7 +1990,8 @@
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/aliexpress.svg",
       "method": "redrawn",
       "size": 320,
-      "brand_source": "https://www.alibabagroup.com/en/ir/reports"
+      "brand_source": "https://www.alibabagroup.com/en/ir/reports",
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Google",
@@ -2784,7 +2787,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Grok.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/grok.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Grok",
@@ -2894,7 +2898,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Cursor.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/cursor.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Cursor",
@@ -3048,7 +3053,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Kimi.png",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Kimi",
@@ -5051,9 +5057,10 @@
       "region": "海外",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Matrix.png",
-      "source": "https://thesvg.org/icons/matrix/default.svg",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/matrix.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Zulip",
@@ -5541,9 +5548,10 @@
       "region": "海外",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ObsStudio.png",
-      "source": "https://thesvg.org/icons/obs-studio/default.svg",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/obsstudio.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Streamlabs",
@@ -5805,9 +5813,10 @@
       "region": "海外",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Dazn.png",
-      "source": "https://thesvg.org/icons/dazn/default.svg",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/dazn.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Nba",
@@ -6107,15 +6116,16 @@
       "size": 320
     },
     {
-      "app": "FirefoxBrowser",
-      "name": "Firefox Browser",
+      "app": "Firefox",
+      "name": "Firefox · 原始配色",
       "group": "办公工具",
       "region": "海外",
-      "style": "primary",
+      "style": "original",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/FirefoxBrowser.png",
       "source": "https://thesvg.org/icons/firefox-browser/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Brand variant rendered in the source palette without tinting"
     },
     {
       "app": "Safari",
@@ -6140,15 +6150,16 @@
       "size": 320
     },
     {
-      "app": "Edge",
-      "name": "Edge",
+      "app": "MicrosoftEdge",
+      "name": "Microsoft Edge · 原始配色",
       "group": "办公工具",
       "region": "海外",
-      "style": "primary",
+      "style": "original",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Edge.png",
       "source": "https://thesvg.org/icons/edge/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Brand variant rendered in the source palette without tinting"
     },
     {
       "app": "Brave",
@@ -6781,9 +6792,10 @@
       "region": "海外",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/Framer.png",
-      "source": "https://thesvg.org/icons/framer/default.svg",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/framer.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Webflow",
@@ -7184,7 +7196,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/TogetherAi.png",
       "source": "https://thesvg.org/icons/together-ai/default.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Cerebras",
@@ -7237,9 +7250,10 @@
       "region": "海外",
       "style": "primary",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/GithubCopilot.png",
-      "source": "https://thesvg.org/icons/github-copilot/default.svg",
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/githubcopilot.svg",
       "method": "redrawn",
-      "size": 320
+      "size": 320,
+      "treatment": "Vector mark redrawn for 24 px contrast, keeping the Qure-style gradient; original-color variants unchanged."
     },
     {
       "app": "Geminicli",
