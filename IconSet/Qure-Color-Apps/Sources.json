@@ -1959,9 +1959,9 @@
       "group": "视频影音",
       "region": "国内",
       "style": "wordmark",
-      "source": "independent-design",
-      "method": "wordmark",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。 展宽：完整字标按原始比例占画布宽约 95%，每侧 12 px 安全留白，透明底，不拉伸或截字。",
+      "source": "https://ir.bilibili.com/",
+      "method": "first-party-letterforms-adapted",
+      "treatment": "由 Bilibili 官方站头 SVG 取完整品牌字标路径，保留两个倾斜的 b、播放键形镂空及 i 的双点；颜色与路径不改，去除的是分开的 Investor Home 文本。先测全形，再将官方字标等比铺到 488 px，左右各留 12 px。",
       "store_reference": {
         "name": "哔哩哔哩-弹幕番剧直播高清视频",
         "store": "cn",
@@ -1970,7 +1970,7 @@
         "version": "9.22.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/0f/7b/8a0f7b28-1dd2-3ffa-1920-bff9bbdd7bb0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/Bilibili-wordmark.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/85f1f70bfea3f4246c19ec874e100c95bdeb2e07/IconSet/Qure-Color-Apps/Icons/Bilibili-wordmark.png",
       "size": 512,
       "wordmark_layout": {
         "canvas_px": 512,
@@ -1978,6 +1978,11 @@
         "side_padding_px": 12,
         "aspect_ratio_preserved": true,
         "target": "Qure-like horizontal occupancy"
+      },
+      "wordmark_reference": {
+        "page": "https://ir.bilibili.com/",
+        "asset": "https://ir.bilibili.com/media/mwvbaepv/logoenblue.svg",
+        "brand_guidelines": "https://p.bstarstatic.com/fe-lib/images/web/Brand%20Guidelines.pdf#page=2"
       }
     },
     {
@@ -15507,11 +15512,26 @@
       "group": "AI",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/together-ai/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TogetherAi.png",
-      "size": 512
+      "source": "https://www.together.ai/brand",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "直接使用官方品牌包彩色符号与黑色定制字标的竖向组合；等比居中，配纯白圆角底，保持深浅界面均清晰。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/85f1f70bfea3f4246c19ec874e100c95bdeb2e07/IconSet/Qure-Color-Apps/Icons/TogetherAi.png",
+      "size": 512,
+      "publisher_reference": {
+        "page": "https://www.together.ai/brand",
+        "url": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a6dad66e8b98c718262888_together-ai-logo-suite.zip",
+        "file": "Together AI Logo Suite/SVG/Color+Black/TogetherAI_Logo_021026_Vertical Lockup.svg"
+      },
+      "wordmark_reference": {
+        "page": "https://www.together.ai/brand",
+        "asset": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a6dad66e8b98c718262888_together-ai-logo-suite.zip",
+        "file": "Together AI Logo Suite/SVG/Color+Black/TogetherAI_Logo_021026_Vertical Lockup.svg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Cerebras",
