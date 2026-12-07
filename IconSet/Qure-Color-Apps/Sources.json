@@ -25174,16 +25174,16 @@
       "group": "通用策略类别",
       "region": "通用",
       "style": "category",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/80b4261ee763b40e2e18cefb4121e18edf1bdeac/IconSet/Qure-Color-Apps/Categories/Vector/AI.svg",
-      "method": "original-vector",
-      "treatment": "以国际主流 AI 的渐变抽象图形为参考，原创分层星芒，不直接用品牌标。 已查看 24／32 px 深浅底。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/80b4261ee763b40e2e18cefb4121e18edf1bdeac/IconSet/Qure-Color-Apps/Categories/AI.png",
+      "source": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+      "method": "brand-mark-optical-adaptation",
+      "treatment": "使用 Google Gemini 官网四色星芒，保留颜色与透明轮廓；仅光学居中、等比缩放与重新导出。 经 24／32 px 深浅底检查。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7c2a9884aaae9f1511de67df72e9c3905f9224be/IconSet/Qure-Color-Apps/Categories/AI.png",
       "size": 512,
-      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标",
+      "usage": "用户指定该品牌原标用于策略类别；既有品牌应用条目不变。",
       "design_references": [
-        "https://openai.com/brand/",
-        "https://blog.google/company-news/inside-google/company-announcements/gradient-g-logo-design/"
-      ]
+        "https://gemini.google.com/"
+      ],
+      "derived_icon": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7c2a9884aaae9f1511de67df72e9c3905f9224be/IconSet/Qure-Color-Apps/Categories/Vector/AI.svg"
     },
     {
       "app": "Category:AI-CN",
@@ -25191,17 +25191,17 @@
       "group": "通用策略类别",
       "region": "通用",
       "style": "category",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/80b4261ee763b40e2e18cefb4121e18edf1bdeac/IconSet/Qure-Color-Apps/Categories/Vector/AI-CN.svg",
-      "method": "original-vector",
-      "treatment": "参考国内 AI 助手的亲和、流畅轮廓，原创青蓝对话标，保留透明外底。 已查看 24／32 px 深浅底。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/80b4261ee763b40e2e18cefb4121e18edf1bdeac/IconSet/Qure-Color-Apps/Categories/AI-CN.png",
+      "source": "https://apps.apple.com/cn/app/id6737597349",
+      "method": "brand-mark-optical-adaptation",
+      "treatment": "使用 DeepSeek App Store 蓝鲸的透明精修版本，保留原配色、透明镂空和眼睛；外沿仅有同色轻微明暗变化。 经 24／32 px 深浅底检查。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7c2a9884aaae9f1511de67df72e9c3905f9224be/IconSet/Qure-Color-Apps/Categories/AI-CN.png",
       "size": 512,
-      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标",
+      "usage": "用户指定该品牌原标用于策略类别；既有品牌应用条目不变。",
       "design_references": [
-        "https://www.deepseek.com/news/deepseek-app/",
-        "https://www.doubao.com/",
-        "https://yuanbao.tencent.com/"
-      ]
+        "https://www.deepseek.com/news/deepseek-app/"
+      ],
+      "derived_icon": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7c2a9884aaae9f1511de67df72e9c3905f9224be/IconSet/Qure-Color-Apps/Categories/Vector/AI-CN.svg",
+      "verified_adaptation_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/DeepSeek.png"
     },
     {
       "app": "Category:Apple-Account",
