@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 41 402 402" width="512" height="512">
+<defs>
+ <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="82" y1="242" x2="432" y2="351">
+  <stop stop-color="#43E7F7"/><stop offset=".57" stop-color="#36C3EF"/><stop offset=".82" stop-color="#57BAF2"/><stop offset="1" stop-color="#8EACFA"/>
+ </linearGradient>
+ <linearGradient id="top" gradientUnits="userSpaceOnUse" x1="181" y1="150" x2="332" y2="190">
+  <stop stop-color="#70E3F3"/><stop offset=".68" stop-color="#32C8EF"/><stop offset="1" stop-color="#64A6F3"/>
+ </linearGradient>
+ <linearGradient id="pink" gradientUnits="userSpaceOnUse" x1="169" y1="170" x2="336" y2="272">
+  <stop stop-color="#FB5395"/><stop offset=".68" stop-color="#FF2E72"/><stop offset="1" stop-color="#FF2066"/>
+ </linearGradient>
+</defs>
+<g fill="none" stroke-linecap="round" stroke-width="44.5">
+ <path d="M207.03 347.03 A67.5 67.5 0 1 0 111.57 251.57 A67.5 67.5 0 1 0 207.03 347.03 L304.67 251.57 A67.5 67.5 0 1 1 304.67 347.03" stroke="url(#body)"/>
+ <path d="M181 192.7a75.5 75.5 0 0 1 151 0" stroke="url(#top)"/>
+ <path d="M181 192.7a75.5 75.5 0 0 0 151 0" stroke="url(#pink)"/>
+</g>
+</svg>

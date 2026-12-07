@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="512" height="512">
+<defs><linearGradient id="medal" x2="0" y2="1"><stop stop-color="#79A5F1" offset=".4167"/><stop stop-color="#9FBFF7" offset=".4167"/></linearGradient></defs>
+<path fill="#3F80E7" d="M240 30 13 212l227 174Z"/>
+<path fill="#3463B9" d="m240 30 227 182-227 174Z"/>
+<circle cx="240" cy="330" r="120" fill="url(#medal)"/>
+</svg>
