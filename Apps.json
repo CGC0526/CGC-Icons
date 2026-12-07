@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-07 16:51:33",
+  "description": "Powered by CGC · 更新日期：2026-12-07 20:44:25",
   "icons": [
     {
       "name": "Apple",
@@ -201,6 +201,10 @@
     {
       "name": "Siri AI（新版 · 透明）",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aec08fb4a578b1d5d97378e7889964389e69ad38/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
+    },
+    {
+      "name": "Siri AI（新版 · 玻璃透底）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/40dd1900779d05253a6bf3dcbff645004068007b/IconSet/Qure-Color-Apps/Icons/SiriAI-Glass.png"
     },
     {
       "name": "Siri · Apple Intelligence 旧版",
