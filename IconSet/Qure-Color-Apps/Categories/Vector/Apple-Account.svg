@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="9.222332 10.296551 78.820961 78.820961"><defs><linearGradient id="g" x1="0" y1="0" x2=".83" y2="1"><stop stop-color="#7FBFF5"/><stop offset="1" stop-color="#4C76DB"/></linearGradient></defs>
-<rect x="21" y="15" width="54" height="70" rx="8" fill="url(#g)"/>
-<rect x="43.5" y="22.5" width="9" height="2.5" rx="1.25" fill="#335AB1" opacity=".48"/>
-<circle cx="48" cy="42.5" r="11.7" fill="#F3F8FF"/>
-<path d="M28 67c0-10.3 7.3-16.8 20-16.8S68 56.7 68 67v3.4H28Z" fill="#F3F8FF"/>
-<path d="M41 77h14" stroke="#BBDDF8" stroke-width="3.4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="5 3 92 92" role="img" aria-label="Two overlapping account ID cards">
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2=".83" y2="1">
+      <stop stop-color="#7FBFF5"/><stop offset="1" stop-color="#4C76DB"/>
+    </linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#FAD59D"/><stop offset="1" stop-color="#DA965A"/>
+    </linearGradient>
+  </defs>
+  <rect x="35" y="10" width="48" height="65" rx="8" transform="translate(-4.5 3.5) rotate(12 59 42.5)" fill="url(#back)"/>
+  <g transform="translate(-6 4)">
+    <rect x="21" y="15" width="54" height="70" rx="8" fill="url(#front)"/>
+    <rect x="43.5" y="22.5" width="9" height="2.5" rx="1.25" fill="#335AB1" opacity=".48"/>
+    <circle cx="48" cy="42.5" r="11.7" fill="#F3F8FF"/>
+    <path d="M28 67c0-10.3 7.3-16.8 20-16.8S68 56.7 68 67v3.4H28Z" fill="#F3F8FF"/>
+    <path d="M41 77h14" stroke="#BBDDF8" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+</svg>
