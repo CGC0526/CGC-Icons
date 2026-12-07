@@ -1,23 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100" role="img" aria-label="Video conference with two participants">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="50 44 412 412" role="img" aria-label="Golden video camera">
   <defs>
-    <linearGradient id="bezel" x1="0" y1="0" x2=".46" y2="1">
-      <stop stop-color="#719EFF"/><stop offset="1" stop-color="#315BC1"/>
+    <linearGradient id="body" x1="0" y1="0" x2=".67" y2="1">
+      <stop stop-color="#FFDB4D"/><stop offset=".52" stop-color="#FFCD31"/><stop offset="1" stop-color="#F4B81D"/>
     </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2=".65" y2="1">
-      <stop stop-color="#2A5183"/><stop offset="1" stop-color="#203B62"/>
+    <linearGradient id="lens" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#FFB829"/><stop offset="1" stop-color="#E99112"/>
     </linearGradient>
   </defs>
-  <path d="M43 68h14l2.4 9.1h8.2a4 4 0 0 1 0 8H32.4a4 4 0 0 1 0-8h8.2Z" fill="#466CC6"/>
-  <rect x="3" y="15" width="94" height="58" rx="12.5" fill="url(#bezel)"/>
-  <rect x="10" y="22" width="80" height="44" rx="7" fill="url(#glass)"/>
-  <rect x="14.5" y="26.5" width="33" height="35" rx="4.6" fill="#C0DBFF"/>
-  <rect x="52.5" y="26.5" width="33" height="35" rx="4.6" fill="#A7E6DB"/>
-  <g fill="#305A9E">
-    <circle cx="31" cy="37.8" r="5.5"/>
-    <path d="M21.4 55v-1.4a9.6 9.6 0 1 1 19.2 0V55a1.6 1.6 0 0 1-1.6 1.6H23a1.6 1.6 0 0 1-1.6-1.6Z"/>
+  <g transform="translate(0 20) scale(1 .92)">
+  <path d="M335 200l69-49c19-13 45 0 45 24v161c0 23-25 36-44 24l-70-48Z" fill="url(#lens)"/>
+  <path d="M160 99h142c23 0 42 19 42 42v217c0 23-19 42-42 42H105c-23 0-42-19-42-42V196c0-54 43-97 97-97Z" fill="url(#body)"/>
   </g>
-  <g fill="#216B6C">
-    <circle cx="69" cy="37.8" r="5.5"/>
-    <path d="M59.4 55v-1.4a9.6 9.6 0 1 1 19.2 0V55a1.6 1.6 0 0 1-1.6 1.6H61a1.6 1.6 0 0 1-1.6-1.6Z"/>
-  </g>
+  <circle cx="124.5" cy="331.42" r="29.2" fill="#FFFAEE"/>
 </svg>
