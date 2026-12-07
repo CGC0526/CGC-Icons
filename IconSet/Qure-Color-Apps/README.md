@@ -8,7 +8,7 @@
 
 主图及备选统一校准留白、视觉尺寸、透明边缘。在浅色与深色界面均能辨认才选择去底；对黑白品牌的部分无底款使用石墨灰，同时保留纯黑或旧底板选项。有底板的统一圆角，不虚化，不加装饰描边。仓库源图主要为 512 × 512 PNG；保留个别原版既有尺寸与指定外链。正式订阅链接固定，图片以提交版本固化以避免误读旧缓存。
 
-334 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
+335 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
 
 设计参考 [Koolson / Qure](https://github.com/Koolson/Qure)。另参考 [Simple Icons](https://github.com/simple-icons/simple-icons)、[Lobe Icons](https://github.com/lobehub/lobe-icons)、[Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)、[Tabler Icons](https://github.com/tabler/tabler-icons)、[Devicon](https://github.com/devicons/devicon)、[theSVG](https://github.com/GLINCKER/thesvg)、[IconLibrary](https://github.com/sooyaaabo/IconLibrary) 和 [Lucide](https://lucide.dev/)；按条目列出来源，适用许可证见 Licenses/。Apple [Spring Loaded](https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png) 仍直接引用 [WHATSINStash](https://github.com/shindgew/WHATSINStash) 原图，不重托管。
 
@@ -23,3 +23,7 @@
 字标裁切复核：全库扫描外缘并逐项对照四款独立字标。重做 Netflix 和 YouTube 的字标，修正旧版绘制时两端截断；GitHub 独立字标更新为完整品牌字形并留出安全边距，哔哩哔哩的字标完整则保留。各主图、独立变体分组及地区旗帜不变。
 
 横长字标单独适配：沿用完整字形，不套方形图标的留白。四款独立字标的有效宽度统一为 488／512 px，透明外底、等比缩放；小尺寸策略图仍可选择独立符号主图。
+
+Bilibili 独立字标已改用官方独立字形路径（以官方投资者页原矢量和品牌规范交叉验证），不再使用通用字体。图形和其他变体不变。
+
+同时核对 Together AI 官方品牌包，修正弱对比的旧名文字，用完整定制字标与品牌图形替换。
