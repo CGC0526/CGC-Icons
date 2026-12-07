@@ -237,26 +237,6 @@
     },
     {
       "app": "Weibo",
-      "name": "微博 Weibo · 原始配色",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "original",
-      "source": "https://apps.apple.com/cn/app/id350962117",
-      "method": "source-mark-with-opaque-eye-details",
-      "treatment": "按微博 App Store 原图保留白色眼白、黑色瞳孔与两处不透明白色高光；透明仅用于外底。",
-      "store_reference": {
-        "name": "微博",
-        "store": "cn",
-        "id": 350962117,
-        "page": "https://apps.apple.com/cn/app/id350962117",
-        "version": "16.12.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/88/98/da88988f-1187-b878-bb60-b34a9dd2a957/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-original.png",
-      "size": 512
-    },
-    {
-      "app": "Weibo",
       "name": "微博 Weibo · 白底彩标",
       "group": "社交通讯",
       "region": "国内",
@@ -2729,12 +2709,13 @@
         "version": "26.7.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Netflix.png",
       "size": 512,
       "view_32px": [
         229,
         229
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "Netflix",
@@ -3124,12 +3105,13 @@
         "version": "32.3",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/5a/bd/415abdf0-1bda-c87e-78ac-06201348a99b/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Twitch.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Twitch.png",
       "size": 512,
       "view_32px": [
         223,
         331
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "Twitch",
@@ -3371,12 +3353,13 @@
         "version": "3.19",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/cf/1e/efcf1ef2-c20a-0363-c9eb-4f1de6bad7ec/musicValkyrie-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AppleMusic.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/AppleMusic.png",
       "size": 512,
       "view_32px": [
         160,
         164
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "AppleMusic",
@@ -4338,12 +4321,13 @@
         "version": "22.2.20",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/72/63/50726368-4e0c-8d0e-5e01-99fe5e189736/appIconLiquid-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduMaps.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/BaiduMaps.png",
       "size": 512,
       "view_32px": [
         207,
         227
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "BaiduMaps",
@@ -4469,8 +4453,9 @@
         "version": "27.21.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon.png",
-      "size": 512
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Amazon.png",
+      "size": 512,
+      "surge_size_review": "保留原有字母与橙色笑线；主图黑字调整为石墨灰用于深浅背景，原版仍纯黑。"
     },
     {
       "app": "Amazon",
@@ -4892,8 +4877,9 @@
         "version": "4.2646.41001",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/c8/e7/0fc8e7be-d7c8-788a-671a-03ec1de4582d/drive_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleDrive.png",
-      "size": 512
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/GoogleDrive.png",
+      "size": 512,
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "GoogleDrive",
@@ -6099,8 +6085,9 @@
         "version": "7.12.11",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/49/65/4849657e-5160-3c63-cf23-353a7fa05d1f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ProtonMail.png",
-      "size": 512
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/ProtonMail.png",
+      "size": 512,
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "ProtonMail",
@@ -6146,12 +6133,13 @@
         "version": "2026.12.02",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/51/f4/2f51f446-37f8-efc2-3f44-bb5fbc2b3bed/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Wikipedia.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Wikipedia.png",
       "size": 512,
       "view_32px": [
         93,
         94
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "Wikipedia",
@@ -7117,14 +7105,10 @@
         "store": "cn",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/DeepSeek.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/DeepSeek.png",
       "size": 512,
       "original_review": "对照产品原图并修正主图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      }
+      "surge_size_review": "从官方原图中提取蓝紫鲸鱼，用透明外底区别于保留的原生板；白底版独立保留。"
     },
     {
       "app": "DeepSeek",
@@ -9715,7 +9699,7 @@
       "source": "https://apps.apple.com/cn/app/id863882795",
       "method": "store-artwork-adapted",
       "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。仅保留品牌识别部分，移除附加促销或活动条。浅深底共用同一透明 PNG，保留真实镂空或内部标记。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Douyu.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Douyu.png",
       "size": 512,
       "store_reference": {
         "name": "斗鱼-超高清游戏直播视频娱乐平台",
@@ -9730,7 +9714,8 @@
       "view_32px": [
         192,
         280
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "Huya",
@@ -10151,7 +10136,7 @@
       "source": "https://apps.apple.com/cn/app/id911261462",
       "method": "store-artwork-adapted",
       "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。浅深底共用同一透明 PNG，保留真实镂空或内部标记。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/DingXiangDoctor.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/DingXiangDoctor.png",
       "size": 512,
       "store_reference": {
         "name": "丁香医生 - 三甲医生在线问",
@@ -10166,7 +10151,8 @@
       "view_32px": [
         145,
         164
-      ]
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "PingAnHealth",
@@ -11856,7 +11842,7 @@
       "source": "https://apps.apple.com/us/app/id930944768",
       "method": "store-artwork-adapted",
       "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Wire.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Wire.png",
       "size": 512,
       "store_reference": {
         "name": "Wire • Secure Messenger",
@@ -11873,7 +11859,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "surge_size_review": "同一官方原图，收紧外留白、保留线条原生宽度和圆角白底。"
     },
     {
       "app": "Session",
@@ -13312,7 +13299,7 @@
       "source": "https://apps.apple.com/us/app/id484672289",
       "method": "store-artwork-adapted",
       "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Nba.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Nba.png",
       "size": 512,
       "store_reference": {
         "name": "NBA: Live Games & Scores",
@@ -13329,7 +13316,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "surge_size_review": "同一官方原图，放大中部联赛徽标，不改裁切方向、颜色或比例。"
     },
     {
       "app": "Mlb",
@@ -14875,13 +14863,19 @@
       "method": "official-brand-artwork-adapted",
       "brand_source": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
       "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Inkscape.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Inkscape.png",
       "size": 512,
       "publisher_reference": {
         "page": "https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/",
         "url": "https://media.inkscape.org/media/resources/file/inkscape.svg"
       },
-      "original_review": "对照产品原图并修正主图。"
+      "original_review": "对照产品原图并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "surge_size_review": "官方墨山黑色细节保留；加低亮差浅灰实色圆角底，在深色界面保持可辨。"
     },
     {
       "app": "Blender",
@@ -15651,13 +15645,14 @@
       "source": "https://docs.openwebui.com/brand/#icon",
       "method": "official-brand-artwork-adapted",
       "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/OpenWebui.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/OpenWebui.png",
       "size": 512,
       "publisher_reference": {
         "page": "https://docs.openwebui.com/brand/#icon",
         "url": "https://docs.openwebui.com/assets/files/open-webui-icon-115aa34b938cd4b21063a0a1da4c06e0.png"
       },
-      "original_review": "对照产品原图并修正主图。"
+      "original_review": "对照产品原图并修正主图。",
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。"
     },
     {
       "app": "Librechat",
@@ -15849,6 +15844,30 @@
       "name": "阿里健康",
       "reason": "未取得可核验的现行品牌原图；从应用导入索引暂时移出，旧 PNG 继续保留。",
       "legacy_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AliHealth.png"
+    }
+  ],
+  "equivalent_variants": [
+    {
+      "app": "Weibo",
+      "name": "微博 Weibo · 原始配色",
+      "group": "社交通讯",
+      "region": "国内",
+      "style": "original",
+      "source": "https://apps.apple.com/cn/app/id350962117",
+      "method": "source-mark-with-opaque-eye-details",
+      "treatment": "按微博 App Store 原图保留白色眼白、黑色瞳孔与两处不透明白色高光；透明仅用于外底。",
+      "store_reference": {
+        "name": "微博",
+        "store": "cn",
+        "id": 350962117,
+        "page": "https://apps.apple.com/cn/app/id350962117",
+        "version": "16.12.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/88/98/da88988f-1187-b878-bb60-b34a9dd2a957/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-original.png",
+      "size": 512,
+      "equivalent_to": "微博 Weibo",
+      "reason": "原始配色和主图逐像素相同；保留原 PNG 与 URL，导入目录仅显示一次。"
     }
   ]
 }
