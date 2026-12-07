@@ -1902,6 +1902,29 @@
     },
     {
       "app": "Siri",
+      "name": "Siri AI（新版 · 透明）",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "transparent-orb",
+      "source": "https://support.apple.com/en-us/105020",
+      "method": "official-apple-support-artwork-transparent-cutout",
+      "publisher_reference": {
+        "page": "https://support.apple.com/en-us/105020",
+        "url": "https://cdsassets.apple.com/live/7WUAS350/images/more-icons/siri-ai-beta-icon.png",
+        "release": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+        "label": "Siri AI (Beta) icon"
+      },
+      "source_size_px": [
+        180,
+        180
+      ],
+      "brand_family": "Apple",
+      "size": 512,
+      "treatment": "基于 180 px 官方 Siri AI 黑银球体；保留原始彩光及内反射，移除底板和外投影，精修透明边缘，输出 512 px。24／32 px 深浅底核验。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aec08fb4a578b1d5d97378e7889964389e69ad38/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
+    },
+    {
+      "app": "Siri",
       "name": "Siri · Apple Intelligence 旧版",
       "group": "办公工具",
       "region": "海外",
