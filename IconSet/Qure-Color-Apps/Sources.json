@@ -108,6 +108,29 @@
       }
     },
     {
+      "app": "Apple",
+      "brand_family": "Apple",
+      "group": "办公工具",
+      "region": "海外",
+      "name": "Apple · Spring Loaded 微光",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3f0360adc95eb522ee180b05c6adaef6282a8023/IconSet/Qure-Color-Apps/Icons/Apple-Spring-Loaded-Gloss.png",
+      "source": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
+      "style": "spring-loaded-satin",
+      "method": "source-masked-gloss-variant",
+      "size": 512,
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "treatment": "以用户指定的 Spring Loaded 透明原图作为基底。保留与相同尺寸原稿完全一致的透明度和轮廓，饱和色照旧，只叠加彩带和叶片内部的弱缎面反光。没有外发光、白边、背景或掉色。原版入口保留。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
+        "note": "加微光的精修备选，非 Apple 新发布的官方图标。"
+      }
+    },
+    {
       "app": "AppleSettings",
       "name": "设置（iPhone）",
       "region": "海外",
