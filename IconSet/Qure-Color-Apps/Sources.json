@@ -9266,7 +9266,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Feishu.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1401729613",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/74/70/047470b8-3df8-59af-1e72-95a6b6393818/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.bytedance.ee.lark",
+        "name": "飞书 - 字节跳动旗下 AI 工作平台",
+        "developer": "Beijing Feishu Technology Co., Ltd.",
+        "id": 1401729613,
+        "store": "cn",
+        "version": "8.9.18"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Feishu",
@@ -9328,11 +9339,27 @@
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
-      "source": "independent graphic adaptation",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TencentMeeting.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id1484048379",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/TencentMeeting.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1484048379",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/de/64/3fde649f-3cad-d123-2d03-4ee8c62379fc/AppIcon-Release-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.tencent.meeting",
+        "name": "腾讯会议-多人实时视频会议软件",
+        "developer": "Tencent Technology (Shanghai) Company Limited",
+        "id": 1484048379,
+        "store": "cn",
+        "version": "3.49.1"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "WeCom",
@@ -13609,7 +13636,18 @@
       "brand_guidelines": "https://www.shopify.com/brand-assets",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Shopify.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id371294472",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/24/4b/60244be6-d692-6a95-6f6e-0e4cb5951525/AppIcon-com.jadedpixel.shopify-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.jadedpixel.shopify",
+        "name": "Shopify: Sell. Run a business.",
+        "developer": "Shopify Inc.",
+        "id": 371294472,
+        "store": "us",
+        "version": "11.2646.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Grab",
@@ -13641,12 +13679,28 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/aliexpress.svg",
-      "method": "redrawn",
+      "source": "https://apps.apple.com/us/app/id436672029",
+      "method": "store-artwork-adapted",
       "brand_source": "https://www.alibabagroup.com/en/ir/reports",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AliExpress.png",
-      "size": 512
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/AliExpress.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id436672029",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.alibaba.iAliexpress",
+        "name": "AliExpress - Shopping App",
+        "developer": "Alibaba",
+        "id": 436672029,
+        "store": "us",
+        "version": "8.180.2"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Slack",
@@ -14436,11 +14490,27 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/WPS_Office.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WPS.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id599852710",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/WPS.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id599852710",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/02/53/270253ee-3ad5-4c97-0eda-375f7aedd5ef/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.kingsoft.www.office.wpsoffice",
+        "name": "WPS Office - 智能AI办公助手",
+        "developer": "金山办公软件",
+        "id": 599852710,
+        "store": "cn",
+        "version": "26.11.2"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "UCBrowser",
@@ -15402,11 +15472,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/chatglm-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChatGLM.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id6450893458",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChatGLM.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id6450893458",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/e2/09/03e2090c-d43d-1d14-ff42-43c28aa03a76/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.zhipu.chatglm",
+        "name": "智谱清言 - 一站式解放AI生产力",
+        "developer": "Beijing Knowledge Atlas Technology Joint Stock Company Limited",
+        "id": 6450893458,
+        "store": "cn",
+        "version": "3.9.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "MiniMax",
@@ -15426,11 +15512,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/coze.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Coze.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id6747420043",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Coze.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id6747420043",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/ea/15/9eea15e8-8123-8855-9fc8-6bad3758a69e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "bundle": "com.coze.space.ios",
+        "name": "扣子 - 开启全新 Agent 体验",
+        "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+        "id": 6747420043,
+        "store": "cn",
+        "version": "3.6.1"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Kling",
@@ -15438,11 +15540,27 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kling-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kling.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id6670396916",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Kling.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id6670396916",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/e8/77/90e87789-2a8a-a161-8c53-ee35bf1d5e14/AppIconKlingapp-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.kwai.kling",
+        "name": "可灵AI - AI图片&视频创作工具",
+        "developer": "Beijing Kwai Technology Co., Ltd.",
+        "id": 6670396916,
+        "store": "cn",
+        "version": "3.11.10"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Jimeng",
@@ -15454,7 +15572,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Jimeng.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id6503676563",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/16/ff/d016ffb8-9e0a-0b62-c866-d402030d2bf9/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg",
+        "bundle": "com.bytedance.dreamina",
+        "name": "即梦AI - 抖音旗下AI图片和视频工具",
+        "developer": "深圳市脸萌科技有限公司",
+        "id": 6503676563,
+        "store": "cn",
+        "version": "2.4.4"
+      },
+      "original_review": "对应原图已登记，当前版本有活动元素或不能确认长期沿用，主图暂保留。"
     },
     {
       "app": "CapCut",
@@ -15466,7 +15595,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/CapCut.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1500855883",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/b0/77/00b07769-a2d1-9d29-488c-4f6523e6528d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.lemon.lvoverseas",
+        "name": "CapCut: Video & Photo Editor",
+        "developer": "Bytedance Pte. Ltd",
+        "id": 1500855883,
+        "store": "us",
+        "version": "20.4.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "CapCut",
@@ -15507,7 +15647,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Tmall.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id518966501",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/26/65/0f2665fc-1940-919b-2750-a9d8e3471d5c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.taobao.tmall",
+        "name": "天猫 - 大牌折上折，下单返2%",
+        "developer": "浙江天猫网络有限公司",
+        "id": 518966501,
+        "store": "cn",
+        "version": "15.95.0"
+      },
+      "original_review": "对应原图已登记，当前版本有活动元素或不能确认长期沿用，主图暂保留。"
     },
     {
       "app": "MeituanDelivery",
@@ -15565,11 +15716,27 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/CaiNiao.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Cainiao.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id951610982",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Cainiao.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id951610982",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/f0/ce/60f0ce29-1571-7581-8b79-422793fe7252/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+        "bundle": "com.cainiao.cnwireless",
+        "name": "菜鸟—快递物流轻松查寄取",
+        "developer": "杭州菜鸟物流信息科技有限公司",
+        "id": 951610982,
+        "store": "cn",
+        "version": "8.11.1125"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "SFExpress",
@@ -15643,7 +15810,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Freshippo.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1063183999",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/87/c5/6287c516-8cb9-0605-796c-f33f1fb8acaf/AppIcon-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
+        "bundle": "com.wdk.hmxs",
+        "name": "盒马 - 鲜美生活",
+        "developer": "Shanghai Heli Network Technical Service Co., Ltd.",
+        "id": 1063183999,
+        "store": "cn",
+        "version": "8.14.0"
+      },
+      "original_review": "对应原图已登记，当前版本有活动元素或不能确认长期沿用，主图暂保留。"
     },
     {
       "app": "Suning",
@@ -15810,7 +15988,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Fliggy.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id453691481",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/6a/b3/586ab382-a1d2-3a9f-5dfb-611199e05415/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.taobao.travel",
+        "name": "飞猪旅行-机票酒店火车票门票轻松预订",
+        "developer": "Hangzhou Taomei Aviation Service Co., Ltd.",
+        "id": 453691481,
+        "store": "cn",
+        "version": "10.0.15.101"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Qunar",
@@ -15818,11 +16007,27 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/QunarTravel.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qunar.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id395096736",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Qunar.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id395096736",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/1e/8b/a41e8b76-d066-dee3-ccca-fddfa70bc34a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "bundle": "com.qunar.iphoneclient8",
+        "name": "去哪儿旅行-订酒店机票火车票",
+        "developer": "Beijing Qunar Information Technology Company Limit",
+        "id": 395096736,
+        "store": "cn",
+        "version": "5.3.32"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "TongchengTravel",
@@ -15834,7 +16039,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TongchengTravel.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id475966832",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/7a/9f/bf7a9f28-ad28-d2ed-0849-34ce2469497f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.tongcheng.iphone",
+        "name": "同程旅行-订酒店机票火车票,低价打车",
+        "developer": "Tongcheng Network Technology Co., Ltd.",
+        "id": 475966832,
+        "store": "cn",
+        "version": "11.5.4"
+      },
+      "original_review": "对应原图已登记，当前版本有活动元素或不能确认长期沿用，主图暂保留。"
     },
     {
       "app": "AirChina",
@@ -15846,7 +16062,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AirChina.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id361964929",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/a2/34/e6a234b2-7213-362f-cf4f-a098d5bd576c/Logo26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.airchina.CAMobile",
+        "name": "中国国航-凤凰知音会员的行程管家",
+        "developer": "Air China Limited",
+        "id": 361964929,
+        "store": "cn",
+        "version": "7.54.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "ChinaSouthern",
@@ -15854,11 +16081,27 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://thesvg.org/icons/china-southern-airlines/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChinaSouthern.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id460310138",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaSouthern.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id460310138",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/0f/a7/2a0fa766-af9f-e8df-9a80-32feb9594e29/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+        "bundle": "com.csair.MBP",
+        "name": "南方航空",
+        "developer": "China Southern Airlines Company Limited",
+        "id": 460310138,
+        "store": "cn",
+        "version": "5.2.5"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "ChinaEastern",
@@ -15866,11 +16109,27 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://thesvg.org/icons/china-eastern-airlines/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChinaEastern.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id419275564",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaEastern.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id419275564",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/7b/b4/217bb4bf-0d7e-76d4-6d49-510869d1a026/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.ceair.b2m",
+        "name": "东方航空-机票预订航班查询",
+        "developer": "China Eastern Airlines Co.,LTD.",
+        "id": 419275564,
+        "store": "cn",
+        "version": "9.5.17"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "HainanAirlines",
@@ -16148,11 +16407,27 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/TencentDocs.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TencentDocs.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id1370780836",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/TencentDocs.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1370780836",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/56/ee/2e56eefc-4ab1-9af0-8a41-96456f5a9f22/AppIcon-0-0-1x_U007epad-0-11-0-0-sRGB-GLES2_U002c0-85-220.png/512x512bb.jpg",
+        "bundle": "com.tencent.txdocs",
+        "name": "腾讯文档",
+        "developer": "Tencent Technology (Shenzhen) Company Limited",
+        "id": 1370780836,
+        "store": "cn",
+        "version": "3.13.1"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "KingsoftDocs",
@@ -16160,11 +16435,27 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/KDocs.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/KingsoftDocs.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id1398120225",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/KingsoftDocs.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1398120225",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/ed/7c/27ed7c25-19cf-75d0-c5b8-2a8195e83c7d/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.kingsoft.www.office.wpsoffice.wpsdocuments",
+        "name": "金山文档",
+        "developer": "金山办公软件",
+        "id": 1398120225,
+        "store": "cn",
+        "version": "3.13.15"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Shimo",
@@ -16269,7 +16560,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Wolai.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1547972515",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/9d/6d/989d6dfd-372f-3080-37be-79b1823f384c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.wolai.app",
+        "name": "我来wolai - AI驱动的高效协作",
+        "developer": "上海我云网络科技有限公司",
+        "id": 1547972515,
+        "store": "cn",
+        "version": "2.0.9"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Nutstore",
@@ -16432,11 +16734,27 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ThunderCloudDisk.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Xunlei.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id1503466530",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Xunlei.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1503466530",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/f7/c8/92f7c839-45b8-507f-79b0-dfebc6b6e944/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.xunlei.mvideo",
+        "name": "迅雷-高速传输,网盘,4K原画",
+        "developer": "深圳市迅雷网络技术有限公司",
+        "id": 1503466530,
+        "store": "cn",
+        "version": "25.3.30"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Alist",
@@ -16995,7 +17313,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/FanqieNovel.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1468454200",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/6a/d6/f96ad69f-51a3-1047-df98-14e76a1a28cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.dragon.read",
+        "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+        "developer": "Beijing Zhending Technology Co., Ltd.",
+        "id": 1468454200,
+        "store": "cn",
+        "version": "7.4.7"
+      },
+      "original_review": "对应原图已登记，当前版本有活动元素或不能确认长期沿用，主图暂保留。"
     },
     {
       "app": "QimaoNovel",
@@ -17525,11 +17854,27 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/SodaMusic.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QishuiMusic.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id1605585211",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/QishuiMusic.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1605585211",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/bf/4e/afbf4edc-202a-d779-fa55-3a7c6eb56261/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.soda.music",
+        "name": "汽水音乐 - 随时听好歌",
+        "developer": "Beijing Douyin Technology Co., Ltd.",
+        "id": 1605585211,
+        "store": "cn",
+        "version": "21.9.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "LycheeFM",
@@ -17572,7 +17917,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Xiaoyuzhou.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1488894313",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ed/0f/98ed0fc8-6e63-e90b-2225-1897a7bfa8e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "bundle": "app.podcast.cosmos",
+        "name": "小宇宙·一起听播客",
+        "developer": "Ningbo Zhuiguang Network Technology Co., Ltd",
+        "id": 1488894313,
+        "store": "cn",
+        "version": "3.6.2"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "QingtingFM",
@@ -17943,11 +18299,22 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ColorfulCloudsWeather.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/CaiyunWeather.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id847764912",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。按原图保留云形与镂空，不加底板。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/CaiyunWeather.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id847764912",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b8/00/31b80071-313c-1cee-56b3-6fd529b5aab9/AppIcon-free-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "net.colorfulclouds.app",
+        "name": "彩云天气-为您预报几点几分下雨",
+        "developer": "Beijing ColorfulClouds Technology Co., Ltd.",
+        "id": 847764912,
+        "store": "cn",
+        "version": "7.64.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。"
     },
     {
       "app": "Keep",
@@ -18494,11 +18861,27 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/XueQiu.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Xueqiu.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id492180369",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Xueqiu.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id492180369",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/95/d5/eb95d529-926b-170c-92b4-9cd80d4e0695/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.xueqiu",
+        "name": "雪球 - 基金股票私募交流交易平台",
+        "developer": "Snowball Finance Inc.",
+        "id": 492180369,
+        "store": "cn",
+        "version": "15.2"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Futu",
@@ -18599,11 +18982,27 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaMobile.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id583700738",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id583700738",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "cn.10086.app",
+        "name": "中国移动（手机营业厅）",
+        "developer": "中移在线",
+        "id": 583700738,
+        "store": "cn",
+        "version": "12.5.9"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "ChinaUnicom",
@@ -18615,7 +19014,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChinaUnicom.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id416457422",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.chinaunicom.mobilebusiness",
+        "name": "中国联通",
+        "developer": "China United Network Communications Corporation Limited",
+        "id": 416457422,
+        "store": "cn",
+        "version": "13.2"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "ChinaTelecom",
@@ -18627,7 +19037,18 @@
       "method": "pictogram",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChinaTelecom.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id513836029",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "CtClient",
+        "name": "中国电信-全国统一官方服务平台",
+        "developer": "CHINA TELECOM Corporation Ltd.",
+        "id": 513836029,
+        "store": "cn",
+        "version": "13.5.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Traffic12123",
@@ -19439,11 +19860,27 @@
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/XiaoHeiHe.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Heybox.png",
-      "size": 512
+      "source": "https://apps.apple.com/cn/app/id1244505010",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Heybox.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1244505010",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/64/46/b8644654-126b-94f0-6478-9ef55ede079c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.max.xiaoheihe",
+        "name": "小黑盒 - 八千万游戏玩家社区",
+        "developer": "Qingfeng(Beijing)Technology Co., Ltd.",
+        "id": 1244505010,
+        "store": "cn",
+        "version": "1.3.404"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "XiaomiCommunity",
@@ -19534,12 +19971,28 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/alibabacloud.svg",
-      "method": "redrawn",
+      "source": "https://apps.apple.com/cn/app/id981011420",
+      "method": "store-artwork-adapted",
       "brand_source": "https://www.alibabagroup.com/en/ir/reports",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Aliyun.png",
-      "size": 512
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Aliyun.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id981011420",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/eb/1b/16eb1be9-ae70-ad51-19c7-c3405a6216ad/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+        "bundle": "com.aliyun.wstudio.amc.AliyunMobileApp",
+        "name": "阿里云",
+        "developer": "Alibaba Cloud Computing Ltd.",
+        "id": 981011420,
+        "store": "cn",
+        "version": "7.12.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "TencentCloud",
@@ -19775,7 +20228,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Session.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1470168868",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/c1/48/b4c14810-7efe-6e85-94ba-d3cdb1817d85/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.loki-project.loki-messenger",
+        "name": "Session - Private Messenger",
+        "developer": "The Loki Project",
+        "id": 1470168868,
+        "store": "us",
+        "version": "2.15.7"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Threema",
@@ -19783,11 +20247,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/threema/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Threema.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id578665578",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Threema.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id578665578",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "ch.threema.iapp",
+        "name": "Threema. The Secure Messenger",
+        "developer": "Threema GmbH",
+        "id": 578665578,
+        "store": "us",
+        "version": "7.6.1"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Element",
@@ -19925,7 +20405,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Teamviewer.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id692035811",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/91/7f/72917f53-d61b-3d59-6dc7-49198bd6e03d/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.teamviewer.rc",
+        "name": "TeamViewer Remote Control",
+        "developer": "TeamViewer Germany GmbH",
+        "id": 692035811,
+        "store": "us",
+        "version": "15.84.1"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Anydesk",
@@ -19937,7 +20428,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Anydesk.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1176131273",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/06/a6/5d06a665-0120-194a-b06a-da5adcd6e0fc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.anydesk.AnyDesk",
+        "name": "AnyDesk Remote Desktop",
+        "developer": "AnyDesk Software GmbH",
+        "id": 1176131273,
+        "store": "us",
+        "version": "8.3.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Beeper",
@@ -19949,7 +20451,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Beeper.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id6499013100",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/f3/87/36f38781-c3e8-36ce-3916-d3fc20167c56/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.automattic.beeper",
+        "name": "Beeper: Every Chat in One App",
+        "developer": "Automattic",
+        "id": 6499013100,
+        "store": "us",
+        "version": "4.5.4"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Groupme",
@@ -19957,11 +20470,27 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/groupme/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Groupme.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id392796698",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Groupme.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id392796698",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/07/a8/0f07a8f0-b362-679e-bac8-3453cd87c95e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.groupme.iphone-app",
+        "name": "GroupMe",
+        "developer": "Skype Communications S.a.r.l",
+        "id": 392796698,
+        "store": "us",
+        "version": "16.42"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "ProtonPass",
@@ -19973,7 +20502,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ProtonPass.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id6443490629",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/8c/8a/6d8c8ae1-0e1f-5d6b-0896-406f09d2d032/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "me.proton.pass.ios",
+        "name": "Proton Pass - Password Manager",
+        "developer": "Proton AG",
+        "id": 6443490629,
+        "store": "us",
+        "version": "1.24.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Kik",
@@ -19985,7 +20525,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kik.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id357218860",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/c5/6c/b0c56c48-0a20-b3dd-d858-577ac1fa0dab/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.kik.chat",
+        "name": "Kik Messaging & Chat App",
+        "developer": "Medialab - Kik",
+        "id": 357218860,
+        "store": "us",
+        "version": "17.17.0"
+      },
+      "original_review": "对应原图已登记，当前版本有活动元素或不能确认长期沿用，主图暂保留。"
     },
     {
       "app": "Jitsi",
@@ -21430,7 +21981,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Arc.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id6472513080",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/17/e2/a617e215-18ac-b806-9eff-7ea6a3a80640/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "company.thebrowser.ArcMobile2",
+        "name": "Arc Search — Find it, Faster",
+        "developer": "The Browser Company of New York Inc.",
+        "id": 6472513080,
+        "store": "us",
+        "version": "1.50.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "TorBrowser",
@@ -21722,11 +22284,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/clickup/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Clickup.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1535098836",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Clickup.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1535098836",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/35/64/fa35642e-4690-d360-806c-7c3c420b1e8a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.clickup.mobile",
+        "name": "ClickUp: Tasks, Chat, Docs, AI",
+        "developer": "Mango Technologies, Inc.",
+        "id": 1535098836,
+        "store": "us",
+        "version": "7.6.2"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "NotionCalendar",
@@ -21738,7 +22316,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/NotionCalendar.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1607562761",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/03/e5/c603e5f8-6efa-5fe2-a031-07032694d2a7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.cron.calendar",
+        "name": "Notion Calendar",
+        "developer": "Notion Labs, Incorporated",
+        "id": 1607562761,
+        "store": "us",
+        "version": "2.2.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "NotionMail",
@@ -21798,11 +22387,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/clockify/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Clockify.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1304431926",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Clockify.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1304431926",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/6f/57/b06f5792-d3cf-169d-a91f-3eafa77c437d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.coing.clockifyme",
+        "name": "Clockify Time Tracker",
+        "developer": "CAKE.com",
+        "id": 1304431926,
+        "store": "us",
+        "version": "2.16.24"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "TogglTrack",
@@ -21958,11 +22563,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/airtable/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Airtable.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id914172636",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Airtable.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id914172636",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/fd/c4/44fdc4e6-e80c-d9ff-36b6-4e951447f149/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.FormaGrid.Hyperbase",
+        "name": "Airtable",
+        "developer": "Formagrid",
+        "id": 914172636,
+        "store": "us",
+        "version": "11.13"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Coda",
@@ -21994,11 +22615,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/ifttt/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Ifttt.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id660944635",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Ifttt.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id660944635",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/95/ff/a995ff98-93cd-d6eb-2663-33cc8045cc64/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "bundle": "com.ifttt.ifttt",
+        "name": "IFTTT.ai: Automation made easy",
+        "developer": "IFTTT",
+        "id": 660944635,
+        "store": "us",
+        "version": "6.3.1"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "N8n",
@@ -22034,7 +22671,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Hootsuite.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id341249709",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/a9/85/c5a98503-14c0-e520-173d-48ec3572cfad/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
+        "bundle": "com.hootsuite.hootsuite",
+        "name": "Hootsuite - Social Media Tools",
+        "developer": "Hootsuite Inc.",
+        "id": 341249709,
+        "store": "us",
+        "version": "11.9.4"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Buffer",
@@ -22116,11 +22764,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/adobefirefly-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Adobefirefly.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id6742595426",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Adobefirefly.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id6742595426",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/17/cb/5617cbb8-e1b0-00c7-906e-79044c70f969/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "com.adobe.firefly.ios",
+        "name": "Adobe Firefly: AI Generator",
+        "developer": "Adobe Inc.",
+        "id": 6742595426,
+        "store": "us",
+        "version": "26.20.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Sketch",
@@ -22520,11 +23184,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/unsplash/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Unsplash.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1290631746",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Unsplash.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1290631746",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/f3/6e/11f36ea6-3f0b-0ed6-4c2a-f4da82a49546/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.unsplash.Unsplash",
+        "name": "Unsplash",
+        "developer": "Unsplash Inc",
+        "id": 1290631746,
+        "store": "us",
+        "version": "2026.09.1"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Pexels",
@@ -22532,11 +23212,27 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/pexels/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Pexels.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1434330413",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Pexels.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1434330413",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/92/42/1e9242c6-e514-ad72-e0c4-8d16cccba809/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.pexels.official.app.ios",
+        "name": "Pexels",
+        "developer": "Canva Germany GmbH",
+        "id": 1434330413,
+        "store": "us",
+        "version": "8.7.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Freepik",
@@ -22695,7 +23391,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kahoot.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1131203560",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/cc/6a/b5cc6ac3-14cd-3c5a-a558-7829c31c5fc3/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "no.mobitroll.kahoot.controller",
+        "name": "Kahoot! Play & Create Quizzes",
+        "developer": "Kahoot ASA",
+        "id": 1131203560,
+        "store": "us",
+        "version": "6.8.2"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "KhanAcademy",
@@ -22707,7 +23414,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/KhanAcademy.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id469863705",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b3/37/13b337e2-3351-9147-ecee-b6b48674ed31/AppIconDefault-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "org.khanacademy.Khan-Academy",
+        "name": "Khan Academy",
+        "developer": "Khan Academy",
+        "id": 469863705,
+        "store": "us",
+        "version": "8.5.2"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Coursera",
@@ -22775,7 +23493,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Edx.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id945480667",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/3c/af/1e3cafb6-80bb-45a0-c38b-9b8a117ed8d4/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+        "bundle": "org.edx.mobile",
+        "name": "edX online learning",
+        "developer": "edX LLC",
+        "id": 945480667,
+        "store": "us",
+        "version": "6.5.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Poe",
@@ -22783,11 +23512,27 @@
       "group": "AI",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/poe/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Poe.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id1640745955",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Poe.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id1640745955",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/f3/38/24f33848-882b-aa89-8367-5a9317abadc5/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.quora.app.Experts",
+        "name": "Poe – Fast AI Chat",
+        "developer": "Quora, Inc.",
+        "id": 1640745955,
+        "store": "us",
+        "version": "6.1.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Phind",
@@ -23114,7 +23859,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alexa.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id944011620",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/b8/ed/a1b8ed18-a0ca-954f-5be7-2d9cf1311dec/AppIconRelease-0-1x_U007epad-0-0-0-10-0-0-0-85-220-0.png/512x512bb.jpg",
+        "bundle": "com.amazon.echo",
+        "name": "Amazon Alexa",
+        "developer": "AMZN Mobile LLC",
+        "id": 944011620,
+        "store": "us",
+        "version": "2.2.798175.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "Alibaba",
@@ -23122,11 +23878,27 @@
       "group": "购物出行",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/alibaba/color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alibaba.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id503451073",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Alibaba.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id503451073",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/94/47/9e944794-3f4e-6cc7-29fb-794cd5c4a25a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/512x512bb.jpg",
+        "bundle": "com.alibaba.sourcing",
+        "name": "Alibaba.com B2B Trade App",
+        "developer": "ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.",
+        "id": 503451073,
+        "store": "us",
+        "version": "26.42.0"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Target",
@@ -23161,7 +23933,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Costco.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id535509415",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/4e/73/464e73a5-b90e-8de7-3f7b-c76e35f2f605/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
+        "bundle": "com.costco.costco",
+        "name": "Costco",
+        "developer": "Costco Wholesale Corporation",
+        "id": 535509415,
+        "store": "us",
+        "version": "26.11.1"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "SamSClub",
@@ -23169,11 +23952,27 @@
       "group": "购物出行",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/sam-s-club/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/SamSClub.png",
-      "size": 512
+      "source": "https://apps.apple.com/us/app/id382497397",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/SamSClub.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id382497397",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/15/38/4f153861-b062-69c0-ed07-3054d6aa3d31/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.samsclub.samsapp",
+        "name": "Sam's Club Shopping & Delivery",
+        "developer": "Sam’s Club",
+        "id": 382497397,
+        "store": "us",
+        "version": "26.11.51"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "BestBuyBadge",
@@ -23185,7 +23984,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BestBuyBadge.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id314855255",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/47/82/f3478227-7706-b889-e2ed-e35c61085981/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.bestbuy.buyphone",
+        "name": "Best Buy: Tech Deals & Savings",
+        "developer": "Best Buy Co., Inc.",
+        "id": 314855255,
+        "store": "us",
+        "version": "26.12.10"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "MacyS",
@@ -23197,7 +24007,18 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/MacyS.png",
-      "size": 512
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/us/app/id341036067",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/e3/3f/38e33f25-be1e-e74f-b866-c55a3e0462d5/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "macys.ishop",
+        "name": "Macy's: Shop, Save, and Earn",
+        "developer": "Macys Inc",
+        "id": 341036067,
+        "store": "us",
+        "version": "2611.1.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。"
     },
     {
       "app": "QuantumultX",
