@@ -17833,6 +17833,35 @@
     },
     {
       "app": "ChatGPT",
+      "region": "海外",
+      "group": "AI",
+      "name": "ChatGPT · 青绿经典",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/630f2e5b7e42ac63bcce845273c8097baf69ee2c/IconSet/Qure-Color-Apps/Icons/ChatGPT-Qure.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ChatGPT.png",
+      "style": "qure-variant",
+      "size": 512,
+      "source_size_px": [
+        144,
+        144
+      ],
+      "method": "qure-derived-reviewed",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ChatGPT.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "treatment": "按 Qure Color 原图直接移植：保留青绿渐变、线宽、轮廓与原留白。只对透明边缘做不溢色的等比重采样，输出 512×512 PNG；不宣称原稿为 512 px。复核 24/32 px 深浅底。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ChatGPT.png",
+        "note": "由用户指定的 Qure 青绿图案，作为独立备选；不替换现行主图。"
+      }
+    },
+    {
+      "app": "ChatGPT",
       "name": "ChatGPT · 原版纯黑",
       "group": "AI",
       "region": "海外",
