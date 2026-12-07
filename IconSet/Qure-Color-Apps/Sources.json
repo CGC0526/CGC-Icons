@@ -25175,15 +25175,15 @@
       "region": "通用",
       "style": "category",
       "source": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
-      "method": "brand-mark-rounded-skeuomorphic-adaptation",
-      "treatment": "Gemini 沿用四色布局，收圆星芒四端，加入柔和同色高光。 外底透明；按深浅底 24／32 px 查看。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/dcf84e3b5515f719019a928247babd01c14db02e/IconSet/Qure-Color-Apps/Categories/AI.png",
+      "method": "brand-mark-matte-adaptation",
+      "treatment": "Gemini 沿用四色布局，收圆星芒四端，改为无高光的平缓色阶。 外底透明；按深浅底 24／32 px 查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd78f72daa4eb2a8a6dc1e03c81cf8d5da8b3d0/IconSet/Qure-Color-Apps/Categories/AI.png",
       "size": 512,
       "usage": "用户指定该品牌原标用于策略类别；既有品牌应用条目不变。",
       "design_references": [
         "https://gemini.google.com/"
       ],
-      "derived_icon": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/dcf84e3b5515f719019a928247babd01c14db02e/IconSet/Qure-Color-Apps/Categories/Vector/AI.svg"
+      "derived_icon": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd78f72daa4eb2a8a6dc1e03c81cf8d5da8b3d0/IconSet/Qure-Color-Apps/Categories/Vector/AI.svg"
     },
     {
       "app": "Category:AI-CN",
@@ -25192,15 +25192,15 @@
       "region": "通用",
       "style": "category",
       "source": "https://apps.apple.com/cn/app/id6737597349",
-      "method": "brand-mark-rounded-skeuomorphic-adaptation",
-      "treatment": "DeepSeek 沿用蓝紫鲸鱼轮廓，背鳍与尾鳍更圆，保留白眼和镂空；加入柔和高光。 外底透明；按深浅底 24／32 px 查看。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/dcf84e3b5515f719019a928247babd01c14db02e/IconSet/Qure-Color-Apps/Categories/AI-CN.png",
+      "method": "brand-mark-matte-adaptation",
+      "treatment": "DeepSeek 沿用蓝紫鲸鱼轮廓，背鳍与尾鳍更圆，保留白眼和镂空；取消立体光泽，仅保留浅色阶。 外底透明；按深浅底 24／32 px 查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd78f72daa4eb2a8a6dc1e03c81cf8d5da8b3d0/IconSet/Qure-Color-Apps/Categories/AI-CN.png",
       "size": 512,
       "usage": "用户指定该品牌原标用于策略类别；既有品牌应用条目不变。",
       "design_references": [
         "https://www.deepseek.com/news/deepseek-app/"
       ],
-      "derived_icon": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/dcf84e3b5515f719019a928247babd01c14db02e/IconSet/Qure-Color-Apps/Categories/Vector/AI-CN.svg",
+      "derived_icon": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd78f72daa4eb2a8a6dc1e03c81cf8d5da8b3d0/IconSet/Qure-Color-Apps/Categories/Vector/AI-CN.svg",
       "verified_adaptation_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/DeepSeek.png"
     },
     {
