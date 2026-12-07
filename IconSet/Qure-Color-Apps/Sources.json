@@ -1,6 +1,6 @@
 {
   "canvas_local_px": 512,
-  "primary_apps": 580,
+  "primary_apps": 627,
   "icons": [
     {
       "app": "Google",
@@ -2196,6 +2196,46 @@
       }
     },
     {
+      "app": "GoogleOpinionRewards",
+      "name": "Google Opinion Rewards",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-qure-Google-Opinion-Rewards.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Google_Opinion_Rewards.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Google_Opinion_Rewards.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "brand_family": "Google"
+    },
+    {
+      "app": "GoogleScholar",
+      "name": "Google Scholar · 学术帽",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/GoogleScholar-qure-Scholar.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Scholar.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Scholar.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "brand_family": "Google"
+    },
+    {
       "app": "Microsoft",
       "name": "Microsoft",
       "group": "办公工具",
@@ -3648,6 +3688,47 @@
       "status_reference": "https://support.microsoft.com/en-us/skype/skype-is-retiring-in-may-2025-what-you-need-to-know"
     },
     {
+      "app": "MicrosoftWindows",
+      "name": "Windows 11",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/MicrosoftWindows-qure-Windows-11.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows_11.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows_11.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "brand_family": "Microsoft"
+    },
+    {
+      "app": "MicrosoftWindows",
+      "name": "Windows · 经典标",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/MicrosoftWindows-qure-Windows.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "brand_family": "Microsoft"
+    },
+    {
       "app": "WeChat",
       "name": "微信 WeChat",
       "group": "社交通讯",
@@ -4377,6 +4458,25 @@
       "size": 512
     },
     {
+      "app": "TelegramX",
+      "name": "Telegram X",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TelegramX-qure-Telegram-X.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Telegram_X.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Telegram_X.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "Discord",
       "name": "Discord",
       "group": "社交通讯",
@@ -4687,6 +4787,25 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LINE-minimal.png",
       "size": 512
+    },
+    {
+      "app": "LINE",
+      "name": "LINE · Brown",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/LINE-qure-Brown.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Brown.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Brown.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     },
     {
       "app": "Signal",
@@ -5163,6 +5282,26 @@
       "size": 512
     },
     {
+      "app": "X",
+      "name": "X · Twitter 蓝鸟旧标",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/X-qure-Twitter.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Twitter.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Twitter.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
       "app": "Reddit",
       "name": "Reddit",
       "group": "社交通讯",
@@ -5500,6 +5639,44 @@
       "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认"
     },
     {
+      "app": "KakaoTalk",
+      "name": "KakaoTalk · Ryan",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/KakaoTalk-qure-Ryan.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Ryan.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Ryan.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "KakaoTalk",
+      "name": "KakaoTalk · Apeach",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/KakaoTalk-qure-Apeach.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apeach.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apeach.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "Bilibili",
       "name": "哔哩哔哩 Bilibili",
       "group": "视频影音",
@@ -5625,6 +5802,67 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Bilibili-tile.png",
       "size": 512
+    },
+    {
+      "app": "Bilibili",
+      "name": "哔哩哔哩 Bilibili · 眯眼电视蓝",
+      "group": "视频影音",
+      "region": "国内",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Bilibili-qure-bilibili.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Bilibili",
+      "name": "哔哩哔哩 Bilibili · 眯眼电视粉",
+      "group": "视频影音",
+      "region": "国内",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Bilibili-qure-bilibili-3.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili_3.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili_3.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Bilibili",
+      "name": "哔哩哔哩 Bilibili · 粉色字标",
+      "group": "视频影音",
+      "region": "国内",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Bilibili-qure-bilibili-4.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili_4.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili_4.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "沿用哔哩哔哩官方定制矢量字形，按 Qure 参考生成粉版，保留 b 的镂空和 i 的双点。",
+      "wordmark_reference": {
+        "asset": "https://ir.bilibili.com/media/mwvbaepv/logoenblue.svg",
+        "page": "https://ir.bilibili.com/"
+      }
     },
     {
       "app": "Douyin",
@@ -5801,6 +6039,44 @@
       "size": 512
     },
     {
+      "app": "iQIYI",
+      "name": "爱奇艺 iQIYI · Qure 字标",
+      "group": "视频影音",
+      "region": "国内",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/iQIYI-qure-iQIYI-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/iQIYI_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/iQIYI_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "iQIYIBilibili",
+      "name": "爱奇艺 × 哔哩哔哩",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/iQIYIBilibili-qure-iQIYI-bilibili.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/iQIYI%26bilibili.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/iQIYI%26bilibili.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "TencentVideo",
       "name": "腾讯视频 Tencent Video",
       "group": "视频影音",
@@ -5895,6 +6171,25 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WeTV.png",
       "size": 512
+    },
+    {
+      "app": "WeTV",
+      "name": "WeTV · Qure 字标",
+      "group": "视频影音",
+      "region": "国内",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/WeTV-qure-WeTV-Letter.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/WeTV_Letter.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/WeTV_Letter.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     },
     {
       "app": "NetEaseMusic",
@@ -6140,6 +6435,25 @@
       "size": 512
     },
     {
+      "app": "TikTok",
+      "name": "TikTok · 双色描线",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TikTok-qure-TikTok-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "Netflix",
       "name": "Netflix",
       "group": "视频影音",
@@ -6369,6 +6683,49 @@
       "size": 512
     },
     {
+      "app": "DisneyPlus",
+      "name": "Disney+ · Disney 经典字标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/DisneyPlus-qure-Disney.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Disney.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Disney.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "DisneyPlus",
+      "name": "Disney+ · Qure 备选 2",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/DisneyPlus-qure-Disney-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Disney%2B_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Disney%2B_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
       "app": "PrimeVideo",
       "name": "Prime Video",
       "group": "视频影音",
@@ -6439,6 +6796,30 @@
       "size": 512
     },
     {
+      "app": "PrimeVideo",
+      "name": "Prime Video · 浅色字标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/PrimeVideo-qure-Prime-Video-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Prime_Video_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Prime_Video_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
       "app": "Hulu",
       "name": "Hulu",
       "group": "视频影音",
@@ -6460,6 +6841,25 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/77/99/a87799ae-08bd-7e07-5fa8-9d85ee57a436/HuluAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
       "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认"
+    },
+    {
+      "app": "Hulu",
+      "name": "Hulu · 绿色 h 简标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Hulu-qure-Hulu-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Hulu_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Hulu_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     },
     {
       "app": "HBO",
@@ -6489,6 +6889,94 @@
         "blur": false
       },
       "original_review": "已核对并修正"
+    },
+    {
+      "app": "HBO",
+      "name": "HBO Max · HBO 经典字标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/HBO-qure-HBO.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "HBO",
+      "name": "HBO Max · HBO Qure 备选 2",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/HBO-qure-HBO-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "HBOGo",
+      "name": "HBO GO（旧标）",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/HBOGo-qure-HBO-GO.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO_GO.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO_GO.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "HBOGo",
+      "name": "HBO GO · 备选 2",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/HBOGo-qure-HBO-GO-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO_GO_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HBO_GO_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "ParamountPlus",
@@ -6545,6 +7033,30 @@
         "blur": false
       },
       "original_review": "已核对并修正"
+    },
+    {
+      "app": "Peacock",
+      "name": "Peacock · 白字彩点",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Peacock-qure-Peacock-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Peacock_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Peacock_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "Twitch",
@@ -6877,6 +7389,26 @@
       "original_review": "已核对并修正"
     },
     {
+      "app": "AppleTV",
+      "name": "Apple TV · TV+ 旧标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleTV-qure-Apple-TV-Plus.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_TV_Plus.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_TV_Plus.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
       "app": "Deezer",
       "name": "Deezer",
       "group": "视频影音",
@@ -6898,6 +7430,49 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/b5/6f/45b56f9d-ef6b-d4a3-1fcb-fa5e87e84c1a/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg"
       },
       "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认"
+    },
+    {
+      "app": "Deezer",
+      "name": "Deezer · 经典频谱暗字",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Deezer-qure-deezer-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/deezer_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/deezer_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Deezer",
+      "name": "Deezer · 经典频谱白字",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Deezer-qure-deezer-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/deezer_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/deezer_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "TIDAL",
@@ -6922,6 +7497,30 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/4c/54/544c5406-a939-3dc4-62d4-bf97fe0e873f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认"
+    },
+    {
+      "app": "TIDAL",
+      "name": "TIDAL · 白色菱格",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TIDAL-qure-TIDAL-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TIDAL_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TIDAL_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
     },
     {
       "app": "SoundCloud",
@@ -7247,6 +7846,25 @@
         215,
         876
       ]
+    },
+    {
+      "app": "Bahamut",
+      "name": "巴哈姆特動畫瘋 · Qure 版",
+      "group": "游戏动漫",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Bahamut-qure-Bahamut.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bahamut.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bahamut.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     },
     {
       "app": "Alipay",
@@ -7909,6 +8527,25 @@
       "size": 512
     },
     {
+      "app": "Amazon",
+      "name": "Amazon · Qure 备选",
+      "group": "购物出行",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Amazon-qure-Amazon-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Amazon_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Amazon_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "PayPal",
       "name": "PayPal",
       "group": "购物出行",
@@ -8178,6 +8815,106 @@
       "size": 1024
     },
     {
+      "app": "AppleFitness",
+      "name": "Apple 健身",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitness-qure-Apple-Fitness.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "AppleFitnessPlus",
+      "name": "Apple Fitness+",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "AppleFitnessPlus",
+      "name": "Apple Fitness+ · 字标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-Letter.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B_Letter.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B_Letter.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "AppleNews",
+      "name": "Apple News",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleNews-qure-Apple-News.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_News.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_News.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Siri",
+      "name": "Siri",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Siri.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Siri.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "iCloud",
       "name": "iCloud",
       "group": "办公工具",
@@ -8258,6 +8995,44 @@
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-light.png",
       "size": 512
+    },
+    {
+      "app": "TestFlight",
+      "name": "TestFlight · 蓝色圆形",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TestFlight-qure-TestFlight-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TestFlight_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TestFlight_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "TestFlight",
+      "name": "TestFlight · 蓝色圆形线稿",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TestFlight-qure-TestFlight-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TestFlight_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TestFlight_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     },
     {
       "app": "Slack",
@@ -14959,6 +15734,45 @@
       }
     },
     {
+      "app": "Clubhouse",
+      "name": "Clubhouse · 星号旧标",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Clubhouse-qure-Clubhouse-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Clubhouse_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Clubhouse_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "Clubhouse",
+      "name": "Clubhouse · 线稿手势",
+      "group": "社交通讯",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Clubhouse-qure-Clubhouse-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Clubhouse_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Clubhouse_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "Crunchyroll",
       "name": "Crunchyroll",
       "group": "视频影音",
@@ -15101,6 +15915,26 @@
         "blur": false
       },
       "original_review": "已核对并修正"
+    },
+    {
+      "app": "Infuse",
+      "name": "Infuse · 7 旧标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Infuse-qure-Infuse-7.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Infuse_7.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Infuse_7.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
     },
     {
       "app": "Stremio",
@@ -15669,6 +16503,30 @@
       "size": 512
     },
     {
+      "app": "Dazn",
+      "name": "DAZN · 黑白字标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Dazn-qure-DAZN-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/DAZN_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/DAZN_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
       "app": "Nba",
       "name": "NBA",
       "group": "视频影音",
@@ -16127,6 +16985,25 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YahooBadge.png",
       "size": 512
+    },
+    {
+      "app": "YahooBadge",
+      "name": "Yahoo · 紫色完整字标",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/YahooBadge-qure-Yahoo-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Yahoo_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Yahoo_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     },
     {
       "app": "YahooMail",
@@ -16980,6 +17857,25 @@
       "size": 512
     },
     {
+      "app": "SparkMail",
+      "name": "Spark Mail",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/SparkMail-qure-Spark.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Spark.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Spark.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
       "app": "DavinciResolve",
       "name": "DaVinci Resolve",
       "group": "办公工具",
@@ -17728,6 +18624,898 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/MacyS.png",
       "size": 512
+    },
+    {
+      "app": "QuantumultX",
+      "name": "Quantumult X",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/QuantumultX-qure-Quantumult-X.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Quantumult_X.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Quantumult_X.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Starz",
+      "name": "STARZ",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Starz-qure-STARZ.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/STARZ.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/STARZ.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "FiveITV",
+      "name": "5iTV · Qure 版",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/FiveITV-qure-5iTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/5iTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/5iTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "AbemaTV",
+      "name": "ABEMA",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AbemaTV-qure-AbemaTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AbemaTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AbemaTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "AfreecaTV",
+      "name": "AfreecaTV（旧标）",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AfreecaTV-qure-AfreecaTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AfreecaTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AfreecaTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "BBCiPlayer",
+      "name": "BBC iPlayer",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/BBCiPlayer-qure-BBC-iPlayer.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BBC_iPlayer.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BBC_iPlayer.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "BBCiPlayer",
+      "name": "BBC iPlayer · 白粉字标",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-letter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/BBCiPlayer-qure-BBC-iPlayer-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BBC_iPlayer_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BBC_iPlayer_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "Bookpedia",
+      "name": "Bookpedia",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Bookpedia-qure-Bookpedia.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bookpedia.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bookpedia.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Cloudflare",
+      "name": "Cloudflare",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Cloudflare-qure-Cloudflare.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Cloudflare.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Cloudflare.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Cydia",
+      "name": "Cydia",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Cydia-qure-Cydia.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Cydia.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Cydia.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "DiscoveryPlus",
+      "name": "discovery+",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/DiscoveryPlus-qure-discovery.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/discovery%2B.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/discovery%2B.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "EncoreTVB",
+      "name": "encoreTVB",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/EncoreTVB-qure-encoreTVB.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/encoreTVB.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/encoreTVB.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "ESPNPlus",
+      "name": "ESPN+",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "ESPNPlus",
+      "name": "ESPN+ · 备选 1",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "ESPNPlus",
+      "name": "ESPN+ · 备选 2",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "Fox",
+      "name": "FOX",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Fox-qure-FOX.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/FOX.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/FOX.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "FriDayVideo",
+      "name": "friDay 影音",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/FriDayVideo-qure-friDay.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/friDay.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/friDay.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Fubo",
+      "name": "Fubo",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Fubo-qure-fuboTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/fuboTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/fuboTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Ingress",
+      "name": "Ingress",
+      "group": "游戏动漫",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Ingress-qure-Ingress.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Ingress.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Ingress.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "ITVX",
+      "name": "ITVX（ITV 旧标）",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ITVX-qure-ITV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "ITVX",
+      "name": "ITVX · ITV 旧标备选 1",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ITVX-qure-ITV-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "ITVX",
+      "name": "ITVX · ITV 旧标备选 2",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ITVX-qure-ITV-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "Joox",
+      "name": "JOOX",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Joox-qure-JOOX.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/JOOX.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/JOOX.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "KKBOX",
+      "name": "KKBOX",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/KKBOX-qure-KKBOX.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/KKBOX.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/KKBOX.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "KKTV",
+      "name": "KKTV",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/KKTV-qure-KKTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/KKTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/KKTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "LeagueOfLegends",
+      "name": "英雄联盟 League of Legends",
+      "group": "游戏动漫",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/LeagueOfLegends-qure-League-of-Legends.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/League_of_Legends.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/League_of_Legends.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "LeagueOfLegends",
+      "name": "英雄联盟 · LOL 简标",
+      "group": "游戏动漫",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/LeagueOfLegends-qure-LOL.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LOL.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LOL.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "LineTV",
+      "name": "LINE TV",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/LineTV-qure-LineTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LineTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LineTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "LiTV",
+      "name": "LiTV",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/LiTV-qure-LiTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LiTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LiTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "My5",
+      "name": "My5（旧标）",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/My5-qure-My5.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/My5.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/My5.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "MyTVSuper",
+      "name": "myTV SUPER",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/MyTVSuper-qure-myTV-SUPER.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/myTV_SUPER.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/myTV_SUPER.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Niconico",
+      "name": "niconico",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Niconico-qure-niconico.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/niconico.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/niconico.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Niconico",
+      "name": "niconico · 备选 2",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Niconico-qure-niconico-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/niconico_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/niconico_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "NowE",
+      "name": "Now E",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/NowE-qure-nowe.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/nowe.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/nowe.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+    },
+    {
+      "app": "PBS",
+      "name": "PBS",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/PBS-qure-PBS.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PBS.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PBS.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Pornhub",
+      "name": "Pornhub",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Pornhub-qure-Pornhub.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Pornhub.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Pornhub.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Pornhub",
+      "name": "Pornhub · 备选 2",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Pornhub-qure-Pornhub-2.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Pornhub_2.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Pornhub_2.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      }
+    },
+    {
+      "app": "PostBox",
+      "name": "PostBox",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/PostBox-qure-PostBox.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PostBox.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PostBox.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "PostBox",
+      "name": "PostBox · 备选",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/PostBox-qure-PostBox-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PostBox_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PostBox_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "SlingTV",
+      "name": "Sling TV",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/SlingTV-qure-Sling-TV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Sling_TV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Sling_TV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Speedtest",
+      "name": "Speedtest by Ookla",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Speedtest-qure-Speedtest.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Speedtest.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Speedtest.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Tubi",
+      "name": "Tubi",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Tubi-qure-Tubi.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Tubi.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Tubi.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "TVB",
+      "name": "TVB",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TVB-qure-TVB.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TVB.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TVB.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Viu",
+      "name": "Viu",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Viu-qure-Viu.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Viu.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Viu.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "ViuTV",
+      "name": "ViuTV",
+      "group": "视频影音",
+      "region": "亚洲",
+      "style": "primary",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ViuTV-qure-ViuTV.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ViuTV.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ViuTV.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
     }
   ],
   "pending_brand_identity": [
@@ -17764,10 +19552,10 @@
   ],
   "brand_families": {
     "Google": {
-      "products": 63
+      "products": 65
     },
     "Microsoft": {
-      "products": 46
+      "products": 47
     }
   }
 }
