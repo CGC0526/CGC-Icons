@@ -32357,12 +32357,15 @@
       "group": "通用策略类别",
       "region": "通用",
       "style": "category",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Apple-Account.svg",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/126e5a25a6b89044412ba6ff67daeab00e1aebc5/IconSet/Qure-Color-Apps/Categories/Vector/Apple-Account.svg",
       "method": "original-vector",
       "treatment": "放大头像轮廓并缩小、淡化挂孔，保留原本蓝色卡片和透明外底。 通过 24／32 px 深浅底对照。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Apple-Account.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/126e5a25a6b89044412ba6ff67daeab00e1aebc5/IconSet/Qure-Color-Apps/Categories/Apple-Account.png",
       "size": 512,
-      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标",
+      "edge_review": {
+        "method": "移除右缘和顶部略露出的旋转紫色背板；保留前层蓝色卡片像素、圆角、人物与画布。"
+      }
     },
     {
       "app": "Category:Social",
