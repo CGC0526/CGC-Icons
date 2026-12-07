@@ -13198,8 +13198,8 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/alipay.svg",
-      "method": "store-artwork-adapted",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
       "brand_source": "https://global.alipay.com/docs/ac/website_hk/design",
       "brand_guidelines": "https://global.alipay.com/docs/ac/website_hk/design",
       "frame": {
@@ -13207,7 +13207,7 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "以核对的 iPhone App Store 原图替换早期候选，加统一无描边圆角；不重绘标志。",
+      "treatment": "保留原版白色「支」字形和蓝色底，去掉 AI 字样；合并历史近似款。",
       "store_reference": {
         "name": "支付宝-你的AI生活伙伴",
         "store": "cn",
@@ -13216,43 +13216,18 @@
         "version": "12.12.60",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay.png",
-      "size": 512
-    },
-    {
-      "app": "Alipay",
-      "name": "支付宝 Alipay · 原始配色",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/alipay.svg",
-      "method": "redrawn",
-      "brand_source": "https://global.alipay.com/docs/ac/website_hk/design",
-      "brand_guidelines": "https://global.alipay.com/docs/ac/website_hk/design",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "支付宝-你的AI生活伙伴",
-        "store": "cn",
-        "id": 333206289,
-        "page": "https://apps.apple.com/cn/app/id333206289",
-        "version": "12.12.60",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Alipay-original.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Alipay.png",
       "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.918
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://apps.apple.com/cn/app/id333206289",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
       },
-      "size_dedup": {
-        "merged_names": [
-          "支付宝 Alipay · 白底彩标"
-        ],
-        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
-      }
+      "source_size_px": [
+        1024,
+        1024
+      ]
     },
     {
       "app": "Alipay",
@@ -13837,9 +13812,9 @@
       "group": "购物出行",
       "region": "海外",
       "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/amazon.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
+      "source": "https://play-lh.googleusercontent.com/UIYZ9hTFNg-zZUg_uzLS9YdyDpvoo1VHNFb6VlzHy5JqNMq9Uq-p2S1VPwzXCipHTFacfGKhJkyAuKL19VVlcWA=s512",
+      "method": "clean-distributor",
+      "treatment": "换回 Amazon Shopping 常驻蓝色胶带包装箱，去掉节庆绿彩带版本。",
       "variant_source": "https://apps.apple.com/us/app/id297606951",
       "store_reference": {
         "name": "Amazon Shopping",
@@ -13849,9 +13824,15 @@
         "version": "27.21.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon-store-tile.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Amazon-store-tile.png",
       "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版",
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en",
+        "reference_asset": "https://play-lh.googleusercontent.com/UIYZ9hTFNg-zZUg_uzLS9YdyDpvoo1VHNFb6VlzHy5JqNMq9Uq-p2S1VPwzXCipHTFacfGKhJkyAuKL19VVlcWA=s512",
+        "reference_description": "clean-distributor"
+      }
     },
     {
       "app": "Amazon",
@@ -16241,10 +16222,10 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id417200582",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Vipshop.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/b4/e0/42b4e05b-0020-fb07-5fb2-549b6916ac04/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留原图的「唯品会」字标和品牌洋红，去掉特卖大会、周年字样与派对装饰。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Vipshop.png",
       "size": 512,
       "store_reference": {
         "name": "唯品会",
@@ -16264,6 +16245,16 @@
       "view_32px": [
         601,
         875
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.vip.com/about-us",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/b4/e0/42b4e05b-0020-fb07-5fb2-549b6916ac04/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
@@ -16272,10 +16263,10 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1012871328",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Dewu.png",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/DeWu.png",
+      "method": "clean-reference",
+      "treatment": "保留黑底原始「得物」字形，去掉礼物节横幅和雪花。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Dewu.png",
       "size": 512,
       "store_reference": {
         "name": "得物 - 得到美好事物",
@@ -16295,7 +16286,13 @@
       "view_32px": [
         786,
         406
-      ]
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.dewu.com",
+        "reference_asset": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/DeWu.png",
+        "reference_description": "开源图标参考；以产品常驻标志为准，不把参考仓库标为官方上传。"
+      }
     },
     {
       "app": "Zhuanzhuan",
@@ -16303,10 +16300,10 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1002355194",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan.png",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ZhuanZhuan.png",
+      "method": "clean-reference",
+      "treatment": "采用干净的转转红色标志，去掉「不止手机」活动条。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan.png",
       "size": 512,
       "store_reference": {
         "name": "转转-二手官方验",
@@ -16326,7 +16323,13 @@
       "view_32px": [
         399,
         876
-      ]
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.zhuanzhuan.com",
+        "reference_asset": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ZhuanZhuan.png",
+        "reference_description": "开源图标参考；以产品常驻标志为准，不把参考仓库标为官方上传。"
+      }
     },
     {
       "app": "SMZDM",
@@ -16567,10 +16570,10 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id460033035",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/SpringAirlines.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/41/b7/7f41b7a9-eedb-dacd-c00c-b8c2207bdb2a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留春秋航空绿色标识，去掉「机票 1 折起」与促销带。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/SpringAirlines.png",
       "size": 512,
       "store_reference": {
         "name": "春秋航空",
@@ -16590,6 +16593,16 @@
       "view_32px": [
         424,
         876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.ch.com/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/41/b7/7f41b7a9-eedb-dacd-c00c-b8c2207bdb2a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
@@ -16616,10 +16629,10 @@
       "group": "购物出行",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1165227346",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/HelloBike.png",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/EasyBike-01.png",
+      "method": "clean-reference",
+      "treatment": "保留蓝底白字官方品牌形态，去掉「花得少 坐得好」宣传条。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/HelloBike.png",
       "size": 512,
       "store_reference": {
         "name": "哈啰-骑车顺风车打车租车",
@@ -16639,7 +16652,13 @@
       "view_32px": [
         621,
         876
-      ]
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.hellobike.com",
+        "reference_asset": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/EasyBike-01.png",
+        "reference_description": "开源图标参考；以产品常驻标志为准，不把参考仓库标为官方上传。"
+      }
     },
     {
       "app": "Huolala",
@@ -17012,10 +17031,10 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1469012999",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/115Drive.png",
+      "source": "https://115.com/favicon.ico",
+      "method": "official-mark-adapted",
+      "treatment": "以官网常驻 115 标志替换宣传口号版。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/115Drive.png",
       "size": 512,
       "store_reference": {
         "name": "115",
@@ -17035,7 +17054,13 @@
       "view_32px": [
         201,
         876
-      ]
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://115.com/",
+        "reference_asset": "https://115.com/favicon.ico",
+        "reference_description": "official-mark-adapted"
+      }
     },
     {
       "app": "ChinaMobileCloud",
@@ -17043,10 +17068,10 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1618137934",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留移动云盘蓝色标志，去掉 AI+ 底条。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png",
       "size": 512,
       "store_reference": {
         "name": "中国移动云盘-全民不限速",
@@ -17066,6 +17091,16 @@
       "view_32px": [
         320,
         876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://yun.139.com/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
@@ -17074,10 +17109,10 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id507944293",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留天翼云盘彩色云与箭头，去掉 5G／AI 宣传贴标。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png",
       "size": 512,
       "store_reference": {
         "name": "天翼云盘-家庭云•相册共享•云回看",
@@ -17097,6 +17132,16 @@
       "view_32px": [
         308,
         876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://cloud.189.cn/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
@@ -17273,10 +17318,10 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id897003024",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/NetEaseMail.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/55/4b/fd554b87-8c94-a9c9-54dc-64cdb8c8ede5/AppIconStore-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留网易邮箱大师红底白色笔画，去掉底部 AI+ 装饰。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/NetEaseMail.png",
       "size": 512,
       "store_reference": {
         "name": "网易邮箱大师-AI智能邮件助理",
@@ -17296,6 +17341,16 @@
       "view_32px": [
         583,
         876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://mail.163.com/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/55/4b/fd554b87-8c94-a9c9-54dc-64cdb8c8ede5/AppIconStore-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
@@ -17646,10 +17701,10 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id487608658",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/QQRead.png",
+      "source": "https://pp.myapp.com/ma_icon/0/icon_10555_1796455184/256",
+      "method": "clean-distributor",
+      "treatment": "保留企鹅读书常驻版，去掉 16 周年庆和周边节庆图案。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/QQRead.png",
       "size": 512,
       "store_reference": {
         "name": "QQ阅读",
@@ -17670,10 +17725,11 @@
         634,
         809
       ],
-      "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://apps.apple.com/cn/app/id487608658",
-        "verified_scale": "24/32 px on light and dark"
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://sj.qq.com/appdetail/com.qq.reader",
+        "reference_asset": "https://pp.myapp.com/ma_icon/0/icon_10555_1796455184/256",
+        "reference_description": "clean-distributor"
       }
     },
     {
@@ -17682,10 +17738,10 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id534174796",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/QidianReader.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/70/8c/0d708c47-002f-0550-62e5-efe3772e7bb7/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留官方白色「起点」字标和红色底色，去掉「狂欢购」与庆典装饰。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/QidianReader.png",
       "size": 512,
       "store_reference": {
         "name": "起点读书-看小说听书的阅读神器",
@@ -17705,6 +17761,16 @@
       "view_32px": [
         675,
         876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.qidian.com/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/70/8c/0d708c47-002f-0550-62e5-efe3772e7bb7/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
@@ -17830,10 +17896,10 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id569387346",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/TencentComic.png",
+      "source": "https://pp.myapp.com/ma_icon/0/icon_256164_1796350644/256",
+      "method": "clean-distributor",
+      "treatment": "采用无双旦标语与雪花的腾讯动漫角色图标。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TencentComic.png",
       "size": 512,
       "store_reference": {
         "name": "腾讯动漫",
@@ -17854,10 +17920,11 @@
         710,
         835
       ],
-      "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://apps.apple.com/cn/app/id569387346",
-        "verified_scale": "24/32 px on light and dark"
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://sj.qq.com/appdetail/com.qq.ac.android",
+        "reference_asset": "https://pp.myapp.com/ma_icon/0/icon_256164_1796350644/256",
+        "reference_description": "clean-distributor"
       }
     },
     {
@@ -17866,10 +17933,10 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id787130974",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/MiguVideo.png",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MiguVideo.png",
+      "method": "clean-reference",
+      "treatment": "保留咪咕视频红蓝 M 标，去掉 NBA 主题横幅。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/MiguVideo.png",
       "size": 512,
       "store_reference": {
         "name": "咪咕视频-上咪咕看NBA",
@@ -17889,7 +17956,13 @@
       "view_32px": [
         357,
         840
-      ]
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.miguvideo.com",
+        "reference_asset": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MiguVideo.png",
+        "reference_description": "开源图标参考；以产品常驻标志为准，不把参考仓库标为官方上传。"
+      }
     },
     {
       "app": "CCTV",
@@ -18238,10 +18311,10 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id588673713",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Kuwo.png",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/KuwoMusic.png",
+      "method": "clean-reference",
+      "treatment": "保留酷我黄底橙色符号，去掉额外 HiFi 角标。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Kuwo.png",
       "size": 512,
       "store_reference": {
         "name": "酷我音乐-好音质用酷我",
@@ -18261,7 +18334,13 @@
       "view_32px": [
         876,
         853
-      ]
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.kuwo.cn",
+        "reference_asset": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/KuwoMusic.png",
+        "reference_description": "开源图标参考；以产品常驻标志为准，不把参考仓库标为官方上传。"
+      }
     },
     {
       "app": "QishuiMusic",
@@ -18515,10 +18594,10 @@
       "group": "视频影音",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id894974941",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AcFun.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/f2/91/4af291a4-f7da-4eac-429f-2539b1ce29bc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留原图 AcFun 角色，清理文字背景；用纯红常驻底，不改变角色配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/AcFun.png",
       "size": 512,
       "store_reference": {
         "name": "AcFun-国内弹幕动漫视频第一家",
@@ -18539,11 +18618,16 @@
         792,
         870
       ],
-      "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://apps.apple.com/cn/app/id894974941",
-        "verified_scale": "24/32 px on light and dark"
-      }
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.acfun.cn/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/f2/91/4af291a4-f7da-4eac-429f-2539b1ce29bc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ]
     },
     {
       "app": "Meitu",
@@ -20314,10 +20398,10 @@
       "group": "社交通讯",
       "region": "国内",
       "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id427941017",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/YY.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/25/b9/3b25b9d9-65c0-6725-f781-e44ffa24ea37/AppIcon-0-1x_U007epad-0-11-0-85-220-0.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留 YY 深色品牌字形和黄色底，去掉「年度盛典」饰带。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/YY.png",
       "size": 512,
       "store_reference": {
         "name": "YY-直播交友软件",
@@ -20337,6 +20421,16 @@
       "view_32px": [
         873,
         729
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://www.yy.com/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/25/b9/3b25b9d9-65c0-6725-f781-e44ffa24ea37/AppIcon-0-1x_U007epad-0-11-0-85-220-0.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
       ]
     },
     {
