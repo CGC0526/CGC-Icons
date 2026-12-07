@@ -1961,7 +1961,7 @@
       "style": "wordmark",
       "source": "independent-design",
       "method": "wordmark",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。 展宽：完整字标按原始比例占画布宽约 95%，每侧 12 px 安全留白，透明底，不拉伸或截字。",
       "store_reference": {
         "name": "哔哩哔哩-弹幕番剧直播高清视频",
         "store": "cn",
@@ -1970,8 +1970,15 @@
         "version": "9.22.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/0f/7b/8a0f7b28-1dd2-3ffa-1920-bff9bbdd7bb0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Bilibili-wordmark.png",
-      "size": 512
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/Bilibili-wordmark.png",
+      "size": 512,
+      "wordmark_layout": {
+        "canvas_px": 512,
+        "visible_width_px": 488,
+        "side_padding_px": 12,
+        "aspect_ratio_preserved": true,
+        "target": "Qure-like horizontal occupancy"
+      }
     },
     {
       "app": "Bilibili",
@@ -2511,7 +2518,7 @@
       "style": "wordmark",
       "source": "https://www.youtube.com/",
       "method": "first-party-letterforms-adapted",
-      "treatment": "提取首页原有字形路径，重新配红用于独立文字变体；不是官方完整锁定组合。 完整字形先测边界再等比放入 512 px，左右至少各 48 px 留白；外底透明。",
+      "treatment": "提取首页原有字形路径，重新配红用于独立文字变体；不是官方完整锁定组合。 展宽：完整字标按原始比例占画布宽约 95%，每侧 12 px 安全留白，透明底，不拉伸或截字。",
       "store_reference": {
         "name": "YouTube",
         "store": "us",
@@ -2520,11 +2527,18 @@
         "version": "21.47.6",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/386dd678baafd0f446081b3747b65069df1ae9bf/IconSet/Qure-Color-Apps/Icons/YouTube-wordmark.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/YouTube-wordmark.png",
       "size": 512,
       "wordmark_reference": {
         "page": "https://www.youtube.com/",
         "asset": "https://www.youtube.com/"
+      },
+      "wordmark_layout": {
+        "canvas_px": 512,
+        "visible_width_px": 488,
+        "side_padding_px": 12,
+        "aspect_ratio_preserved": true,
+        "target": "Qure-like horizontal occupancy"
       }
     },
     {
@@ -2780,7 +2794,7 @@
       "style": "wordmark",
       "source": "https://www.netflix.com/login",
       "method": "first-party-letterforms-adapted",
-      "treatment": "Netflix 登录页原始红色 SVG；保留品牌曲线与完整 7 个字母。 完整字形先测边界再等比放入 512 px，左右至少各 48 px 留白；外底透明。",
+      "treatment": "Netflix 登录页原始红色 SVG；保留品牌曲线与完整 7 个字母。 展宽：完整字标按原始比例占画布宽约 95%，每侧 12 px 安全留白，透明底，不拉伸或截字。",
       "store_reference": {
         "name": "Netflix",
         "store": "us",
@@ -2789,11 +2803,18 @@
         "version": "26.7.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/386dd678baafd0f446081b3747b65069df1ae9bf/IconSet/Qure-Color-Apps/Icons/Netflix-wordmark.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/Netflix-wordmark.png",
       "size": 512,
       "wordmark_reference": {
         "page": "https://www.netflix.com/login",
         "asset": "https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/AAAAAfvXMV3j5jJJXHjWo2Gzv6WgejyykrPhC9EcFZUmNc8K7TEnKH0bpu6QcY6xacpJ3nIGLg_23K6IhF5es11UpRhFBqmonagG17QKc71Yo5VREDM2ZMZ4AHKOnEIPj8i5NEON31iYaZQ.svg"
+      },
+      "wordmark_layout": {
+        "canvas_px": 512,
+        "visible_width_px": 488,
+        "side_padding_px": 12,
+        "aspect_ratio_preserved": true,
+        "target": "Qure-like horizontal occupancy"
       }
     },
     {
@@ -5909,7 +5930,7 @@
       "style": "wordmark",
       "source": "https://brand.github.com/foundations/logo",
       "method": "first-party-letterforms-adapted",
-      "treatment": "品牌包的完整 GitHub 文字字形，保留库中紫色用途并适配深浅底；主图 Octocat 不变。 完整字形先测边界再等比放入 512 px，左右至少各 48 px 留白；外底透明。",
+      "treatment": "品牌包的完整 GitHub 文字字形，保留库中紫色用途并适配深浅底；主图 Octocat 不变。 展宽：完整字标按原始比例占画布宽约 95%，每侧 12 px 安全留白，透明底，不拉伸或截字。",
       "store_reference": {
         "name": "GitHub",
         "store": "us",
@@ -5918,11 +5939,18 @@
         "version": "1.287.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f2/72/16f272fc-409b-b52b-f788-a85bb36869b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/386dd678baafd0f446081b3747b65069df1ae9bf/IconSet/Qure-Color-Apps/Icons/GitHub-wordmark.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/GitHub-wordmark.png",
       "size": 512,
       "wordmark_reference": {
         "page": "https://brand.github.com/foundations/logo",
         "asset": "https://brand.github.com/GitHub_Logos.zip"
+      },
+      "wordmark_layout": {
+        "canvas_px": 512,
+        "visible_width_px": 488,
+        "side_padding_px": 12,
+        "aspect_ratio_preserved": true,
+        "target": "Qure-like horizontal occupancy"
       }
     },
     {
