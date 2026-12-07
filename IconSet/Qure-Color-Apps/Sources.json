@@ -2361,8 +2361,8 @@
         "store": "us",
         "version": "1.4"
       },
-      "apple_platform": "Apple App Store · watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleShazamWatch.png",
+      "apple_platform": "watchOS",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleShazamWatch.png",
       "source": "https://apps.apple.com/us/app/id6477489264",
       "size": 512,
       "source_size_px": [
@@ -2370,11 +2370,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3447,8 +3448,8 @@
         "store": "us",
         "version": "1.5"
       },
-      "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSpatialGallery.png",
+      "apple_platform": "visionOS",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleSpatialGallery.png",
       "source": "https://apps.apple.com/us/app/id6698900038",
       "size": 512,
       "source_size_px": [
@@ -3456,11 +3457,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 visionOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3547,7 +3549,7 @@
         "version": "2.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchWorkout.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchWorkout.png",
       "source": "https://apps.apple.com/us/app/id1584215851",
       "size": 512,
       "source_size_px": [
@@ -3555,11 +3557,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3580,7 +3583,7 @@
         "version": "2.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchHeartRate.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchHeartRate.png",
       "source": "https://apps.apple.com/us/app/id1584215812",
       "size": 512,
       "source_size_px": [
@@ -3588,11 +3591,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3613,7 +3617,7 @@
         "version": "2.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchECG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchECG.png",
       "source": "https://apps.apple.com/us/app/id1459546745",
       "size": 512,
       "source_size_px": [
@@ -3621,11 +3625,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3646,7 +3651,7 @@
         "version": "8.4"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchSleep.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchSleep.png",
       "source": "https://apps.apple.com/us/app/id1505627600",
       "size": 512,
       "source_size_px": [
@@ -3654,11 +3659,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3679,7 +3685,7 @@
         "version": "1.4"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchVitals.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchVitals.png",
       "source": "https://apps.apple.com/us/app/id6502615819",
       "size": 512,
       "source_size_px": [
@@ -3687,11 +3693,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3712,7 +3719,7 @@
         "version": "2.6"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchCycle.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchCycle.png",
       "source": "https://apps.apple.com/us/app/id1459548214",
       "size": 512,
       "source_size_px": [
@@ -3720,11 +3727,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3745,7 +3753,7 @@
         "version": "2.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchNoise.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchNoise.png",
       "source": "https://apps.apple.com/us/app/id1462215395",
       "size": 512,
       "source_size_px": [
@@ -3753,11 +3761,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3778,7 +3787,7 @@
         "version": "2.2"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchMindfulness.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchMindfulness.png",
       "source": "https://apps.apple.com/us/app/id1560383515",
       "size": 512,
       "source_size_px": [
@@ -3786,11 +3795,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3811,7 +3821,7 @@
         "version": "1.3"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchTides.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchTides.png",
       "source": "https://apps.apple.com/us/app/id6526502862",
       "size": 512,
       "source_size_px": [
@@ -3819,11 +3829,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3844,7 +3855,7 @@
         "version": "1.8"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchDepth.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchDepth.png",
       "source": "https://apps.apple.com/us/app/id1635387927",
       "size": 512,
       "source_size_px": [
@@ -3852,11 +3863,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3877,7 +3889,7 @@
         "version": "1.7"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchMedications.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchMedications.png",
       "source": "https://apps.apple.com/us/app/id1621166653",
       "size": 512,
       "source_size_px": [
@@ -3885,11 +3897,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3910,7 +3923,7 @@
         "version": "2.7"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchBloodOxygen.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchBloodOxygen.png",
       "source": "https://apps.apple.com/us/app/id1505627452",
       "size": 512,
       "source_size_px": [
@@ -3918,11 +3931,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3943,7 +3957,7 @@
         "version": "1.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchWalkieTalkie.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchWalkieTalkie.png",
       "source": "https://apps.apple.com/us/app/id1459550430",
       "size": 512,
       "source_size_px": [
@@ -3951,11 +3965,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -3976,7 +3991,7 @@
         "version": "1.8"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchCameraRemote.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchCameraRemote.png",
       "source": "https://apps.apple.com/us/app/id1459545207",
       "size": 512,
       "source_size_px": [
@@ -3984,11 +3999,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4009,7 +4025,7 @@
         "version": "1.2"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchRadio.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchRadio.png",
       "source": "https://apps.apple.com/us/app/id1459548673",
       "size": 512,
       "source_size_px": [
@@ -4017,11 +4033,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4042,7 +4059,7 @@
         "version": "1.7"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchNowPlaying.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchNowPlaying.png",
       "source": "https://apps.apple.com/us/app/id1459548310",
       "size": 512,
       "source_size_px": [
@@ -4050,11 +4067,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4075,7 +4093,7 @@
         "version": "2.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchTimers.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchTimers.png",
       "source": "https://apps.apple.com/us/app/id1459550020",
       "size": 512,
       "source_size_px": [
@@ -4083,11 +4101,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4108,7 +4127,7 @@
         "version": "3.2.3"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchStopwatch.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchStopwatch.png",
       "source": "https://apps.apple.com/us/app/id1459549731",
       "size": 512,
       "source_size_px": [
@@ -4116,11 +4135,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4141,7 +4161,7 @@
         "version": "1.5.3"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchAlarms.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchAlarms.png",
       "source": "https://apps.apple.com/us/app/id1459454994",
       "size": 512,
       "source_size_px": [
@@ -4149,11 +4169,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4174,7 +4195,7 @@
         "version": "1.6"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchWorldClock.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchWorldClock.png",
       "source": "https://apps.apple.com/us/app/id1584215960",
       "size": 512,
       "source_size_px": [
@@ -4182,11 +4203,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4207,7 +4229,7 @@
         "version": "2.4"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchFindPeople.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchFindPeople.png",
       "source": "https://apps.apple.com/us/app/id1593446226",
       "size": 512,
       "source_size_px": [
@@ -4215,11 +4237,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4240,7 +4263,7 @@
         "version": "2.9"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchFindDevices.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchFindDevices.png",
       "source": "https://apps.apple.com/us/app/id1584216343",
       "size": 512,
       "source_size_px": [
@@ -4248,11 +4271,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4273,7 +4297,7 @@
         "version": "4.10"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchFindItems.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchFindItems.png",
       "source": "https://apps.apple.com/us/app/id1558560608",
       "size": 512,
       "source_size_px": [
@@ -4281,11 +4305,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4306,7 +4331,7 @@
         "version": "3.2"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchMemoji.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchMemoji.png",
       "source": "https://apps.apple.com/us/app/id1526384700",
       "size": 512,
       "source_size_px": [
@@ -4314,11 +4339,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -4339,7 +4365,7 @@
         "version": "1.5"
       },
       "apple_platform": "watchOS",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchSiren.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/AppleWatchSiren.png",
       "source": "https://apps.apple.com/us/app/id1635862301",
       "size": 512,
       "source_size_px": [
@@ -4347,11 +4373,12 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Apple 的 watchOS 原生圆形显示，保留官方图案与原有颜色，外部透明。",
+      "shape_reference": "https://developer.apple.com/design/human-interface-guidelines/app-icons/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -5912,8 +5939,8 @@
       "style": "primary",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.contacts&hl=en_US",
       "method": "official-brand-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleContacts.png",
+      "treatment": "按 Google 官方新版造型保留蓝色主题图案与白色圆底，不套方板。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/GoogleContacts.png",
       "size": 512,
       "brand_family": "Google",
       "publisher_reference": {
@@ -5922,10 +5949,11 @@
         "type": "play"
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "shape_reference": "https://blog.google/products-and-platforms/products/messages/updated-icons-messages-phone-contacts/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -5942,14 +5970,15 @@
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.messaging&hl=en_US",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleMessages.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/GoogleMessages.png",
       "size": 512,
       "method": "official-brand-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Google 官方新版造型保留蓝色主题图案与白色圆底，不套方板。",
+      "shape_reference": "https://blog.google/products-and-platforms/products/messages/updated-icons-messages-phone-contacts/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -5966,14 +5995,15 @@
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.dialer&hl=en_US",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GooglePhone.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/GooglePhone.png",
       "size": 512,
       "method": "official-brand-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "treatment": "按 Google 官方新版造型保留蓝色主题图案与白色圆底，不套方板。",
+      "shape_reference": "https://blog.google/products-and-platforms/products/messages/updated-icons-messages-phone-contacts/",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 448
       }
     },
     {
@@ -7022,7 +7052,7 @@
       "source": "https://apps.apple.com/us/app/id1017492454",
       "method": "store-artwork-adapted",
       "brand_source": "https://partnermarketinghub.withgoogle.com/#/brands",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
+      "treatment": "恢复官方红色圆盘，保留内部白色圆环与播放键；外部透明。",
       "store_reference": {
         "name": "YouTube Music",
         "developer": "Google",
@@ -7033,14 +7063,15 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/YouTubeMusic.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b47ef6aa7693909b67f7f2de7026826bbcadd821/IconSet/Qure-Color-Apps/Icons/YouTubeMusic.png",
       "size": 512,
       "brand_family": "Google",
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
+      "shape_reference": "https://apps.apple.com/us/app/id1017492454",
+      "icon_shape": {
+        "outline": "circle",
+        "outside": "transparent",
+        "diameter_px": 444
       }
     },
     {
