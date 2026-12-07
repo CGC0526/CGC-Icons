@@ -1,15 +1,15 @@
 # CGC 应用图标
 
-独立于地区旗帜库：**772 个应用或服务，加 16 个 Surge 通用类别；共 1032 张可选图标**。主图优先使用可辨识的品牌标志；既有备选保留，另加无底与原生底板等不同构图。
+独立于地区旗帜库：**1000 款应用或服务，加 16 个策略类别；共 1327 张可选图标**。应用变体不重复计数，同一应用的图标紧挨排列。
 
 - [复制应用图标库 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json)
 - [应用图标设计与验收标准](DESIGN-STANDARD.md) · [Surge 类别使用说明](Surge-Category-Guide.md) · [类别实际尺寸预览](Surge-Category-Preview.png)
-- [国内外应用主图预览](Preview.jpg) · [部分多款对照](Variants.jpg) · [逐图来源、版本及处理](Sources.json)
+- [本次发布及全库复核报告](AUDIT.md) · [逐图来源与处理](Sources.json) · [早期主图预览](Preview.jpg)
 - Surge iOS：在策略组图标选择器中添加或刷新这个地址。若此前策略组保存的是旧图片 URL，请重新选择相应的图标。Loon 可用同一 JSON。
 
 主图及备选统一校准留白、视觉尺寸、透明边缘。在浅色与深色界面均能辨认才选择去底；对黑白品牌的部分无底款使用石墨灰，同时保留纯黑或旧底板选项。有底板的统一圆角，不虚化，不加装饰描边。仓库源图主要为 512 × 512 PNG；保留个别原版既有尺寸与指定外链。正式订阅链接固定，图片以提交版本固化以避免误读旧缓存。
 
-616 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
+新增应用的 App Store 或首方品牌出处按条目记录。旧条目未确认当前首方艺术时，不称为官方最新启动图。「原版」备选的具体来源与版本见 Sources.json。商标归各权利人，不代表官方背书。
 
 设计参考 [Koolson / Qure](https://github.com/Koolson/Qure)。另参考 [Simple Icons](https://github.com/simple-icons/simple-icons)、[Lobe Icons](https://github.com/lobehub/lobe-icons)、[Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)、[Tabler Icons](https://github.com/tabler/tabler-icons)、[Devicon](https://github.com/devicons/devicon)、[theSVG](https://github.com/GLINCKER/thesvg)、[IconLibrary](https://github.com/sooyaaabo/IconLibrary) 和 [Lucide](https://lucide.dev/)；按条目列出来源，适用许可证见 Licenses/。Apple [Spring Loaded](https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png) 仍直接引用 [WHATSINStash](https://github.com/shindgew/WHATSINStash) 原图，不重托管。
 

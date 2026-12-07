@@ -11,12 +11,12 @@
 
 ## 应用图标库
 
-独立的应用图标库，772 个应用或服务，以及 16 个 Surge 通用类别，共 1032 张可选图标，兼顾浅色和深色界面。
+独立的应用图标库，**1000 款应用或服务**及 16 个独立策略类别，共 **1327 张可选图标**。同一应用的版本不重复计数。
 
 - [复制应用图标库 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json)
-- [预览与来源](IconSet/Qure-Color-Apps/README.md)
+- [应用详情及来源](IconSet/Qure-Color-Apps/README.md) · [本次复核报告](IconSet/Qure-Color-Apps/AUDIT.md)
 - [应用图标设计与验收标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [Surge 类别预览](IconSet/Qure-Color-Apps/Surge-Category-Preview.png)
 
 ## 图标库备注
 
-`Apps.json` 和 `Flags.json` 的 `description` 供 Loon 在图标库下方显示。发布新版时，只更新有改动的图标库的日期，保留 `Powered by CGC · 更新日期：YYYY-MM-DD HH:mm:ss` 格式（北京时间，UTC+8）。导入地址不变。
+`Apps.json` 和 `Flags.json` 的 `description` 供 Loon 在图标库下方显示。发布新版时，只更新有改动的图标库的日期，保留 `Powered by CGC · 更新日期：YYYY-MM-DD HH:mm:ss` 格式。导入地址不变。
