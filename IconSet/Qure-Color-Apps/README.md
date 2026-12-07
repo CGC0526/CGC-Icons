@@ -1,6 +1,6 @@
 # CGC 应用图标
 
-独立于地区旗帜库：**627 个应用或服务、868 张可选图标**。主图优先使用可辨识的品牌标志；既有备选保留，另加无底与原生底板等不同构图。
+独立于地区旗帜库：**772 个应用或服务、1016 张可选图标**。主图优先使用可辨识的品牌标志；既有备选保留，另加无底与原生底板等不同构图。
 
 - [复制应用图标库 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json)
 - [国内外应用主图预览](Preview.jpg) · [部分多款对照](Variants.jpg) · [逐图来源、版本及处理](Sources.json)
@@ -8,7 +8,7 @@
 
 主图及备选统一校准留白、视觉尺寸、透明边缘。在浅色与深色界面均能辨认才选择去底；对黑白品牌的部分无底款使用石墨灰，同时保留纯黑或旧底板选项。有底板的统一圆角，不虚化，不加装饰描边。仓库源图主要为 512 × 512 PNG；保留个别原版既有尺寸与指定外链。正式订阅链接固定，图片以提交版本固化以避免误读旧缓存。
 
-403 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
+555 款附 App Store 或官方品牌出处（商店条目含具体应用 ID 与版本）；无法确认当期 App Store 的项目据原有来源与已取得资产处理，不称为官方最新启动图。「原始配色」与「App Store 原图」是不同概念。少量图形服务于策略组表达，按来源标注。商标归各权利人，未宣称官方背书。
 
 设计参考 [Koolson / Qure](https://github.com/Koolson/Qure)。另参考 [Simple Icons](https://github.com/simple-icons/simple-icons)、[Lobe Icons](https://github.com/lobehub/lobe-icons)、[Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)、[Tabler Icons](https://github.com/tabler/tabler-icons)、[Devicon](https://github.com/devicons/devicon)、[theSVG](https://github.com/GLINCKER/thesvg)、[IconLibrary](https://github.com/sooyaaabo/IconLibrary) 和 [Lucide](https://lucide.dev/)；按条目列出来源，适用许可证见 Licenses/。Apple [Spring Loaded](https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png) 仍直接引用 [WHATSINStash](https://github.com/shindgew/WHATSINStash) 原图，不重托管。
 
@@ -31,3 +31,5 @@ Bilibili 独立字标已改用官方独立字形路径（以官方投资者页�
 品牌系列在索引最前方集中排列：Google 63 款、Microsoft 46 款，共新增 58 款；同一 App 各版本依然相邻，品牌旧版备选仍可用。新版 Google Workspace 与 Microsoft 365 主图优先取发行方当前图形。Skype 为保留的历史标，不误当 Teams。
 
 Qure 缺项精修：新增 47 个应用或服务和 42 个不同样式，不覆盖现有图标。每张源图均标注 [Koolson/Qure](https://github.com/Koolson/Qure) 的版本和文件链接；用于学习及非商业个人配置，商标及图形权利归相应权利人。非当前首方出品或已过时的标记当作 Qure 风格/历史标，不冒称现行 App 图标。Qure 的国旗、网络分流符号与机场标志不并入应用集。当前 Google 65 款、Microsoft 47 款，品牌区块仍连续。
+
+Apple 集中补齐：158 个条目，新增 145 个主图、修正 11 款现有主图。索引最前方连续排列为 Apple → Google → Microsoft，应用内部仍按主图与变体相邻；短订阅链接未变。以 Apple App Store、Apple 应用目录或 Apple 支持手册的现行产品图为准，不使用外观相近的第三方假扮系统图标；内部测试、旧系统安装包不计入。
