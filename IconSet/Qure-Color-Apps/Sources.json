@@ -9087,11 +9087,11 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GoogleScholar-qure-Scholar.png",
-      "source": "https://scholar.google.com/",
-      "method": "official-brand-artwork-adapted",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/GoogleScholar-qure-Scholar.png",
+      "source": "https://scholar.google.com/favicon.ico",
+      "method": "official-favicon-vector-reconstruction",
       "size": 512,
-      "treatment": "采用 Google Scholar 官网现行学术帽站标。官方素材 48 px，适配 512 画布，并非把它称作 512 原图。",
+      "treatment": "按官方学术帽站标重绘干净的矢量边界，保留双色帽面和圆形徽章，去除 48 px 图源放大后遗留的白边。",
       "brand_family": "Google",
       "publisher_reference": {
         "page": "https://scholar.google.com/",
@@ -9102,7 +9102,13 @@
         "status": "current-replaced",
         "evidence": "https://scholar.google.com/",
         "note": "采用 Google Scholar 官网现行学术帽站标。官方素材 48 px，适配 512 画布，并非把它称作 512 原图。"
-      }
+      },
+      "edge_review": {
+        "method": "按官方学术帽站标重绘干净的矢量边界，保留双色帽面和圆形徽章，去除 48 px 图源放大后遗留的白边。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GoogleScholar-qure-Scholar.png"
+      },
+      "vector_master": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/GoogleScholar-qure-Scholar.svg"
     },
     {
       "app": "Microsoft",
@@ -9110,29 +9116,30 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/microsoft.svg",
-      "method": "redrawn",
+      "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "method": "brand-color-vector-reconstruction",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Microsoft.png",
+      "treatment": "保留圆角四色布局，外缘与中间十字均为真正透明，不含白底或描边。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Microsoft.png",
       "size": 512,
       "brand_family": "Microsoft",
       "brand_review": "沿用当前可辨识图案；未取得可用于覆盖的产品专用首方原稿，不当作已更新。",
       "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/microsoft.svg",
-        "verified_scale": "24/32 px on light and dark"
+        "method": "保留圆角四色布局，外缘与中间十字均为真正透明，不含白底或描边。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Microsoft.png"
       },
       "currency_review": {
         "date": "2026-12-07",
         "status": "classic-current-brand-shape",
         "evidence": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
         "note": "该条目是品牌符号，不是单一系统的 App 启动图；官网仍可见同一经典轮廓，保留。"
-      }
+      },
+      "vector_master": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/Microsoft.svg"
     },
     {
       "app": "Copilot",
@@ -17679,8 +17686,8 @@
       "region": "国内",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduNetDisk.png",
-      "method": "pictogram",
-      "treatment": "采用已认可的透明三环",
+      "method": "store-mark-vector-reconstruction",
+      "treatment": "以官方商店三环轮廓和配色为参考矢量重绘，保留青蓝渐变和玫红圆弧，去除白噪边、让内外环孔干净透底。",
       "store_reference": {
         "name": "百度网盘",
         "store": "cn",
@@ -17689,7 +17696,7 @@
         "version": "13.39.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/9c/3c/3d9c3cec-4e12-f6e9-1b9d-429bcc35e8ec/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -17708,7 +17715,13 @@
         "status": "current-pixel-identical",
         "evidence": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701?uo=4",
         "note": "更新了官方商店图源引用；新旧图片内容一致，图标本身不重复重绘。"
-      }
+      },
+      "edge_review": {
+        "method": "以官方商店三环轮廓和配色为参考矢量重绘，保留青蓝渐变和玫红圆弧，去除白噪边、让内外环孔干净透底。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk.png"
+      },
+      "vector_master": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/BaiduNetdisk.svg"
     },
     {
       "app": "AliyunDrive",
@@ -17812,6 +17825,34 @@
         "status": "current-appstore-reference",
         "evidence": "https://apps.apple.com/cn/app/wps-office-%E6%99%BA%E8%83%BDai%E5%8A%9E%E5%85%AC%E5%8A%A9%E6%89%8B/id599852710?uo=4",
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      }
+    },
+    {
+      "app": "WPS",
+      "name": "WPS Office · 透明",
+      "group": "办公工具",
+      "region": "国内",
+      "style": "transparent-mark",
+      "source": "https://apps.apple.com/cn/app/id599852710",
+      "method": "official-app-store-artwork-unmatted",
+      "treatment": "去除白色启动图底板和 W 中的白底填充，保持红橙品牌标志、内孔和 24／32 px 的辨识度。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/WPS-Transparent.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id599852710",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/02/53/270253ee-3ad5-4c97-0eda-375f7aedd5ef/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.kingsoft.www.office.wpsoffice",
+        "name": "WPS Office - 智能AI办公助手",
+        "developer": "金山办公软件",
+        "id": 599852710,
+        "store": "cn",
+        "version": "26.11.2"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
       }
     },
     {
@@ -21535,9 +21576,9 @@
       "region": "国内",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MiguVideo.png",
-      "method": "clean-reference",
-      "treatment": "保留咪咕视频红蓝 M 标，去掉 NBA 主题横幅。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/MiguVideo.png",
+      "method": "existing-artwork-clean-alpha",
+      "treatment": "去除圆角轮廓外的断续浅色碎边；保留原白色底板和红蓝图案，内部实色像素不改。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/MiguVideo.png",
       "size": 512,
       "store_reference": {
         "name": "咪咕视频-上咪咕看NBA",
@@ -21569,6 +21610,11 @@
         "status": "current-appstore-reference",
         "evidence": "https://apps.apple.com/cn/app/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91-%E4%B8%8A%E5%92%AA%E5%92%95%E7%9C%8Bnba/id787130974?uo=4",
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "edge_review": {
+        "method": "去除圆角轮廓外的断续浅色碎边；保留原白色底板和红蓝图案，内部实色像素不改。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/MiguVideo.png"
       }
     },
     {
@@ -24108,11 +24154,11 @@
       "group": "生活健康",
       "region": "国内",
       "style": "primary",
-      "source": "https://appgallery.huawei.com/",
-      "method": "publisher-artwork",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。保留厂商站点原始像素尺寸，未声称为高清源图。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/HuaweiAppGallery.png",
-      "size": 40,
+      "source": "https://consumer.huawei.com/content/dam/huawei-partner-site/en/homepage/resources/whitepapers-gamefest-ebook/gamefest_ebook.pdf#page=1",
+      "method": "official-vector-geometry-current-palette",
+      "treatment": "用华为官方资料矢量的购物袋与字标轮廓，匹配现行 40 px 官网图标的珊瑚红渐变；重新绘制至 512 px，并非声称取得最新版高清原图。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/HuaweiAppGallery.png",
+      "size": 512,
       "publisher_reference": {
         "page": "https://appgallery.huawei.com/",
         "asset": "https://appgallery.huawei.com/static/agweb/img/ic_navigation_appmarket.png",
@@ -24127,7 +24173,13 @@
         "status": "last-verified-held",
         "evidence": "https://appgallery.huawei.com/",
         "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
-      }
+      },
+      "edge_review": {
+        "method": "用华为官方资料矢量的购物袋与字标轮廓，匹配现行 40 px 官网图标的珊瑚红渐变；重新绘制至 512 px，并非声称取得最新版高清原图。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/HuaweiAppGallery.png"
+      },
+      "vector_master": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/HuaweiAppGallery.svg"
     },
     {
       "app": "BYD",
@@ -24654,10 +24706,10 @@
       "group": "办公工具",
       "region": "国内",
       "style": "primary",
-      "source": "https://www.sharess.app/download",
-      "method": "publisher-artwork",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppShare.png",
+      "source": "https://www.sharess.app/favicon.svg",
+      "method": "official-vector",
+      "treatment": "由 AppShare 发布者 SVG 直接渲染，去除旧版四角白色残片，保留原图蓝绿渐变、字形和原生圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/AppShare.png",
       "size": 512,
       "publisher_reference": {
         "page": "https://www.sharess.app/download",
@@ -24674,16 +24726,17 @@
         876
       ],
       "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://www.sharess.app/download",
-        "verified_scale": "24/32 px on light and dark"
+        "method": "由 AppShare 发布者 SVG 直接渲染，去除旧版四角白色残片，保留原图蓝绿渐变、字形和原生圆角。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppShare.png"
       },
       "currency_review": {
         "date": "2026-12-07",
         "status": "last-verified-held",
         "evidence": "https://www.sharess.app/download",
         "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
-      }
+      },
+      "vector_master": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/AppShare.svg"
     },
     {
       "app": "Aliyun",
@@ -26525,10 +26578,10 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://obsproject.com/",
-      "method": "official-brand-artwork-adapted",
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/ObsStudio.png",
+      "source": "https://raw.githubusercontent.com/obsproject/obs-studio/master/frontend/cmake/linux/icons/obs-logo-scalable.svg",
+      "method": "official-vector",
+      "treatment": "以 OBS 官方项目 SVG 重输出，保留图标固有白环，不保留旧版 96 px 位图放大后的断续白色边纹。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/ObsStudio.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://obsproject.com/favicon-96x96.png",
@@ -26543,7 +26596,13 @@
         "status": "current-replaced",
         "evidence": "https://obsproject.com/",
         "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
-      }
+      },
+      "edge_review": {
+        "method": "以 OBS 官方项目 SVG 重输出，保留图标固有白环，不保留旧版 96 px 位图放大后的断续白色边纹。",
+        "verified_scale": "24/32 px on light and dark",
+        "previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/ObsStudio.png"
+      },
+      "vector_master": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/ObsStudio.svg"
     },
     {
       "app": "Streamlabs",
