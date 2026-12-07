@@ -21,27 +21,12 @@
         "reference": "同款 Qure Apple.png",
         "old_visible_span": 0.9141,
         "new_visible_span": 0.9727
-      }
-    },
-    {
-      "app": "Apple",
-      "name": "Apple · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/apple.svg",
-      "method": "redrawn",
-      "brand_source": "https://www.apple.com",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Apple-original.png",
-      "size": 512,
-      "brand_family": "Apple",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Apple · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -1526,6 +1511,29 @@
     },
     {
       "app": "Siri",
+      "name": "Siri AI（新版）",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "current-release",
+      "source": "https://support.apple.com/en-us/105020",
+      "method": "official-apple-support-artwork",
+      "publisher_reference": {
+        "page": "https://support.apple.com/en-us/105020",
+        "url": "https://cdsassets.apple.com/live/7WUAS350/images/more-icons/siri-ai-beta-icon.png",
+        "release": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+        "label": "Siri AI (Beta) icon"
+      },
+      "source_size_px": [
+        180,
+        180
+      ],
+      "brand_family": "Apple",
+      "size": 512,
+      "treatment": "使用 Apple 官方 Siri AI (Beta) 的黑银色光球图标。保留白色圆角底板；按原样等比输出到 512 px 透明画布，原图 180 px，未重绘或声称新增细节。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0aaace1755d1382dd9aba66a1f2c5b8eae3c73e/IconSet/Qure-Color-Apps/Icons/SiriAI.png"
+    },
+    {
+      "app": "Siri",
       "name": "Siri · 经典彩色光球",
       "group": "办公工具",
       "region": "海外",
@@ -1744,33 +1752,13 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Apple Fitness+ · 字标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "AppleFitnessPlus",
-      "name": "Apple Fitness+ · 字标",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "qure-letter",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-Letter.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B_Letter.png",
-      "qure_reference": {
-        "project": "Koolson/Qure",
-        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B_Letter.png",
-        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
-        "width_px": 144,
-        "height_px": 144
-      },
-      "method": "qure-derived-reviewed",
-      "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "brand_family": "Apple",
-      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "AppleFitnessPlus",
@@ -3120,46 +3108,14 @@
       "source_size_px": [
         512,
         512
-      ]
-    },
-    {
-      "app": "TestFlight",
-      "name": "TestFlight · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/testflight.png",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TestFlight-original.png",
-      "size": 512,
-      "brand_family": "Apple",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "保留完整原底与圆角",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.8965
+      ],
+      "size_dedup": {
+        "merged_names": [
+          "TestFlight · 原始配色",
+          "TestFlight · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "TestFlight",
-      "name": "TestFlight · 白底彩标",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/testflight.png",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-light.png",
-      "size": 512,
-      "brand_family": "Apple",
-      "usage": "浅色底板版"
     },
     {
       "app": "TestFlight",
@@ -5285,9 +5241,9 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://apps.apple.com/us/app/id284815942",
-      "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
+      "source": "https://blog.google/company-news/inside-google/company-announcements/gradient-g-logo-design/",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用 Google 官网公布的四色渐变 G，保留图案和颜色，仅提取白底上的官方标志并放到透明画布。等比例对齐 Qure 的常见圆标尺寸，可见长边约 92%。",
       "store_reference": {
         "name": "Google",
         "developer": "Google",
@@ -5298,7 +5254,7 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/Google.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0aaace1755d1382dd9aba66a1f2c5b8eae3c73e/IconSet/Qure-Color-Apps/Icons/Google.png",
       "size": 512,
       "brand_family": "Google",
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
@@ -5306,57 +5262,25 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
-    },
-    {
-      "app": "Google",
-      "name": "Google · 原生底板",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id284815942",
-      "store_reference": {
-        "name": "Google",
-        "store": "us",
-        "id": 284815942,
-        "page": "https://apps.apple.com/us/app/id284815942",
-        "version": "449.2",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Google-store-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Google",
-      "name": "Google · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Google",
-        "store": "us",
-        "id": 284815942,
-        "page": "https://apps.apple.com/us/app/id284815942",
-        "version": "449.2",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
+      "size_dedup": {
+        "merged_names": [
+          "Google · 原生底板",
+          "Google · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Google-original.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "原始配色，不等于官方启动图",
+      "publisher_reference": {
+        "page": "https://blog.google/company-news/inside-google/company-announcements/gradient-g-logo-design/",
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleG_Social.max-1440x810.png"
+      },
+      "source_size_px": [
+        1440,
+        810
+      ],
       "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.9492
+        "visible_span": 0.918,
+        "format": "512×512 RGBA"
       }
     },
     {
@@ -5503,30 +5427,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.918
-      }
-    },
-    {
-      "app": "Chrome",
-      "name": "Chrome · 原生底板",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-chrome.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id535886823",
-      "store_reference": {
-        "name": "Google Chrome",
-        "store": "us",
-        "id": 535886823,
-        "page": "https://apps.apple.com/us/app/id535886823",
-        "version": "159.0.8154.57",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/76/4e/5e764e10-747b-7e2f-009c-15d2e7d5c3f1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Chrome-store-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "Chrome · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Gemini",
@@ -5536,7 +5443,7 @@
       "style": "primary",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
       "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。 近似版本合并后，可见长边调整为约 93%，保留彩色四尖星。",
       "store_reference": {
         "name": "Google Gemini",
         "developer": "Google",
@@ -5547,7 +5454,7 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Gemini.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0aaace1755d1382dd9aba66a1f2c5b8eae3c73e/IconSet/Qure-Color-Apps/Icons/Gemini.png",
       "size": 512,
       "brand_family": "Google",
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
@@ -5555,58 +5462,15 @@
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8633,
-        "new_visible_span": 0.9492
-      }
-    },
-    {
-      "app": "Gemini",
-      "name": "Gemini · 原生底板",
-      "group": "AI",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id6477489729",
-      "store_reference": {
-        "name": "Google Gemini",
-        "store": "us",
-        "id": 6477489729,
-        "page": "https://apps.apple.com/us/app/id6477489729",
-        "version": "1.2026.4770304",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
+        "new_visible_span": 0.926
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-store-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Gemini",
-      "name": "Gemini · 原始配色",
-      "group": "AI",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Google Gemini",
-        "store": "us",
-        "id": 6477489729,
-        "page": "https://apps.apple.com/us/app/id6477489729",
-        "version": "1.2026.4770304",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Gemini-original.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8633,
-        "new_visible_span": 0.9492
+      "size_dedup": {
+        "merged_names": [
+          "Gemini · 原生底板",
+          "Gemini · 原始配色",
+          "Gemini · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -5635,33 +5499,6 @@
       "size": 512,
       "brand_family": "Google",
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Gemini",
-      "name": "Gemini · 白底彩标",
-      "group": "AI",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Google Gemini",
-        "store": "us",
-        "id": 6477489729,
-        "page": "https://apps.apple.com/us/app/id6477489729",
-        "version": "1.2026.4770304",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-light.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "浅色底板版"
     },
     {
       "app": "NotebookLM",
@@ -5778,57 +5615,13 @@
         "reference": "同款 Qure Gmail.png",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9766
-      }
-    },
-    {
-      "app": "Gmail",
-      "name": "Gmail · 原生底板",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/gmail.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id422689480",
-      "store_reference": {
-        "name": "Gmail - Email by Google",
-        "store": "us",
-        "id": 422689480,
-        "page": "https://apps.apple.com/us/app/id422689480",
-        "version": "6.0.261116",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/47/1e/cb471efb-8524-326a-a998-25cba0085c4d/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-store-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Gmail",
-      "name": "Gmail · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/gmail.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Gmail - Email by Google",
-        "store": "us",
-        "id": 422689480,
-        "page": "https://apps.apple.com/us/app/id422689480",
-        "version": "6.0.261116",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/47/1e/cb471efb-8524-326a-a998-25cba0085c4d/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Gmail-original.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8496,
-        "new_visible_span": 0.9336
+      "size_dedup": {
+        "merged_names": [
+          "Gmail · 原生底板",
+          "Gmail · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -5893,35 +5686,13 @@
         "reference": "同款 Qure Google_Drive.png",
         "old_visible_span": 0.8379,
         "new_visible_span": 0.918
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Google Drive · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "GoogleDrive",
-      "name": "Google Drive · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-white-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googledrive.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://developers.google.com/drive/web/branding",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原生白底构图，统一圆角。",
-      "store_reference": {
-        "name": "Google Drive",
-        "store": "us",
-        "id": 507874739,
-        "page": "https://apps.apple.com/us/app/id507874739",
-        "version": "4.2646.41001",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/c8/e7/0fc8e7be-d7c8-788a-671a-03ec1de4582d/drive_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleDrive-store-white-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "GoogleCalendar",
@@ -6533,6 +6304,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.748,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Google Maps · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -6591,34 +6368,6 @@
       "size": 512,
       "brand_family": "Google",
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "GoogleMaps",
-      "name": "Google Maps · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-white-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://commons.wikimedia.org/wiki/File:Google_Maps_icon.svg",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原生白底构图，统一圆角。",
-      "store_reference": {
-        "name": "Google Maps",
-        "store": "us",
-        "id": 585027354,
-        "page": "https://apps.apple.com/us/app/id585027354",
-        "version": "26.49.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleMaps-store-white-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "GoogleWaze",
@@ -6709,36 +6458,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.75,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Google Photos · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "GooglePhotos",
-      "name": "Google Photos · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-white-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlephotos.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/",
-      "brand_guidelines": "https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原生白底构图，统一圆角。",
-      "store_reference": {
-        "name": "Google Photos: Backup & Edit",
-        "store": "us",
-        "id": 962194608,
-        "page": "https://apps.apple.com/us/app/id962194608",
-        "version": "8.3.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/30/b0/3630b0cb-60f7-3283-a487-7780240e7fa3/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GooglePhotos-store-white-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "GoogleHome",
@@ -6889,35 +6615,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.75,
         "new_visible_span": 0.9238
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Google 翻译 · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "GoogleTranslate",
-      "name": "Google 翻译 · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googletranslate.svg",
-      "method": "framed-alternate",
-      "brand_source": "https://commons.wikimedia.org/wiki/File:Google_Translate_logo.svg",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "store_reference": {
-        "name": "Google Translate",
-        "store": "us",
-        "id": 414706506,
-        "page": "https://apps.apple.com/us/app/id414706506",
-        "version": "10.49.400",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/26/3b/0f263b8f-6007-8b07-135b-df171761e641/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleTranslate-previous-frame.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留早期构图或底板"
     },
     {
       "app": "GoogleLens",
@@ -7401,61 +7105,14 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
-    },
-    {
-      "app": "YouTube",
-      "name": "YouTube · 原生底板",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtube.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "brand_guidelines": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id544007664",
-      "store_reference": {
-        "name": "YouTube",
-        "store": "us",
-        "id": 544007664,
-        "page": "https://apps.apple.com/us/app/id544007664",
-        "version": "21.47.6",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-store-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "YouTube",
-      "name": "YouTube · 原始配色",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtube.svg",
-      "method": "redrawn",
-      "brand_source": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "brand_guidelines": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "YouTube",
-        "store": "us",
-        "id": 544007664,
-        "page": "https://apps.apple.com/us/app/id544007664",
-        "version": "21.47.6",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/YouTube-original.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8496,
-        "new_visible_span": 0.9219
+      "size_dedup": {
+        "merged_names": [
+          "YouTube · 原生底板",
+          "YouTube · 原始配色",
+          "YouTube · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -7490,35 +7147,6 @@
       },
       "brand_family": "Google",
       "usage": "独立完整字标，图幅较宽时优先使用"
-    },
-    {
-      "app": "YouTube",
-      "name": "YouTube · 白底彩标",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtube.svg",
-      "method": "redrawn",
-      "brand_source": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "brand_guidelines": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "YouTube",
-        "store": "us",
-        "id": 544007664,
-        "page": "https://apps.apple.com/us/app/id544007664",
-        "version": "21.47.6",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-light.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "浅色底板版"
     },
     {
       "app": "YoutubeShorts",
@@ -7575,31 +7203,13 @@
         "reference": "同款 Qure YouTube_Music.png",
         "old_visible_span": 0.8672,
         "new_visible_span": 0.9023
-      }
-    },
-    {
-      "app": "YouTubeMusic",
-      "name": "YouTube Music · 原生底板",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtubemusic.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://partnermarketinghub.withgoogle.com/#/brands",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id1017492454",
-      "store_reference": {
-        "name": "YouTube Music",
-        "store": "us",
-        "id": 1017492454,
-        "page": "https://apps.apple.com/us/app/id1017492454",
-        "version": "9.47",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/ae/84/bbae8447-05ac-1058-54d4-306f9073d8ec/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTubeMusic-store-tile.png",
-      "size": 512,
-      "brand_family": "Google",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "YouTube Music · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "YoutubeKids",
@@ -7814,46 +7424,14 @@
         "reference": "同款 Qure Copilot.png",
         "old_visible_span": 0.8457,
         "new_visible_span": 0.9746
-      }
-    },
-    {
-      "app": "Copilot",
-      "name": "Microsoft Copilot · 原始配色",
-      "group": "AI",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/copilot-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Copilot-original.png",
-      "size": 512,
-      "brand_family": "Microsoft",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8457,
-        "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Copilot",
-      "name": "Microsoft Copilot · 白底彩标",
-      "group": "AI",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/copilot-color.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Copilot-light.png",
-      "size": 512,
-      "brand_family": "Microsoft",
-      "usage": "浅色底板版"
+      "size_dedup": {
+        "merged_names": [
+          "Microsoft Copilot · 原始配色",
+          "Microsoft Copilot · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Microsoft365Copilot",
@@ -8119,30 +7697,13 @@
         "reference": "同款 Qure OneDrive.png",
         "old_visible_span": 0.8574,
         "new_visible_span": 0.9727
-      }
-    },
-    {
-      "app": "OneDrive",
-      "name": "OneDrive · 原生底板",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://thesvg.org/icons/microsoft-onedrive/default.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id477537958",
-      "store_reference": {
-        "name": "Microsoft OneDrive",
-        "store": "us",
-        "id": 477537958,
-        "page": "https://apps.apple.com/us/app/id477537958",
-        "version": "26.3.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/38/4a/fc384a3a-582e-e581-7693-2b22b89daddf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/OneDrive-store-tile.png",
-      "size": 512,
-      "brand_family": "Microsoft",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "OneDrive · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Teams",
@@ -8603,26 +8164,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7695,
         "new_visible_span": 0.9355
-      }
-    },
-    {
-      "app": "MicrosoftEdge",
-      "name": "Microsoft Edge · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://thesvg.org/icons/edge/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Edge.png",
-      "size": 512,
-      "brand_family": "Microsoft",
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8145,
-        "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Microsoft Edge · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -8863,6 +8410,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.873,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "GitHub · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -8926,36 +8479,6 @@
       "size": 512,
       "brand_family": "Microsoft",
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "GitHub",
-      "name": "GitHub · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
-      "method": "framed-alternate",
-      "brand_source": "https://github.com/logos",
-      "brand_guidelines": "https://github.com/logos",
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "shadow": false,
-        "blur": false
-      },
-      "store_reference": {
-        "name": "GitHub",
-        "store": "us",
-        "id": 1477376905,
-        "page": "https://apps.apple.com/us/app/id1477376905",
-        "version": "1.287.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f2/72/16f272fc-409b-b52b-f788-a85bb36869b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GitHub-previous-frame.png",
-      "size": 512,
-      "brand_family": "Microsoft",
-      "usage": "保留早期构图或底板"
     },
     {
       "app": "GithubCopilot",
@@ -9146,35 +8669,13 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/LinkedIn.png",
       "size": 512,
       "brand_family": "Microsoft",
-      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。"
-    },
-    {
-      "app": "LinkedIn",
-      "name": "LinkedIn · 原生底板",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/linkedin.svg",
-      "method": "alternate-brand-artwork",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id288429040",
-      "store_reference": {
-        "name": "LinkedIn: Community & Network",
-        "store": "us",
-        "id": 288429040,
-        "page": "https://apps.apple.com/us/app/id288429040",
-        "version": "9.1.594",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/56/29/27562988-2cdd-a865-0c08-c6971a9a02a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LinkedIn-store-tile.png",
-      "size": 512,
-      "brand_family": "Microsoft",
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
+      "size_dedup": {
+        "merged_names": [
+          "LinkedIn · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Xbox",
@@ -9488,6 +8989,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8496,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "微信 WeChat · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -9519,34 +9026,6 @@
       "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
-      "app": "WeChat",
-      "name": "微信 WeChat · 白底彩标",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/wechat.svg",
-      "method": "redrawn",
-      "brand_source": "https://wechat.design/tool/brand",
-      "brand_guidelines": "https://wechat.design/brand/main-brand",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "微信",
-        "store": "cn",
-        "id": 414478124,
-        "page": "https://apps.apple.com/cn/app/id414478124",
-        "version": "8.0.81",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WeChat-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
-    },
-    {
       "app": "QQ",
       "name": "QQ",
       "group": "社交通讯",
@@ -9570,55 +9049,13 @@
         "reference": "同款 Qure QQ.png",
         "old_visible_span": 0.9141,
         "new_visible_span": 0.959
-      }
-    },
-    {
-      "app": "QQ",
-      "name": "QQ · 原生底板",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qq.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id444934666",
-      "store_reference": {
-        "name": "QQ",
-        "store": "cn",
-        "id": 444934666,
-        "page": "https://apps.apple.com/cn/app/id444934666",
-        "version": "9.3.90",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/2c/3b/e42c3b33-12ac-7ca0-0596-1f27dc388b07/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQ-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "QQ",
-      "name": "QQ · 原始配色",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qq.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "QQ",
-        "store": "cn",
-        "id": 444934666,
-        "page": "https://apps.apple.com/cn/app/id444934666",
-        "version": "9.3.90",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/2c/3b/e42c3b33-12ac-7ca0-0596-1f27dc388b07/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/QQ-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8086,
-        "new_visible_span": 0.9316
+      "size_dedup": {
+        "merged_names": [
+          "QQ · 原生底板",
+          "QQ · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -9673,6 +9110,12 @@
         "reference": "同款 Qure Weibo.png",
         "old_visible_span": 0.8242,
         "new_visible_span": 0.9727
+      },
+      "size_dedup": {
+        "merged_names": [
+          "微博 Weibo · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -9696,32 +9139,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Weibo-store-tile.png",
       "size": 512,
       "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Weibo",
-      "name": "微博 Weibo · 白底彩标",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "light",
-      "source": "https://apps.apple.com/cn/app/id350962117",
-      "method": "source-mark-with-opaque-eye-details",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "按微博 App Store 原图保留白色眼白、黑色瞳孔与两处不透明白色高光；透明仅用于外底。",
-      "store_reference": {
-        "name": "微博",
-        "store": "cn",
-        "id": 350962117,
-        "page": "https://apps.apple.com/cn/app/id350962117",
-        "version": "16.12.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/88/98/da88988f-1187-b878-bb60-b34a9dd2a957/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "REDnote",
@@ -9748,6 +9165,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8789,
         "new_visible_span": 0.9727
+      },
+      "size_dedup": {
+        "merged_names": [
+          "小红书 REDnote · 原始配色",
+          "小红书 REDnote · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -9772,34 +9196,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-store-tile.png",
       "size": 512,
       "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "REDnote",
-      "name": "小红书 REDnote · 原始配色",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/xiaohongshu.svg",
-      "method": "redrawn",
-      "brand_source": "https://pro.xiaohongshu.com",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "小红书 - 你的生活兴趣社区",
-        "store": "cn",
-        "id": 741292507,
-        "page": "https://apps.apple.com/cn/app/id741292507",
-        "version": "9.58",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/REDnote-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8789,
-        "new_visible_span": 0.9727
-      }
     },
     {
       "app": "REDnote",
@@ -9829,33 +9225,6 @@
       "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
-      "app": "REDnote",
-      "name": "小红书 REDnote · 白底彩标",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/xiaohongshu.svg",
-      "method": "redrawn",
-      "brand_source": "https://pro.xiaohongshu.com",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "小红书 - 你的生活兴趣社区",
-        "store": "cn",
-        "id": 741292507,
-        "page": "https://apps.apple.com/cn/app/id741292507",
-        "version": "9.58",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
-    },
-    {
       "app": "Zhihu",
       "name": "知乎 Zhihu",
       "group": "社交通讯",
@@ -9880,6 +9249,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.918
+      },
+      "size_dedup": {
+        "merged_names": [
+          "知乎 Zhihu · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -9904,34 +9279,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Zhihu-store-tile.png",
       "size": 512,
       "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Zhihu",
-      "name": "知乎 Zhihu · 原始配色",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/zhihu.svg",
-      "method": "redrawn",
-      "brand_source": "https://www.zhihu.com",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "知乎",
-        "store": "cn",
-        "id": 432274380,
-        "page": "https://apps.apple.com/cn/app/id432274380",
-        "version": "11.18.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/51/b5/e551b5e4-98be-badb-0e25-838d2868ebb2/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Zhihu-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.918
-      }
     },
     {
       "app": "Zhihu",
@@ -10037,44 +9384,14 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8477,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Feishu",
-      "name": "飞书 Feishu / Lark · 原始配色",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/lark.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Feishu-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8477,
-        "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Feishu",
-      "name": "飞书 Feishu / Lark · 白底彩标",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/lark.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Feishu-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
+      "size_dedup": {
+        "merged_names": [
+          "飞书 Feishu / Lark · 原始配色",
+          "飞书 Feishu / Lark · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "DingTalk",
@@ -10182,57 +9499,14 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7715,
         "new_visible_span": 0.918
-      }
-    },
-    {
-      "app": "Telegram",
-      "name": "Telegram · 原生底板",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://telegram.org/tour/screenshots",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id686449807",
-      "store_reference": {
-        "name": "Telegram Messenger",
-        "store": "us",
-        "id": 686449807,
-        "page": "https://apps.apple.com/us/app/id686449807",
-        "version": "13.5",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Telegram",
-      "name": "Telegram · 原始配色",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
-      "method": "redrawn",
-      "brand_source": "https://telegram.org/tour/screenshots",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Telegram Messenger",
-        "store": "us",
-        "id": 686449807,
-        "page": "https://apps.apple.com/us/app/id686449807",
-        "version": "13.5",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Telegram-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.9336
+      "size_dedup": {
+        "merged_names": [
+          "Telegram · 原生底板",
+          "Telegram · 原始配色",
+          "Telegram · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -10261,33 +9535,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Telegram",
-      "name": "Telegram · 白底彩标",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
-      "method": "redrawn",
-      "brand_source": "https://telegram.org/tour/screenshots",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Telegram Messenger",
-        "store": "us",
-        "id": 686449807,
-        "page": "https://apps.apple.com/us/app/id686449807",
-        "version": "13.5",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "TelegramX",
@@ -10340,7 +9587,13 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/09/73/21097332-7d72-6873-0064-d9942b051fec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Discord.png",
-      "size": 512
+      "size": 512,
+      "size_dedup": {
+        "merged_names": [
+          "Discord · 渐变底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Discord",
@@ -10370,34 +9623,6 @@
         "old_visible_span": 0.8496,
         "new_visible_span": 0.9336
       }
-    },
-    {
-      "app": "Discord",
-      "name": "Discord · 渐变底板",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/discord.svg",
-      "method": "redrawn",
-      "brand_source": "https://discord.com/branding",
-      "brand_guidelines": "https://discord.com/branding",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Discord - Talk, Play, Hang Out",
-        "store": "us",
-        "id": 985746746,
-        "page": "https://apps.apple.com/us/app/id985746746",
-        "version": "356.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/09/73/21097332-7d72-6873-0064-d9942b051fec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Discord-tile.png",
-      "size": 512,
-      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "WhatsApp",
@@ -10453,6 +9678,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8652,
         "new_visible_span": 0.9473
+      },
+      "size_dedup": {
+        "merged_names": [
+          "WhatsApp · 白底彩标",
+          "WhatsApp · 简洁标志"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -10482,69 +9714,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "WhatsApp",
-      "name": "WhatsApp · 白底彩标",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/whatsapp.svg",
-      "method": "redrawn",
-      "brand_source": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
-      "brand_guidelines": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "WhatsApp",
-        "store": "us",
-        "id": 310633997,
-        "page": "https://apps.apple.com/us/app/id310633997",
-        "version": "26.47.74",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
-    },
-    {
-      "app": "WhatsApp",
-      "name": "WhatsApp · 简洁标志",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "minimal",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/whatsapp.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
-      "brand_guidelines": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原有独立品牌标志的简洁版，另有原生构图主图。",
-      "variant_source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/whatsapp.svg",
-      "store_reference": {
-        "name": "WhatsApp",
-        "store": "us",
-        "id": 310633997,
-        "page": "https://apps.apple.com/us/app/id310633997",
-        "version": "26.47.74",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/WhatsApp-minimal.png",
-      "size": 512,
-      "usage": "简化构形，供小尺寸使用",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8652,
-        "new_visible_span": 0.9473
-      }
     },
     {
       "app": "LINE",
@@ -10600,6 +9769,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8496,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "LINE · 简洁标志"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -10629,41 +9804,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LINE-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "LINE",
-      "name": "LINE · 简洁标志",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "minimal",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/line.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://line.me/en/logo",
-      "brand_guidelines": "https://line.me/en/logo",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原有独立品牌标志的简洁版，另有原生构图主图。",
-      "variant_source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/line.svg",
-      "store_reference": {
-        "name": "LINE",
-        "store": "us",
-        "id": 443904275,
-        "page": "https://apps.apple.com/us/app/id443904275",
-        "version": "26.19.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/fe/2c/7efe2c9d-841e-9e63-49e5-b345660a397f/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/LINE-minimal.png",
-      "size": 512,
-      "usage": "简化构形，供小尺寸使用",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8496,
-        "new_visible_span": 0.9336
-      }
     },
     {
       "app": "LINE",
@@ -10744,35 +9884,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7734,
         "new_visible_span": 0.918
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Messenger · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "Messenger",
-      "name": "Messenger · 白底备选",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "store-white-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/messenger.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://about.meta.com/brand/resources/facebook/messenger-icon",
-      "brand_guidelines": "https://about.meta.com/brand/resources/facebook/messenger-icon",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原生白底构图，统一圆角。",
-      "store_reference": {
-        "name": "Messenger",
-        "store": "us",
-        "id": 454638411,
-        "page": "https://apps.apple.com/us/app/id454638411",
-        "version": "589.0.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Messenger-store-white-tile.png",
-      "size": 512,
-      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "Facebook",
@@ -10799,7 +9917,13 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Facebook.png",
-      "size": 512
+      "size": 512,
+      "size_dedup": {
+        "merged_names": [
+          "Facebook · 渐变底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Facebook",
@@ -10828,69 +9952,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8145,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Facebook",
-      "name": "Facebook · 渐变底板",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/facebook.svg",
-      "method": "redrawn",
-      "brand_source": "https://about.meta.com/brand/resources/facebook/logo",
-      "brand_guidelines": "https://about.meta.com/brand/resources/facebook/logo",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Facebook",
-        "store": "us",
-        "id": 284882215,
-        "page": "https://apps.apple.com/us/app/id284882215",
-        "version": "589.0.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Facebook-tile.png",
-      "size": 512,
-      "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Facebook",
-      "name": "Facebook · 简洁标志",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "minimal",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/facebook.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://about.meta.com/brand/resources/facebook/logo",
-      "brand_guidelines": "https://about.meta.com/brand/resources/facebook/logo",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原有独立品牌标志的简洁版，另有原生构图主图。",
-      "variant_source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/facebook.svg",
-      "store_reference": {
-        "name": "Facebook",
-        "store": "us",
-        "id": 284882215,
-        "page": "https://apps.apple.com/us/app/id284882215",
-        "version": "589.0.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Facebook-minimal.png",
-      "size": 512,
-      "usage": "简化构形，供小尺寸使用",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8145,
-        "new_visible_span": 0.9336
+      "size_dedup": {
+        "merged_names": [
+          "Facebook · 简洁标志"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -10919,37 +9986,13 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/76/ee/db76ee81-ca18-c6f1-0641-24e41a2e6007/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Instagram.png",
-      "size": 512
-    },
-    {
-      "app": "Instagram",
-      "name": "Instagram · 原生底板",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/instagram.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://about.meta.com/brand/resources/instagram",
-      "brand_guidelines": "https://about.meta.com/brand/resources/instagram",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "shadow": false,
-        "blur": false
-      },
-      "variant_source": "https://apps.apple.com/us/app/id389801252",
-      "store_reference": {
-        "name": "Instagram",
-        "store": "us",
-        "id": 389801252,
-        "page": "https://apps.apple.com/us/app/id389801252",
-        "version": "457.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/76/ee/db76ee81-ca18-c6f1-0641-24e41a2e6007/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Instagram-store-tile.png",
       "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "Instagram · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Instagram",
@@ -11301,6 +10344,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Reddit · 简洁标志"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -11330,41 +10379,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Reddit-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Reddit",
-      "name": "Reddit · 简洁标志",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "minimal",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/reddit.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://www.redditinc.com/brand",
-      "brand_guidelines": "https://www.redditinc.com/brand",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原有独立品牌标志的简洁版，另有原生构图主图。",
-      "variant_source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/reddit.svg",
-      "store_reference": {
-        "name": "Reddit",
-        "store": "us",
-        "id": 1064216828,
-        "page": "https://apps.apple.com/us/app/id1064216828",
-        "version": "2026.48.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Reddit-minimal.png",
-      "size": 512,
-      "usage": "简化构形，供小尺寸使用",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.9492
-      }
     },
     {
       "app": "Snapchat",
@@ -11511,31 +10525,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Pinterest",
-      "name": "Pinterest · 原生底板",
-      "group": "社交通讯",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/pinterest.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://business.pinterest.com/en/brand-guidelines",
-      "brand_guidelines": "https://business.pinterest.com/en/brand-guidelines",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id429047995",
-      "store_reference": {
-        "name": "Pinterest",
-        "store": "us",
-        "id": 429047995,
-        "page": "https://apps.apple.com/us/app/id429047995",
-        "version": "14.46",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/5c/d6/6c5cd609-a292-8ab6-9f4a-14264e7cc171/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Pinterest-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "Pinterest · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Bluesky",
@@ -12189,29 +11185,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8438,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Youku",
-      "name": "优酷 Youku · 原生底板",
-      "group": "视频影音",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/YoukuVideo.png",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id336141475",
-      "store_reference": {
-        "name": "优酷视频-《无声的回响》独播",
-        "store": "cn",
-        "id": 336141475,
-        "page": "https://apps.apple.com/cn/app/id336141475",
-        "version": "11.2.25",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/db/ac/b2dbac49-7704-a135-c614-1bec1de227eb/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Youku-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "优酷 Youku · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "MangoTV",
@@ -12332,34 +11312,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "网易云音乐 NetEase Cloud Music · 渐变底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "NetEaseMusic",
-      "name": "网易云音乐 NetEase Cloud Music · 渐变底板",
-      "group": "视频影音",
-      "region": "国内",
-      "style": "tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/neteasecloudmusic.svg",
-      "method": "redrawn",
-      "brand_source": "https://y.music.163.com/m",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "网易云音乐-数亿音乐畅听",
-        "store": "cn",
-        "id": 590338362,
-        "page": "https://apps.apple.com/cn/app/id590338362",
-        "version": "9.6.40",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e0/9f/b8e09f10-760e-02cf-44e9-0e9a7118eaff/appIconNew-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/NetEaseMusic-tile.png",
-      "size": 512,
-      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "QQMusic",
@@ -12385,33 +11344,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8047,
         "new_visible_span": 0.916
+      },
+      "size_dedup": {
+        "merged_names": [
+          "QQ音乐 QQ Music · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "QQMusic",
-      "name": "QQ音乐 QQ Music · 白底备选",
-      "group": "视频影音",
-      "region": "国内",
-      "style": "store-white-tile",
-      "source": "independent-design",
-      "method": "alternate-brand-artwork",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原生白底构图，统一圆角。",
-      "store_reference": {
-        "name": "QQ音乐 - 听我想听",
-        "store": "cn",
-        "id": 414603431,
-        "page": "https://apps.apple.com/cn/app/id414603431",
-        "version": "21.0.5",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/3d/45/2a3d45c5-29ee-eb11-9360-ac7b7839df9d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQMusic-store-white-tile.png",
-      "size": 512,
-      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "Ximalaya",
@@ -12598,6 +11537,12 @@
         "reference": "同款 Qure Netflix.png",
         "old_visible_span": 0.8184,
         "new_visible_span": 0.9375
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Netflix · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -12628,35 +11573,12 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-store-tile.png",
       "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Netflix",
-      "name": "Netflix · 原始配色",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/netflix.svg",
-      "method": "redrawn",
-      "brand_source": "https://brand.netflix.com/en/assets/logos",
-      "brand_guidelines": "https://brand.netflix.com/en/assets/logos",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Netflix",
-        "store": "us",
-        "id": 363590051,
-        "page": "https://apps.apple.com/us/app/id363590051",
-        "version": "26.7.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Netflix-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8496,
-        "new_visible_span": 0.9277
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版",
+      "size_dedup": {
+        "merged_names": [
+          "Netflix · 原生底板备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -12720,35 +11642,6 @@
       "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
-      "app": "Netflix",
-      "name": "Netflix · 原生底板备选",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/netflix.svg",
-      "method": "framed-alternate",
-      "brand_source": "https://brand.netflix.com/en/assets/logos",
-      "brand_guidelines": "https://brand.netflix.com/en/assets/logos",
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "shadow": false,
-        "blur": false
-      },
-      "store_reference": {
-        "name": "Netflix",
-        "store": "us",
-        "id": 363590051,
-        "page": "https://apps.apple.com/us/app/id363590051",
-        "version": "26.7.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-previous-frame.png",
-      "size": 512,
-      "usage": "保留早期构图或底板"
-    },
-    {
       "app": "DisneyPlus",
       "name": "Disney+",
       "group": "视频影音",
@@ -12775,33 +11668,6 @@
     },
     {
       "app": "DisneyPlus",
-      "name": "Disney+ · 原始配色",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "original",
-      "source": "https://thesvg.org/icons/disneyplus/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Disney+",
-        "store": "us",
-        "id": 1446075923,
-        "page": "https://apps.apple.com/us/app/id1446075923",
-        "version": "5.23.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DisneyPlus-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8828,
-        "new_visible_span": 0.9707
-      }
-    },
-    {
-      "app": "DisneyPlus",
       "name": "Disney+ · 深蓝",
       "group": "视频影音",
       "region": "海外",
@@ -12825,6 +11691,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8555,
         "new_visible_span": 0.9707
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Disney+ · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -12929,33 +11801,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8789,
         "new_visible_span": 0.9727
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Prime Video · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "PrimeVideo",
-      "name": "Prime Video · 白底彩标",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "light",
-      "source": "https://thesvg.org/icons/prime-video/default.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Amazon Prime Video",
-        "store": "us",
-        "id": 545519333,
-        "page": "https://apps.apple.com/us/app/id545519333",
-        "version": "10.160.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/ed/f9/0cedf99c-1027-712a-004c-144de99133b1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PrimeVideo-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "PrimeVideo",
@@ -13468,6 +12320,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Spotify · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -13497,34 +12355,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Spotify",
-      "name": "Spotify · 白底彩标",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/spotify.svg",
-      "method": "redrawn",
-      "brand_source": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
-      "brand_guidelines": "https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Spotify: Music and Podcasts",
-        "store": "us",
-        "id": 324684580,
-        "page": "https://apps.apple.com/us/app/id324684580",
-        "version": "9.2.6",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Deezer",
@@ -13749,34 +12579,6 @@
     },
     {
       "app": "Steam",
-      "name": "Steam · 渐变底板",
-      "group": "游戏动漫",
-      "region": "海外",
-      "style": "tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/steam.svg",
-      "method": "redrawn",
-      "brand_source": "https://partner.steamgames.com/doc/marketing/branding",
-      "brand_guidelines": "https://partner.steamgames.com/doc/marketing/branding",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Steam Mobile",
-        "store": "us",
-        "id": 495369748,
-        "page": "https://apps.apple.com/us/app/id495369748",
-        "version": "3.10.14",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/ce/ad/4acead91-1501-5579-85c8-b68fdc6e5616/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Steam-tile.png",
-      "size": 512,
-      "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Steam",
       "name": "Steam · 简洁标志",
       "group": "游戏动漫",
       "region": "海外",
@@ -13808,6 +12610,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Steam · 渐变底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -13862,34 +12670,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "PlayStation · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "PlayStation",
-      "name": "PlayStation · 白底彩标",
-      "group": "游戏动漫",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/playstation.svg",
-      "method": "redrawn",
-      "brand_source": "https://www.playstation.com/en-us/",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "PlayStation App",
-        "store": "us",
-        "id": 410896080,
-        "page": "https://apps.apple.com/us/app/id410896080",
-        "version": "26.11.2",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/c5/4a/7ec54aa3-af88-c255-4e5e-7d056e0b91e4/PlayStation-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PlayStation-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Nintendo",
@@ -14090,6 +12877,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.918
+      },
+      "size_dedup": {
+        "merged_names": [
+          "支付宝 Alipay · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -14119,34 +12912,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Alipay",
-      "name": "支付宝 Alipay · 白底彩标",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/alipay.svg",
-      "method": "redrawn",
-      "brand_source": "https://global.alipay.com/docs/ac/website_hk/design",
-      "brand_guidelines": "https://global.alipay.com/docs/ac/website_hk/design",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "支付宝-你的AI生活伙伴",
-        "store": "cn",
-        "id": 333206289,
-        "page": "https://apps.apple.com/cn/app/id333206289",
-        "version": "12.12.60",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Taobao",
@@ -14441,29 +13206,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.748,
         "new_visible_span": 0.9473
-      }
-    },
-    {
-      "app": "DiDi",
-      "name": "滴滴出行 DiDi · 原生底板",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/DiDi.png",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id554499054",
-      "store_reference": {
-        "name": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
-        "store": "cn",
-        "id": 554499054,
-        "page": "https://apps.apple.com/cn/app/id554499054",
-        "version": "8.1.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/82/63/c28263a6-5164-3a1d-615c-5dae46533ed2/AppIcon_default-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DiDi-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "滴滴出行 DiDi · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Amap",
@@ -14735,33 +13484,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8633,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Amazon · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "Amazon",
-      "name": "Amazon · 白底彩标",
-      "group": "购物出行",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/amazon.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Amazon Shopping",
-        "store": "us",
-        "id": 297606951,
-        "page": "https://apps.apple.com/us/app/id297606951",
-        "version": "27.21.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Amazon",
@@ -15079,82 +13808,15 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.834,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Slack · 原生底板",
+          "Slack · 原始配色",
+          "Slack · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "Slack",
-      "name": "Slack · 原生底板",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id618783545",
-      "store_reference": {
-        "name": "Slack",
-        "store": "us",
-        "id": 618783545,
-        "page": "https://apps.apple.com/us/app/id618783545",
-        "version": "26.12.10",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0f/54/ad0f54f9-c1fe-8e2e-62f6-d38f9644a95d/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "Slack",
-      "name": "Slack · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "Slack",
-        "store": "us",
-        "id": 618783545,
-        "page": "https://apps.apple.com/us/app/id618783545",
-        "version": "26.12.10",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0f/54/ad0f54f9-c1fe-8e2e-62f6-d38f9644a95d/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Slack-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.9492
-      }
-    },
-    {
-      "app": "Slack",
-      "name": "Slack · 白底彩标",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Slack",
-        "store": "us",
-        "id": 618783545,
-        "page": "https://apps.apple.com/us/app/id618783545",
-        "version": "26.12.10",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0f/54/ad0f54f9-c1fe-8e2e-62f6-d38f9644a95d/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Zoom",
@@ -15275,61 +13937,14 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8672,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Notion · 白底彩标",
+          "Notion · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "Notion",
-      "name": "Notion · 白底彩标",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/notion.svg",
-      "method": "redrawn",
-      "brand_source": "https://www.notion.so",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Notion: Notes, Tasks, AI",
-        "store": "us",
-        "id": 1232780281,
-        "page": "https://apps.apple.com/us/app/id1232780281",
-        "version": "1.7.358",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/6e/5f/aa6e5f33-ae8b-f79d-d303-0dee7956326e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
-    },
-    {
-      "app": "Notion",
-      "name": "Notion · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/notion.svg",
-      "method": "framed-alternate",
-      "brand_source": "https://www.notion.so",
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "store_reference": {
-        "name": "Notion: Notes, Tasks, AI",
-        "store": "us",
-        "id": 1232780281,
-        "page": "https://apps.apple.com/us/app/id1232780281",
-        "version": "1.7.358",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/6e/5f/aa6e5f33-ae8b-f79d-d303-0dee7956326e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-previous-frame.png",
-      "size": 512,
-      "usage": "保留早期构图或底板"
     },
     {
       "app": "Obsidian",
@@ -15388,44 +14003,14 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Figma",
-      "name": "Figma · 原始配色",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/figma.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Figma-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8125,
-        "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Figma",
-      "name": "Figma · 白底彩标",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/figma.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Figma-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
+      "size_dedup": {
+        "merged_names": [
+          "Figma · 原始配色",
+          "Figma · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Canva",
@@ -15650,34 +14235,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7734,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Proton Mail · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "ProtonMail",
-      "name": "Proton Mail · 白底备选",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-white-tile",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/protonmail.svg",
-      "method": "alternate-brand-artwork",
-      "brand_source": "https://proton.me/media/kit",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留原生白底构图，统一圆角。",
-      "store_reference": {
-        "name": "Encrypted Email - Proton Mail",
-        "store": "us",
-        "id": 979659905,
-        "page": "https://apps.apple.com/us/app/id979659905",
-        "version": "7.12.11",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/49/65/4849657e-5160-3c63-cf23-353a7fa05d1f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ProtonMail-store-white-tile.png",
-      "size": 512,
-      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "Wikipedia",
@@ -15792,34 +14356,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7012,
         "new_visible_span": 0.9336
+      },
+      "size_dedup": {
+        "merged_names": [
+          "百度 Baidu · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "Baidu",
-      "name": "百度 Baidu · 白底备选",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/baidu.svg",
-      "method": "framed-alternate",
-      "brand_source": "https://www.baidu.com",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "store_reference": {
-        "name": "百度-AI智能搜索",
-        "store": "cn",
-        "id": 382201985,
-        "page": "https://apps.apple.com/cn/app/id382201985",
-        "version": "15.87.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/86/b5/0286b5b5-a22d-34f9-42fc-3b6ed4382bb2/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Baidu-previous-frame.png",
-      "size": 512,
-      "usage": "保留早期构图或底板"
     },
     {
       "app": "BaiduNetdisk",
@@ -15845,29 +14388,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.748,
         "new_visible_span": 0.9473
-      }
-    },
-    {
-      "app": "BaiduNetdisk",
-      "name": "百度网盘 Baidu Netdisk · 白底备选",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "white-tile",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduNetDisk.png",
-      "method": "alternate-brand-artwork",
-      "treatment": "按用户要求保留的官方原图白底备选。",
-      "variant_source": "https://apps.apple.com/cn/app/id547166701",
-      "store_reference": {
-        "name": "百度网盘",
-        "store": "cn",
-        "id": 547166701,
-        "page": "https://apps.apple.com/cn/app/id547166701",
-        "version": "13.38.5",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/31/cd/c231cd31-1d3b-7d88-9c31-699f7518b405/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk-white-tile.png",
-      "size": 512,
-      "usage": "白色底板"
+      "size_dedup": {
+        "merged_names": [
+          "百度网盘 Baidu Netdisk · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "AliyunDrive",
@@ -15919,29 +14446,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.75,
         "new_visible_span": 0.9316
-      }
-    },
-    {
-      "app": "Quark",
-      "name": "夸克 Quark · 原生底板",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/QuarkBrowser.png",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id1160172628",
-      "store_reference": {
-        "name": "夸克-AI旗舰应用",
-        "store": "cn",
-        "id": 1160172628,
-        "page": "https://apps.apple.com/cn/app/id1160172628",
-        "version": "10.20.6.3256",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/2a/e3/af2ae370-1138-86f3-74a4-67e61ff2e9b9/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Quark-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "夸克 Quark · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "WPS",
@@ -16050,6 +14561,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8438,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "ChatGPT · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -16105,33 +14622,6 @@
       "usage": "浅色底板版"
     },
     {
-      "app": "ChatGPT",
-      "name": "ChatGPT · 白底备选",
-      "group": "AI",
-      "region": "海外",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/openai.svg",
-      "method": "framed-alternate",
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "shadow": false,
-        "blur": false
-      },
-      "store_reference": {
-        "name": "ChatGPT",
-        "store": "us",
-        "id": 6448311069,
-        "page": "https://apps.apple.com/us/app/id6448311069",
-        "version": "1.2026.328",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/8c/a1/a68ca110-de41-87b1-6257-82370719a85f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChatGPT-previous-frame.png",
-      "size": 512,
-      "usage": "保留早期构图或底板"
-    },
-    {
       "app": "Claude",
       "name": "Claude",
       "group": "AI",
@@ -16154,7 +14644,13 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude.png",
-      "size": 512
+      "size": 512,
+      "size_dedup": {
+        "merged_names": [
+          "Claude · 渐变底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Claude",
@@ -16181,59 +14677,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8359,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Claude · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "Claude",
-      "name": "Claude · 渐变底板",
-      "group": "AI",
-      "region": "海外",
-      "style": "tile",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/claude.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Claude by Anthropic",
-        "store": "us",
-        "id": 6473753684,
-        "page": "https://apps.apple.com/us/app/id6473753684",
-        "version": "1.261204.19",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-tile.png",
-      "size": 512,
-      "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Claude",
-      "name": "Claude · 白底彩标",
-      "group": "AI",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/claude.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Claude by Anthropic",
-        "store": "us",
-        "id": 6473753684,
-        "page": "https://apps.apple.com/us/app/id6473753684",
-        "version": "1.261204.19",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Grok",
@@ -16263,6 +14713,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8203,
         "new_visible_span": 0.9512
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Grok · 简洁标志"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -16290,6 +14746,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.873,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Grok · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -16317,65 +14779,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Grok",
-      "name": "Grok · 白底彩标",
-      "group": "AI",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/grok.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "Grok",
-        "store": "us",
-        "id": 6670324846,
-        "page": "https://apps.apple.com/us/app/id6670324846",
-        "version": "1.4.72",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
-    },
-    {
-      "app": "Grok",
-      "name": "Grok · 简洁标志",
-      "group": "AI",
-      "region": "海外",
-      "style": "minimal",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/grok.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "保留原有独立品牌标志的简洁版，另有原生构图主图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "variant_source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/grok.svg",
-      "store_reference": {
-        "name": "Grok",
-        "store": "us",
-        "id": 6670324846,
-        "page": "https://apps.apple.com/us/app/id6670324846",
-        "version": "1.4.72",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Grok-minimal.png",
-      "size": 512,
-      "usage": "简化构形，供小尺寸使用",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8633,
-        "new_visible_span": 0.9473
-      }
     },
     {
       "app": "Grok",
@@ -16641,55 +15044,14 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8828,
         "new_visible_span": 0.9492
-      }
-    },
-    {
-      "app": "DeepSeek",
-      "name": "DeepSeek 深度求索 · 原生底板",
-      "group": "AI",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id6737597349",
-      "store_reference": {
-        "name": "DeepSeek - AI Assistant",
-        "store": "us",
-        "id": 6737597349,
-        "page": "https://apps.apple.com/us/app/id6737597349",
-        "version": "2.10.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
-    },
-    {
-      "app": "DeepSeek",
-      "name": "DeepSeek 深度求索 · 原始配色",
-      "group": "AI",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "DeepSeek - AI Assistant",
-        "store": "us",
-        "id": 6737597349,
-        "page": "https://apps.apple.com/us/app/id6737597349",
-        "version": "2.10.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DeepSeek-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8496,
-        "new_visible_span": 0.9492
+      "size_dedup": {
+        "merged_names": [
+          "DeepSeek 深度求索 · 原生底板",
+          "DeepSeek 深度求索 · 原始配色",
+          "DeepSeek 深度求索 · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -16717,32 +15079,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "DeepSeek",
-      "name": "DeepSeek 深度求索 · 白底彩标",
-      "group": "AI",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "store_reference": {
-        "name": "DeepSeek - AI Assistant",
-        "store": "us",
-        "id": 6737597349,
-        "page": "https://apps.apple.com/us/app/id6737597349",
-        "version": "2.10.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Qwen",
@@ -16789,6 +15125,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.834,
         "new_visible_span": 0.9492
+      },
+      "size_dedup": {
+        "merged_names": [
+          "千问 Qwen · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -16808,24 +15150,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Qwen",
-      "name": "千问 Qwen · 白底彩标",
-      "group": "AI",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/qwen-color.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Kimi",
@@ -16873,6 +15197,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8809,
         "new_visible_span": 0.9473
+      },
+      "size_dedup": {
+        "merged_names": [
+          "Kimi · 白底彩标"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -16892,24 +15222,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同"
-    },
-    {
-      "app": "Kimi",
-      "name": "Kimi · 白底彩标",
-      "group": "AI",
-      "region": "国内",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi-light.png",
-      "size": 512,
-      "usage": "浅色底板版"
     },
     {
       "app": "Doubao",
@@ -17003,25 +15315,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8496,
         "new_visible_span": 0.918
-      }
-    },
-    {
-      "app": "Yuanbao",
-      "name": "腾讯元宝 Yuanbao · 原始配色",
-      "group": "AI",
-      "region": "国内",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/yuanbao-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Yuanbao-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8496,
-        "new_visible_span": 0.918
+      },
+      "size_dedup": {
+        "merged_names": [
+          "腾讯元宝 Yuanbao · 原始配色"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
     },
     {
@@ -17324,34 +15623,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8203,
         "new_visible_span": 0.9316
+      },
+      "size_dedup": {
+        "merged_names": [
+          "美团外卖 · 白底备选"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
       }
-    },
-    {
-      "app": "MeituanDelivery",
-      "name": "美团外卖 · 白底备选",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "previous-frame",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MeituanTakeaway.png",
-      "method": "framed-alternate",
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "shadow": false,
-        "blur": false
-      },
-      "store_reference": {
-        "name": "美团外卖-外卖订餐,送啥都快",
-        "store": "cn",
-        "id": 737310995,
-        "page": "https://apps.apple.com/cn/app/id737310995",
-        "version": "8.88.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/97/73/b69773c3-7e4b-7da7-538a-b55f1476da3a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/MeituanDelivery-previous-frame.png",
-      "size": 512,
-      "usage": "保留早期构图或底板"
     },
     {
       "app": "Cainiao",
@@ -17995,29 +16273,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7891,
         "new_visible_span": 0.9297
-      }
-    },
-    {
-      "app": "BaiduIME",
-      "name": "百度输入法 · 原生底板",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/keyboard.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id916139408",
-      "store_reference": {
-        "name": "百度输入法-语音手写拼音打字皮肤",
-        "store": "cn",
-        "id": 916139408,
-        "page": "https://apps.apple.com/cn/app/id916139408",
-        "version": "13.3.24",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/d4/ec/24d4ecc3-ea64-ec55-bb21-b905f5903dd9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduIME-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "百度输入法 · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "iFlytekIME",
@@ -18854,29 +17116,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7617,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "BaiduTranslate",
-      "name": "百度翻译 · 原生底板",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/languages.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id605670941",
-      "store_reference": {
-        "name": "百度翻译-AI英语学习词典与翻译官",
-        "store": "cn",
-        "id": 605670941,
-        "page": "https://apps.apple.com/cn/app/id605670941",
-        "version": "12.7.2",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/3f/fc/8c3ffcb1-013a-9b3f-254b-0d3d915645ec/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduTranslate-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "百度翻译 · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "TencentTranslator",
@@ -21447,29 +19693,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7773,
         "new_visible_span": 0.918
-      }
-    },
-    {
-      "app": "BaiduTieba",
-      "name": "百度贴吧 · 原生底板",
-      "group": "社交通讯",
-      "region": "国内",
-      "style": "store-tile",
-      "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/message-circle.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/cn/app/id477927812",
-      "store_reference": {
-        "name": "百度贴吧",
-        "store": "cn",
-        "id": 477927812,
-        "page": "https://apps.apple.com/cn/app/id477927812",
-        "version": "22.15.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/9e/7e/c49e7e2a-742a-2e3f-0994-bb16e346507d/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduTieba-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "百度贴吧 · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Soul",
@@ -24022,29 +22252,13 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
-      }
-    },
-    {
-      "app": "Firefox",
-      "name": "Firefox · 原生底板",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "store-tile",
-      "source": "https://thesvg.org/icons/firefox/default.svg",
-      "method": "alternate-brand-artwork",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图。",
-      "variant_source": "https://apps.apple.com/us/app/id989804926",
-      "store_reference": {
-        "name": "Firefox Fast & Private Browser",
-        "store": "us",
-        "id": 989804926,
-        "page": "https://apps.apple.com/us/app/id989804926",
-        "version": "161.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/61/d9/ab61d98c-5904-0168-fb03-4da349051353/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Firefox-store-tile.png",
-      "size": 512,
-      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
+      "size_dedup": {
+        "merged_names": [
+          "Firefox · 原生底板"
+        ],
+        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      }
     },
     {
       "app": "Firefox",
