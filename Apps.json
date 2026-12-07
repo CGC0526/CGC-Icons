@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-08（复核修订）",
+  "description": "Powered by CGC · 更新日期：2026-12-08（透明款与比例修订）",
   "icons": [
     {
       "name": "Apple",
@@ -48,7 +48,7 @@
     },
     {
       "name": "iCloud · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png"
     },
     {
       "name": "iCloud+",
@@ -76,7 +76,7 @@
     },
     {
       "name": "电话 Phone · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ApplePhone-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/ApplePhone-Dual-Theme.png"
     },
     {
       "name": "信息 Messages",
@@ -84,7 +84,7 @@
     },
     {
       "name": "信息 Messages · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleMessages-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleMessages-Dual-Theme.png"
     },
     {
       "name": "FaceTime",
@@ -92,7 +92,7 @@
     },
     {
       "name": "FaceTime · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleFaceTime-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleFaceTime-Dual-Theme.png"
     },
     {
       "name": "Apple Mail",
@@ -120,7 +120,7 @@
     },
     {
       "name": "文件 Files · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleFiles-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleFiles-Dual-Theme.png"
     },
     {
       "name": "快捷指令 Shortcuts",
@@ -152,7 +152,7 @@
     },
     {
       "name": "查找 Find My · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png"
     },
     {
       "name": "Apple 天气",
@@ -247,10 +247,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aec08fb4a578b1d5d97378e7889964389e69ad38/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
     },
     {
-      "name": "Siri AI · 玻璃透底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/40dd1900779d05253a6bf3dcbff645004068007b/IconSet/Qure-Color-Apps/Icons/SiriAI-Glass.png"
-    },
-    {
       "name": "Siri AI · Apple Intelligence 旧标",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri.png"
     },
@@ -280,7 +276,7 @@
     },
     {
       "name": "Apple 健康 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png"
     },
     {
       "name": "Apple 健身",
@@ -1187,20 +1183,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/MicrosoftExcel.png"
     },
     {
-      "name": "Microsoft Excel · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftExcel-Dual-Theme.png"
-    },
-    {
       "name": "Microsoft PowerPoint",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/MicrosoftPowerpoint.png"
     },
     {
       "name": "Microsoft OneNote",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/MicrosoftOnenote.png"
-    },
-    {
-      "name": "Microsoft OneNote · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftOnenote-Dual-Theme.png"
     },
     {
       "name": "Outlook",
@@ -1585,10 +1573,6 @@
     {
       "name": "Messenger",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Messenger.png"
-    },
-    {
-      "name": "Messenger · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Messenger-Dual-Theme.png"
     },
     {
       "name": "Facebook",
