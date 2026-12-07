@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="PS5 DualSense-style controller">
   <defs>
-    <linearGradient id="shell" x2="0" y2="1"><stop stop-color="#FDFEFF"/><stop offset=".62" stop-color="#F0F5FF"/><stop offset="1" stop-color="#CAD9EE"/></linearGradient>
+    <linearGradient id="shell" x2=".55" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".54" stop-color="#F3F7FE"/><stop offset="1" stop-color="#CADBF1"/></linearGradient>
+    <linearGradient id="touchpad" x2=".75" y2="1"><stop stop-color="#EFF6FF"/><stop offset="1" stop-color="#C9DCF8"/></linearGradient>
     <linearGradient id="body" x2=".2" y2="1"><stop stop-color="#35465D"/><stop offset="1" stop-color="#152237"/></linearGradient>
   </defs>
   <path d="M19 27.3c5.7-2.8 11.7-3.2 16.8-.9l5.4 2.4h17.6l5.4-2.4c5.1-2.3 11.1-1.9 16.8.9 5.5 2.8 8.6 10.2 11.1 19.6s4.6 19.5 4.3 26.9c-.2 5.1-2.9 8.4-7.1 8.4-4.1 0-7.3-4.4-10.5-8.6L68.7 61a12 12 0 0 0-9-4.5H40.3a12 12 0 0 0-9 4.5L21.2 73.6c-3.2 4.2-6.4 8.6-10.5 8.6-4.2 0-6.9-3.3-7.1-8.4-.3-7.4 1.8-17.5 4.3-26.9S13.5 30.1 19 27.3Z" fill="url(#shell)" stroke="#8195AF" stroke-width="1" stroke-linejoin="round"/>
   <path d="M34 31.8h32l7.7 15.6c2.6 5.3 4.5 10.3 7.7 17.4l-2.6 8.8-10.1-12.6a12 12 0 0 0-9-4.5H40.3a12 12 0 0 0-9 4.5L21.2 73.6l-2.6-8.8c3.2-7.1 5.1-12.1 7.7-17.4Z" fill="url(#body)"/>
-  <path d="M36 29.4h28l-2.7 11.4c-.44 1.84-1.48 2.5-3.14 2.5H41.84c-1.66 0-2.7-.66-3.14-2.5Z" fill="#DFEBFC"/>
+  <path d="M36 29.4h28l-2.7 11.4c-.44 1.84-1.48 2.5-3.14 2.5H41.84c-1.66 0-2.7-.66-3.14-2.5Z" fill="url(#touchpad)"/>
   <path d="m35.8 31.6 2.3 8.9m26.1-8.9-2.3 8.9" fill="none" stroke="#55C5FF" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M20.7 36.3h3.9v4.8h4.8V45h-4.8v4.8h-3.9V45h-4.8v-3.9h4.8Z" fill="#5F718B" />
   <g fill="#EBF2FC" stroke="#7186A1" stroke-width=".85">

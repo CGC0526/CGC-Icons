@@ -2,9 +2,10 @@
   <defs>
     <linearGradient id="left" x2="0" y2="1"><stop stop-color="#5FDBFC"/><stop offset="1" stop-color="#139BD8"/></linearGradient>
     <linearGradient id="right" x2="0" y2="1"><stop stop-color="#FF8F73"/><stop offset="1" stop-color="#F65553"/></linearGradient>
+    <linearGradient id="screen" x2=".82" y2="1"><stop stop-color="#354F6B"/><stop offset=".50" stop-color="#293F5A"/><stop offset="1" stop-color="#1F344D"/></linearGradient>
   </defs>
   <rect x="16" y="24.5" width="68" height="51" rx="6" fill="#34425A"/>
-  <rect x="23.2" y="29.2" width="53.6" height="41.6" rx="2.7" fill="#233C58"/>
+  <rect x="23.2" y="29.2" width="53.6" height="41.6" rx="2.7" fill="url(#screen)"/>
   <path d="M13 24.5h7.8v51H13a9.5 9.5 0 0 1-9.5-9.5V34a9.5 9.5 0 0 1 9.5-9.5Z" fill="url(#left)"/>
   <path d="M79.2 24.5H87a9.5 9.5 0 0 1 9.5 9.5v32a9.5 9.5 0 0 1-9.5 9.5h-7.8Z" fill="url(#right)"/>
   <g fill="#20304A">
