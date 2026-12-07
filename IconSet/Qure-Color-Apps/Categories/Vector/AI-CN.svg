@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2=".83" y2="1"><stop stop-color="#FF9D68"/><stop offset="1" stop-color="#CA5368"/></linearGradient></defs>
-<path d="M25 43 49 15l28 18-25 28Z" fill="#F5BD73"/>
-<path d="M17 44 48 24l35 22v29L51 90 17 69Z" fill="url(#g)"/>
-<path d="M51 62 83 46v29L51 90Z" fill="#A73E85"/>
-<path d="m51 61 32-15-35-22-31 20Z" fill="#F88A70"/>
-<path d="M53 39q2.4 7 12 8.7-10.5 1.9-14.6 8.3-2.7-6.3-12.4-8.6 10.3-1.7 15-8.4Z" fill="#FFF0CC"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#61DACA"/><stop offset="1" stop-color="#326AD4"/></linearGradient></defs>
+<defs><linearGradient id="sx" x1="0" y1=".3" x2="1" y2=".9"><stop stop-color="#90F0DA"/><stop offset="1" stop-color="#27AABE"/></linearGradient></defs>
+<path d="M49 12c22.5 0 39 15.4 39 35 0 20.2-16.5 34.6-39 34.6-5 0-10-.5-14.5-1.8L17 88l3.4-15.1C14.9 67 11 57.6 11 47 11 27.4 27.5 12 49 12Z" fill="url(#g)"/>
+<path d="M18 38c12-19 35-24 56-10 9 6 15 14.7 14 22.5C83 45 75 41 67.5 39c-13.8-3.5-21.2 2.9-32.2 12.3-6 4.9-13 5.9-21 1.6C14 47.2 14.9 42.2 18 38Z" fill="url(#sx)"/>
+<path d="M27 57c8 2 14 1.2 22-3.9 7.3-4.5 13.9-5.8 22-2.5-4.9 10.8-13.8 16.2-24.5 16.2-7.7 0-14-3.1-19.5-9.8Z" fill="#EFFDFB"/>
+<circle cx="60" cy="36" r="3.8" fill="#EFFDFB"/>
+</svg>
