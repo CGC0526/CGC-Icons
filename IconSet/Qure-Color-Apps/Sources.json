@@ -27,6 +27,12 @@
           "Apple · 原始配色"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-current-brand-shape",
+        "evidence": "https://www.apple.com/",
+        "note": "该条目是品牌符号，不是单一系统的 App 启动图；官网仍可见同一经典轮廓，保留。"
       }
     },
     {
@@ -47,6 +53,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/apple.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -68,6 +80,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/apple.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -81,7 +99,13 @@
       "url": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
       "size": 1024,
       "brand_family": "Apple",
-      "usage": "保留特定配色、活动或设计变体，不代替默认主图"
+      "usage": "保留特定配色、活动或设计变体，不代替默认主图",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "AppleSettings",
@@ -103,7 +127,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "iPhone iOS"
+      "apple_platform": "iPhone iOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "last-verified-held",
+        "evidence": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+        "note": "尚未锁定可替换的现行独立图源，暂保留已有款式，不标成最新版。"
+      }
     },
     {
       "app": "AppStore",
@@ -125,7 +155,13 @@
       "source_size_px": [
         144,
         144
-      ]
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleStore",
@@ -163,6 +199,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3f/08/603f0813-d8d8-4478-3373-5a63288415e6/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-store/id375380948?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -201,6 +243,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/1e/02/bd1e028f-cab6-5301-16e2-c9ced7bc9a9f/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-0-0-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-support/id1130498044?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -227,6 +275,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apple-fitness-plus/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -248,7 +302,13 @@
       "source_size_px": [
         144,
         144
-      ]
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleICloudPlus",
@@ -276,6 +336,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.9297,
         "new_visible_span": 0.9746
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apple-fitness-plus/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -297,7 +363,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleAppsLauncher",
@@ -319,7 +391,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "Safari",
@@ -356,6 +434,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/safari/id1146562112?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -394,6 +478,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/68/84/a36884f9-3c1d-7424-aa64-eb9523b99c33/phoneCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/phone/id1146562108?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -432,6 +522,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/8d/32/fc8d32a0-86a7-83d8-7045-57b4b3e71a0b/messagesCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/messages/id1146560473?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -470,6 +566,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/05/6a/b1056a9b-6401-b268-31db-89e724d65054/facetimeCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/facetime/id1110145091?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -508,6 +610,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/20/b2/6e20b217-8f80-9b20-136f-50ee09e2937c/mailCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/mail/id1108187098?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -541,6 +649,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/contacts/id1069512615?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -574,6 +688,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/calendar/id1108185179?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -607,6 +727,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/notes/id1110145109?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -640,6 +766,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/reminders/id1108187841?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -673,6 +805,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/files/id1232058109?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -711,6 +849,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/5b/c6/f65bc62e-7203-4812-a481-3d6204e10896/shortcutsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/shortcuts/id1462947752?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -749,6 +893,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/0b/aa/260baa30-47e3-7c3e-220f-9a3efff5728b/passwordsCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/passwords/id6473799789?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -787,6 +937,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/62/70/d5627022-54a9-0a77-03f0-bcdd4e86c8ac/walletCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-wallet/id1160481993?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -815,6 +971,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8633,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://developer.apple.com/apple-pay/marketing/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -857,6 +1019,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/53/2e/98532ed4-879d-02f7-5021-84082f28593e/mapsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-maps/id915056765?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -890,6 +1058,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/find-my/id1514844621?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -928,6 +1102,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/d6/cf/66d6cf2c-91a7-6c10-8bd6-54b2dc7b558e/weatherCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/weather/id1069513131?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -966,6 +1146,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/da/e0/99dae073-ff62-337f-873a-a26bdc10f212/stocksCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/stocks/id1069512882?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -999,6 +1185,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/camera/id1584216193?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1032,6 +1224,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/photos/id1584215428?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1070,6 +1268,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/11/1c/79111cd5-d0f5-1e81-9ba1-15a13bf02745/photo.boothCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/photo-booth/id1208226939?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1103,6 +1307,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/clock/id1584215688?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1136,6 +1346,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/calculator/id1069511488?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1174,6 +1390,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/b4/87/62b48793-0c9d-0ff2-413f-cfd26a7c90ee/compassCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/compass/id1067456176?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1212,6 +1434,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/84/7e/9d847e03-7e4c-621b-2359-b4dbbcbfe0ed/measureCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/measure/id1383426740?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1250,6 +1478,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/50/8f/de508f74-fedd-d26c-2c4d-73281fb1919a/magnifierCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/magnifier/id1563316278?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1288,6 +1522,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/45/f4/6845f47f-7e71-4134-27fa-8a80ab88afe8/translateCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/translate/id1514844618?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1326,6 +1566,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/83/7e/6c837e02-a3f3-d035-1d29-436281c11d08/voice.memosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/voice-memos/id1069512134?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1359,6 +1605,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/tips/id1069509450?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1392,6 +1644,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/preview/id536344167?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1425,6 +1683,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/home/id1110145103?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1463,6 +1727,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/ac/78/21ac7835-8a35-8137-b912-890e3d7f1043/journalCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/journal/id6447391597?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1501,6 +1771,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/02/e4/3002e4db-623c-9dab-162e-5b59e7d7df1b/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/freeform/id6443742539?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1539,6 +1815,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/fc/67/68fc67e4-477e-a1ec-377d-8e0ead48dea6/invites-27-0-1x_U007ephone-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-invites/id6472498645?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1577,14 +1859,49 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/58/ea/9958eac7-ab44-720e-8e34-dcb780ff740d/image.playgroundCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/image-playground/id6479176117?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
       "app": "Siri",
-      "name": "Siri",
+      "name": "Siri AI（新版）",
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
+      "source": "https://support.apple.com/en-us/105020",
+      "method": "official-apple-support-artwork",
+      "publisher_reference": {
+        "page": "https://support.apple.com/en-us/105020",
+        "url": "https://cdsassets.apple.com/live/7WUAS350/images/more-icons/siri-ai-beta-icon.png",
+        "release": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+        "label": "Siri AI (Beta) icon"
+      },
+      "source_size_px": [
+        180,
+        180
+      ],
+      "brand_family": "Apple",
+      "size": 512,
+      "treatment": "使用 Apple 官方 Siri AI (Beta) 的黑银色光球图标。保留白色圆角底板；按原样等比输出到 512 px 透明画布，原图 180 px，未重绘或声称新增细节。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0aaace1755d1382dd9aba66a1f2c5b8eae3c73e/IconSet/Qure-Color-Apps/Icons/SiriAI.png",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-primary-promoted",
+        "evidence": "https://support.apple.com/en-us/105020",
+        "note": "Apple 官网页面列出的新版 Siri AI 图案；提升为 Siri 首选。"
+      }
+    },
+    {
+      "app": "Siri",
+      "name": "Siri · Apple Intelligence 旧版",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "legacy-apple-design",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri.png",
       "source": "https://www.apple.com/apps/",
       "qure_reference": {
@@ -1617,30 +1934,13 @@
         144,
         144
       ],
-      "brand_review": "主图采用 Apple 应用目录的当前 Siri 造型；经典彩色光球另留，和新图可独立选。"
-    },
-    {
-      "app": "Siri",
-      "name": "Siri AI（新版）",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "current-release",
-      "source": "https://support.apple.com/en-us/105020",
-      "method": "official-apple-support-artwork",
-      "publisher_reference": {
-        "page": "https://support.apple.com/en-us/105020",
-        "url": "https://cdsassets.apple.com/live/7WUAS350/images/more-icons/siri-ai-beta-icon.png",
-        "release": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
-        "label": "Siri AI (Beta) icon"
-      },
-      "source_size_px": [
-        180,
-        180
-      ],
-      "brand_family": "Apple",
-      "size": 512,
-      "treatment": "使用 Apple 官方 Siri AI (Beta) 的黑银色光球图标。保留白色圆角底板；按原样等比输出到 512 px 透明画布，原图 180 px，未重绘或声称新增细节。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0aaace1755d1382dd9aba66a1f2c5b8eae3c73e/IconSet/Qure-Color-Apps/Icons/SiriAI.png"
+      "brand_review": "主图采用 Apple 应用目录的当前 Siri 造型；经典彩色光球另留，和新图可独立选。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-alternate",
+        "evidence": "https://support.apple.com/en-us/105020",
+        "note": "旧彩色环形版本；现行 Siri AI 放在它前面。"
+      }
     },
     {
       "app": "Siri",
@@ -1667,6 +1967,12 @@
         "reference": "同款 Qure Siri.png",
         "old_visible_span": 0.834,
         "new_visible_span": 0.9023
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Siri.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -1688,7 +1994,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleCarPlay",
@@ -1709,7 +2021,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleFamilySharing",
@@ -1730,7 +2048,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleContinuity",
@@ -1751,7 +2075,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleHealth",
@@ -1784,6 +2114,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-health/id1242545199?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1828,6 +2164,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-fitness/id1208224953?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1868,6 +2210,12 @@
           "Apple Fitness+ · 字标"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apple-fitness-plus/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -1895,6 +2243,12 @@
         "reference": "同款 Qure Apple_Fitness+.png",
         "old_visible_span": 0.834,
         "new_visible_span": 0.9023
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -1933,6 +2287,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/82/36/a0823696-693e-f0e4-bbd9-f57a46d1776c/watch.companionCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/watch/id1069511734?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -1966,6 +2326,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-research/id1463884356?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2004,7 +2370,13 @@
       "source_size_px": [
         144,
         144
-      ]
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-music/id1108187390?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "AppleMusic",
@@ -2032,7 +2404,13 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AppleMusic-previous-frame.png",
       "size": 512,
       "brand_family": "Apple",
-      "usage": "保留早期构图或底板"
+      "usage": "保留早期构图或底板",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/applemusic.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "AppleMusic",
@@ -2066,6 +2444,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8164,
         "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/applemusic.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -2099,6 +2483,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-music-classical/id1598433714?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2142,6 +2532,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0a/f3/e80af3fc-6a6b-35c6-1931-272745ed02e7/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-podcasts/id525463029?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2186,6 +2582,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/74/61/a274610a-1537-0429-df1b-afacfad5a478/tvCalistoga-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-tv/id1174078549?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2208,7 +2610,13 @@
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
       "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
       "brand_family": "Apple",
-      "usage": "Qure 艺术风格备选，不表示当前官方图标"
+      "usage": "Qure 艺术风格备选，不表示当前官方图标",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_TV_Plus.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "AppleTVRemote",
@@ -2246,6 +2654,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/38/88/9e388817-3b82-e0ef-06ca-a37f1b7a50fc/tv.remoteCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-tv-remote/id6762877860?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2290,6 +2704,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-news/id1066498020?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2318,6 +2738,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.9258,
         "new_visible_span": 0.9727
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apple-fitness-plus/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -2356,6 +2782,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/65/77/0e65777f-9163-57bf-30e4-bb62b0704eb0/AppIcon_Sports-0-1x_U007ephone-0-0-0-1-0-P3-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-sports/id6446788829?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2388,7 +2820,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-games/id6744464675?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "AppleArcade",
@@ -2409,7 +2847,13 @@
         144
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "AppleBooks",
@@ -2447,6 +2891,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/33/db/5833dbdb-b7fd-4638-f028-dec268a4ab8b/booksCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-books/id364709193?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2485,6 +2935,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/64/e2/1e64e26f-f163-2000-19dc-4882225a1f6f/itunesstoreCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/itunes-store/id915061235?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2518,6 +2974,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/itunes-remote/id284417350?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2551,6 +3013,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8105,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/shazam-find-music-concerts/id284993459?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2591,6 +3059,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/shazam-music-recognition/id6477489264?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2624,6 +3098,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-music-for-artists/id1366467972?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2657,6 +3137,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/beats-pill/id1005829608?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2678,7 +3164,13 @@
         180
       ],
       "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://www.apple.com/apps/",
+        "note": "官方当前页面仍引用相同图源。"
+      }
     },
     {
       "app": "ApplePages",
@@ -2716,6 +3208,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/71/12/0471122e-c9eb-e326-0218-13eecab2fdbe/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/pages-create-documents/id361309726?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2754,6 +3252,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/95/6e/4d956e60-f11e-6b76-9e68-d7e2bef18cd9/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/numbers-make-spreadsheets/id361304891?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2792,6 +3296,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/91/ec/7591ecb5-66fd-4a04-c8b1-dd3ca577ba4b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/keynote-design-presentations/id361285480?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2830,6 +3340,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/a7/63/55a76363-cdbd-af06-4165-5bb3773e12c2/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/imovie/id377298193?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2868,6 +3384,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/dd/3a/2ddd3a7e-61ce-6b9a-f503-b05f8a236e78/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/garageband/id408709785?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2906,6 +3428,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/9c/ae/7d9cae36-4870-ed2e-40eb-08817b726cc1/finalcutpro-0-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/final-cut-pro-create-video/id1631624924?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2944,6 +3472,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/d0/30/59d03074-56ab-5757-c47e-845b795bb8ac/finalcutcamera-0-1x_U007ephone-0-0-0-1-0-0-P3-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/final-cut-camera/id6469552837?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -2982,6 +3516,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/45/be/e745be65-c76f-32b9-34c4-ab4216234ac3/AppIcon-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/logic-pro-make-music/id1615087040?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3020,6 +3560,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/92/94/d09294ed-765d-2b40-fcde-a8a8a8f73d11/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/logic-remote/id638394624?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3048,7 +3594,13 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/motion-animate-effects/id6746637149?mt=12&uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "AppleCompressor",
@@ -3076,7 +3628,13 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/compressor-encode-media/id6746516157?mt=12&uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "AppleMainStage",
@@ -3104,7 +3662,13 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/mainstage-perform-live/id6746637089?mt=12&uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "ApplePixelmatorPro",
@@ -3142,6 +3706,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/70/80/0f7080d6-595f-99a0-cac6-33e026ccab0f/PixelmatorPro-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/pixelmator-pro-edit-images/id6746662575?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3175,6 +3745,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/pixelmator-classic-ios/id924695435?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3208,6 +3784,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/photomator-photo-editor/id1444636541?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3241,6 +3823,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/swift-playground/id908519492?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3269,7 +3857,13 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/xcode/id497799835?mt=12&uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "TestFlight",
@@ -3315,6 +3909,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/testflight/id899247664?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3342,6 +3942,12 @@
         "reference": "同款 Qure TestFlight_2.png",
         "old_visible_span": 0.834,
         "new_visible_span": 0.9238
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TestFlight_2.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -3369,6 +3975,12 @@
         "reference": "同款 Qure TestFlight_1.png",
         "old_visible_span": 0.8281,
         "new_visible_span": 0.9629
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TestFlight_1.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -3407,6 +4019,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/9e/97/6e9e9778-c735-0266-6509-29df35babf56/AppIcon-Release-0-1x_U007epad-0-0-0-1-0-sRGB-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-developer/id640199958?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3440,6 +4058,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/app-store-connect/id1234793120?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3473,6 +4097,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-configurator/id1588794674?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3501,7 +4131,13 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/transporter/id1450874784?mt=12&uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "AppleRemoteDesktop",
@@ -3529,7 +4165,13 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。"
+      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-remote-desktop/id409907375?mt=12&uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "AppleClassroom",
@@ -3567,6 +4209,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/64/72/fb647217-2263-cf5b-ee02-4752428b7a7f/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/classroom/id1085319084?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3605,6 +4253,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/45/bc/3445bc49-86b9-b889-c7aa-503d3032cebd/AppIcon-0-1x_U007epad-0-0-0-1-0-0-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/schoolwork/id1355112526?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3643,6 +4297,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/ae/75/dbae75cb-02d7-ee63-f974-c76b8e37d5fd/applebusinessessentials-0-1x_U007epad-0-1-0-85-220-0.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-business/id1588151344?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3676,6 +4336,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/airport-utility/id427276530?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3714,6 +4380,12 @@
         "method": "从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘。",
         "input": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/79/72/947972a6-6b1d-7875-51a6-dc9d99f1c7ce/visionpro.companionCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/apple-vision-pro/id6502614761?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3754,6 +4426,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/spatial-gallery/id6698900038?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3787,6 +4465,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/reality-composer/id1462358802?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3798,7 +4482,7 @@
       "brand_family": "Apple",
       "store_reference": {
         "page": "https://apps.apple.com/us/app/id6477489398",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/f8/04/33f80478-3e9b-6ec8-1bdd-f025c4c0cab7/AppIcon.lsr/512x512bb.jpg",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/78/d2/4978d2f2-71e2-7bd3-7f69-a2af201a3570/AppIcon-85-220-5-0-0-2x-0-0.png/1024x1024bb.png",
         "id": 6477489398,
         "name": "Apple Immersive Video Utility",
         "developer": "Apple",
@@ -3807,19 +4491,29 @@
         "version": "1.5"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleImmersiveVideoUtility.png",
-      "source": "https://apps.apple.com/us/app/id6477489398",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/AppleImmersiveVideoUtility.png",
+      "source": "https://apps.apple.com/us/app/apple-immersive-video-utility/id6477489398",
       "size": 512,
-      "source_size_px": [
-        512,
-        512
-      ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
+      "treatment": "使用现行 App Store 的 1024 px 透明展示版，保留同一版本在不同界面的设计差异。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/apple-immersive-video-utility/id6477489398",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/78/d2/4978d2f2-71e2-7bd3-7f69-a2af201a3570/AppIcon-85-220-5-0-0-2x-0-0.png/1024x1024bb.png"
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://apps.apple.com/us/app/apple-immersive-video-utility/id6477489398",
+        "note": "使用现行 App Store 的 1024 px 透明展示版，保留同一版本在不同界面的设计差异。"
       }
     },
     {
@@ -3860,6 +4554,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/workout/id1584215851?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3900,6 +4600,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/heart-rate/id1584215812?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3940,6 +4646,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/ecg/id1459546745?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -3980,6 +4692,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/sleep/id1505627600?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4020,6 +4738,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/vitals/id6502615819?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4060,6 +4784,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/cycle-tracking/id1459548214?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4100,6 +4830,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/noise/id1462215395?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4140,6 +4876,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/mindfulness/id1560383515?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4180,6 +4922,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/tides/id6526502862?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4220,6 +4968,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/depth/id1635387927?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4260,6 +5014,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/medications/id1621166653?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4300,6 +5060,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/blood-oxygen/id1505627452?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4340,6 +5106,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/walkie-talkie/id1459550430?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4380,6 +5152,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/camera-remote/id1459545207?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4420,6 +5198,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/radio/id1459548673?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4460,6 +5244,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/now-playing/id1459548310?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4500,6 +5290,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/timers/id1459550020?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4540,6 +5336,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/stopwatch/id1459549731?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4580,6 +5382,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/alarms/id1459454994?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4620,6 +5428,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/world-clock/id1584215960?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4660,6 +5474,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/find-people/id1593446226?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4700,6 +5520,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/find-devices/id1584216343?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4740,6 +5566,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/find-items/id1558560608?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4780,6 +5612,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/memoji/id1526384700?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4820,6 +5658,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/siren/id1635862301?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -4842,7 +5686,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleAudioMIDI",
@@ -4864,7 +5714,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleAutomator",
@@ -4886,7 +5742,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleBluetoothFileExchange",
@@ -4908,7 +5770,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleBootCampAssistant",
@@ -4930,7 +5798,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleChess",
@@ -4952,7 +5826,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleColorSync",
@@ -4974,7 +5854,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleConsole",
@@ -4996,7 +5882,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleDirectoryUtility",
@@ -5018,7 +5910,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleDiskUtility",
@@ -5040,7 +5938,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleDVDPlayer",
@@ -5062,7 +5966,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleFontBook",
@@ -5084,7 +5994,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleGrapher",
@@ -5106,7 +6022,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleImageCapture",
@@ -5128,7 +6050,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleIPhoneMirroring",
@@ -5150,7 +6078,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleMigrationAssistant",
@@ -5172,7 +6106,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "ApplePrintCenter",
@@ -5194,7 +6134,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleQuickTime",
@@ -5216,7 +6162,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleScreenSharing",
@@ -5238,7 +6190,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleScreenshot",
@@ -5260,7 +6218,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleScriptEditor",
@@ -5282,7 +6246,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleStickies",
@@ -5304,7 +6274,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleSystemInformation",
@@ -5326,7 +6302,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleSystemSettings",
@@ -5348,7 +6330,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleTerminal",
@@ -5370,7 +6358,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleTextEdit",
@@ -5392,7 +6386,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleVoiceOverUtility",
@@ -5414,7 +6414,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleDictionary",
@@ -5436,7 +6442,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "AppleDigitalColorMeter",
@@ -5458,7 +6470,13 @@
       ],
       "method": "official-apple-publisher-artwork",
       "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "apple_platform": "macOS"
+      "apple_platform": "macOS",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
+      }
     },
     {
       "app": "Google",
@@ -5510,6 +6528,12 @@
           476,
           486
         ]
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google/id284815942?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5544,6 +6568,12 @@
         "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
         "input": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/google.svg",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/google.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -5573,6 +6603,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-one/id1451784328?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5602,6 +6638,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-news/id459182288?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5631,6 +6673,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-arts-culture/id1050970557?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5667,6 +6715,12 @@
           "Chrome · 原生底板"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-chrome/id535886823?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5705,6 +6759,12 @@
           "Gemini · 白底彩标"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5737,6 +6797,12 @@
         "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
         "input": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini.svg",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -5772,6 +6838,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/gemini-notebook/id6737527615?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5801,6 +6873,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-flow/id6751294549?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5809,22 +6887,27 @@
       "group": "AI",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/geminicli-color.svg",
-      "method": "redrawn",
+      "source": "https://geminicli.com/",
+      "method": "official-brand-artwork-adapted",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Geminicli.png",
+      "treatment": "改用现行官方站点透明图标，保留原圆角和渐变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/Geminicli.png",
       "size": 512,
       "brand_family": "Google",
       "brand_review": "沿用当前可辨识图案；未取得可用于覆盖的产品专用首方原稿，不当作已更新。",
-      "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/geminicli-color.svg",
-        "verified_scale": "24/32 px on light and dark"
+      "publisher_reference": {
+        "page": "https://geminicli.com/",
+        "url": "https://geminicli.com/_astro/icon.Bo4M5sF3.png"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://geminicli.com/",
+        "note": "改用现行官方站点透明图标，保留原圆角和渐变。"
       }
     },
     {
@@ -5866,6 +6949,12 @@
           "Gmail · 原始配色"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5894,7 +6983,13 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-light.png",
       "size": 512,
       "brand_family": "Google",
-      "usage": "浅色底板版"
+      "usage": "浅色底板版",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/gmail.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "GoogleDrive",
@@ -5936,6 +7031,12 @@
           "Google Drive · 白底备选"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-drive/id507874739?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -5971,6 +7072,12 @@
         "reference": "保留完整原底与圆角",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.8945
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6006,6 +7113,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-docs/id842842640?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6030,6 +7143,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8379,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://workspace.google.com/",
+        "note": "官方当前页面仍引用相同图源。"
       }
     },
     {
@@ -6054,6 +7173,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://workspace.google.com/",
+        "note": "官方当前页面仍引用相同图源。"
       }
     },
     {
@@ -6078,6 +7203,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://workspace.google.com/",
+        "note": "官方当前页面仍引用相同图源。"
       }
     },
     {
@@ -6113,6 +7244,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-sheets/id842849113?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6148,6 +7285,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-slides/id879478102?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6172,6 +7315,12 @@
         "reference": "保留完整原底与圆角",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.8945
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://workspace.google.com/",
+        "note": "官方当前页面仍引用相同图源。"
       }
     },
     {
@@ -6207,6 +7356,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6242,6 +7397,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8379,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-tasks-get-things-done/id1353634006?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6276,6 +7437,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-chat/id1163852619?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6311,6 +7478,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-meet/id1096918571?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6342,6 +7515,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8496,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-classroom/id924620788?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6373,6 +7552,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.android.contacts&hl=en_US",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -6404,6 +7589,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.messaging&hl=en_US",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -6435,6 +7626,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.875,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.android.dialer&hl=en_US",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -6464,6 +7661,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-voice/id318698524?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6488,6 +7691,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.adm&hl=en_US",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -6517,6 +7726,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/gboard-the-google-keyboard/id1091700242?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6554,6 +7769,12 @@
           "Google Maps · 白底备选"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-maps/id585027354?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6583,6 +7804,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.834,
         "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -6616,6 +7843,12 @@
         "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
         "input": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -6645,6 +7878,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/waze-navigation-live-traffic/id323229106?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6675,6 +7914,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-earth/id293622097?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6713,6 +7958,12 @@
           "Google Photos · 白底备选"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6742,6 +7993,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-home/id680819774?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6771,6 +8028,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/nest/id464988855?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6800,6 +8063,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-fit-activity-tracker/id1433864494?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6829,6 +8098,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-health-fitbit/id462638897?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6870,6 +8145,12 @@
           "Google 翻译 · 白底备选"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-translate/id414706506?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6894,6 +8175,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.ar.lens&hl=en_US",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -6925,6 +8212,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.75,
         "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-authenticator/id388497605?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -6949,6 +8242,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://fonts.google.com/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -6978,6 +8277,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-ads/id1037457231?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7007,6 +8312,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-analytics/id881599038?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7036,6 +8347,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-cloud/id1005120814?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7061,6 +8378,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://firebase.google.com/brand-guidelines",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -7086,6 +8409,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8379,
         "new_visible_span": 0.9727
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://colab.research.google.com/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -7115,6 +8444,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-admin/id779592978?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7144,6 +8479,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-device-policy/id763852089?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7164,6 +8505,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-current-brand-shape",
+        "evidence": "https://play.google.com/store",
+        "note": "该条目是品牌符号，不是单一系统的 App 启动图；官网仍可见同一经典轮廓，保留。"
       }
     },
     {
@@ -7193,6 +8540,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-play-books-audiobooks/id400989007?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7222,26 +8575,36 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-tv-watch-movies-tv/id746894884?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
       "app": "GooglePay",
-      "name": "Google Pay",
+      "name": "Google Pay · 印度版",
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/google-pay/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GooglePay.png",
+      "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user&hl=en",
+      "method": "official-brand-artwork-adapted",
+      "treatment": "采用 Google Play 印度 UPI 版现行四色图案。Google Wallet 仍单独保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GooglePay.png",
       "size": 512,
       "brand_family": "Google",
       "brand_review": "沿用当前可辨识图案；未取得可用于覆盖的产品专用首方原稿，不当作已更新。",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8789,
-        "new_visible_span": 0.9707
+      "publisher_reference": {
+        "page": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user&hl=en",
+        "url": "https://play-lh.googleusercontent.com/Wbik2RoUSGgWEg8ybAhFaMJO2fE7x9gqCXfwbmW0YPjh6TKcjKzecth8GaYkbUBYtLZXhyfVMpqkIuJgTM8p=s512"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user&hl=en",
+        "note": "采用 Google Play 印度 UPI 版现行四色图案。Google Wallet 仍单独保留。"
       }
     },
     {
@@ -7271,6 +8634,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-wallet/id6761386270?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7300,6 +8669,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/google-family-link/id1150085200?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7323,6 +8698,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://chromewebstore.google.com/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -7362,6 +8743,12 @@
           "YouTube · 白底彩标"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/youtube/id544007664?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7395,7 +8782,13 @@
         "target": "Qure-like horizontal occupancy"
       },
       "brand_family": "Google",
-      "usage": "独立完整字标，图幅较宽时优先使用"
+      "usage": "独立完整字标，图幅较宽时优先使用",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://www.youtube.com/",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "YoutubeShorts",
@@ -7415,6 +8808,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "last-verified-held",
+        "evidence": "https://thesvg.org/icons/youtube-shorts/default.svg",
+        "note": "尚未锁定可替换的现行独立图源，暂保留已有款式，不标成最新版。"
       }
     },
     {
@@ -7458,6 +8857,12 @@
           "YouTube Music · 原生底板"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/youtube-music/id1017492454?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7488,7 +8893,13 @@
       },
       "original_review": "已核对并修正",
       "brand_family": "Google",
-      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。"
+      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/youtube-kids/id936971630?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "YoutubeTv",
@@ -7518,7 +8929,13 @@
       },
       "original_review": "已核对并修正",
       "brand_family": "Google",
-      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。"
+      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/youtube-tv/id1193350206?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "YoutubeStudio",
@@ -7548,7 +8965,13 @@
       },
       "original_review": "已核对并修正",
       "brand_family": "Google",
-      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。"
+      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/youtube-studio/id888530356?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "YoutubeCreate",
@@ -7577,6 +9000,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/youtube-create-video-editor/id6476327393?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7585,50 +9014,44 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-qure-Google-Opinion-Rewards.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Google_Opinion_Rewards.png",
-      "qure_reference": {
-        "project": "Koolson/Qure",
-        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Google_Opinion_Rewards.png",
-        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
-        "width_px": 144,
-        "height_px": 144
-      },
-      "method": "qure-derived-reviewed",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-qure-Google-Opinion-Rewards.png",
+      "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.paidtasks&hl=en",
+      "method": "official-brand-artwork-adapted",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "treatment": "使用 Google Play 现行官方蓝底奖杯图案。",
       "brand_family": "Google",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同款 Qure Google_Opinion_Rewards.png",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.959
+      "publisher_reference": {
+        "page": "https://play.google.com/store/apps/details?id=com.google.android.apps.paidtasks&hl=en",
+        "url": "https://play-lh.googleusercontent.com/aEgrhfirdM9TIE4e2oIjLBoEzcXZHTlQPI8gtmXAb4SByvOidO_Aqss5-KqTYjv1rk1vmS2Q1IdnU6SHT4BQ=s512"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.paidtasks&hl=en",
+        "note": "使用 Google Play 现行官方蓝底奖杯图案。"
       }
     },
     {
       "app": "GoogleScholar",
-      "name": "Google Scholar · 学术帽",
+      "name": "Google Scholar",
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GoogleScholar-qure-Scholar.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Scholar.png",
-      "qure_reference": {
-        "project": "Koolson/Qure",
-        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Scholar.png",
-        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
-        "width_px": 144,
-        "height_px": 144
-      },
-      "method": "qure-derived-reviewed",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GoogleScholar-qure-Scholar.png",
+      "source": "https://scholar.google.com/",
+      "method": "official-brand-artwork-adapted",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "treatment": "采用 Google Scholar 官网现行学术帽站标。官方素材 48 px，适配 512 画布，并非把它称作 512 原图。",
       "brand_family": "Google",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同款 Qure Scholar.png",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.9531
+      "publisher_reference": {
+        "page": "https://scholar.google.com/",
+        "url": "https://scholar.google.com/favicon.ico"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://scholar.google.com/",
+        "note": "采用 Google Scholar 官网现行学术帽站标。官方素材 48 px，适配 512 画布，并非把它称作 512 原图。"
       }
     },
     {
@@ -7653,6 +9076,12 @@
         "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
         "input": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/microsoft.svg",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-current-brand-shape",
+        "evidence": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+        "note": "该条目是品牌符号，不是单一系统的 App 启动图；官网仍可见同一经典轮廓，保留。"
       }
     },
     {
@@ -7685,6 +9114,12 @@
           "Microsoft Copilot · 白底彩标"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://copilot.microsoft.com/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -7714,6 +9149,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-copilot/id541164041?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7743,6 +9184,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-365-admin/id761397963?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7769,6 +9216,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -7798,6 +9251,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-word/id586447913?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7829,6 +9288,12 @@
         "reference": "保留完整原底与圆角",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.8965
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7860,6 +9325,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-powerpoint/id586449534?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7891,6 +9362,12 @@
         "reference": "保留完整原底与圆角",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.8965
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-onenote/id410395246?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7921,7 +9398,13 @@
       },
       "original_review": "已核对并修正",
       "brand_family": "Microsoft",
-      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。"
+      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-outlook/id951937596?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "OneDrive",
@@ -7957,6 +9440,12 @@
           "OneDrive · 原生底板"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-onedrive/id477537958?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -7987,7 +9476,13 @@
       },
       "original_review": "已核对并修正",
       "brand_family": "Microsoft",
-      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。"
+      "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-teams/id1113153706?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
     },
     {
       "app": "MicrosoftSharepoint",
@@ -8016,6 +9511,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-sharepoint/id1091505266?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8045,6 +9546,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-loop/id1637682491?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8074,6 +9581,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-planner/id1219301037?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8103,6 +9616,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/viva-engage/id289559439?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8132,6 +9651,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-designer/id6448308247?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8157,6 +9682,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://clipchamp.com/en/",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -8188,6 +9719,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-to-do/id1212616790?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8218,6 +9755,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-power-bi/id929738808?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8244,6 +9787,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -8280,6 +9829,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8379,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/power-apps/id1047318566?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8306,6 +9861,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -8332,6 +9893,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9336
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -8358,6 +9925,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9219
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://learn.microsoft.com/en-us/power-platform/guidance/icons",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -8387,6 +9960,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/dynamics-365-sales/id1485578688?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8405,10 +9984,10 @@
         "developer": "Microsoft Corporation",
         "bundle": "com.microsoft.msedge",
         "id": 1288723196,
-        "version": "158.4370.45",
+        "version": "158.4370.61",
         "page": "https://apps.apple.com/us/app/id1288723196",
         "store": "us",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/12/a7/5112a7bd-50cc-3f80-631f-f97046a1e9ab/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/7d/a0/d57da00f-4b54-badb-4e91-bbf9b3f774c2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "original_review": "已核对并修正",
       "brand_family": "Microsoft",
@@ -8424,6 +10003,12 @@
           "Microsoft Edge · 原始配色"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-pixel-identical",
+        "evidence": "https://apps.apple.com/us/app/microsoft-edge/id1288723196?uo=4",
+        "note": "商店地址更新，新旧 512 图源解码后像素一致，不重做图标。"
       }
     },
     {
@@ -8453,6 +10038,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-bing-search/id345323231?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8482,6 +10073,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/msn/id945416273?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8511,6 +10108,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8540,6 +10143,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-defender-security/id1526737990?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8569,6 +10178,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-family-safety/id1489209093?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8598,6 +10213,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-swiftkey-ai-keyboard/id911813648?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8634,6 +10255,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.7871,
         "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8670,6 +10297,12 @@
           "GitHub · 白底备选"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -8703,7 +10336,13 @@
         "target": "Qure-like horizontal occupancy"
       },
       "brand_family": "Microsoft",
-      "usage": "独立完整字标，图幅较宽时优先使用"
+      "usage": "独立完整字标，图幅较宽时优先使用",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://brand.github.com/foundations/logo",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "GitHub",
@@ -8737,6 +10376,12 @@
         "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
         "input": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
         "verified_scale": "24/32 px on light and dark"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -8757,6 +10402,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8711,
         "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-current-brand-shape",
+        "evidence": "https://primer.style/octicons/icon/copilot-24/",
+        "note": "该条目是品牌符号，不是单一系统的 App 启动图；官网仍可见同一经典轮廓，保留。"
       }
     },
     {
@@ -8783,6 +10434,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8418,
         "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-official-page",
+        "evidence": "https://code.visualstudio.com/brand",
+        "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       }
     },
     {
@@ -8812,6 +10469,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8841,6 +10504,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/intune-company-portal/id719171358?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8870,6 +10539,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/windows-app-mobile/id714464092?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8899,6 +10574,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/link-to-windows/id6443686328?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8934,6 +10615,12 @@
           "LinkedIn · 原生底板"
         ],
         "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -8968,6 +10655,12 @@
         "reference": "同款 Qure Xbox.png",
         "old_visible_span": 0.75,
         "new_visible_span": 0.877
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/xbox/id736179781?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -9002,6 +10695,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/xbox.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
@@ -9029,7 +10728,13 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Xbox-previous-frame.png",
       "size": 512,
       "brand_family": "Microsoft",
-      "usage": "保留早期构图或底板"
+      "usage": "保留早期构图或底板",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/xbox.svg",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
+      }
     },
     {
       "app": "XboxFamilySettings",
@@ -9058,6 +10763,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/xbox-family-settings/id1507406707?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -9087,6 +10798,12 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/minecraft-play-with-friends/id479516143?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
@@ -9116,14 +10833,20 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/minecraft-education/id1196524622?uo=4",
+        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       }
     },
     {
       "app": "Skype",
-      "name": "Skype",
+      "name": "Skype · 经典款",
       "group": "社交通讯",
       "region": "海外",
-      "style": "primary",
+      "style": "classic-retired",
       "source": "https://thesvg.org/icons/skype/default.svg",
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
@@ -9137,6 +10860,12 @@
         "reference": "同轮廓 Qure 样本",
         "old_visible_span": 0.8125,
         "new_visible_span": 0.918
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "classic-retired",
+        "evidence": "https://support.microsoft.com/en-us/skype/skype-is-retiring-in-may-2025-what-you-need-to-know",
+        "note": "消费版 Skype 已退役；保留熟悉的历史标志，不作为现行主图。"
       }
     },
     {
@@ -9145,24 +10874,21 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/MicrosoftWindows-qure-Windows-11.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows_11.png",
-      "qure_reference": {
-        "project": "Koolson/Qure",
-        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows_11.png",
-        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
-        "width_px": 144,
-        "height_px": 144
-      },
-      "method": "qure-derived-reviewed",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/MicrosoftWindows-qure-Windows-11.png",
+      "source": "https://www.microsoft.com/en-us/windows/windows-11",
+      "method": "official-brand-artwork-adapted",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "treatment": "采用微软现行 Windows 蓝色四格标志，从官方规范的矢量路径提取。非渐变版；旧版 Windows 透视图案单独保留。",
       "brand_family": "Microsoft",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "保留完整原底与圆角",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.8945
+      "publisher_reference": {
+        "page": "https://www.microsoft.com/en-us/windows/windows-11",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Windows_trademark_guidelines_2025.pdf#page=4"
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://www.microsoft.com/en-us/windows/windows-11",
+        "note": "采用微软现行 Windows 蓝色四格标志，从官方规范的矢量路径提取。非渐变版；旧版 Windows 透视图案单独保留。"
       }
     },
     {
@@ -9191,6 +10917,12 @@
         "reference": "同款 Qure Windows.png",
         "old_visible_span": 0.8398,
         "new_visible_span": 0.8887
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Windows.png",
+        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       }
     },
     {
