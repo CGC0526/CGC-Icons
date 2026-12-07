@@ -29,7 +29,8 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-original.png",
       "size": 512,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Apple",
@@ -42,7 +43,8 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-rainbow.png",
       "size": 512,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "保留特定配色、活动或设计变体，不代替默认主图"
     },
     {
       "app": "Apple",
@@ -56,7 +58,8 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-silver.png",
       "size": 512,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "保留特定配色、活动或设计变体，不代替默认主图"
     },
     {
       "app": "Apple",
@@ -68,7 +71,8 @@
       "method": "referenced",
       "url": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
       "size": 1024,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "保留特定配色、活动或设计变体，不代替默认主图"
     },
     {
       "app": "AppleSettings",
@@ -1502,7 +1506,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "有意保留的历史版式，不称为现行主图"
     },
     {
       "app": "AppleAirPlay",
@@ -1722,7 +1727,8 @@
         "stroke": false,
         "blur": false
       },
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "AppleFitnessPlus",
@@ -1742,7 +1748,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "有意保留的历史版式，不称为现行主图"
     },
     {
       "app": "AppleWatch",
@@ -1873,7 +1880,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AppleMusic-previous-frame.png",
       "size": 512,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "AppleMusic",
@@ -1900,7 +1908,8 @@
         164
       ],
       "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。",
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "有意保留的历史版式，不称为现行主图"
     },
     {
       "app": "AppleMusicClassical",
@@ -2031,7 +2040,8 @@
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
       "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "AppleTVRemote",
@@ -3051,7 +3061,8 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-original.png",
       "size": 512,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "TestFlight",
@@ -3069,7 +3080,8 @@
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-light.png",
       "size": 512,
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "浅色底板版"
     },
     {
       "app": "TestFlight",
@@ -3089,7 +3101,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "TestFlight",
@@ -3109,7 +3122,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "brand_family": "Apple"
+      "brand_family": "Apple",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "AppleDeveloper",
@@ -5068,7 +5082,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Google-store-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Google",
@@ -5089,7 +5104,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Google-original.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Google",
@@ -5117,7 +5133,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Google-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "GoogleOne",
@@ -5250,7 +5267,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Chrome-store-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Gemini",
@@ -5296,7 +5314,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-store-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Gemini",
@@ -5317,7 +5336,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-original.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Gemini",
@@ -5343,7 +5363,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Gemini",
@@ -5369,7 +5390,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-light.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "浅色底板版"
     },
     {
       "app": "NotebookLM",
@@ -5496,7 +5518,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-store-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Gmail",
@@ -5517,7 +5540,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-original.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Gmail",
@@ -5544,7 +5568,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-light.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "浅色底板版"
     },
     {
       "app": "GoogleDrive",
@@ -5601,7 +5626,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleDrive-store-white-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "GoogleCalendar",
@@ -6133,7 +6159,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleMaps-original.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "GoogleMaps",
@@ -6160,7 +6187,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleMaps-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "GoogleMaps",
@@ -6187,7 +6215,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleMaps-store-white-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "GoogleWaze",
@@ -6300,7 +6329,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GooglePhotos-store-white-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "GoogleHome",
@@ -6472,7 +6502,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleTranslate-previous-frame.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "GoogleLens",
@@ -6944,7 +6975,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-store-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "YouTube",
@@ -6967,7 +6999,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-original.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "YouTube",
@@ -6999,7 +7032,8 @@
         "aspect_ratio_preserved": true,
         "target": "Qure-like horizontal occupancy"
       },
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "独立完整字标，图幅较宽时优先使用"
     },
     {
       "app": "YouTube",
@@ -7027,7 +7061,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-light.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "浅色底板版"
     },
     {
       "app": "YoutubeShorts",
@@ -7095,7 +7130,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTubeMusic-store-tile.png",
       "size": 512,
-      "brand_family": "Google"
+      "brand_family": "Google",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "YoutubeKids",
@@ -7305,7 +7341,8 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Copilot-original.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Copilot",
@@ -7323,7 +7360,8 @@
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Copilot-light.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "浅色底板版"
     },
     {
       "app": "Microsoft365Copilot",
@@ -7581,7 +7619,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/OneDrive-store-tile.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Teams",
@@ -8001,7 +8040,8 @@
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Edge.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "MicrosoftBing",
@@ -8228,7 +8268,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GitHub-original.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "GitHub",
@@ -8260,7 +8301,8 @@
         "aspect_ratio_preserved": true,
         "target": "Qure-like horizontal occupancy"
       },
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "独立完整字标，图幅较宽时优先使用"
     },
     {
       "app": "GitHub",
@@ -8288,7 +8330,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GitHub-tile.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "GitHub",
@@ -8317,7 +8360,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GitHub-previous-frame.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "GithubCopilot",
@@ -8523,7 +8567,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LinkedIn-store-tile.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Xbox",
@@ -8578,7 +8623,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Xbox-minimal.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Xbox",
@@ -8604,7 +8650,8 @@
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Xbox-previous-frame.png",
       "size": 512,
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "XboxFamilySettings",
@@ -8747,7 +8794,8 @@
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
       "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
-      "brand_family": "Microsoft"
+      "brand_family": "Microsoft",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "WeChat",
@@ -8797,7 +8845,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WeChat-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "WeChat",
@@ -8824,7 +8873,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WeChat-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "WeChat",
@@ -8851,7 +8901,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WeChat-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "QQ",
@@ -8892,7 +8943,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/2c/3b/e42c3b33-12ac-7ca0-0596-1f27dc388b07/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQ-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "QQ",
@@ -8912,7 +8964,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/2c/3b/e42c3b33-12ac-7ca0-0596-1f27dc388b07/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQ-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "QQ",
@@ -8939,7 +8992,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/2c/3b/e42c3b33-12ac-7ca0-0596-1f27dc388b07/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQ-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Weibo",
@@ -8980,7 +9034,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/88/98/da88988f-1187-b878-bb60-b34a9dd2a957/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Weibo-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Weibo",
@@ -9005,7 +9060,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/88/98/da88988f-1187-b878-bb60-b34a9dd2a957/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "REDnote",
@@ -9048,7 +9104,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "REDnote",
@@ -9069,7 +9126,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "REDnote",
@@ -9095,7 +9153,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "REDnote",
@@ -9121,7 +9180,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Zhihu",
@@ -9164,7 +9224,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/51/b5/e551b5e4-98be-badb-0e25-838d2868ebb2/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Zhihu-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Zhihu",
@@ -9185,7 +9246,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/51/b5/e551b5e4-98be-badb-0e25-838d2868ebb2/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Zhihu-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Zhihu",
@@ -9211,7 +9273,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/51/b5/e551b5e4-98be-badb-0e25-838d2868ebb2/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Zhihu-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Douban",
@@ -9254,7 +9317,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/fc/9f/79fc9fc8-9eaf-cd14-4c9d-b1c57df455d3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Douban-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Feishu",
@@ -9289,7 +9353,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Feishu-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Feishu",
@@ -9306,7 +9371,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Feishu-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "DingTalk",
@@ -9430,7 +9496,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Telegram",
@@ -9451,7 +9518,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Telegram",
@@ -9477,7 +9545,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Telegram",
@@ -9503,7 +9572,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "TelegramX",
@@ -9572,7 +9642,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/09/73/21097332-7d72-6873-0064-d9942b051fec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Discord-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Discord",
@@ -9599,7 +9670,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/09/73/21097332-7d72-6873-0064-d9942b051fec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Discord-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "WhatsApp",
@@ -9648,7 +9720,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "WhatsApp",
@@ -9675,7 +9748,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "WhatsApp",
@@ -9702,7 +9776,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "WhatsApp",
@@ -9730,7 +9805,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "LINE",
@@ -9779,7 +9855,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/fe/2c/7efe2c9d-841e-9e63-49e5-b345660a397f/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LINE-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "LINE",
@@ -9806,7 +9883,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/fe/2c/7efe2c9d-841e-9e63-49e5-b345660a397f/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LINE-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "LINE",
@@ -9834,7 +9912,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/fe/2c/7efe2c9d-841e-9e63-49e5-b345660a397f/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LINE-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "LINE",
@@ -9853,7 +9932,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Signal",
@@ -9929,7 +10009,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Messenger-store-white-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "Facebook",
@@ -9978,7 +10059,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Facebook-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Facebook",
@@ -10005,7 +10087,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Facebook-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Facebook",
@@ -10033,7 +10116,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Facebook-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Instagram",
@@ -10090,7 +10174,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/76/ee/db76ee81-ca18-c6f1-0641-24e41a2e6007/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Instagram-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Instagram",
@@ -10112,7 +10197,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/76/ee/db76ee81-ca18-c6f1-0641-24e41a2e6007/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Instagram-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Instagram",
@@ -10139,7 +10225,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/76/ee/db76ee81-ca18-c6f1-0641-24e41a2e6007/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Instagram-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Threads",
@@ -10184,7 +10271,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Threads-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Threads",
@@ -10206,7 +10294,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Threads-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Threads",
@@ -10233,7 +10322,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Threads-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "X",
@@ -10278,7 +10368,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "X",
@@ -10300,7 +10391,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "X",
@@ -10327,7 +10419,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "X",
@@ -10347,7 +10440,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Reddit",
@@ -10396,7 +10490,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Reddit-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Reddit",
@@ -10423,7 +10518,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Reddit-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Reddit",
@@ -10451,7 +10547,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Reddit-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Snapchat",
@@ -10500,7 +10597,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/c5/25/c4c525a2-2ca6-9bba-2911-4edd35c540d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Snapchat-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Snapchat",
@@ -10527,7 +10625,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/c5/25/c4c525a2-2ca6-9bba-2911-4edd35c540d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Snapchat-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Snapchat",
@@ -10555,7 +10654,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/c5/25/c4c525a2-2ca6-9bba-2911-4edd35c540d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Snapchat-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Pinterest",
@@ -10600,7 +10700,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/5c/d6/6c5cd609-a292-8ab6-9f4a-14264e7cc171/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Pinterest-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Bluesky",
@@ -10703,7 +10804,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "KakaoTalk",
@@ -10722,7 +10824,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Bilibili",
@@ -10770,7 +10873,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/0f/7b/8a0f7b28-1dd2-3ffa-1920-bff9bbdd7bb0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Bilibili-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Bilibili",
@@ -10802,7 +10906,8 @@
         "page": "https://ir.bilibili.com/",
         "asset": "https://ir.bilibili.com/media/mwvbaepv/logoenblue.svg",
         "brand_guidelines": "https://p.bstarstatic.com/fe-lib/images/web/Brand%20Guidelines.pdf#page=2"
-      }
+      },
+      "usage": "独立完整字标，图幅较宽时优先使用"
     },
     {
       "app": "Bilibili",
@@ -10823,7 +10928,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/0f/7b/8a0f7b28-1dd2-3ffa-1920-bff9bbdd7bb0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Bilibili-pink.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留特定配色、活动或设计变体，不代替默认主图"
     },
     {
       "app": "Bilibili",
@@ -10849,7 +10955,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/0f/7b/8a0f7b28-1dd2-3ffa-1920-bff9bbdd7bb0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Bilibili-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Bilibili",
@@ -10868,7 +10975,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Bilibili",
@@ -10887,7 +10995,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Bilibili",
@@ -10910,7 +11019,8 @@
       "wordmark_reference": {
         "asset": "https://ir.bilibili.com/media/mwvbaepv/logoenblue.svg",
         "page": "https://ir.bilibili.com/"
-      }
+      },
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "Douyin",
@@ -10957,7 +11067,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Douyin-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Douyin",
@@ -10983,7 +11094,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Douyin-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Kuaishou",
@@ -11032,7 +11144,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/d6/0e/d2d60e40-9627-a208-e91b-f832fa877def/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kuaishou-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Kuaishou",
@@ -11059,7 +11172,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/d6/0e/d2d60e40-9627-a208-e91b-f832fa877def/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kuaishou-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "iQIYI",
@@ -11103,7 +11217,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "iQIYIBilibili",
@@ -11183,7 +11298,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/db/ac/b2dbac49-7704-a135-c614-1bec1de227eb/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Youku-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "MangoTV",
@@ -11237,7 +11353,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "NetEaseMusic",
@@ -11284,7 +11401,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e0/9f/b8e09f10-760e-02cf-44e9-0e9a7118eaff/appIconNew-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/NetEaseMusic-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "NetEaseMusic",
@@ -11310,7 +11428,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e0/9f/b8e09f10-760e-02cf-44e9-0e9a7118eaff/appIconNew-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/NetEaseMusic-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "QQMusic",
@@ -11355,7 +11474,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/3d/45/2a3d45c5-29ee-eb11-9360-ac7b7839df9d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQMusic-store-white-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "Ximalaya",
@@ -11428,7 +11548,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "TikTok",
@@ -11454,7 +11575,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "TikTok",
@@ -11480,7 +11602,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "TikTok",
@@ -11499,7 +11622,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Netflix",
@@ -11555,7 +11679,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Netflix",
@@ -11577,7 +11702,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Netflix",
@@ -11608,7 +11734,8 @@
         "side_padding_px": 12,
         "aspect_ratio_preserved": true,
         "target": "Qure-like horizontal occupancy"
-      }
+      },
+      "usage": "独立完整字标，图幅较宽时优先使用"
     },
     {
       "app": "Netflix",
@@ -11635,7 +11762,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Netflix",
@@ -11663,7 +11791,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "DisneyPlus",
@@ -11708,7 +11837,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DisneyPlus-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "DisneyPlus",
@@ -11728,7 +11858,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DisneyPlus-deepblue.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留特定配色、活动或设计变体，不代替默认主图"
     },
     {
       "app": "DisneyPlus",
@@ -11747,11 +11878,12 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "DisneyPlus",
-      "name": "Disney+ · Qure 备选 2",
+      "name": "Disney+ · Qure 深底字标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -11771,7 +11903,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "Disney+ · Qure 备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "PrimeVideo",
@@ -11816,7 +11950,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/ed/f9/0cedf99c-1027-712a-004c-144de99133b1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PrimeVideo-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "PrimeVideo",
@@ -11841,7 +11976,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/ed/f9/0cedf99c-1027-712a-004c-144de99133b1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PrimeVideo-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "PrimeVideo",
@@ -11865,7 +12001,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "Hulu",
@@ -11907,7 +12044,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "HBO",
@@ -11955,11 +12093,12 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "HBO",
-      "name": "HBO Max · HBO Qure 备选 2",
+      "name": "HBO Max · Qure HBO 深底字标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -11979,7 +12118,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "HBO Max · HBO Qure 备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "HBOGo",
@@ -12003,7 +12144,7 @@
     },
     {
       "app": "HBOGo",
-      "name": "HBO GO · 备选 2",
+      "name": "HBO GO · Qure 深底旧标",
       "group": "视频影音",
       "region": "亚洲",
       "style": "qure-variant",
@@ -12024,7 +12165,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "HBO GO · 备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "ParamountPlus",
@@ -12104,7 +12247,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Twitch",
@@ -12153,7 +12297,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/5a/bd/415abdf0-1bda-c87e-78ac-06201348a99b/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Twitch-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Twitch",
@@ -12180,7 +12325,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/5a/bd/415abdf0-1bda-c87e-78ac-06201348a99b/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Twitch-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Twitch",
@@ -12207,7 +12353,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/5a/bd/415abdf0-1bda-c87e-78ac-06201348a99b/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Twitch-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Vimeo",
@@ -12277,7 +12424,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Spotify",
@@ -12299,7 +12447,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Spotify",
@@ -12326,7 +12475,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Spotify",
@@ -12353,7 +12503,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Deezer",
@@ -12395,7 +12546,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Deezer",
@@ -12419,7 +12571,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "TIDAL",
@@ -12467,7 +12620,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "SoundCloud",
@@ -12540,7 +12694,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/ce/ad/4acead91-1501-5579-85c8-b68fdc6e5616/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Steam-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Steam",
@@ -12567,7 +12722,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/ce/ad/4acead91-1501-5579-85c8-b68fdc6e5616/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Steam-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Steam",
@@ -12595,7 +12751,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/ce/ad/4acead91-1501-5579-85c8-b68fdc6e5616/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Steam-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "PlayStation",
@@ -12642,7 +12799,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/c5/4a/7ec54aa3-af88-c255-4e5e-7d056e0b91e4/PlayStation-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PlayStation-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "PlayStation",
@@ -12668,7 +12826,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/c5/4a/7ec54aa3-af88-c255-4e5e-7d056e0b91e4/PlayStation-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PlayStation-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Nintendo",
@@ -12772,7 +12931,7 @@
     },
     {
       "app": "Bahamut",
-      "name": "巴哈姆特動畫瘋 · Qure 版",
+      "name": "巴哈姆特動畫瘋 · Qure 电视简标",
       "group": "游戏动漫",
       "region": "海外",
       "style": "qure-variant",
@@ -12787,7 +12946,9 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "previous_display_name": "巴哈姆特動畫瘋 · Qure 版",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Alipay",
@@ -12836,7 +12997,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Alipay",
@@ -12863,7 +13025,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Alipay",
@@ -12890,7 +13053,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/f5/61/f5f561c1-d870-885d-e37a-bb47ba963d31/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Taobao",
@@ -12937,7 +13101,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/90/f1/d390f174-dd28-9b27-eefd-df98d67fe764/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Taobao-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Taobao",
@@ -12963,7 +13128,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/90/f1/d390f174-dd28-9b27-eefd-df98d67fe764/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Taobao-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "JD",
@@ -13062,7 +13228,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/1e/aa/cf1eaaf2-22f1-b3a1-2a0d-da26efd86da9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Meituan-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Meituan",
@@ -13088,7 +13255,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/1e/aa/cf1eaaf2-22f1-b3a1-2a0d-da26efd86da9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Meituan-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Dianping",
@@ -13178,7 +13346,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/82/63/c28263a6-5164-3a1d-615c-5dae46533ed2/AppIcon_default-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DiDi-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Amap",
@@ -13228,7 +13397,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/cd/e3/b6cde33e-2cb4-10b4-293d-62f67f7ac271/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amap-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "BaiduMaps",
@@ -13279,7 +13449,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/72/63/50726368-4e0c-8d0e-5e01-99fe5e189736/appIconLiquid-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduMaps-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Ctrip",
@@ -13402,7 +13573,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Amazon",
@@ -13422,7 +13594,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Amazon",
@@ -13447,11 +13620,12 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Amazon",
-      "name": "Amazon · Qure 备选",
+      "name": "Amazon · Qure 笑脸字标",
       "group": "购物出行",
       "region": "海外",
       "style": "qure-variant",
@@ -13466,7 +13640,9 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "previous_display_name": "Amazon · Qure 备选",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "PayPal",
@@ -13521,7 +13697,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/e6/c3/3fe6c335-d3fb-467e-6e50-fac77503295e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PayPal-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Uber",
@@ -13741,7 +13918,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0f/54/ad0f54f9-c1fe-8e2e-62f6-d38f9644a95d/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Slack",
@@ -13761,7 +13939,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0f/54/ad0f54f9-c1fe-8e2e-62f6-d38f9644a95d/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Slack",
@@ -13786,7 +13965,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0f/54/ad0f54f9-c1fe-8e2e-62f6-d38f9644a95d/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Zoom",
@@ -13841,7 +14021,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/8d/83/8e8d8334-d896-6873-9823-8a7ac6d41b3d/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Zoom-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Notion",
@@ -13887,7 +14068,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/6e/5f/aa6e5f33-ae8b-f79d-d303-0dee7956326e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Notion",
@@ -13913,7 +14095,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/6e/5f/aa6e5f33-ae8b-f79d-d303-0dee7956326e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Notion",
@@ -13939,7 +14122,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/6e/5f/aa6e5f33-ae8b-f79d-d303-0dee7956326e/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Obsidian",
@@ -14004,7 +14188,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Figma-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Figma",
@@ -14021,7 +14206,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Figma-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Canva",
@@ -14099,7 +14285,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/06/91/660691fa-432f-c915-c874-807b8fd12083/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Dropbox-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "GitLab",
@@ -14168,7 +14355,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/10/c7/5d10c767-7445-7be0-3fc0-7b358e4b2be0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Bitwarden-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "1Password",
@@ -14246,7 +14434,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/49/65/4849657e-5160-3c63-cf23-353a7fa05d1f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ProtonMail-store-white-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "白底商店款或保留白底的适配版，来源见条目"
     },
     {
       "app": "Wikipedia",
@@ -14298,7 +14487,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/51/f4/2f51f446-37f8-efc2-3f44-bb5fbc2b3bed/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Wikipedia-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Duolingo",
@@ -14374,7 +14564,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/86/b5/0286b5b5-a22d-34f9-42fc-3b6ed4382bb2/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Baidu-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "BaiduNetdisk",
@@ -14415,7 +14606,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/31/cd/c231cd31-1d3b-7d88-9c31-699f7518b405/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk-white-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "白色底板"
     },
     {
       "app": "AliyunDrive",
@@ -14482,7 +14674,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/2a/e3/af2ae370-1138-86f3-74a4-67e61ff2e9b9/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Quark-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "WPS",
@@ -14578,7 +14771,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/8c/a1/a68ca110-de41-87b1-6257-82370719a85f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/IconSet/Qure-Color-Apps/Icons/ChatGPT-original.png",
-      "size": 320
+      "size": 320,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "ChatGPT",
@@ -14603,7 +14797,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/8c/a1/a68ca110-de41-87b1-6257-82370719a85f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChatGPT-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "ChatGPT",
@@ -14628,7 +14823,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/8c/a1/a68ca110-de41-87b1-6257-82370719a85f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChatGPT-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "ChatGPT",
@@ -14654,7 +14850,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/8c/a1/a68ca110-de41-87b1-6257-82370719a85f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChatGPT-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Claude",
@@ -14699,7 +14896,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Claude",
@@ -14724,7 +14922,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Claude",
@@ -14749,7 +14948,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Grok",
@@ -14793,7 +14993,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Grok",
@@ -14818,7 +15019,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Grok",
@@ -14843,7 +15045,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Grok",
@@ -14869,7 +15072,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-minimal.png",
-      "size": 512
+      "size": 512,
+      "usage": "简化构形，供小尺寸使用"
     },
     {
       "app": "Grok",
@@ -14894,7 +15098,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/14/96/5f149621-d001-96e7-9af4-372ab9319ecf/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Perplexity",
@@ -14938,7 +15143,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d4/63/7fd4634b-0c07-1902-ae9a-6741299f8611/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Perplexity-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Perplexity",
@@ -14963,7 +15169,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d4/63/7fd4634b-0c07-1902-ae9a-6741299f8611/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Perplexity-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Perplexity",
@@ -14988,7 +15195,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d4/63/7fd4634b-0c07-1902-ae9a-6741299f8611/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Perplexity-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Cursor",
@@ -15012,7 +15220,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Cursor-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Cursor",
@@ -15029,7 +15238,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Cursor-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Midjourney",
@@ -15114,7 +15324,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "DeepSeek",
@@ -15134,7 +15345,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "DeepSeek",
@@ -15159,7 +15371,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "DeepSeek",
@@ -15184,7 +15397,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/e7/dc/84e7dc59-bcb6-e370-6add-0c09f24e3112/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Qwen",
@@ -15224,7 +15438,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Qwen",
@@ -15241,7 +15456,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Qwen",
@@ -15258,7 +15474,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Kimi",
@@ -15293,7 +15510,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Kimi",
@@ -15310,7 +15528,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Kimi",
@@ -15327,7 +15546,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi-light.png",
-      "size": 512
+      "size": 512,
+      "usage": "浅色底板版"
     },
     {
       "app": "Doubao",
@@ -15367,7 +15587,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Doubao-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Doubao",
@@ -15384,7 +15605,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Doubao-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Yuanbao",
@@ -15419,7 +15641,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Yuanbao-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Yuanbao",
@@ -15436,7 +15659,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Yuanbao-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Wenxin",
@@ -15618,7 +15842,8 @@
       "method": "redrawn",
       "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/CapCut-original.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "CapCut",
@@ -15635,7 +15860,8 @@
       },
       "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/CapCut-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "渐变底板，颜色或背景与主图不同"
     },
     {
       "app": "Tmall",
@@ -15708,7 +15934,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/97/73/b69773c3-7e4b-7da7-538a-b55f1476da3a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/MeituanDelivery-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Cainiao",
@@ -16337,7 +16564,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/d4/ec/24d4ecc3-ea64-ec55-bb21-b905f5903dd9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduIME-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "iFlytekIME",
@@ -17177,7 +17405,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/3f/fc/8c3ffcb1-013a-9b3f-254b-0d3d915645ec/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduTranslate-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "TencentTranslator",
@@ -19697,7 +19926,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/9e/7e/c49e7e2a-742a-2e3f-0994-bb16e346507d/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduTieba-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Soul",
@@ -20916,7 +21146,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Clubhouse",
@@ -20935,7 +21166,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Crunchyroll",
@@ -21099,7 +21331,8 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Stremio",
@@ -21523,7 +21756,8 @@
       },
       "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/UltimateGuitar-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Qobuz",
@@ -21620,7 +21854,8 @@
       },
       "treatment": "原底板留作备选；无底主版与此版不是同一构图。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Anghami-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Dazn",
@@ -21661,7 +21896,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "Nba",
@@ -21893,7 +22129,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/61/d9/ab61d98c-5904-0168-fb03-4da349051353/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Firefox-store-tile.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留商店原有底板；仅在已验证原样时可称官方原版"
     },
     {
       "app": "Firefox",
@@ -21913,7 +22150,8 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/61/d9/ab61d98c-5904-0168-fb03-4da349051353/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/FirefoxBrowser.png",
-      "size": 512
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图"
     },
     {
       "app": "Brave",
@@ -22139,7 +22377,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "YahooMail",
@@ -23729,7 +23968,8 @@
         "blur": false
       },
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Anythingllm-previous-frame.png",
-      "size": 512
+      "size": 512,
+      "usage": "保留早期构图或底板"
     },
     {
       "app": "Dify",
@@ -24163,7 +24403,8 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "usage": "Qure 字标，字形来源另见条目"
     },
     {
       "app": "Bookpedia",
@@ -24281,7 +24522,7 @@
     },
     {
       "app": "ESPNPlus",
-      "name": "ESPN+ · 备选 1",
+      "name": "ESPN+ · Qure 无底字标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -24296,11 +24537,13 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "previous_display_name": "ESPN+ · 备选 1",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "ESPNPlus",
-      "name": "ESPN+ · 备选 2",
+      "name": "ESPN+ · Qure 深底字标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -24320,7 +24563,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "ESPN+ · 备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Fox",
@@ -24420,7 +24665,7 @@
     },
     {
       "app": "ITVX",
-      "name": "ITVX · ITV 旧标备选 1",
+      "name": "ITVX · Qure ITV 无底旧标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -24436,11 +24681,13 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。"
+      "design_era": "Qure 既有造型／历史标识；不作为当前官方版本声明。",
+      "previous_display_name": "ITVX · ITV 旧标备选 1",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "ITVX",
-      "name": "ITVX · ITV 旧标备选 2",
+      "name": "ITVX · Qure ITV 深底旧标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -24461,7 +24708,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "ITVX · ITV 旧标备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "Joox",
@@ -24556,7 +24805,8 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "LineTV",
@@ -24656,7 +24906,7 @@
     },
     {
       "app": "Niconico",
-      "name": "niconico · 备选 2",
+      "name": "niconico · Qure 深底电视",
       "group": "视频影音",
       "region": "亚洲",
       "style": "qure-variant",
@@ -24676,7 +24926,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "niconico · 备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "NowE",
@@ -24738,7 +24990,7 @@
     },
     {
       "app": "Pornhub",
-      "name": "Pornhub · 备选 2",
+      "name": "Pornhub · Qure 深底字标",
       "group": "视频影音",
       "region": "海外",
       "style": "qure-variant",
@@ -24758,7 +25010,9 @@
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
-      }
+      },
+      "previous_display_name": "Pornhub · 备选 2",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "PostBox",
@@ -24781,7 +25035,7 @@
     },
     {
       "app": "PostBox",
-      "name": "PostBox · 备选",
+      "name": "PostBox · Qure 工具图标",
       "group": "办公工具",
       "region": "海外",
       "style": "qure-variant",
@@ -24796,7 +25050,9 @@
       },
       "method": "qure-derived-reviewed",
       "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "previous_display_name": "PostBox · 备选",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标"
     },
     {
       "app": "SlingTV",
@@ -24911,6 +25167,214 @@
       "method": "qure-derived-reviewed",
       "size": 512,
       "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。"
+    },
+    {
+      "app": "Category:AI",
+      "name": "类别 · AI",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/AI.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/AI.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:AI-CN",
+      "name": "类别 · 国内 AI",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/AI-CN.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/AI-CN.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Apple-Account",
+      "name": "类别 · 账号服务",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Apple-Account.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Apple-Account.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Social",
+      "name": "类别 · 社交",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Social.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Social.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:US-Media",
+      "name": "类别 · 海外影视",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/US-Media.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/US-Media.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Local-Media",
+      "name": "类别 · 国内影视",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Local-Media.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Local-Media.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Payment",
+      "name": "类别 · 支付",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Payment.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Payment.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:WiFi-Calling",
+      "name": "类别 · Wi-Fi 通话",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/WiFi-Calling.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/WiFi-Calling.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Email",
+      "name": "类别 · 邮件",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Email.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Email.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Cloud",
+      "name": "类别 · 云服务",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Cloud.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Cloud.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Productivity",
+      "name": "类别 · 效率办公",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Productivity.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Productivity.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Conference",
+      "name": "类别 · 会议",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Conference.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Conference.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Developer",
+      "name": "类别 · 开发",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Developer.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Developer.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Games",
+      "name": "类别 · 游戏平台",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Games.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Games.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Local-Games",
+      "name": "类别 · 国内游戏",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Local-Games.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Local-Games.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
+    },
+    {
+      "app": "Category:Crypto",
+      "name": "类别 · 数字资产",
+      "group": "通用策略类别",
+      "region": "通用",
+      "style": "category",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Vector/Crypto.svg",
+      "method": "original-vector",
+      "treatment": "原创类别符号；统一实色圆角；通过 24／32 px 深浅底查看。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e5a3d2ecbdd112b2d1e0aaf6fc08c42384c20ca4/IconSet/Qure-Color-Apps/Categories/Crypto.png",
+      "size": 512,
+      "usage": "多个品牌共用的功能分类，不是 App 或品牌图标"
     }
   ],
   "pending_brand_identity": [
@@ -24955,5 +25419,6 @@
     "Microsoft": {
       "products": 47
     }
-  }
+  },
+  "category_icons": 16
 }

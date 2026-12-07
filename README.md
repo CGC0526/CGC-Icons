@@ -11,7 +11,8 @@
 
 ## 应用图标库
 
-独立的应用图标库，772 个应用或服务、1016 张图标，兼顾浅色和深色界面。
+独立的应用图标库，772 个应用或服务，以及 16 个 Surge 通用类别，共 1032 张可选图标，兼顾浅色和深色界面。
 
 - [复制应用图标库 Raw 链接](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json)
 - [预览与来源](IconSet/Qure-Color-Apps/README.md)
+- [应用图标设计与验收标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [Surge 类别预览](IconSet/Qure-Color-Apps/Surge-Category-Preview.png)
