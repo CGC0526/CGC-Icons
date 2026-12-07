@@ -2,6 +2,694 @@
   "name": "CGC 应用图标",
   "icons": [
     {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple.png"
+    },
+    {
+      "name": "Apple · 原始配色",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-original.png"
+    },
+    {
+      "name": "Apple · 彩虹",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-rainbow.png"
+    },
+    {
+      "name": "Apple · 银色",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-silver.png"
+    },
+    {
+      "name": "Apple · Spring Loaded",
+      "url": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png"
+    },
+    {
+      "name": "设置（iPhone）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSettings.png"
+    },
+    {
+      "name": "App Store",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppStore.png"
+    },
+    {
+      "name": "Apple Store",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleStore.png"
+    },
+    {
+      "name": "Apple 支持",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSupport.png"
+    },
+    {
+      "name": "Apple One",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleOne.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/iCloud.png"
+    },
+    {
+      "name": "iCloud+",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleICloudPlus.png"
+    },
+    {
+      "name": "访达 Finder",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFinder.png"
+    },
+    {
+      "name": "App 启动器（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppsLauncher.png"
+    },
+    {
+      "name": "Safari",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/Safari.png"
+    },
+    {
+      "name": "电话 Phone",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhone.png"
+    },
+    {
+      "name": "信息 Messages",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMessages.png"
+    },
+    {
+      "name": "FaceTime",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFaceTime.png"
+    },
+    {
+      "name": "Apple Mail",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMail.png"
+    },
+    {
+      "name": "联系人 Contacts",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleContacts.png"
+    },
+    {
+      "name": "Apple 日历",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCalendar.png"
+    },
+    {
+      "name": "备忘录 Notes",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNotes.png"
+    },
+    {
+      "name": "提醒事项 Reminders",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleReminders.png"
+    },
+    {
+      "name": "文件 Files",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFiles.png"
+    },
+    {
+      "name": "快捷指令 Shortcuts",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleShortcuts.png"
+    },
+    {
+      "name": "Apple 密码",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePasswords.png"
+    },
+    {
+      "name": "Apple 钱包",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWallet.png"
+    },
+    {
+      "name": "Apple Pay",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePay.png"
+    },
+    {
+      "name": "Apple 地图",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMaps.png"
+    },
+    {
+      "name": "查找 Find My",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFindMy.png"
+    },
+    {
+      "name": "Apple 天气",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWeather.png"
+    },
+    {
+      "name": "Apple 股市",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleStocks.png"
+    },
+    {
+      "name": "Apple 相机",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCamera.png"
+    },
+    {
+      "name": "Apple 照片",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png"
+    },
+    {
+      "name": "Photo Booth",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotoBooth.png"
+    },
+    {
+      "name": "Apple 时钟",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleClock.png"
+    },
+    {
+      "name": "Apple 计算器",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCalculator.png"
+    },
+    {
+      "name": "指南针 Compass",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCompass.png"
+    },
+    {
+      "name": "测距仪 Measure",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMeasure.png"
+    },
+    {
+      "name": "放大器 Magnifier",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMagnifier.png"
+    },
+    {
+      "name": "Apple 翻译",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTranslate.png"
+    },
+    {
+      "name": "语音备忘录 Voice Memos",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleVoiceMemos.png"
+    },
+    {
+      "name": "Apple 提示",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTips.png"
+    },
+    {
+      "name": "预览 Preview",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePreview.png"
+    },
+    {
+      "name": "家庭 Home",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHome.png"
+    },
+    {
+      "name": "手记 Journal",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleJournal.png"
+    },
+    {
+      "name": "无边记 Freeform",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFreeform.png"
+    },
+    {
+      "name": "Apple 邀请",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleInvites.png"
+    },
+    {
+      "name": "Image Playground",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleImagePlayground.png"
+    },
+    {
+      "name": "Siri",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri.png"
+    },
+    {
+      "name": "Siri · 经典彩色光球",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri.png"
+    },
+    {
+      "name": "隔空播放 AirPlay",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAirPlay.png"
+    },
+    {
+      "name": "Apple CarPlay",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCarPlay.png"
+    },
+    {
+      "name": "家人共享 Family Sharing",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFamilySharing.png"
+    },
+    {
+      "name": "连续互通 Continuity",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleContinuity.png"
+    },
+    {
+      "name": "Apple 健康",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHealth.png"
+    },
+    {
+      "name": "Apple 健身",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFitness-qure-Apple-Fitness.png"
+    },
+    {
+      "name": "Apple Fitness+",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness.png"
+    },
+    {
+      "name": "Apple Fitness+ · 字标",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-Letter.png"
+    },
+    {
+      "name": "Apple Fitness+ · 经典跑步标",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness.png"
+    },
+    {
+      "name": "Apple Watch",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatch.png"
+    },
+    {
+      "name": "Apple Research",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHealthResearch.png"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusic.png"
+    },
+    {
+      "name": "Apple Music · 白底备选",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AppleMusic-previous-frame.png"
+    },
+    {
+      "name": "Apple Music · 旧版无底",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/AppleMusic.png"
+    },
+    {
+      "name": "Apple Music 古典乐",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicClassical.png"
+    },
+    {
+      "name": "Apple Podcasts",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePodcasts.png"
+    },
+    {
+      "name": "Apple TV",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTV.png"
+    },
+    {
+      "name": "Apple TV · TV+ 旧标",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleTV-qure-Apple-TV-Plus.png"
+    },
+    {
+      "name": "Apple TV Remote",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTVRemote.png"
+    },
+    {
+      "name": "Apple News",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNews-qure-Apple-News.png"
+    },
+    {
+      "name": "Apple News+",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNewsPlus.png"
+    },
+    {
+      "name": "Apple Sports",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSports.png"
+    },
+    {
+      "name": "Apple Games",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleGames.png"
+    },
+    {
+      "name": "Apple Arcade",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleArcade.png"
+    },
+    {
+      "name": "Apple Books",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBooks.png"
+    },
+    {
+      "name": "iTunes Store",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleiTunesStore.png"
+    },
+    {
+      "name": "iTunes Remote",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleiTunesRemote.png"
+    },
+    {
+      "name": "Shazam",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Shazam.png"
+    },
+    {
+      "name": "Shazam 音乐识别（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleShazamWatch.png"
+    },
+    {
+      "name": "Apple Music for Artists",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png"
+    },
+    {
+      "name": "Beats Pill⁺",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBeatsPill.png"
+    },
+    {
+      "name": "Apple Creator Studio",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCreatorStudio.png"
+    },
+    {
+      "name": "Pages 文稿",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePages.png"
+    },
+    {
+      "name": "Numbers 表格",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNumbers.png"
+    },
+    {
+      "name": "Keynote 讲演",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleKeynote.png"
+    },
+    {
+      "name": "iMovie",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleiMovie.png"
+    },
+    {
+      "name": "GarageBand",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleGarageBand.png"
+    },
+    {
+      "name": "Final Cut Pro",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFinalCutPro.png"
+    },
+    {
+      "name": "Final Cut Camera",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFinalCutCamera.png"
+    },
+    {
+      "name": "Logic Pro",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleLogicPro.png"
+    },
+    {
+      "name": "Logic Remote",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleLogicRemote.png"
+    },
+    {
+      "name": "Motion",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMotion.png"
+    },
+    {
+      "name": "Compressor",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCompressor.png"
+    },
+    {
+      "name": "MainStage",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMainStage.png"
+    },
+    {
+      "name": "Pixelmator Pro",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePixelmatorPro.png"
+    },
+    {
+      "name": "Pixelmator Classic",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePixelmatorClassic.png"
+    },
+    {
+      "name": "Photomator",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotomator.png"
+    },
+    {
+      "name": "Swift Playground",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSwiftPlayground.png"
+    },
+    {
+      "name": "Xcode",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleXcode.png"
+    },
+    {
+      "name": "TestFlight",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/TestFlight.png"
+    },
+    {
+      "name": "TestFlight · 原始配色",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-original.png"
+    },
+    {
+      "name": "TestFlight · 白底彩标",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-light.png"
+    },
+    {
+      "name": "TestFlight · 蓝色圆形",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TestFlight-qure-TestFlight-2.png"
+    },
+    {
+      "name": "TestFlight · 蓝色圆形线稿",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TestFlight-qure-TestFlight-1.png"
+    },
+    {
+      "name": "Apple Developer",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDeveloper.png"
+    },
+    {
+      "name": "App Store Connect",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png"
+    },
+    {
+      "name": "Apple Configurator",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleConfigurator.png"
+    },
+    {
+      "name": "Transporter",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTransporter.png"
+    },
+    {
+      "name": "Apple Remote Desktop",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleRemoteDesktop.png"
+    },
+    {
+      "name": "Apple 课堂",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleClassroom.png"
+    },
+    {
+      "name": "Apple 课业",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSchoolwork.png"
+    },
+    {
+      "name": "Apple Business",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBusiness.png"
+    },
+    {
+      "name": "AirPort 实用工具",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAirPortUtility.png"
+    },
+    {
+      "name": "Apple Vision Pro",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleVisionPro.png"
+    },
+    {
+      "name": "空间图库 Spatial Gallery",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSpatialGallery.png"
+    },
+    {
+      "name": "Reality Composer",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleRealityComposer.png"
+    },
+    {
+      "name": "Apple Immersive Video Utility",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleImmersiveVideoUtility.png"
+    },
+    {
+      "name": "体能训练 Workout",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchWorkout.png"
+    },
+    {
+      "name": "心率（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchHeartRate.png"
+    },
+    {
+      "name": "心电图 ECG",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchECG.png"
+    },
+    {
+      "name": "睡眠（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchSleep.png"
+    },
+    {
+      "name": "生命体征 Vitals",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchVitals.png"
+    },
+    {
+      "name": "经期跟踪 Cycle Tracking",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchCycle.png"
+    },
+    {
+      "name": "噪声 Noise",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchNoise.png"
+    },
+    {
+      "name": "正念 Mindfulness",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchMindfulness.png"
+    },
+    {
+      "name": "潮汐 Tides",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchTides.png"
+    },
+    {
+      "name": "水深 Depth",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchDepth.png"
+    },
+    {
+      "name": "用药（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchMedications.png"
+    },
+    {
+      "name": "血氧（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchBloodOxygen.png"
+    },
+    {
+      "name": "对讲机 Walkie-Talkie",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchWalkieTalkie.png"
+    },
+    {
+      "name": "相机遥控器",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchCameraRemote.png"
+    },
+    {
+      "name": "广播（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchRadio.png"
+    },
+    {
+      "name": "正在播放（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchNowPlaying.png"
+    },
+    {
+      "name": "计时器（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchTimers.png"
+    },
+    {
+      "name": "秒表（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchStopwatch.png"
+    },
+    {
+      "name": "闹钟（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchAlarms.png"
+    },
+    {
+      "name": "世界时钟（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchWorldClock.png"
+    },
+    {
+      "name": "查找联系人（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchFindPeople.png"
+    },
+    {
+      "name": "查找设备（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchFindDevices.png"
+    },
+    {
+      "name": "查找物品（Apple Watch）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchFindItems.png"
+    },
+    {
+      "name": "拟我表情 Memoji",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchMemoji.png"
+    },
+    {
+      "name": "警笛 Siren",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleWatchSiren.png"
+    },
+    {
+      "name": "活动监视器 Activity Monitor",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleActivityMonitor.png"
+    },
+    {
+      "name": "音频 MIDI 设置",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAudioMIDI.png"
+    },
+    {
+      "name": "Automator",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAutomator.png"
+    },
+    {
+      "name": "蓝牙文件交换",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBluetoothFileExchange.png"
+    },
+    {
+      "name": "启动转换助理",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBootCampAssistant.png"
+    },
+    {
+      "name": "国际象棋（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleChess.png"
+    },
+    {
+      "name": "ColorSync 实用工具",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleColorSync.png"
+    },
+    {
+      "name": "控制台 Console",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleConsole.png"
+    },
+    {
+      "name": "目录实用工具",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDirectoryUtility.png"
+    },
+    {
+      "name": "磁盘工具 Disk Utility",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDiskUtility.png"
+    },
+    {
+      "name": "DVD 播放器",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDVDPlayer.png"
+    },
+    {
+      "name": "字体册 Font Book",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFontBook.png"
+    },
+    {
+      "name": "Grapher",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleGrapher.png"
+    },
+    {
+      "name": "图像捕捉 Image Capture",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleImageCapture.png"
+    },
+    {
+      "name": "iPhone 镜像",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleIPhoneMirroring.png"
+    },
+    {
+      "name": "迁移助理",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMigrationAssistant.png"
+    },
+    {
+      "name": "打印中心（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePrintCenter.png"
+    },
+    {
+      "name": "QuickTime Player",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleQuickTime.png"
+    },
+    {
+      "name": "屏幕共享（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScreenSharing.png"
+    },
+    {
+      "name": "截屏（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScreenshot.png"
+    },
+    {
+      "name": "脚本编辑器",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScriptEditor.png"
+    },
+    {
+      "name": "便笺 Stickies",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleStickies.png"
+    },
+    {
+      "name": "系统信息（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSystemInformation.png"
+    },
+    {
+      "name": "系统设置（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSystemSettings.png"
+    },
+    {
+      "name": "终端 Terminal",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTerminal.png"
+    },
+    {
+      "name": "文本编辑 TextEdit",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTextEdit.png"
+    },
+    {
+      "name": "VoiceOver 实用工具",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleVoiceOverUtility.png"
+    },
+    {
+      "name": "词典（Mac）",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDictionary.png"
+    },
+    {
+      "name": "数码测色计",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDigitalColorMeter.png"
+    },
+    {
       "name": "Google",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/Google.png"
     },
@@ -1190,22 +1878,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-light.png"
     },
     {
-      "name": "Apple Music",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/AppleMusic.png"
-    },
-    {
-      "name": "Apple Music · 白底备选",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AppleMusic-previous-frame.png"
-    },
-    {
-      "name": "Apple TV",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/AppleTV.png"
-    },
-    {
-      "name": "Apple TV · TV+ 旧标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleTV-qure-Apple-TV-Plus.png"
-    },
-    {
       "name": "Deezer",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Deezer.png"
     },
@@ -1228,10 +1900,6 @@
     {
       "name": "SoundCloud",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/SoundCloud.png"
-    },
-    {
-      "name": "Shazam",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Shazam.png"
     },
     {
       "name": "Steam",
@@ -1432,74 +2100,6 @@
     {
       "name": "AliExpress",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AliExpress.png"
-    },
-    {
-      "name": "Apple",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple.png"
-    },
-    {
-      "name": "Apple · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-original.png"
-    },
-    {
-      "name": "Apple · 彩虹",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-rainbow.png"
-    },
-    {
-      "name": "Apple · 银色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Apple-silver.png"
-    },
-    {
-      "name": "Apple · Spring Loaded",
-      "url": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png"
-    },
-    {
-      "name": "Apple 健身",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitness-qure-Apple-Fitness.png"
-    },
-    {
-      "name": "Apple Fitness+",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness.png"
-    },
-    {
-      "name": "Apple Fitness+ · 字标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-Letter.png"
-    },
-    {
-      "name": "Apple News",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleNews-qure-Apple-News.png"
-    },
-    {
-      "name": "Siri",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri.png"
-    },
-    {
-      "name": "iCloud",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/iCloud.png"
-    },
-    {
-      "name": "App Store",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AppStore.png"
-    },
-    {
-      "name": "TestFlight",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight.png"
-    },
-    {
-      "name": "TestFlight · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-original.png"
-    },
-    {
-      "name": "TestFlight · 白底彩标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-light.png"
-    },
-    {
-      "name": "TestFlight · 蓝色圆形",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TestFlight-qure-TestFlight-2.png"
-    },
-    {
-      "name": "TestFlight · 蓝色圆形线稿",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TestFlight-qure-TestFlight-1.png"
     },
     {
       "name": "Slack",
@@ -2694,10 +3294,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Loom.png"
     },
     {
-      "name": "Apple Podcasts",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/ApplePodcasts.png"
-    },
-    {
       "name": "Audible",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Audible.png"
     },
@@ -2836,10 +3432,6 @@
     {
       "name": "Firefox · 原始配色",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/FirefoxBrowser.png"
-    },
-    {
-      "name": "Safari",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Safari.png"
     },
     {
       "name": "Brave",
