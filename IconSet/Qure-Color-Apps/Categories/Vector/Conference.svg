@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="512" height="512"><rect x="1.5" y="1.5" width="21" height="21" rx="4.2" fill="#4F60A5"/><g fill="none" stroke="#FFF" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"><rect x="4.3" y="7.4" width="10.3" height="9.2" rx="2"/><path d="m14.7 10.7 4.9-2.7v8l-4.9-2.7" fill="none"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100"><defs>
+<linearGradient id="coin" x1="0" x2="1" y2="1"><stop stop-color="#FAC271"/><stop offset="1" stop-color="#E98C34"/></linearGradient>
+<linearGradient id="card" x1="0" x2="1" y2="1"><stop stop-color="#50D6AA"/><stop offset="0.56" stop-color="#24B18B"/><stop offset="1" stop-color="#0D7966"/></linearGradient>
+<linearGradient id="cloud" x1="0" x2=".5" y2="1"><stop stop-color="#69D5F3"/><stop offset=".6" stop-color="#369BE1"/><stop offset="1" stop-color="#387BDD"/></linearGradient>
+<linearGradient id="cam" x1="0" x2="1" y2="1"><stop stop-color="#B17CF7"/><stop offset=".55" stop-color="#885DE2"/><stop offset="1" stop-color="#6744C7"/></linearGradient>
+<linearGradient id="receiver" x1="0" x2="1" y2="1"><stop stop-color="#4CC1B9"/><stop offset=".56" stop-color="#239C9D"/><stop offset="1" stop-color="#167B81"/></linearGradient>
+</defs>
+<path d="m65 43 16-9.4a5 5 0 0 1 7.5 4.3V63a5 5 0 0 1-7.5 4.3L65 58Z" fill="#DC79A6"/>
+<rect x="10" y="27" width="57.5" height="48" rx="10.5" fill="url(#cam)"/>
+<circle cx="39" cy="51" r="13" fill="#4A348B"/>
+<circle cx="39" cy="51" r="9.1" fill="#CAAFF2"/>
+<circle cx="36.8" cy="48.5" r="2.35" fill="#FFF5FC"/>
+<circle cx="54" cy="38" r="1.6" fill="#B7A289"/></svg>

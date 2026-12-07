@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="512" height="512"><rect x="1.5" y="1.5" width="21" height="21" rx="4.2" fill="#3863B6"/><g fill="none" stroke="#FFF" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 8.1c2.2-2.4 6.1-2.4 8.3 0m-6.4 2c1.3-1.3 3.3-1.3 4.6 0m-2.3 2h.1M7.2 8.7l2.3 2.1a1 1 0 0 1 .1 1.4l-1 1.2a10.4 10.4 0 0 0 3 3.1l1.3-1a1 1 0 0 1 1.4 0l2.2 2.1a1 1 0 0 1 0 1.5c-1 1.1-2.4 1.4-4 .8-3.7-1.3-6.6-4.2-7.8-7.8-.5-1.5-.2-2.8.8-3.6a1 1 0 0 1 1.7.2Z" fill="none"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100"><defs>
+<linearGradient id="coin" x1="0" x2="1" y2="1"><stop stop-color="#FAC271"/><stop offset="1" stop-color="#E98C34"/></linearGradient>
+<linearGradient id="card" x1="0" x2="1" y2="1"><stop stop-color="#50D6AA"/><stop offset="0.56" stop-color="#24B18B"/><stop offset="1" stop-color="#0D7966"/></linearGradient>
+<linearGradient id="cloud" x1="0" x2=".5" y2="1"><stop stop-color="#69D5F3"/><stop offset=".6" stop-color="#369BE1"/><stop offset="1" stop-color="#387BDD"/></linearGradient>
+<linearGradient id="cam" x1="0" x2="1" y2="1"><stop stop-color="#B17CF7"/><stop offset=".55" stop-color="#885DE2"/><stop offset="1" stop-color="#6744C7"/></linearGradient>
+<linearGradient id="receiver" x1="0" x2="1" y2="1"><stop stop-color="#4CC1B9"/><stop offset=".56" stop-color="#239C9D"/><stop offset="1" stop-color="#167B81"/></linearGradient>
+</defs>
+<path d="M54.8 24.8c10.3-9.7 24.5-7.8 33.2 1.5M60.9 32.6c6.8-6.2 15.3-4.8 20.1.8" stroke="#E9A344" stroke-width="4.7" stroke-linecap="round" fill="none"/>
+<circle cx="70.7" cy="40.2" r="3.7" fill="#DA8C37"/>
+<path d="M25 24.1c2.7-1.9 4.9-1.8 7.2.1l9.7 11.4a5.5 5.5 0 0 1-.5 7.6l-5.7 4.8A42 42 0 0 0 49.4 62l5.1-5.9a5.2 5.2 0 0 1 7.4-.6l11.6 9.7c1.5 1.2 1.7 3.7.2 5.3-4.7 7.9-12 13.1-21.9 9.4C33.6 73.7 20 59.5 15.6 43.6c-2.3-8.6 2.6-16.4 10.5-20.4Z" fill="url(#receiver)"/>
+<path d="M22.2 39.8q.4-6.8 6.7-10.1" fill="none" stroke="#BCD8D1" stroke-width="1.3" stroke-linecap="round" opacity=".64"/></svg>
