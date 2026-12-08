@@ -9782,7 +9782,7 @@
       "group": "生活健康",
       "region": "海外",
       "brand_family": "Google",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-fit.svg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/3b/7b/d03b7b84-8157-5901-6766-c8e5bff0160e/logo_gfit_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Google Fit: Activity Tracker",
         "developer": "Google",
@@ -9793,10 +9793,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/3b/7b/d03b7b84-8157-5901-6766-c8e5bff0160e/logo_gfit_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "method": "dashboard-svg",
+      "method": "publisher-1024-foreground-adaptation",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleFit-Dual-Theme.png",
+      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/912a561f00a6b377615f27117bbdb15d3feb88e5/IconSet/Qure-Color-Apps/Icons/GoogleFit-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -9834,16 +9834,20 @@
       },
       "layout_review": {
         "date": "2026-12-08",
-        "kind": "边距",
-        "note": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
+        "kind": "透明重做",
+        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
         "rendered_area_px": [
           54,
-          54,
+          86,
           458,
-          458
+          426
         ],
         "visible_span_px": 404
-      }
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ]
     },
     {
       "app": "GoogleHealthFitbit",
@@ -10196,7 +10200,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Google",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/40/88/e4408809-9a47-bec4-9087-0bd49d8dca94/logo_ads_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/40/88/e4408809-9a47-bec4-9087-0bd49d8dca94/logo_ads_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Google Ads",
         "developer": "Google",
@@ -10207,10 +10211,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/40/88/e4408809-9a47-bec4-9087-0bd49d8dca94/logo_ads_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "method": "publisher-mark-unframed",
+      "method": "publisher-1024-foreground-adaptation",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleAds-Dual-Theme.png",
+      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/912a561f00a6b377615f27117bbdb15d3feb88e5/IconSet/Qure-Color-Apps/Icons/GoogleAds-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -10244,16 +10248,20 @@
       },
       "layout_review": {
         "date": "2026-12-08",
-        "kind": "边距",
-        "note": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
+        "kind": "透明重做",
+        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
         "rendered_area_px": [
-          59,
-          71,
-          453,
+          54,
+          72,
+          458,
           440
         ],
-        "visible_span_px": 394
-      }
+        "visible_span_px": 404
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ]
     },
     {
       "app": "GoogleAnalytics",
@@ -10670,7 +10678,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Google",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/10/ea/0410ea1e-4c18-40a8-853f-74785ee52738/endpoint-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/10/ea/0410ea1e-4c18-40a8-853f-74785ee52738/endpoint-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Google Device Policy",
         "developer": "Google",
@@ -10681,10 +10689,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/10/ea/0410ea1e-4c18-40a8-853f-74785ee52738/endpoint-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
       },
-      "method": "publisher-mark-unframed",
+      "method": "publisher-1024-foreground-adaptation",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleDevicePolicy-Dual-Theme.png",
+      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/912a561f00a6b377615f27117bbdb15d3feb88e5/IconSet/Qure-Color-Apps/Icons/GoogleDevicePolicy-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -10718,16 +10726,20 @@
       },
       "layout_review": {
         "date": "2026-12-08",
-        "kind": "边距",
-        "note": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
+        "kind": "透明重做",
+        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
         "rendered_area_px": [
-          62,
-          79,
-          450,
-          433
+          61,
+          96,
+          451,
+          415
         ],
-        "visible_span_px": 388
-      }
+        "visible_span_px": 390
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ]
     },
     {
       "app": "GooglePlay",
