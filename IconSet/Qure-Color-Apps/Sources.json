@@ -3699,15 +3699,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/8c804b5a-515d-4ee0-918a-979ddd3b4151"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSystemSettings.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleSystemSettings.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/System%20Settings.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -3715,7 +3715,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSystemSettings.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleTerminal",
@@ -3728,15 +3739,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/60a325a4-3f45-4e08-b086-21922d8ecabd"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTerminal.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleTerminal.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Terminal.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -3744,7 +3755,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTerminal.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleNews",
@@ -7129,15 +7151,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/0c968db4-08d5-4434-aa5a-fe01f2a645e9"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleActivityMonitor.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleActivityMonitor.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Activity%20Monitor.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7145,7 +7167,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleActivityMonitor.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleAudioMIDI",
@@ -7158,15 +7191,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/5bb85f1d-9dd3-444f-a057-b8930dc1f98a"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAudioMIDI.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleAudioMIDI.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Audio%20MIDI%20Setup.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7174,7 +7207,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAudioMIDI.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleAutomator",
@@ -7187,15 +7231,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/cb4034e8-f4af-485a-9793-1c9c9049f738"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAutomator.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleAutomator.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Automator.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7203,7 +7247,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAutomator.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleBluetoothFileExchange",
@@ -7216,15 +7271,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/a4b30a96-2aa8-4758-af43-ef80f6bfb843"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBluetoothFileExchange.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleBluetoothFileExchange.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Bluetooth%20File%20Exchange.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7232,7 +7287,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBluetoothFileExchange.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleBootCampAssistant",
@@ -7245,15 +7311,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/03e44f68-1ec6-4a10-8d05-01691dc37c3b"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBootCampAssistant.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleBootCampAssistant.png",
+      "source": "https://raw.githubusercontent.com/DocSystem/bigsur-icons-for-catalina/14b8c406db69f6c48639e8dfd91b4c4e1cc9bf84/Applications/Boot%20Camp%20Assistant.icns",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-boot-camp-icon-extract",
+      "treatment": "从 macOS 原生 .icns 提取 1024px 原层，核对官方支持页同款的四窗格和双硬盘外形；保持配色及原比例，居中置于 512px 透明画布。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7261,7 +7327,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleBootCampAssistant.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleChess",
@@ -7274,15 +7351,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/8e165a35-6f82-4499-9b0f-49494d54e391"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleChess.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleChess.png",
+      "source": "https://raw.githubusercontent.com/ljmng7/macOS27-system-icons/c03342132fb319167d66dfbc693b72330d277ed3/Application%20Icons/Chess.icon/Assets/chs0000_comp_v028_Knight_2kSq-P3.1001.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-macos27-native-chess-layer-recomposition",
+      "treatment": "采用 macOS 27 系统包提取的原生银色马头层，按 Apple 官方支持图的棋盘色调、原位置和原大小重合成；不换回 macOS Tahoe 的棕色版本。不是原生已合成的高清整图。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7290,7 +7367,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleChess.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleColorSync",
@@ -7303,15 +7391,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/05854d0d-8ecb-4a6c-87f5-9b40681ef3fa"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleColorSync.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleColorSync.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/ColorSync%20Utility.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7319,7 +7407,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleColorSync.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleConsole",
@@ -7332,15 +7431,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/0fb14d18-6a53-4b97-852e-887fe4803087"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleConsole.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleConsole.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Console.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7348,7 +7447,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleConsole.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleDirectoryUtility",
@@ -7361,15 +7471,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/353c508e-ccb7-487e-b176-2be37adda2e3"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDirectoryUtility.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleDirectoryUtility.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/CoreServices/Applications/Directory%20Utility.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7377,7 +7487,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDirectoryUtility.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleDiskUtility",
@@ -7390,15 +7511,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/686768b7-9c9d-46e0-9815-d22a348bbf81"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDiskUtility.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleDiskUtility.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Disk%20Utility.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "cross-checked-native-macos-system-icon-export",
+      "treatment": "采用从 macOS Tahoe 原生系统导出的 1024px 图，与 Apple 官方支持页同款逐项对照，保留主体构形和色系；去掉导出阴影，沿用原 480px 图标宽高和居中，深浅底 104px 核对。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7406,7 +7527,18 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDiskUtility.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleDVDPlayer",
@@ -7419,15 +7551,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/17f9be15-3bdd-47c5-90be-d4242fe4f269"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDVDPlayer.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleDVDPlayer.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/CoreServices/Applications/DVD%20Player.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7435,7 +7567,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDVDPlayer.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleFontBook",
@@ -7448,15 +7592,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/1e9d0297-3516-4e04-8b12-298d73f1a8fe"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFontBook.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleFontBook.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Font%20Book.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7464,7 +7608,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFontBook.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleGrapher",
@@ -7477,15 +7633,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/44219558-5ed3-47ca-a87e-6c38fb77a502"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleGrapher.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleGrapher.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Grapher.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7493,7 +7649,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleGrapher.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleImageCapture",
@@ -7506,15 +7674,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/45bc50b9-6f48-4c46-8374-4276289bd3fe"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleImageCapture.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleImageCapture.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Image%20Capture.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7522,7 +7690,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleImageCapture.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleMigrationAssistant",
@@ -7535,15 +7715,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/faa85f9b-aaf1-4d05-adfa-2d89c762a200"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMigrationAssistant.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleMigrationAssistant.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Migration%20Assistant.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7551,7 +7731,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMigrationAssistant.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "ApplePrintCenter",
@@ -7564,15 +7756,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/6c978107-4456-40c5-b448-35d02e996eb7"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePrintCenter.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/ApplePrintCenter.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Print%20Center.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7580,7 +7772,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePrintCenter.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleQuickTime",
@@ -7593,15 +7797,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/c62e9a53-3f82-431d-a7e0-24433735fdf3"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleQuickTime.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleQuickTime.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/QuickTime%20Player.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7609,7 +7813,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleQuickTime.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleScreenSharing",
@@ -7622,15 +7838,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/a1fa597b-304a-4578-aa07-0c149b7f6ed2"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScreenSharing.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleScreenSharing.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Screen%20Sharing.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7638,7 +7854,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScreenSharing.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleScreenshot",
@@ -7651,15 +7879,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/d9e51787-3a5d-4b07-a9d1-1f52feb690ed"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScreenshot.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleScreenshot.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Screenshot.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7667,7 +7895,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScreenshot.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleScriptEditor",
@@ -7680,15 +7920,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/595e5aa4-f7cc-4a8e-ae2c-9572c24161ec"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScriptEditor.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleScriptEditor.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Script%20Editor.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7696,7 +7936,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleScriptEditor.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleStickies",
@@ -7709,15 +7961,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/be6a1101-be51-4bab-8b6c-486fd6208315"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleStickies.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleStickies.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Stickies.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7725,7 +7977,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleStickies.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleSystemInformation",
@@ -7738,15 +8002,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/ba740e94-c743-4152-829d-0bc5a8e2e6cc"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSystemInformation.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleSystemInformation.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/System%20Information.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7754,7 +8018,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSystemInformation.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleTextEdit",
@@ -7767,15 +8043,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/f202824b-7012-4d7f-abf9-04c8fa4dfce7"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTextEdit.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleTextEdit.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/TextEdit.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7783,7 +8059,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTextEdit.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleVoiceOverUtility",
@@ -7796,15 +8084,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/53ec2e21-5f7f-4c7f-97fa-a5242250051a"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleVoiceOverUtility.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleVoiceOverUtility.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/VoiceOver%20Utility.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7812,7 +8100,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleVoiceOverUtility.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleDictionary",
@@ -7825,15 +8125,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/12b7fd97-2618-4b6c-8a1b-b781adc97b9a"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDictionary.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleDictionary.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Dictionary.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7841,7 +8141,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDictionary.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleDigitalColorMeter",
@@ -7854,15 +8166,15 @@
         "page": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/9e7ed995-d2f3-4667-a759-814992f95b5c"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDigitalColorMeter.png",
-      "source": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/AppleDigitalColorMeter.png",
+      "source": "https://raw.githubusercontent.com/zagnut531/macOS-26-Icons/2867e67ae2f12b972fc85e56707bea4b303bdf92/Utilities/Digital%20Color%20Meter.png",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        1024,
+        1024
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "native-macos-icon-export-crosschecked-against-apple",
+      "treatment": "采用 macOS 原生图标的 1024 像素系统导出；对照 Apple 使用手册确认造型与配色一致。保留原始图案和边缘，只统一透明画布与留白。",
       "apple_platform": "macOS",
       "currency_review": {
         "date": "2026-12-07",
@@ -7870,7 +8182,19 @@
         "evidence": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/mac",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "verification_reference": "https://github.com/zagnut531/macOS-26-Icons",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleDigitalColorMeter.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Google",
@@ -16058,7 +16382,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Microsoft Loop",
         "developer": "Microsoft Corporation",
@@ -16069,10 +16393,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
-      "method": "microsoft-native-alpha",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftLoop-Dual-Theme.png",
+      "treatment": "采用同款微软 App Store 1024 PNG 的原始紫蓝渐变，不用低分辨率 PDF 图放大；维持原透明图的尺寸、位置及中心开孔，仅重做干净透明边。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/MicrosoftLoop-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -16104,7 +16428,23 @@
         ],
         "visible_span_px": 373
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "verification_reference": "https://apps.apple.com/us/app/id1637682491",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftLoop-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftPowerAutomate",
@@ -17084,7 +17424,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id719171358",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/84/a4/4a84a4cf-4794-a52b-39b5-79ca8248219a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Intune Company Portal",
         "developer": "Microsoft Corporation",
@@ -17095,10 +17435,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/84/a4/4a84a4cf-4794-a52b-39b5-79ca8248219a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftIntune-Dual-Theme.png",
+      "treatment": "以同款微软 App Store 1024 PNG 重做透明分离，移除电脑和人物轮廓留白；人物、蓝格、原蓝色层次和比例不变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/MicrosoftIntune-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -17175,7 +17515,23 @@
         "page": "https://apps.apple.com/us/app/id719171358",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftIntune.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "verification_reference": "https://apps.apple.com/us/app/id719171358",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftIntune-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "XboxFamilySettings",
@@ -19401,10 +19757,10 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://comate.baidu.com/",
-      "method": "official-brand-artwork-adapted",
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/BaiduComate.png",
+      "source": "https://comate.baidu.com/favicon.ico",
+      "method": "publisher-favicon-faithful-vector-redraw",
+      "treatment": "未找到同款高清发布文件；按官网 40px 图标描摹原几何并按原始采样重做蓝色渐变，恢复清晰边缘；不把矢量描摹标为官方高清原图。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/BaiduComate.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://comate.baidu.com/favicon.ico",
@@ -19420,7 +19776,18 @@
         "evidence": "https://comate.baidu.com/",
         "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
       },
-      "catalog_section": "AI"
+      "catalog_section": "AI",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/BaiduComate.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Anythingllm",
@@ -28759,10 +29126,10 @@
         "store": "cn",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "official-1024-native-scale-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
+      "treatment": "从官方 1024 px 白底底图重建透明遮罩，沿原有云朵和箭头的高饱和边界分离，清掉原白底染入的内圈残边；保持原尺寸布局和蓝至粉渐变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id507944293",
       "dual_theme_review": {
@@ -28820,7 +29187,7 @@
         "contrast_evidence": [
           [
             77,
-            1.0,
+            1,
             0.987
           ],
           [
@@ -28830,7 +29197,7 @@
           ],
           [
             140,
-            1.0,
+            1,
             0.986
           ],
           [
@@ -28844,7 +29211,22 @@
         "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png"
       },
-      "catalog_section": "云服务与网盘"
+      "catalog_section": "云服务与网盘",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "BaiduCloud",
@@ -30240,7 +30622,7 @@
     },
     {
       "name": "Mullvad VPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/MullvadVPN-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/MullvadVPN-Transparent.png",
       "app": "MullvadVPN",
       "style": "transparent-dual",
       "variant": "透明",
@@ -30253,14 +30635,14 @@
         "iOS"
       ],
       "region": "海外",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/67/e7/4f67e730-30dd-a1fe-ebc2-a766a1d9392c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+      "source": "https://raw.githubusercontent.com/mullvad/mullvadvpn-app/1aaa1e3ae34a136ba489dab2d0cbc346b15abcf8/graphics/icon-square.svg",
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id1488466513",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/67/e7/4f67e730-30dd-a1fe-ebc2-a766a1d9392c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "publisher-svg-background-only-removal",
+      "treatment": "直接使用官方矢量，只去深蓝底板；保留鼻子、灯白色和头盔下的原生镂空间隙；尺寸与位置沿用原透明款。",
       "layout_review": {
         "date": "2026-12-08",
         "paired_with": "Mullvad VPN",
@@ -30288,7 +30670,19 @@
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_format": "SVG",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/MullvadVPN-Transparent.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "name": "Cloudflare WARP（1.1.1.1）",
@@ -31042,7 +31436,7 @@
     },
     {
       "name": "GUI.for.Clash",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/GUIForClash.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/GUIForClash.png",
       "app": "GUIForClash",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -31057,14 +31451,25 @@
         "page": "https://github.com/GUI-for-Cores/GUI.for.Clash",
         "url": "https://raw.githubusercontent.com/GUI-for-Cores/GUI.for.Clash/2073401d7031ba8d7304ae0d4c172ab246a63971/build/appicon.png"
       },
-      "method": "official-upstream-app-icon",
+      "method": "publisher-art-on-neutral-contrast-plate",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "保留官方白猫的图案和原色，以单一中性深底托住白色主体，解决浅色背景时轮廓几乎消失的问题。深底是图标库的可读性适配，不是官方图案。",
       "source_size_px": [
         256,
         256
       ],
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/GUIForClash.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "name": "Happ",
@@ -33630,18 +34035,18 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://restream.io/",
-      "method": "official-brand-artwork-adapted",
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/RestreamBadge.png",
+      "source": "https://restream.io/images/restream-logo-600.png",
+      "method": "official-600px-brand-artwork-native-badge",
+      "treatment": "用官网页面引用的 600 px 原始品牌素材替代 48 px favicon 放大稿；保留同款黑色圆形外观与白色 R 构形，圆形外透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/RestreamBadge.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://restream.io/favicon.ico",
         "page": "https://restream.io/"
       },
       "source_size_px": [
-        48,
-        48
+        600,
+        600
       ],
       "currency_review": {
         "date": "2026-12-07",
@@ -33649,7 +34054,18 @@
         "evidence": "https://restream.io/",
         "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
       },
-      "catalog_section": "设计、摄影与创作"
+      "catalog_section": "设计、摄影与创作",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/RestreamBadge.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Splice",

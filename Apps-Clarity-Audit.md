@@ -11,7 +11,7 @@
 - Apple 4 枚：iCloud、iCloud · 透明、Apple 照片 · 透明、Apple 相机。iCloud 的云标重做抗锯齿，两版使用一致比例；照片去花瓣外围浅边；相机换用 1024 px 官方素材。iCloud 仍基于 Apple 144 px 原图，不宣称更高原生分辨率。
 - Microsoft 9 枚：Microsoft SharePoint · 透明、Microsoft Defender 原版与透明版、Microsoft Azure · 透明、Microsoft Planner 原版与透明版、Link to Windows · 透明、Windows App 原版与透明版。采用对应 Microsoft 发布的 1024 px 素材，去掉透明标志的残白，保留构形和颜色。截图中的蓝色四格是 Windows App，不是 Windows 11 的独立系统标志。
 
-## 本轮发现，尚未动这些图标
+## 第一轮发现的其余问题（后续处理见文末）
 
 - **透明边缘优先复核：** Microsoft Loop · 透明的边缘不连续；Intune Company Portal · 透明的底缘有一道残白；天翼云盘 · 透明的内圈有不规则浅边。这三款的白底原版更清楚。
 - **适用底色限制：** Mullvad VPN · 透明在浅底上有疑似去底留下的浅线，需要和同源基版核对；GUI.for.Clash 是白色主体，在白底上辨识度低，不是原图模糊。
@@ -52,3 +52,19 @@
 | 数码测色计 | 60×60 |
 | 文心快码 Comate | 40×40 |
 | Restream | 48×48 |
+
+## 后续修复结果 · 2026-12-08
+
+共处理上面记录的 **38 枚**图标，**35 枚**有改善并更新到应用图标库，**3 枚**保留。修复后仍按接近选择器实际尺寸的 104 px 在深浅底复查；总数、排序和未涉及的图标不变。
+
+- **28 枚 Apple 系统图标**：用可信的系统原生大尺寸导出或原生图层，逐款对照 Apple 手册。不是把原 60 px 素材直接放大。
+- **Restream**：换成官网同款 600 px 原图。
+- **文心快码 Comate**：按原有官网图标矢量描摹，保留蓝色造型和渐变，不标称官方高清原图。
+- **透明边缘**：Microsoft Loop、Intune Company Portal 和天翼云盘去残边；Mullvad VPN 从官方 SVG 仅移除底板，保留真正的镂空和原色。
+- **GUI.for.Clash**：保留官方白猫图形，用中性深色底板解决白底下轮廓消失；此底板为图标库适配。Mullvad VPN 透明款与 GUI.for.Clash 的同名更新同步到 VPN 专用图标库。
+
+**未替换的 3 枚：**
+
+- **设置（iPhone）**：Apple 界面指南的高分辨率放置图带网格，macOS 齿轮轮廓与本款 iPhone 图层不能互换；轻量锐化未改善齿轮细节，保留官方 60px 等原图。
+- **iPhone 镜像**：已核对的 Tahoe 原生 1024px 是紫底有九宫格旧图，与官方现用的蓝色双层面板明显不同；轻量锐化改善有限，保留现有图。
+- **App 启动器（Mac）**：Tahoe 原生 1024px 版排列、色调与现用官方 60px 版不同；轻量锐化无法恢复方块、搜索框内细节，保留现有图。
