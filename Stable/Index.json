@@ -1,0 +1,700 @@
+{
+  "version": 1,
+  "name": "CGC 常用策略组稳定图标",
+  "description": "可选的常用策略组图片地址。每个稳定 URL 保留一个精确版本来源；旧固定链接不删除。",
+  "icons": [
+    {
+      "id": "route-auto",
+      "name": "自动选择",
+      "path": "Stable/Icons/route-auto.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/route-auto.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Auto.png",
+      "source_type": "compatibility-original",
+      "sha": "ff2f0ac9310145c382496b947bf779fc0ec82a09"
+    },
+    {
+      "id": "route-proxy",
+      "name": "代理",
+      "path": "Stable/Icons/route-proxy.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/route-proxy.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Proxy.png",
+      "source_type": "compatibility-original",
+      "sha": "7a6528d2e245080cb205f3d7ddde1de94a569c88"
+    },
+    {
+      "id": "provider-nfcloud",
+      "name": "Nfcloud",
+      "path": "Stable/Icons/provider-nfcloud.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/provider-nfcloud.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Nfcloud.png",
+      "source_type": "compatibility-original",
+      "sha": "d85f1276a3dff863ee3eebdb2da9f8e7e41729fb"
+    },
+    {
+      "id": "route-final",
+      "name": "兜底",
+      "path": "Stable/Icons/route-final.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/route-final.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Final.png",
+      "source_type": "compatibility-original",
+      "sha": "0ef2529f5200eebe58a6bd61c762366286ef0f2e"
+    },
+    {
+      "id": "map-us",
+      "name": "美国地图",
+      "path": "Stable/Icons/map-us.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/map-us.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/United_States_Map.png",
+      "source_type": "compatibility-original",
+      "sha": "4607efda9b9e31b2e56a6aab3a44aa0edab994ac"
+    },
+    {
+      "id": "nacy",
+      "name": "NACY",
+      "path": "Stable/Icons/nacy.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/nacy.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/NACY-Policy.png",
+      "match_names": [
+        "奶昔",
+        "Nexitally"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "cd9ac82e8715ab93ce585690dc4c124544dfa0b6"
+    },
+    {
+      "id": "zzsj",
+      "name": "ZZSJ",
+      "path": "Stable/Icons/zzsj.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/zzsj.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/ZZSJ-Policy.png",
+      "match_names": [
+        "掌中世界"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "1db3c11d1965b5e12589577967d468b7ec868cea"
+    },
+    {
+      "id": "siri-ai",
+      "name": "Siri AI · 透明",
+      "path": "Stable/Icons/siri-ai.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/siri-ai.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7fce80781a726035d676639531d7f8e9db388542/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png",
+      "match_names": [
+        "Siri AI"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "11aeb599b7a828b5f505ed0541c041c4e375fa8c"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "path": "Stable/Icons/google.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/google.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Google.png",
+      "source_type": "repository-pinned",
+      "sha": "1730bbfbfe5f3a7d1d99556041cfcae91bbda02c"
+    },
+    {
+      "id": "apple-spring-loaded",
+      "name": "Apple · Spring Loaded 微光",
+      "path": "Stable/Icons/apple-spring-loaded.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/apple-spring-loaded.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3f0360adc95eb522ee180b05c6adaef6282a8023/IconSet/Qure-Color-Apps/Icons/Apple-Spring-Loaded-Gloss.png",
+      "source_type": "repository-pinned",
+      "sha": "f78235737c63cb0f10b5ee02bec5aa2593b0b887"
+    },
+    {
+      "id": "apple-account",
+      "name": "类别 · 账号服务",
+      "path": "Stable/Icons/apple-account.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/apple-account.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9ce0e6d36eebb35ae4372768265980628c16d65d/IconSet/Qure-Color-Apps/Categories/Apple-Account.png",
+      "source_type": "repository-pinned",
+      "sha": "ebf7d22d21a86f7aaa748035213dd0667f9504c9"
+    },
+    {
+      "id": "copilot",
+      "name": "Microsoft Copilot · Qure 渐变折带",
+      "path": "Stable/Icons/copilot.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/copilot.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Copilot.png",
+      "match_names": [
+        "Microsoft Copilot",
+        "Copilot"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "30bc5be6668be981e6b46b1cbf245e7a56848c75"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube · Qure 渐变播放键",
+      "path": "Stable/Icons/youtube.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/youtube.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/YouTube.png",
+      "source_type": "compatibility-original",
+      "sha": "20b18cf8ade89df8df3bd1be31434c331d0e8dfb"
+    },
+    {
+      "id": "telegram-x",
+      "name": "Telegram X",
+      "path": "Stable/Icons/telegram-x.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/telegram-x.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Telegram_X.png",
+      "source_type": "compatibility-original",
+      "sha": "eacc5530c4564cd3e0664d3372a53bd268800549"
+    },
+    {
+      "id": "x",
+      "name": "X · Qure 银色描线",
+      "path": "Stable/Icons/x.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/x.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/X.png",
+      "match_names": [
+        "X"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "fef44f2162d9dfe2fc8d9d0f6592c3221e153583"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify · Qure 兼容原图",
+      "path": "Stable/Icons/spotify.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/spotify.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Spotify.png",
+      "match_names": [
+        "Spotify"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "e56498218e79f1df823f34ea23468a26ce102151"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok · Qure 兼容原图",
+      "path": "Stable/Icons/tiktok.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/tiktok.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/TikTok_1.png",
+      "match_names": [
+        "TikTok"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "7e8082246bc58c9045fc032de4ae8d1cc57dacf7"
+    },
+    {
+      "id": "discord",
+      "name": "Discord · Qure 渐变手柄",
+      "path": "Stable/Icons/discord.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/discord.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Discord.png",
+      "source_type": "compatibility-original",
+      "sha": "c66cd9519d6265105709a69151ad90ff9292a5cb"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix · Qure 兼容原图",
+      "path": "Stable/Icons/netflix.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/netflix.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Netflix.png",
+      "match_names": [
+        "Netflix"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "e2738263e87cef66ca26d8c778b5f95dd94704db"
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+ · 经典字标",
+      "path": "Stable/Icons/disney-plus.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/disney-plus.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DisneyPlus-qure-Disney.png",
+      "match_names": [
+        "Disney+"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "dad89d85d205a158cd879bb64112bf65db67290c"
+    },
+    {
+      "id": "emby",
+      "name": "Emby · Qure 彩色",
+      "path": "Stable/Icons/emby.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/emby.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ab3d8531335e906f95e9d8046861601db12fc508/IconSet/Qure-Color-Apps/Icons/Emby-qure-Emby.png",
+      "match_names": [
+        "Emby"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "4de453a51768210fa2ebf12226294a46c1eb636d"
+    },
+    {
+      "id": "social",
+      "name": "类别 · 社交",
+      "path": "Stable/Icons/social.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/social.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Social.png",
+      "source_type": "repository-pinned",
+      "sha": "1940c5e88132353d06ead898f5f565e902595472"
+    },
+    {
+      "id": "us-media",
+      "name": "类别 · 海外影视",
+      "path": "Stable/Icons/us-media.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/us-media.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/US-Media.png",
+      "source_type": "repository-pinned",
+      "sha": "f58d99861662cb16d7bd64ed686c2a61e5226e92"
+    },
+    {
+      "id": "payment",
+      "name": "类别 · 支付",
+      "path": "Stable/Icons/payment.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/payment.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Payment.png",
+      "source_type": "repository-pinned",
+      "sha": "8c7eaee91d8d846cbc8b0a77f51502a88ca9e97a"
+    },
+    {
+      "id": "wifi-calling",
+      "name": "类别 · Wi-Fi 通话",
+      "path": "Stable/Icons/wifi-calling.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/wifi-calling.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/WiFi-Calling.png",
+      "source_type": "repository-pinned",
+      "sha": "40bdde7d357a068a8acbe1b935a3df991411aec4"
+    },
+    {
+      "id": "email",
+      "name": "类别 · 邮件",
+      "path": "Stable/Icons/email.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/email.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Email.png",
+      "source_type": "repository-pinned",
+      "sha": "b22271e2b797f3da77ce5b2735d4197b27fd2b7c"
+    },
+    {
+      "id": "cloud",
+      "name": "类别 · 云服务",
+      "path": "Stable/Icons/cloud.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/cloud.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Cloud.png",
+      "source_type": "repository-pinned",
+      "sha": "95b8924b720fa2181734e03e7604f222f222dd69"
+    },
+    {
+      "id": "productivity",
+      "name": "类别 · 效率办公",
+      "path": "Stable/Icons/productivity.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/productivity.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Productivity.png",
+      "source_type": "repository-pinned",
+      "sha": "0787664fe9e7dabf7dc48ed69d43bf055136f503"
+    },
+    {
+      "id": "conference",
+      "name": "类别 · 会议",
+      "path": "Stable/Icons/conference.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/conference.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ab86890b8490f3342e3c296c6e399c0a638dc1b5/IconSet/Qure-Color-Apps/Categories/Conference.png",
+      "source_type": "repository-pinned",
+      "sha": "ecf8ad28e342384f19dded1f2e4e9c5ada30c532"
+    },
+    {
+      "id": "dev",
+      "name": "类别 · 开发",
+      "path": "Stable/Icons/dev.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/dev.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Developer.png",
+      "source_type": "repository-pinned",
+      "sha": "21d1862f92e75d57f8dfed6239470c0309abfc2e"
+    },
+    {
+      "id": "games",
+      "name": "类别 · 游戏平台",
+      "path": "Stable/Icons/games.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/games.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8ea5e5e0e3400adc161d582a4e8a85b0ed3f649/IconSet/Qure-Color-Apps/Categories/Games.png",
+      "source_type": "repository-pinned",
+      "sha": "e4eed7e5b6c439e86ba91848cb962d09ffe7f71d"
+    },
+    {
+      "id": "crypto",
+      "name": "类别 · 数字资产",
+      "path": "Stable/Icons/crypto.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/crypto.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Crypto.png",
+      "source_type": "repository-pinned",
+      "sha": "1443cd8d3168365652ea4b06cfb21c518dfd87e8"
+    },
+    {
+      "id": "speedtest",
+      "name": "Speedtest by Ookla",
+      "path": "Stable/Icons/speedtest.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/speedtest.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Speedtest.png",
+      "source_type": "compatibility-original",
+      "sha": "3d5da74378053d407f63f3f9d78106253213325c"
+    },
+    {
+      "id": "wechat",
+      "name": "微信 WeChat · Qure 双色气泡",
+      "path": "Stable/Icons/wechat.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/wechat.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/WeChat.png",
+      "match_names": [
+        "微信 WeChat",
+        "WeChat"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "9f1cb429533e5d8ee4574eae23417a218e08c7cd"
+    },
+    {
+      "id": "ai-cn",
+      "name": "类别 · 国内 AI",
+      "path": "Stable/Icons/ai-cn.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/ai-cn.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/AI-CN.png",
+      "source_type": "repository-pinned",
+      "sha": "6da51b79957b5254b5a410e8e8d78282ea9a62e9"
+    },
+    {
+      "id": "local-media",
+      "name": "类别 · 国内影视",
+      "path": "Stable/Icons/local-media.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/local-media.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca1a156ec2132e4e5264723aa531b93d58ae35a4/IconSet/Qure-Color-Apps/Categories/Local-Media.png",
+      "source_type": "repository-pinned",
+      "sha": "c73b02e80d26757c348c23d943b347e27470c5d4"
+    },
+    {
+      "id": "local-games",
+      "name": "类别 · 国内游戏",
+      "path": "Stable/Icons/local-games.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/local-games.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8ea5e5e0e3400adc161d582a4e8a85b0ed3f649/IconSet/Qure-Color-Apps/Categories/Local-Games.png",
+      "source_type": "repository-pinned",
+      "sha": "2ad3282da85903b84b89eff0c89f2398d67ae19e"
+    },
+    {
+      "id": "flag-cn",
+      "name": "China · 配置版",
+      "path": "Stable/Icons/flag-cn.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-cn.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/China.png",
+      "match_names": [
+        "China.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "2e86f77203ce9a2b00f1121aa9502d328754ae69"
+    },
+    {
+      "id": "flag-hk",
+      "name": "Hong_Kong · 配置版",
+      "path": "Stable/Icons/flag-hk.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-hk.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Hong_Kong.png",
+      "match_names": [
+        "Hong_Kong.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "4f4be839b822b41c2339aea85b0488b315f4a5c2"
+    },
+    {
+      "id": "flag-jp",
+      "name": "Japan · 配置版",
+      "path": "Stable/Icons/flag-jp.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-jp.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/JP.png",
+      "match_names": [
+        "Japan.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "5b5e7fbe8101b25bbd99d61430eff06875ffd127"
+    },
+    {
+      "id": "flag-sg",
+      "name": "Singapore · 配置版",
+      "path": "Stable/Icons/flag-sg.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-sg.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Singapore.png",
+      "match_names": [
+        "Singapore.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "cd0198293929c4724fc65d0c6ffec80c761c88e0"
+    },
+    {
+      "id": "flag-us",
+      "name": "United_States · 配置版",
+      "path": "Stable/Icons/flag-us.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-us.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/United_States.png",
+      "match_names": [
+        "United_States.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "4d6858e406576f75438fd32eaf5c7140f06c93a5"
+    },
+    {
+      "id": "flag-tw",
+      "name": "Taiwan · 配置版",
+      "path": "Stable/Icons/flag-tw.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-tw.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/TW.png",
+      "match_names": [
+        "Taiwan.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "0b5eb80ffc3ecdb6670f944b76d276ef84065ca9"
+    },
+    {
+      "id": "flag-gb",
+      "name": "United_Kingdom · 配置版",
+      "path": "Stable/Icons/flag-gb.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-gb.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/United_Kingdom.png",
+      "match_names": [
+        "United_Kingdom.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "c4978024ad2e537e1601755b09e202a484ea93bf"
+    },
+    {
+      "id": "flag-de",
+      "name": "Germany · 配置版",
+      "path": "Stable/Icons/flag-de.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-de.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Germany.png",
+      "match_names": [
+        "Germany.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "cba790a1c703d101cac438c4353a8bdb258bab1c"
+    },
+    {
+      "id": "flag-kr",
+      "name": "Korea · 配置版",
+      "path": "Stable/Icons/flag-kr.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-kr.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Korea.png",
+      "match_names": [
+        "Korea.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "7cef8ff7f48f858aeabc4c6a17e8bf72f7d48f43"
+    },
+    {
+      "id": "flag-ca",
+      "name": "Canada · 配置版",
+      "path": "Stable/Icons/flag-ca.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-ca.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/CA.png",
+      "match_names": [
+        "Canada.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "a62782e1ed13c0f460b462eba1283af251fe9612"
+    },
+    {
+      "id": "flag-ru",
+      "name": "Russia · 配置版",
+      "path": "Stable/Icons/flag-ru.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-ru.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/RU.png",
+      "match_names": [
+        "Russia.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "b78f1267cc2d2590332f139a3648f067c6fa53f7"
+    },
+    {
+      "id": "flag-in",
+      "name": "India · 配置版",
+      "path": "Stable/Icons/flag-in.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-in.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/India.png",
+      "match_names": [
+        "India.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "06f2209a3186495cc9dc30131d591a2c336621a8"
+    },
+    {
+      "id": "flag-ie",
+      "name": "Ireland · 配置版",
+      "path": "Stable/Icons/flag-ie.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-ie.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/IE.png",
+      "match_names": [
+        "Ireland.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "f256a0a4d83a58caf39f106033c8f3fa6ddbf54f"
+    },
+    {
+      "id": "flag-ch",
+      "name": "Switzerland · 配置版",
+      "path": "Stable/Icons/flag-ch.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-ch.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/CH.png",
+      "match_names": [
+        "Switzerland.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "0b006348de8a18969ceebcaab4b8ae4df1470824"
+    },
+    {
+      "id": "flag-au",
+      "name": "Australia · 配置版",
+      "path": "Stable/Icons/flag-au.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-au.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Australia.png",
+      "match_names": [
+        "Australia.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "991e8c101596a6640ff8d7abfc443d9f71cb54ef"
+    },
+    {
+      "id": "flag-fr",
+      "name": "France · 配置版",
+      "path": "Stable/Icons/flag-fr.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-fr.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/FR.png",
+      "match_names": [
+        "France.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "00d8869fac398c8c4ca81bb97d3bd25e4c6bd07a"
+    },
+    {
+      "id": "flag-br",
+      "name": "Brazil · 配置版",
+      "path": "Stable/Icons/flag-br.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-br.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Brazil.png",
+      "match_names": [
+        "Brazil.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "46591a3b66fada558f3a9d5405fb3bde21c76ab4"
+    },
+    {
+      "id": "flag-tr",
+      "name": "Turkey · 配置版",
+      "path": "Stable/Icons/flag-tr.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-tr.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Turkey.png",
+      "match_names": [
+        "Turkey.png"
+      ],
+      "source_type": "compatibility-original",
+      "sha": "e5c5b68e131b51783fc9c84b42f1c16b2477be90"
+    },
+    {
+      "id": "flag-ar",
+      "name": "Argentina · 配置版",
+      "path": "Stable/Icons/flag-ar.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-ar.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/AR.png",
+      "match_names": [
+        "Argentina.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "1fae59395f602767a43edb87b8025b5ba876512f"
+    },
+    {
+      "id": "flag-nl",
+      "name": "Netherlands · 配置版",
+      "path": "Stable/Icons/flag-nl.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-nl.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/NL.png",
+      "match_names": [
+        "Netherlands.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "27f7177992f7b46b4b1c63922d359af7c9a7bafc"
+    },
+    {
+      "id": "flag-se",
+      "name": "Sweden · 配置版",
+      "path": "Stable/Icons/flag-se.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-se.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/SE.png",
+      "match_names": [
+        "Sweden.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "9ba2d5fe439f3708219d589c08ae45c70853a056"
+    },
+    {
+      "id": "flag-at",
+      "name": "Austria · 配置版",
+      "path": "Stable/Icons/flag-at.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-at.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/AT.png",
+      "match_names": [
+        "Austria.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "90851bef37a4a535430b2b94bbef24a4d46a23e6"
+    },
+    {
+      "id": "flag-hu",
+      "name": "Hungary · 配置版",
+      "path": "Stable/Icons/flag-hu.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-hu.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/HU.png",
+      "match_names": [
+        "Hungary.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "ffa8a6080ad27e791c88d9d557f73864fa0216f3"
+    },
+    {
+      "id": "flag-bg",
+      "name": "Bulgaria · 配置版",
+      "path": "Stable/Icons/flag-bg.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-bg.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/BG.png",
+      "match_names": [
+        "Bulgaria.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "ef72ea8f70a05f865f001b220c05932a3e320c72"
+    },
+    {
+      "id": "flag-ae",
+      "name": "United_Arab_Emirates · 配置版",
+      "path": "Stable/Icons/flag-ae.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-ae.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/AE.png",
+      "match_names": [
+        "United_Arab_Emirates.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "3e97fb7e9b934752080bed42e84734db47d07d1d"
+    },
+    {
+      "id": "flag-id",
+      "name": "Indonesia · 配置版",
+      "path": "Stable/Icons/flag-id.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-id.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/ID.png",
+      "match_names": [
+        "Indonesia.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "bbd8ce4cf4344ed76d7f164ca8c9cc454f448b01"
+    },
+    {
+      "id": "flag-cl",
+      "name": "Chile · 配置版",
+      "path": "Stable/Icons/flag-cl.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/flag-cl.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/064181754af1f44e2a036db340b5b41f441fa938/IconSet/Qure-Color-Area-Extended/Flags/CL.png",
+      "match_names": [
+        "Chile.png"
+      ],
+      "source_type": "repository-pinned",
+      "sha": "f92c876b9afd338daea11902b61e904c13d76383"
+    }
+  ]
+}

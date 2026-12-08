@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="按名称与分类查找 CGC Icons 的应用、VPN 和地区旗帜，预览不同版本并复制图标链接。">
+<meta name="color-scheme" content="light dark">
+<title>CGC Icons · 图标库</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f3f9;--plane:#fff;--muted-plane:#f1f1f9;--ink:#18182b;--muted:#545570;--border:#dbdced;--accent:#4d3ac6;--accent-soft:#ebe8ff;--purple:#b9aafa;--hero:#1b1740;--heroText:#e7e1ff;--teal:#8ee8dc;--tile:#f2f2ff;--load:#ececf7;--shadow:0 7px 24px #2517530c}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#141321;--plane:#222134;--muted-plane:#29273e;--ink:#f5f0ff;--muted:#bab6d3;--border:#3d3856;--accent:#c1b5ff;--accent-soft:#383052;--tile:#2d294a;--load:#2e2b47;--shadow:none}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141321;--plane:#222134;--muted-plane:#29273e;--ink:#f5f0ff;--muted:#bab6d3;--border:#3d3856;--accent:#c1b5ff;--accent-soft:#383052;--tile:#2d294a;--load:#2e2b47;--shadow:none}
+:root[data-theme=light]{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--accent)}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}.shell{max-width:73rem;margin:auto;padding:0 clamp(1rem,3vw,2rem)}.mast{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.85rem 0}.word{font-weight:750;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.55rem}.brand-mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.5rem;background:var(--accent);color:var(--plane);font-size:.85rem;font-weight:800}.mast nav{display:flex;align-items:center;gap:.55rem}.mast nav a{font-size:.88rem;color:var(--muted);text-decoration:none}.subtle{border:1px solid var(--border);border-radius:.55rem;color:var(--ink);background:var(--plane);padding:.35rem .65rem}.hero{display:grid;grid-template-columns:1fr minmax(11rem,19rem);align-items:center;gap:1rem;overflow:hidden;position:relative;background:radial-gradient(ellipse at 90% 45%,#383075 5%,transparent 56%),var(--hero);border-radius:1.15rem;color:#fff;padding:clamp(1.25rem,4vw,3.2rem)}.hero h1{font-size:clamp(2.1rem,6vw,4.45rem);letter-spacing:-.06em;line-height:1.02;margin:.15rem 0 .66rem}.hero p{margin:0;max-width:39ch;color:var(--heroText)}.eyebrow{margin:0;color:var(--teal);font-size:.77rem;letter-spacing:.12em;font-weight:750}.metrics{margin:1.25rem 0 0;display:flex;gap:.4rem 1rem;flex-wrap:wrap;color:var(--heroText);font-size:.84rem}.metrics strong{color:white;font-weight:800}.montage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;max-width:17rem;transform:rotate(-7deg);padding:.4rem}.montage span{aspect-ratio:1;display:grid;place-items:center;border-radius:.78rem;border:1px solid #a998ff44;background:#ffffff11}.montage span:nth-child(3n+2){background:#ffffff20}.montage img{width:66%;height:66%;object-fit:contain}.work{margin:1.1rem 0 0}.controls{background:var(--plane);border:1px solid var(--border);border-radius:1rem;padding:.9rem;box-shadow:var(--shadow)}.search{display:flex;align-items:center;gap:.7rem;background:var(--muted-plane);border:1px solid var(--border);border-radius:.7rem;padding:.7rem .85rem}.search svg{color:var(--accent);flex:none}.search input{border:0;background:transparent;color:var(--ink);flex:1;min-width:0;outline:none;padding:.05rem}.search:focus-within{outline:2px solid var(--accent);outline-offset:2px}.filters{display:flex;gap:.5rem;flex-wrap:wrap;align-items:end;margin-top:.8rem}.tabset{display:flex;gap:.28rem;flex-wrap:wrap;margin-right:auto}.tabset button{border:1px solid var(--border);border-radius:.58rem;background:var(--plane);padding:.44rem .64rem;min-height:2.4rem;color:var(--muted)}.tabset [aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:750}.field{display:grid;gap:.15rem;font-size:.8rem;color:var(--muted)}.field select{padding:.38rem .55rem;min-height:2.35rem;max-width:100%;border:1px solid var(--border);border-radius:.55rem;color:var(--ink);background:var(--plane);font-size:.91rem}.catalogbar{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin:1.05rem 0 .65rem}.status{margin:0;color:var(--muted);font-size:.9rem}.catalogbar details{position:relative;color:var(--muted);font-size:.9rem}.catalogbar summary{cursor:pointer}.imports{position:absolute;z-index:2;right:0;top:1.75rem;display:grid;min-width:13rem;gap:.35rem;background:var(--plane);border:1px solid var(--border);border-radius:.7rem;padding:.7rem;box-shadow:var(--shadow)}.imports button{text-align:left}.notice{background:var(--accent-soft);color:var(--ink);border:1px solid var(--border);padding:.6rem .8rem;border-radius:.55rem;font-size:.9rem;margin:0 0 .65rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.65rem}.card{position:relative;display:grid;grid-template-rows:4.7rem minmax(2.8rem,auto) auto;gap:.26rem;text-align:left;padding:.72rem;background:var(--plane);color:var(--ink);border:1px solid var(--border);border-radius:.84rem;box-shadow:var(--shadow);min-width:0}.card:hover{border-color:var(--accent)}.art{display:grid;place-items:center;border-radius:.63rem;background:var(--tile);position:relative}.art img{width:3.7rem;height:3.7rem;object-fit:contain}.frame.dark{background:#252527}.frame.light{background:#fff}.count{position:absolute;right:.28rem;top:.3rem;border-radius:.45rem;background:var(--plane);color:var(--accent);padding:.05rem .34rem;font-size:.73rem;font-weight:750}.card strong{font-size:.92rem;line-height:1.35;overflow-wrap:anywhere;padding-top:.15rem}.card small{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.morewrap{text-align:center;margin:1.05rem}.more{padding:.55rem 1.2rem;border-radius:.55rem;min-height:2.6rem;border:1px solid var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:650}.empty{border:1px dashed var(--border);border-radius:.85rem;background:var(--plane);padding:2rem;text-align:center;color:var(--muted)}footer{margin:2rem 0 0;padding:1rem 0 2rem;color:var(--muted);font-size:.85rem}.dialog{width:min(45rem,calc(100% - 1.25rem));max-height:88dvh;border:1px solid var(--border);border-radius:.95rem;background:var(--plane);color:var(--ink);padding:0;box-shadow:0 22px 85px #0008}.dialog::backdrop{background:#10102093}.dlg-head{display:flex;align-items:start;justify-content:space-between;gap:.5rem;padding:.9rem 1rem;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--plane);z-index:1}.dlg-head h2{margin:0;font-size:1.25rem;line-height:1.3}.dlg-head p{margin:.15rem 0 0;font-size:.8rem;color:var(--muted)}.details{padding:.5rem 1rem 1rem}.variant{display:grid;grid-template-columns:auto 1fr;gap:.82rem;align-items:center;border-bottom:1px solid var(--border);padding:.7rem 0}.variant:last-child{border:0}.variant h3{margin:0;font-size:1rem;overflow-wrap:anywhere}.variant p{margin:.16rem 0;color:var(--muted);font-size:.79rem}.frames{display:flex;gap:.2rem}.frame{display:grid;place-items:center;border:1px solid var(--border);width:3rem;height:3rem;border-radius:.6rem}.frame img{object-fit:contain;width:2.35rem;height:2.35rem}.actions{display:flex;gap:.32rem;flex-wrap:wrap;margin-top:.4rem;align-items:center}.actions button,.actions a{font-size:.82rem;border-radius:.45rem;border:1px solid var(--border);padding:.28rem .48rem;color:var(--accent);text-decoration:none;background:var(--plane)}.actions button.primary{background:var(--accent-soft)}.toast{position:fixed;bottom:1.2rem;left:50%;transform:translateX(-50%);z-index:10;width:max-content;max-width:calc(100% - 2rem);background:#211a47;color:white;border:1px solid #ffffff25;padding:.65rem .9rem;border-radius:.62rem;box-shadow:0 5px 24px #0004}.skip{position:absolute;top:1rem;left:-10000px}.skip:focus{left:1rem;padding:.55rem;background:var(--plane);z-index:4}
+@media(max-width:40rem){.hero{grid-template-columns:minmax(0,1fr) minmax(5rem,8rem);gap:.35rem}.montage{gap:.25rem}.montage span{border-radius:.35rem}.montage span:nth-child(n+7){display:none}.hero p{font-size:.9rem}.metrics{font-size:.77rem;gap:.28rem .6rem}.mast nav a{font-size:.8rem}.filters .tabset{width:100%}.field{flex:1;min-width:0}.grid{grid-template-columns:repeat(auto-fill,minmax(8rem,1fr));gap:.5rem}.card{padding:.55rem;grid-template-rows:4.25rem minmax(2.65rem,auto) auto}.art img{width:3.4rem;height:3.4rem}.details{padding:.3rem .7rem .7rem}.variant{gap:.48rem}.frame{width:2.35rem;height:2.35rem}.frame img{width:1.95rem;height:1.95rem}}@media(max-width:22rem){.hero{grid-template-columns:1fr}.montage{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#search">跳到图标搜索</a>
+<div class="shell">
+<header class="mast">
+<a class="word" href="./"><span class="brand-mark" aria-hidden="true">CGC</span>CGC Icons</a>
+<nav aria-label="仓库链接"><a href="https://github.com/CGC0526/CGC-Icons">GitHub</a><button class="subtle" id="theme" type="button">跟随系统</button></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div><p class="eyebrow">CGC 图标索引</p><h1 id="title">浏览图标库</h1><p>按中英文名称、简称或分类找图标。同步查看同款变体，挑好后直接复制链接。</p><div class="metrics" id="metrics" aria-label="图标数量">正在读取图标库…</div></div>
+<div class="montage" id="montage" aria-hidden="true"></div>
+</section>
+<section class="work" aria-labelledby="catalog-title">
+<h2 id="catalog-title" hidden>图标目录</h2>
+<div class="controls">
+<label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.4" stroke="currentColor" stroke-width="1.8"/><path d="m15.4 15.4 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" aria-label="搜索图标" placeholder="搜 NACY、掌中世界、CS2…" autocomplete="off" spellcheck="false"></label>
+<div class="filters">
+<div class="tabset" aria-label="选择图标集" id="collections">
+<button type="button" data-set="apps" aria-pressed="true">应用与策略</button><button type="button" data-set="vpn" aria-pressed="false">VPN</button><button type="button" data-set="flags" aria-pressed="false">旗帜</button>
+</div>
+<label class="field">分类<select id="category"><option value="">全部分类</option></select></label>
+<label class="field">版本<select id="variant"><option value="">全部版本</option><option value="primary">默认款</option><option value="transparent">透明版</option><option value="alternate">其他备选</option></select></label>
+</div>
+</div>
+<div class="catalogbar"><p id="status" class="status" role="status" aria-live="polite">正在加载…</p><details><summary>复制导入索引</summary><div id="imports" class="imports"></div></details></div>
+<p class="notice" id="notice" hidden></p>
+<div id="grid" class="grid"></div><div id="empty" class="empty" hidden></div>
+<div class="morewrap"><button type="button" id="more" class="more" hidden>显示更多图标</button></div>
+<noscript><p>搜索功能需要 JavaScript。可以直接打开 <a href="https://github.com/CGC0526/CGC-Icons/blob/main/Apps-Categories.md">GitHub 分类目录</a>。</p></noscript>
+</section>
+</main>
+<footer>固定链接保留指定版本；只有已发布稳定别名的图标会显示「跟随新版」。资料来自 <a href="https://github.com/CGC0526/CGC-Icons">CGC-Icons 仓库</a>。</footer>
+</div>
+<dialog class="dialog" id="dialog" aria-labelledby="dialog-title">
+<div class="dlg-head"><div><h2 id="dialog-title"></h2><p id="dialog-meta"></p></div><form method="dialog"><button class="subtle">关闭</button></form></div>
+<div class="details" id="details"></div>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script>
+'use strict';
+const ROOT='https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/';
+const FILES={apps:'Apps.json',vpn:'VPN.json',flags:'Flags.json',meta:'IconSet/Qure-Color-Apps/Sources.json',stable:'Stable/Index.json',policy:'catalog-policy.json'};
+const TITLES={apps:'应用与策略',vpn:'VPN',flags:'旗帜'};
+const ALIASES=[['NACY','奶昔','Nexitally'],['ZZSJ','掌中世界'],['CS2','反恐精英','反恐精英2','Counter-Strike 2'],['GTA5','GTA V','侠盗猎车手5'],['Steam','蒸汽平台'],['United States','美国','USA'],['United Kingdom','英国'],['Japan','日本'],['Hong Kong','香港']];
+const KEYWORDS={
+ 'google':'谷歌','microsoft':'微软','apple':'苹果','telegram':'电报','disney+':'迪士尼','netflix':'奈飞','youtube':'油管','docker':'容器','windows':'视窗',
+ 'pakistan':'巴基斯坦','malaysia':'马来西亚','germany':'德国','france':'法国','singapore':'新加坡','china':'中国','taiwan':'台湾','south korea':'韩国','korea':'韩国','thailand':'泰国','australia':'澳大利亚','canada':'加拿大'};
+const $=s=>document.querySelector(s);
+const state={set:'apps',category:'',variant:'',query:'',limit:48,data:{apps:null,vpn:null,flags:null},errors:{},stableByName:new Map(),stableByUrl:new Map(),ready:false,count:0};
+const query=$('#search'),cat=$('#category'),variant=$('#variant'),grid=$('#grid'),status=$('#status'),dialog=$('#dialog');
+function el(tag,cls,t){const e=document.createElement(tag);if(cls)e.className=cls;if(t!==undefined)e.textContent=t;return e}
+function normal(v){return String(v??'').normalize('NFKC').toLowerCase().replace(/\.png$/,'').replace(/[^\p{L}\p{N}]+/gu,'');}
+function nice(v){return String(v??'').replace(/\.png$/i,'').replace(/_/g,' ');}
+function publicURL(v){if(typeof v!=='string'||!v.trim())return '';try{const u=new URL(v,ROOT);return u.protocol==='https:'?u.href:'';}catch{return '';}}
+function rowKey(r){return normal(r.name)+' '+normal(r.app)}
+function keywords(r){
+ const label=rowKey(r),extra=[];
+ for(const set of ALIASES)if(set.some(a=>label.includes(normal(a))))extra.push(...set);
+ for(const [k,v] of Object.entries(KEYWORDS))if(label.includes(normal(k)))extra.push(v);
+ let hints=r.aliases??r.search_aliases??r.alias??[]; if(!Array.isArray(hints))hints=[hints];
+ return [...extra,...hints.filter(x=>typeof x==='string')];
+}
+function kind(r){
+ const label=nice(r.name), style=String(r.style??'').toLowerCase();
+ if(style.includes('transparent')||/(·|【|（|\()\s*(透明|无底)/.test(label))return 'transparent';
+ if(style==='primary'||style==='screenshot-rebuild'||style==='rebuilt'||style==='owner-rebuilt'||style==='category-mark'||!label.includes(' · '))return 'primary';
+ return 'alternate';
+}
+const KIND={primary:'默认款',transparent:'透明版',alternate:'备选款'};
+function sourceLabel(r){
+ const t=r.source_type??r.provenance_type??r.source_platform??r.source_collection??'';
+ if(typeof t==='string'&&t)return t;
+ const method=String(r.method??'')+' '+String(r.style??'');
+ if(/screenshot|截图|用户/i.test(method+' '+String(r.source??'')))return '截图重建';
+ if(/issuer|official|app.?store/i.test(method))return '发行方素材';
+ if(/qure|orz/i.test(method+' '+String(r.source??'')))return '第三方图源';
+ return '';
+}
+function asArray(x){return Array.isArray(x?.icons)?x.icons:Array.isArray(x)?x:null;}
+async function data(name){
+ const candidates=[new URL(FILES[name],location.href).href,new URL('../'+FILES[name],location.href).href,new URL(FILES[name],ROOT).href];
+ const urls=[...new Set(candidates)].filter(x=>/^https?:/i.test(x));let reason;
+ for(const u of urls){
+  const c=new AbortController(),timer=setTimeout(()=>c.abort(),4500);
+  try{
+   const r=await fetch(u,{signal:c.signal,cache:'no-cache',credentials:'omit'});if(!r.ok)throw Error(r.status);
+   const z=await r.json();if(name==='policy'?!z?.search_aliases||typeof z.search_aliases!=='object':!asArray(z))throw Error('索引格式不正确');return z;
+  }catch(e){reason=e;}finally{clearTimeout(timer);}
+ }
+ throw reason||Error('无法读取索引');
+}
+function metaLook(list){
+ return {name:new Map(list.map(r=>[r.name,r])),url:new Map(list.map(r=>[r.url,r]))};
+}
+function install(stored,metadata){
+ const points=metaLook(asArray(metadata)||[]);
+ for(const set of Object.keys(state.data)){
+  const list=asArray(stored[set]);
+  if(!list)continue;
+  state.data[set]=list.flatMap((r,idx)=>{
+   if(!r||typeof r.name!=='string'||!publicURL(r.url))return [];
+   const m=(set==='flags'?{}:points.url.get(r.url)||points.name.get(r.name)||{});
+   const a={...m,...r,name:nice(r.name),url:publicURL(r.url),idx,library:set};
+   a.category=set==='flags'?'地区旗帜':a.catalog_section||a.group||(set==='vpn'?'VPN 与网络代理':'未分类');
+   a.key=set==='flags'?a.name:String(a.app||a.name.split(' · ')[0]);
+   a.kind=kind(a);a.aliasesAll=keywords(a);
+   a.searchText=normal([a.name,a.app,a.category,a.region,...a.aliasesAll].join(' '));
+   return [a];
+  });
+ }
+}
+function stableFor(r){
+ return state.stableByUrl.get(r.url)||'';
+}
+function applyAliases(z){
+ for(const r of asArray(z)||[]){
+  const url=publicURL(r.url||r.path);
+  if(!url)continue;
+  if(r.pinned_url)state.stableByUrl.set(publicURL(r.pinned_url),url);
+  if(r.name)state.stableByName.set(normal(r.name),url);
+ }
+}
+function stateHash(){const h=new URLSearchParams(location.hash.slice(1));const l=h.get('collection');state.set=['apps','vpn','flags'].includes(l)?l:'apps';state.query=h.get('q')||'';state.category=h.get('category')||'';state.variant=['primary','transparent','alternate'].includes(h.get('version'))?h.get('version'):'';query.value=state.query;variant.value=state.variant;}
+function updateHash(){
+ const p=new URLSearchParams();
+ if(state.set!=='apps')p.set('collection',state.set);
+ if(state.query.trim())p.set('q',state.query.trim());
+ if(state.category)p.set('category',state.category);
+ if(state.variant)p.set('version',state.variant);
+ const h=p.toString();
+ history.replaceState(null,'',location.pathname+location.search+(h?'#'+h:''));
+}
+function refreshFilters(){
+ const options=[...new Set((state.data[state.set]||[]).map(x=>x.category))];
+ if(state.ready&&!options.includes(state.category))state.category='';
+ const opts=[new Option('全部分类','')].concat(options.map(x=>new Option(x,x)));cat.replaceChildren(...opts);cat.value=state.category;
+ cat.disabled=options.length<2;
+ variant.disabled=state.set==='flags';
+ if(variant.disabled&&state.ready)state.variant='';variant.value=state.variant;
+ document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===state.set)));
+}
+function grouped(list,q,category,ver){
+ const groups=new Map(),qnorm=normal(q),terms=q.trim().split(/\s+/).map(normal).filter(Boolean);
+ for(const r of list){
+  const a=groups.get(r.key)||[];
+  a.push(r);groups.set(r.key,a);
+ }
+ const picked=[];
+ for(const a of groups.values()){
+  const visible=a.filter(r=>(!category||r.category===category)&&(!ver||r.kind===ver));
+  const domain=a.filter(r=>!category||r.category===category);
+  if(!visible.length || !domain.some(r=>!qnorm||r.searchText.includes(qnorm)||terms.every(t=>r.searchText.includes(t))))continue;
+  const score=qnorm?Math.max(...visible.map(r=>normal(r.name)===qnorm?4:normal(r.name).startsWith(qnorm)?3:r.aliasesAll.some(v=>normal(v)===qnorm)?2:1)):0;
+  const primary=visible.find(r=>normal(r.name)===qnorm)||visible.find(r=>r.kind==='primary')||visible[0];
+  picked.push({primary,rows:visible,total:visible.length,score});
+ }
+ return picked.sort((a,b)=>b.score-a.score||a.rows[0].idx-b.rows[0].idx);
+}
+function makeImg(url,eager){
+ const i=el('img');i.alt='';i.src=url;i.decoding='async';i.loading=eager?'eager':'lazy';i.referrerPolicy='no-referrer';
+ i.onerror=()=>{i.hidden=true;i.parentElement?.setAttribute('data-image-error','true');};
+ return i;
+}
+function card(g){
+ const b=el('button','card');b.type='button';b.setAttribute('aria-label',g.primary.name+', '+g.total+' 个图标');
+ const a=el('div','art');a.append(makeImg(g.primary.url,false));if(g.total>1)a.append(el('span','count',g.total+' 款'));
+ b.append(a,el('strong','',g.primary.name),el('small','',g.primary.category));
+ b.onclick=()=>detail(g,b);return b;
+}
+function render(){
+ if(!state.ready)return;
+ const list=state.data[state.set]||[],found=grouped(list,state.query,state.category,state.variant),n=found.reduce((sum,g)=>sum+g.total,0);
+ state.count=found.length;grid.replaceChildren(...found.slice(0,state.limit).map(card));
+ status.textContent=state.errors[state.set]?'这个索引暂时无法读取。':'匹配 '+found.length.toLocaleString('zh-CN')+' 组，共 '+n.toLocaleString('zh-CN')+' 枚图标';
+ $('#more').hidden=found.length<=state.limit;
+ const box=$('#empty');box.hidden=found.length!==0;
+ if(!box.hidden){
+  box.textContent=state.errors[state.set]?'刷新页面重试，或在 GitHub 查看仓库。':'没有找到图标，试试其他名称或清除筛选。';
+  if(state.errors[state.set]){const a=el('a','',' GitHub 目录');a.href='https://github.com/CGC0526/CGC-Icons/blob/main/Apps-Categories.md';box.append(a);}
+ }
+}
+function notify(t){const a=$('#toast');a.textContent=t;a.hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(()=>a.hidden=true,2300);}
+async function copy(link){
+ try {if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(link);notify('链接已复制');}
+ catch {prompt('长按或选中下面的链接，再复制：',link);}
+}
+function copyButton(label,link,isPrimary){const b=el('button',isPrimary?'primary':'',label);b.type='button';b.onclick=()=>copy(link);return b;}
+function detail(g,trigger){
+ $('#dialog-title').textContent=g.primary.name;$('#dialog-meta').textContent=g.primary.category+' · '+g.total+' 款';
+ const d=$('#details');d.replaceChildren();
+ for(const r of g.rows){
+  const item=el('div','variant'),sw=el('div','frames');
+  for(const t of ['dark','light']){const fr=el('div','frame '+t);fr.title=t==='dark'?'深色底预览':'浅色底预览';fr.append(makeImg(r.url,true));sw.append(fr);}
+  const body=el('div'),line=[KIND[r.kind],sourceLabel(r)].filter(Boolean).join(' · '),buttons=el('div','actions');
+  body.append(el('h3','',r.name),el('p','',line));
+  buttons.append(copyButton('复制固定链接',r.url,true));
+  const stable=stableFor(r);if(stable&&stable!==r.url)buttons.append(copyButton('复制跟随新版链接',stable));
+  const view=el('a','','查看原尺寸');view.href=r.url;view.target='_blank';view.rel='noopener noreferrer';buttons.append(view);
+  const src=r.source_page||(typeof r.source==='string'&&/^https:\/\//.test(r.source)?r.source:'');if(src&&publicURL(src)){const l=el('a','','图源');l.href=publicURL(src);l.target='_blank';l.rel='noopener noreferrer';buttons.append(l);}
+  body.append(buttons);item.append(sw,body);d.append(item);
+ }
+ if(typeof dialog.showModal==='function'){dialog.showModal();dialog.onclose=()=>trigger.focus();}
+ else dialog.setAttribute('open','');
+}
+function update(next){Object.assign(state,next,{limit:48});refreshFilters();updateHash();render();}
+function hero(){
+ const met=$('#metrics');met.replaceChildren();
+ for(const s of ['apps','vpn','flags']){
+  if(!state.data[s])continue;
+  const count=el('span');count.append(el('strong','',state.data[s].length.toLocaleString('zh-CN')),' '+TITLES[s]);met.append(count);
+ }
+ if(!met.childNodes.length)met.textContent='索引暂不可用，仍可从 GitHub 导入。';
+ const h=$('#montage'),names=['Apple','NACY','Spotify','ZZSJ','Claude','Netflix','China','Japan','Singapore'];
+ const all=[...state.data.apps||[],...state.data.flags||[]];
+ h.replaceChildren(...names.flatMap((n,i)=>{
+  const a=all.find(x=>normal(x.name)===normal(n))||all[i*25];
+  if(!a)return [];
+  const b=el('span');b.append(makeImg(a.url,true));return [b];
+ }));
+}
+function theme(t){
+ const a=$('#theme'), mode={light:'浅色模式',dark:'深色模式',auto:'跟随系统'}[t]||'跟随系统';
+ if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+ a.textContent=mode;a.dataset.value=t;a.title='点击切换颜色模式';
+}
+let saved;try{saved=localStorage.getItem('cgc-theme');}catch{}
+theme(['light','dark'].includes(saved)?saved:'auto');
+$('#theme').onclick=()=>{const t={light:'dark',dark:'auto',auto:'light'}[$('#theme').dataset.value];theme(t);try{localStorage.setItem('cgc-theme',t);}catch{}};
+$('#collections').onclick=e=>{const key=e.target.closest('[data-set]')?.dataset.set;if(key)update({set:key,category:'',variant:''});variant.value=state.variant;};
+query.oninput=()=>update({query:query.value});
+cat.onchange=()=>update({category:cat.value});
+variant.onchange=()=>update({variant:variant.value});
+$('#more').onclick=()=>{state.limit+=48;render();};
+window.addEventListener('hashchange',()=>{stateHash();state.limit=48;refreshFilters();render();});
+for(const set of Object.keys(TITLES))$('#imports').append(copyButton(TITLES[set]+'索引',ROOT+FILES[set],false));
+const manifestLink=el('a','','跟随新版链接清单');manifestLink.href=ROOT+FILES.stable;manifestLink.target='_blank';manifestLink.rel='noopener noreferrer';$('#imports').append(manifestLink);
+stateHash();refreshFilters();
+(async()=>{
+ const got={};await Promise.all(['apps','vpn','flags','meta','stable','policy'].map(async k=>{try{got[k]=await data(k);}catch{if(k in state.data)state.errors[k]=true;} }));
+ for(const [name,hints] of Object.entries(got.policy?.search_aliases??{})){if(Array.isArray(hints))ALIASES.push([name,...hints.filter(x=>typeof x==='string')]);}
+ install(got,got.meta);applyAliases(got.stable);state.ready=true;
+ refreshFilters();hero();render();
+ if(!got.meta&&got.apps){$('#notice').hidden=false;$('#notice').textContent='来源索引读取失败，仍可按名称浏览；部分分类和版本信息暂不可用。';}
+})();
+</script>
+</body>
+</html>
+

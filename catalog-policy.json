@@ -1,0 +1,57 @@
+{
+  "minimum_stable_icons": 64,
+  "vpn_category_exclusions": [
+    {
+      "name": "Quantumult X · 经典款",
+      "reason": "历史外观仅保留在完整应用库，不在 VPN 专库重复列出；该软件的其他款仍可在 VPN 专库选择。"
+    }
+  ],
+  "search_aliases": {
+    "NACY": [
+      "奶昔",
+      "Nexitally",
+      "NaiXi"
+    ],
+    "ZZSJ": [
+      "掌中世界"
+    ],
+    "反恐精英 2 Counter-Strike 2（CS2）": [
+      "反恐精英",
+      "CS2",
+      "Counter-Strike"
+    ],
+    "Cloudflare WARP（1.1.1.1）": [
+      "Cloudflare",
+      "WARP",
+      "1.1.1.1"
+    ],
+    "无畏契约 VALORANT": [
+      "无畏契约",
+      "VALORANT",
+      "瓦"
+    ],
+    "绝地求生 PUBG: BATTLEGROUNDS": [
+      "绝地求生",
+      "PUBG",
+      "吃鸡"
+    ],
+    "堡垒之夜 Fortnite": [
+      "堡垒之夜",
+      "Fortnite"
+    ],
+    "体能训练 Workout": [
+      "Apple Watch",
+      "Workout",
+      "体能训练"
+    ],
+    "微信 WeChat": [
+      "Wechat",
+      "微信"
+    ],
+    "哔哩哔哩 Bilibili": [
+      "B站",
+      "Bilibili",
+      "哔哩哔哩"
+    ]
+  }
+}
