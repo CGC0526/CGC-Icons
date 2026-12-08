@@ -23,6 +23,7 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+          fetch-depth: 2
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /README.md
@@ -51,6 +52,37 @@ jobs:
         env:
           BASE_REF: ${{ github.event.pull_request.base.sha }}
         run: python3 scripts/check_stable_release.py --base-ref "$BASE_REF"
+      - name: Check stable artwork provenance
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$BASE_REF" ]; then
+            python3 scripts/stable_provenance.py --base-ref "$BASE_REF"
+          else
+            python3 scripts/stable_provenance.py
+          fi
+      - name: Set up visual preview dependencies
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/icon-preview-venv"
+          "$RUNNER_TEMP/icon-preview-venv/bin/python" -m pip install --only-binary=:all: --no-deps Pillow==13.0.0
+      - name: Test stable visual and provenance checks
+        if: github.event_name == 'pull_request'
+        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_stable_quality.py"'
+      - name: Generate before/after preview for changed stable icons
+        id: stable-preview
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha }}
+        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" scripts/stable_visual_review.py --base-ref "$BASE_REF" --output "$RUNNER_TEMP/stable-visual-review.html"'
+      - name: Upload the visual review
+        if: steps.stable-preview.outputs.images != '' && steps.stable-preview.outputs.images != '0'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: stable-visual-review
+          path: ${{ runner.temp }}/stable-visual-review.html
+          retention-days: 14
+          if-no-files-found: error
   live-assets:
     if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
     needs: catalog

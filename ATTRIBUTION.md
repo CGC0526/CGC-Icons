@@ -10,3 +10,5 @@
 | 地区旗帜 | Qure 风格适配，底图、覆盖和归属单独说明 | [旗帜说明](IconSet/Qure-Color-Area-Extended/README.md) |
 
 其他参考素材的适用许可见 [应用图标许可目录](IconSet/Qure-Color-Apps/Licenses)。稳定链接仍记录固定版本来源；它改变的是更新方式，不改变素材身份或权利归属。
+
+常用策略组的稳定单图另有[图源与精修历史](Stable/Provenance.json)。档案中的 official 表示有首方素材依据，不等于库内 PNG 未改动；third-party 属第三方集合；screenshot-reconstruction 不公开原截图；legacy-unverified 表示缺少与当前文件完全对应的出处。每次换图保存原版与新版的内容标识，便于查回实际用过的图。
