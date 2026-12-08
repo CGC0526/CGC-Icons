@@ -2895,20 +2895,8 @@
       ],
       "brand_family": "Apple",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png",
-      "layout_review": {
-        "date": "2026-12-08",
-        "kind": "边距",
-        "note": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-        "rendered_area_px": [
-          59,
-          59,
-          453,
-          453
-        ],
-        "visible_span_px": 394
-      }
+      "treatment": "基于 180 px 官方 Siri AI 黑银球体；保留原始彩光及内反射，移除底板和外投影，精修透明边缘，输出 512 px。24／32 px 深浅底核验。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aec08fb4a578b1d5d97378e7889964389e69ad38/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
     },
     {
       "app": "Siri",
@@ -9795,8 +9783,8 @@
       },
       "method": "publisher-1024-foreground-adaptation",
       "size": 512,
-      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/912a561f00a6b377615f27117bbdb15d3feb88e5/IconSet/Qure-Color-Apps/Icons/GoogleFit-Dual-Theme.png",
+      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影，按主图标志宽高等比缩放并对齐中心。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/64b483967c344e00fecb4a8ccf63e960448cce2b/IconSet/Qure-Color-Apps/Icons/GoogleFit-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -9835,14 +9823,14 @@
       "layout_review": {
         "date": "2026-12-08",
         "kind": "透明重做",
-        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
+        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影，按主图标志宽高等比缩放并对齐中心。",
         "rendered_area_px": [
-          54,
-          86,
-          458,
-          426
+          68,
+          102,
+          444,
+          418
         ],
-        "visible_span_px": 404
+        "visible_span_px": 376
       },
       "source_size_px": [
         1024,
@@ -10213,8 +10201,8 @@
       },
       "method": "publisher-1024-foreground-adaptation",
       "size": 512,
-      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/912a561f00a6b377615f27117bbdb15d3feb88e5/IconSet/Qure-Color-Apps/Icons/GoogleAds-Dual-Theme.png",
+      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影，按主图标志宽高等比缩放并对齐中心。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/64b483967c344e00fecb4a8ccf63e960448cce2b/IconSet/Qure-Color-Apps/Icons/GoogleAds-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -10249,14 +10237,14 @@
       "layout_review": {
         "date": "2026-12-08",
         "kind": "透明重做",
-        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
+        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影，按主图标志宽高等比缩放并对齐中心。",
         "rendered_area_px": [
-          54,
-          72,
-          458,
-          440
+          75,
+          83,
+          436,
+          412
         ],
-        "visible_span_px": 404
+        "visible_span_px": 361
       },
       "source_size_px": [
         1024,
@@ -10691,8 +10679,8 @@
       },
       "method": "publisher-1024-foreground-adaptation",
       "size": 512,
-      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/912a561f00a6b377615f27117bbdb15d3feb88e5/IconSet/Qure-Color-Apps/Icons/GoogleDevicePolicy-Dual-Theme.png",
+      "treatment": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影，按主图标志宽高等比缩放并对齐中心。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/64b483967c344e00fecb4a8ccf63e960448cce2b/IconSet/Qure-Color-Apps/Icons/GoogleDevicePolicy-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -10727,14 +10715,14 @@
       "layout_review": {
         "date": "2026-12-08",
         "kind": "透明重做",
-        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影。",
+        "note": "以发布者 1024 px 图源重新分离主体；保留原始配色、圆角和留白，去除浅底残影，按主图标志宽高等比缩放并对齐中心。",
         "rendered_area_px": [
-          61,
-          96,
-          451,
-          415
+          68,
+          102,
+          444,
+          410
         ],
-        "visible_span_px": 390
+        "visible_span_px": 376
       },
       "source_size_px": [
         1024,
