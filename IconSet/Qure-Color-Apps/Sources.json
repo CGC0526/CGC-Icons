@@ -312,16 +312,16 @@
     {
       "section": "网络服务商图标",
       "start": 525,
-      "end": 624,
-      "icons": 100,
-      "apps": 91,
+      "end": 626,
+      "icons": 102,
+      "apps": 92,
       "first": "TAG · Qure",
       "last": "Mickey · Orz-3 mini"
     },
     {
       "section": "趣味策略图标",
-      "start": 625,
-      "end": 640,
+      "start": 627,
+      "end": 642,
       "icons": 16,
       "apps": 16,
       "first": "Qure · Qure",
@@ -329,8 +329,8 @@
     },
     {
       "section": "AI",
-      "start": 641,
-      "end": 711,
+      "start": 643,
+      "end": 713,
       "icons": 71,
       "apps": 49,
       "first": "ChatGPT",
@@ -338,8 +338,8 @@
     },
     {
       "section": "社交与通讯",
-      "start": 712,
-      "end": 818,
+      "start": 714,
+      "end": 820,
       "icons": 107,
       "apps": 56,
       "first": "微信 WeChat",
@@ -347,8 +347,8 @@
     },
     {
       "section": "邮箱与会议",
-      "start": 819,
-      "end": 836,
+      "start": 821,
+      "end": 838,
       "icons": 18,
       "apps": 14,
       "first": "QQ 邮箱",
@@ -356,8 +356,8 @@
     },
     {
       "section": "办公与效率",
-      "start": 837,
-      "end": 901,
+      "start": 839,
+      "end": 903,
       "icons": 65,
       "apps": 55,
       "first": "WPS Office",
@@ -365,8 +365,8 @@
     },
     {
       "section": "浏览器与搜索",
-      "start": 902,
-      "end": 922,
+      "start": 904,
+      "end": 924,
       "icons": 21,
       "apps": 17,
       "first": "百度 Baidu",
@@ -374,8 +374,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 923,
-      "end": 939,
+      "start": 925,
+      "end": 941,
       "icons": 17,
       "apps": 15,
       "first": "Speedtest by Ookla",
@@ -383,8 +383,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 940,
-      "end": 958,
+      "start": 942,
+      "end": 960,
       "icons": 19,
       "apps": 15,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 959,
-      "end": 1042,
+      "start": 961,
+      "end": 1044,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1043,
-      "end": 1109,
+      "start": 1045,
+      "end": 1111,
       "icons": 67,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1110,
-      "end": 1250,
+      "start": 1112,
+      "end": 1252,
       "icons": 141,
       "apps": 80,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1251,
-      "end": 1305,
+      "start": 1253,
+      "end": 1307,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1306,
-      "end": 1341,
+      "start": 1308,
+      "end": 1343,
       "icons": 36,
       "apps": 28,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1342,
-      "end": 1364,
+      "start": 1344,
+      "end": 1366,
       "icons": 23,
       "apps": 22,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1365,
-      "end": 1415,
+      "start": 1367,
+      "end": 1417,
       "icons": 51,
       "apps": 47,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1416,
-      "end": 1463,
+      "start": 1418,
+      "end": 1465,
       "icons": 48,
       "apps": 37,
       "first": "淘宝 Taobao",
@@ -464,8 +464,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1464,
-      "end": 1523,
+      "start": 1466,
+      "end": 1525,
       "icons": 60,
       "apps": 55,
       "first": "美团 Meituan",
@@ -473,8 +473,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1524,
-      "end": 1547,
+      "start": 1526,
+      "end": 1549,
       "icons": 24,
       "apps": 22,
       "first": "高德地图 Amap",
@@ -482,8 +482,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1548,
-      "end": 1578,
+      "start": 1550,
+      "end": 1580,
       "icons": 31,
       "apps": 30,
       "first": "携程旅行",
@@ -491,8 +491,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1579,
-      "end": 1618,
+      "start": 1581,
+      "end": 1620,
       "icons": 40,
       "apps": 39,
       "first": "Keep 运动",
@@ -500,8 +500,8 @@
     },
     {
       "section": "天气",
-      "start": 1619,
-      "end": 1627,
+      "start": 1621,
+      "end": 1629,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,8 +509,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1628,
-      "end": 1669,
+      "start": 1630,
+      "end": 1671,
       "icons": 42,
       "apps": 37,
       "first": "支付宝 Alipay",
@@ -518,8 +518,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1670,
-      "end": 1677,
+      "start": 1672,
+      "end": 1679,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -22680,6 +22680,35 @@
     },
     {
       "app": "Provider:Nexitally",
+      "name": "NACY · 截图重建",
+      "group": "网络服务商图标",
+      "region": "通用",
+      "style": "screenshot-rebuild",
+      "source": "用户提供的图标截图（只发布重建 PNG）",
+      "method": "vector-contour-rebuild-color-matched",
+      "treatment": "按截图重画图形轮廓和圆角，保留渐变配色；去掉外部截图背景，等比居中于 512 px 画布。",
+      "size": 512,
+      "catalog_section": "网络服务商图标",
+      "size_review": {
+        "visible_bounds_px": [
+          38,
+          38,
+          474,
+          474
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      },
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3683625151a6570ffda719b6921516f7cd19ccf0/IconSet/Qure-Color-Apps/Icons/NACY-Policy.png"
+    },
+    {
+      "app": "Provider:Nexitally",
       "name": "Nexitally · Orz-3 mini",
       "group": "网络服务商图标",
       "region": "通用",
@@ -22731,6 +22760,35 @@
           "104": 1
         }
       }
+    },
+    {
+      "app": "Provider:ZZSJ",
+      "name": "ZZSJ · 截图重建",
+      "group": "网络服务商图标",
+      "region": "通用",
+      "style": "screenshot-rebuild",
+      "source": "用户提供的图标截图（只发布重建 PNG）",
+      "method": "vector-contour-rebuild-color-matched",
+      "treatment": "按截图重画图形轮廓和圆角，保留渐变配色；去掉外部截图背景，等比居中于 512 px 画布。",
+      "size": 512,
+      "catalog_section": "网络服务商图标",
+      "size_review": {
+        "visible_bounds_px": [
+          38,
+          38,
+          474,
+          474
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      },
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3683625151a6570ffda719b6921516f7cd19ccf0/IconSet/Qure-Color-Apps/Icons/ZZSJ-Policy.png"
     },
     {
       "app": "Provider:AmyTelecom",
