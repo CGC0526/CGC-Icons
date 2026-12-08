@@ -17,7 +17,7 @@ ROWS = (
 def read_json(p):
     return json.loads((ROOT / p).read_text(encoding="utf-8"))
 
-def build(text):
+def build(text, *, read_json=read_json):
     if text.count(BEGIN) != 1 or text.count(END) != 1:
         raise ValueError("README overview markers must occur once")
     a, rest = text.split(BEGIN, 1)

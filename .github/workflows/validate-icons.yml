@@ -26,6 +26,9 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /README.md
+            /Apps-Categories.md
+            /docs/catalog.json
+            /tests/
             /Apps.json
             /VPN.json
             /Flags.json
@@ -37,6 +40,17 @@ jobs:
         run: python3 scripts/validate_catalog.py
       - name: Ensure README overview reflects published catalog counts
         run: python3 scripts/refresh_overview.py --check
+      - name: Check canonical catalog projections
+        run: python3 scripts/generate_catalog.py --check
+      - name: Test stable image release and local rollback
+        run: python3 -m unittest discover -s tests -p 'test_release_stable.py'
+      - name: Check lightweight gallery snapshot
+        run: python3 scripts/build_gallery.py --check
+      - name: Verify changed stable images before merging
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/check_stable_release.py --base-ref "$BASE_REF"
   live-assets:
     if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
     needs: catalog
