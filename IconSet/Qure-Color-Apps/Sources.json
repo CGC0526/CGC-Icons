@@ -429,16 +429,16 @@
     {
       "section": "游戏与动漫",
       "start": 1308,
-      "end": 1343,
-      "icons": 36,
-      "apps": 28,
+      "end": 1362,
+      "icons": 55,
+      "apps": 47,
       "first": "Steam",
       "last": "Ingress"
     },
     {
       "section": "新闻资讯",
-      "start": 1344,
-      "end": 1366,
+      "start": 1363,
+      "end": 1385,
       "icons": 23,
       "apps": 22,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1367,
-      "end": 1417,
+      "start": 1386,
+      "end": 1436,
       "icons": 51,
       "apps": 47,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1418,
-      "end": 1465,
+      "start": 1437,
+      "end": 1484,
       "icons": 48,
       "apps": 37,
       "first": "淘宝 Taobao",
@@ -464,8 +464,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1466,
-      "end": 1525,
+      "start": 1485,
+      "end": 1544,
       "icons": 60,
       "apps": 55,
       "first": "美团 Meituan",
@@ -473,8 +473,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1526,
-      "end": 1549,
+      "start": 1545,
+      "end": 1568,
       "icons": 24,
       "apps": 22,
       "first": "高德地图 Amap",
@@ -482,8 +482,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1550,
-      "end": 1580,
+      "start": 1569,
+      "end": 1599,
       "icons": 31,
       "apps": 30,
       "first": "携程旅行",
@@ -491,8 +491,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1581,
-      "end": 1620,
+      "start": 1600,
+      "end": 1639,
       "icons": 40,
       "apps": 39,
       "first": "Keep 运动",
@@ -500,8 +500,8 @@
     },
     {
       "section": "天气",
-      "start": 1621,
-      "end": 1629,
+      "start": 1640,
+      "end": 1648,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,8 +509,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1630,
-      "end": 1671,
+      "start": 1649,
+      "end": 1690,
       "icons": 42,
       "apps": 37,
       "first": "支付宝 Alipay",
@@ -518,8 +518,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1672,
-      "end": 1679,
+      "start": 1691,
+      "end": 1698,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -52728,6 +52728,226 @@
       "catalog_section": "游戏与动漫"
     },
     {
+      "app": "GoldenSpatulaCN",
+      "name": "金铲铲之战",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/cn/app/id1478101301",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.tencent.jkchess",
+      "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-GoldenSpatulaCN.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "TFT",
+      "name": "云顶之弈 Teamfight Tactics",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/2c/c0/e72cc016-5755-c455-2018-1c2296699dbe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id1480616748",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.riotgames.league.teamfighttactics",
+      "publisher": "Riot Games",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-TFT.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "ValorantPC",
+      "name": "无畏契约 VALORANT",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/b17ccca742efd7261229bd030ca5b67df217516a.zip",
+      "source_page": "https://playvalorant.com/en-us/news/game-updates/valorant-asset-kit/",
+      "source_platform": "Riot 素材包",
+      "source_size_px": [
+        4000,
+        2251
+      ],
+      "publisher": "Riot Games",
+      "archive_member": "Full Color/Logotype & Mark/V_Logomark_Red.png",
+      "method": "issuer-brand-artwork",
+      "treatment": "保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ValorantPC.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          31,
+          71,
+          481,
+          441
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "ValorantMobileCN",
+      "name": "无畏契约：源能行动",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/cn/app/id6535673811",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.tencent.tmgp.codev",
+      "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ValorantMobileCN.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "CounterStrike2",
+      "name": "反恐精英 2 Counter-Strike 2（CS2）",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/730/324b323045b09bace182f928f4104dfcd93cb7f3.ico",
+      "source_page": "https://store.steampowered.com/app/730/",
+      "source_platform": "Steam",
+      "source_size_px": [
+        256,
+        256
+      ],
+      "publisher": "Valve",
+      "method": "issuer-steam-client-icon",
+      "treatment": "保留官方客户端图形与配色，等比输出，仅修外圆角与透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-CounterStrike2.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "Dota2",
+      "name": "Dota 2",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://media.steampowered.com/apps/dota2/workshop/HUD_Skins_Guide.pdf#page=1",
+      "source_page": "https://store.steampowered.com/app/570/Dota_2/",
+      "source_platform": "Valve 官方工作坊指南",
+      "source_size_px": [
+        1042,
+        1042
+      ],
+      "publisher": "Valve",
+      "method": "issuer-brand-artwork",
+      "treatment": "取自 Valve 工作坊 HUD 指南封面上的 Dota 2 官方图案；保留纹理与商标，非软件客户端图标。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Dota2.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
       "app": "TapTap",
       "name": "TapTap",
       "group": "游戏动漫",
@@ -53076,6 +53296,371 @@
       "catalog_section": "游戏与动漫"
     },
     {
+      "app": "PUBGBattlegrounds",
+      "name": "绝地求生 PUBG: BATTLEGROUNDS",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/578080/f962202b06de547cf47c156bdd7aaa5bf7f2cdbb.ico",
+      "source_page": "https://store.steampowered.com/app/578080/",
+      "source_platform": "Steam",
+      "source_size_px": [
+        256,
+        256
+      ],
+      "publisher": "KRAFTON, Inc.",
+      "method": "issuer-steam-client-icon",
+      "treatment": "保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-PUBGBattlegrounds.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          31,
+          59,
+          481,
+          453
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "PUBGMobile",
+      "name": "PUBG MOBILE",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id1330123889",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.tencent.ig",
+      "publisher": "Tencent Mobile International Limited",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-PUBGMobile.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "Fortnite",
+      "name": "堡垒之夜 Fortnite",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/a9/56/e2a9564f-ab94-6971-65c0-428744b54d24/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id6483539426",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.epicgames.FortniteGame",
+      "publisher": "Epic Games Inc.",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Fortnite.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "CODMobile",
+      "name": "使命召唤手游 Call of Duty: Mobile",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/4c/30/2d4c300d-738d-a754-60aa-5e75e22f1e1a/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id1287282214",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.activision.callofduty.shooter",
+      "publisher": "Activision Publishing, Inc.",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-CODMobile.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "ApexLegends",
+      "name": "Apex Legends",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.ico",
+      "source_page": "https://store.steampowered.com/app/1172470/",
+      "source_platform": "Steam",
+      "source_size_px": [
+        256,
+        256
+      ],
+      "publisher": "Electronic Arts",
+      "method": "issuer-steam-client-icon",
+      "treatment": "保留官方客户端图形与配色，等比输出，仅修外圆角与透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ApexLegends.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "Overwatch",
+      "name": "守望先锋 Overwatch",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2357570/c05905cbf26020ffefcae9b39038d9ad523e2d68.ico",
+      "source_page": "https://store.steampowered.com/app/2357570/",
+      "source_platform": "Steam",
+      "source_size_px": [
+        256,
+        256
+      ],
+      "publisher": "Blizzard Entertainment, Inc.",
+      "method": "issuer-steam-client-icon",
+      "treatment": "保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Overwatch.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          31,
+          31,
+          481,
+          481
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "CrossFireMobileCN",
+      "name": "穿越火线：枪战王者",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/cn/app/id1042545880",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.tencent.tmgp.cf",
+      "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-CrossFireMobileCN.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "NarakaMobileCN",
+      "name": "永劫无间手游",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/d2/1c/d8d21c44-5b0c-79c8-ad8e-08b6f4e1b748/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/cn/app/id1580500427",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.netease.l22naraka",
+      "publisher": "网易移动游戏",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-NarakaMobileCN.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "GTAVEnhanced",
+      "name": "GTA V：增强版",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3240220/06b52e09e284542dd99eea45f9f85f68440dbcaf.ico",
+      "source_page": "https://store.steampowered.com/app/3240220/",
+      "source_platform": "Steam",
+      "source_size_px": [
+        256,
+        256
+      ],
+      "publisher": "Rockstar Games",
+      "method": "issuer-steam-client-icon",
+      "treatment": "保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-GTAVEnhanced.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          31,
+          73,
+          481,
+          439
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "RedDeadRedemption2",
+      "name": "荒野大镖客 2 Red Dead Redemption 2",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1174180/5bf6edd7efb1110b457da905e7ac696c6c619ed1.ico",
+      "source_page": "https://store.steampowered.com/app/1174180/",
+      "source_platform": "Steam",
+      "source_size_px": [
+        256,
+        256
+      ],
+      "publisher": "Rockstar Games",
+      "method": "issuer-steam-client-icon",
+      "treatment": "保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-RedDeadRedemption2.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          34,
+          31,
+          477,
+          481
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
       "app": "HonkaiStarRail",
       "name": "崩坏：星穹铁道",
       "group": "游戏动漫",
@@ -53203,6 +53788,117 @@
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
       },
       "catalog_section": "游戏与动漫"
+    },
+    {
+      "app": "BrawlStars",
+      "name": "荒野乱斗 Brawl Stars",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id1229016807",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.supercell.laser",
+      "publisher": "Supercell",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-BrawlStars.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "ClashRoyale",
+      "name": "皇室战争 Clash Royale",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/b1/4f/e2b14f55-785e-df86-e3c1-82ddb37e846c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id1053012308",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.supercell.scroll",
+      "publisher": "Supercell",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ClashRoyale.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "app": "ClashOfClans",
+      "name": "部落冲突 Clash of Clans",
+      "group": "游戏与动漫",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/a1/b9/01a1b9e9-7dd8-8978-8379-0f08843ae829/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+      "source_page": "https://apps.apple.com/us/app/id529479190",
+      "source_platform": "iOS",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "bundle": "com.supercell.magic",
+      "publisher": "Supercell",
+      "method": "issuer-app-store-artwork",
+      "treatment": "发行商提供的 App Store 图标；保留图案与颜色，等比输出，仅处理外部圆角与留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ClashOfClans.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "size_review": {
+        "visible_bounds_px": [
+          32,
+          32,
+          480,
+          480
+        ],
+        "preview_px": [
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Arknights",
