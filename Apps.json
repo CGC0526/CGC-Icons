@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-08（分类内常用优先） · 共 1373 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-08（分类内常用优先） · 共 1374 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -3521,6 +3521,10 @@
     {
       "name": "Emby",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Emby.png"
+    },
+    {
+      "name": "Emby · Qure 彩色",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f2197aff69787f8dd7890d2b83022a1c0a8e3f75/IconSet/Qure-Color-Apps/Icons/Emby-qure-Emby.png"
     },
     {
       "name": "咪咕视频",

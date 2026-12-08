@@ -383,16 +383,16 @@
     {
       "section": "影视与直播",
       "start": 847,
-      "end": 964,
-      "icons": 118,
+      "end": 965,
+      "icons": 119,
       "apps": 78,
       "first": "哔哩哔哩 Bilibili",
       "last": "YY 直播"
     },
     {
       "section": "音乐与音频",
-      "start": 965,
-      "end": 1016,
+      "start": 966,
+      "end": 1017,
       "icons": 52,
       "apps": 42,
       "first": "网易云音乐",
@@ -400,8 +400,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1017,
-      "end": 1048,
+      "start": 1018,
+      "end": 1049,
       "icons": 32,
       "apps": 28,
       "first": "Steam",
@@ -409,8 +409,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1049,
-      "end": 1071,
+      "start": 1050,
+      "end": 1072,
       "icons": 23,
       "apps": 22,
       "first": "今日头条",
@@ -418,8 +418,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1072,
-      "end": 1121,
+      "start": 1073,
+      "end": 1122,
       "icons": 50,
       "apps": 47,
       "first": "微信读书",
@@ -427,8 +427,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1122,
-      "end": 1164,
+      "start": 1123,
+      "end": 1165,
       "icons": 43,
       "apps": 36,
       "first": "淘宝 Taobao",
@@ -436,8 +436,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1165,
-      "end": 1224,
+      "start": 1166,
+      "end": 1225,
       "icons": 60,
       "apps": 55,
       "first": "美团 Meituan",
@@ -445,8 +445,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1225,
-      "end": 1248,
+      "start": 1226,
+      "end": 1249,
       "icons": 24,
       "apps": 22,
       "first": "高德地图 Amap",
@@ -454,8 +454,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1249,
-      "end": 1279,
+      "start": 1250,
+      "end": 1280,
       "icons": 31,
       "apps": 30,
       "first": "携程旅行",
@@ -463,8 +463,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1280,
-      "end": 1319,
+      "start": 1281,
+      "end": 1320,
       "icons": 40,
       "apps": 39,
       "first": "Keep 运动",
@@ -472,8 +472,8 @@
     },
     {
       "section": "天气",
-      "start": 1320,
-      "end": 1328,
+      "start": 1321,
+      "end": 1329,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -481,8 +481,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1329,
-      "end": 1369,
+      "start": 1330,
+      "end": 1370,
       "icons": 41,
       "apps": 37,
       "first": "支付宝 Alipay",
@@ -490,8 +490,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1370,
-      "end": 1373,
+      "start": 1371,
+      "end": 1374,
       "icons": 4,
       "apps": 4,
       "first": "Coinbase",
@@ -35613,6 +35613,33 @@
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
       },
       "catalog_section": "影视与直播"
+    },
+    {
+      "app": "Emby",
+      "name": "Emby · Qure 彩色",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Emby.png",
+      "source_size_px": [
+        144,
+        144
+      ],
+      "method": "direct-qure-color-source-resample",
+      "treatment": "直接移植 Qure 彩色原图，保留绿色渐变、白色播放三角和原有透明底；只等比重采样为 512 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f2197aff69787f8dd7890d2b83022a1c0a8e3f75/IconSet/Qure-Color-Apps/Icons/Emby-qure-Emby.png",
+      "size": 512,
+      "catalog_section": "影视与直播",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MiguVideo",
