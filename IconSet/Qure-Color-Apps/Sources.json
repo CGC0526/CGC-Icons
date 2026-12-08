@@ -23236,64 +23236,51 @@
       "group": "AI",
       "region": "国内",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi.png",
+      "source": "用户提供的 iPhone 截图（仅发布裁出的应用图标）",
+      "method": "owner-screenshot-native-icon-crop",
+      "treatment": "以用户截图为原图裁出黑色圆角底板，保留银色 K、蓝点和底部颗粒质感；清理壁纸边缘，字标略向左下调整。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi.png",
       "size": 512,
-      "store_reference": {
-        "name": "Kimi",
-        "developer": "Moonshot AI",
-        "bundle": "com.moonshot.kimichat",
-        "id": 6474233312,
-        "version": "3.2.2",
-        "page": "https://apps.apple.com/cn/app/id6474233312",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/56/66/f85666f2-ecb3-9245-99da-a53054507464/AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "original_review": "官方 K 字与蓝点和现款相符；参考带现行官方角标质感，未拿来替换干净的品牌主标。",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8711,
-        "new_visible_span": 0.9473
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/kimi/id6474233312?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      "layout_review": {
+        "date": "2026-12-08",
+        "size": 512,
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "layout": "三款标志主体视觉对齐；K 与蓝点 / 白点作为一组等比布置，保留所需留白。",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi.png"
       }
     },
     {
       "app": "Kimi",
-      "name": "Kimi · 原始配色",
+      "name": "Kimi · 透明",
       "group": "AI",
       "region": "国内",
-      "style": "original",
+      "style": "transparent-dual",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi-original.png",
+      "method": "resize-source-mark-and-tune-dual-theme-tone",
+      "treatment": "保留 K 与蓝点字形，调整主体比例和重心，使用冷灰字标提高深浅底可辨性。旧深色裸字标不再单列。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
       "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8809,
-        "new_visible_span": 0.9473
-      },
-      "size_dedup": {
-        "merged_names": [
-          "Kimi · 白底彩标"
+      "layout_review": {
+        "date": "2026-12-08",
+        "size": 512,
+        "preview_px": [
+          24,
+          32
         ],
-        "rule": "同一应用的同款图案仅保留一张；近似留白、白底或轻微配色差异不再单列。"
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "alternate",
-        "evidence": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
-        "note": "这是可选样式，不作为该应用的现行首选。"
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "layout": "三款标志主体视觉对齐；K 与蓝点 / 白点作为一组等比布置，保留所需留白。",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi-original.png",
+        "previous_gray_wordmark": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi.png"
       }
     },
     {
@@ -23309,20 +23296,29 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png",
+      "treatment": "保留蓝色渐变底板，按新原版比例缩小白字组并调整位置；不改变底板圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同",
-      "edge_review": {
-        "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
-        "input": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi.svg",
-        "verified_scale": "24/32 px on light and dark"
-      },
       "currency_review": {
         "date": "2026-12-07",
         "status": "alternate",
         "evidence": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi.svg",
         "note": "这是可选样式，不作为该应用的现行首选。"
+      },
+      "layout_review": {
+        "date": "2026-12-08",
+        "size": 512,
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "layout": "三款标志主体视觉对齐；K 与蓝点 / 白点作为一组等比布置，保留所需留白。",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png"
       }
     },
     {
