@@ -1,0 +1,645 @@
+{
+  "version": 1,
+  "icons": {
+    "route-auto": [
+      {
+        "artifact_sha": "ff2f0ac9310145c382496b947bf779fc0ec82a09",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "route-proxy": [
+      {
+        "artifact_sha": "7a6528d2e245080cb205f3d7ddde1de94a569c88",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "provider-nfcloud": [
+      {
+        "artifact_sha": "d85f1276a3dff863ee3eebdb2da9f8e7e41729fb",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "route-final": [
+      {
+        "artifact_sha": "0ef2529f5200eebe58a6bd61c762366286ef0f2e",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "map-us": [
+      {
+        "artifact_sha": "4607efda9b9e31b2e56a6aab3a44aa0edab994ac",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "nacy": [
+      {
+        "artifact_sha": "cd9ac82e8715ab93ce585690dc4c124544dfa0b6",
+        "kind": "screenshot-reconstruction",
+        "reference": null,
+        "note": "按截图重画图形轮廓和圆角，保留渐变配色、图形内白色统一为 #FFFFFF；去掉外部截图背景，等比居中于 512 px 画布。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "zzsj": [
+      {
+        "artifact_sha": "1db3c11d1965b5e12589577967d468b7ec868cea",
+        "kind": "screenshot-reconstruction",
+        "reference": null,
+        "note": "按截图重画图形轮廓和圆角，保留渐变配色、图形内白色统一为 #FFFFFF；去掉外部截图背景，等比居中于 512 px 画布。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "siri-ai": [
+      {
+        "artifact_sha": "11aeb599b7a828b5f505ed0541c041c4e375fa8c",
+        "kind": "official",
+        "reference": "https://support.apple.com/en-us/105020",
+        "note": "基于 180 px 官方 Siri AI 黑银球体；保留原始彩光及内反射，移除底板和外投影，精修透明边缘，输出 512 px。24／32 px 深浅底核验。 尺寸与光球轮廓不变，细修反光。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "google": [
+      {
+        "artifact_sha": "1730bbfbfe5f3a7d1d99556041cfcae91bbda02c",
+        "kind": "official",
+        "reference": "https://about.google/brand-resource-center/brand-elements/",
+        "note": "以 Google 品牌资源中心的现行四色渐变透明 PNG 原图为源；不从白底抠图。画布 512×512，按截图右侧的旧版 Google 尺寸参考等比居中，主体 476×486 px。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "apple-spring-loaded": [
+      {
+        "artifact_sha": "f78235737c63cb0f10b5ee02bec5aa2593b0b887",
+        "kind": "legacy-unverified",
+        "reference": null,
+        "note": "以现有固定版留档；尚无与该文件完全对应的首方证据，不把同名新版当作图源。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "apple-account": [
+      {
+        "artifact_sha": "ebf7d22d21a86f7aaa748035213dd0667f9504c9",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9ce0e6d36eebb35ae4372768265980628c16d65d/IconSet/Qure-Color-Apps/Categories/Vector/Apple-Account.svg",
+        "note": "蓝色人像正卡与暖杏橙背卡重叠，保持原有人像与透明外底。等比放大约 7%，深浅底 24／32 px 与会议、国内影视并排校准。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "copilot": [
+      {
+        "artifact_sha": "30bc5be6668be981e6b46b1cbf245e7a56848c75",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "youtube": [
+      {
+        "artifact_sha": "20b18cf8ade89df8df3bd1be31434c331d0e8dfb",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "telegram-x": [
+      {
+        "artifact_sha": "eacc5530c4564cd3e0664d3372a53bd268800549",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "x": [
+      {
+        "artifact_sha": "fef44f2162d9dfe2fc8d9d0f6592c3221e153583",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "spotify": [
+      {
+        "artifact_sha": "e56498218e79f1df823f34ea23468a26ce102151",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "tiktok": [
+      {
+        "artifact_sha": "7e8082246bc58c9045fc032de4ae8d1cc57dacf7",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "discord": [
+      {
+        "artifact_sha": "c66cd9519d6265105709a69151ad90ff9292a5cb",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "netflix": [
+      {
+        "artifact_sha": "e2738263e87cef66ca26d8c778b5f95dd94704db",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "disney-plus": [
+      {
+        "artifact_sha": "dad89d85d205a158cd879bb64112bf65db67290c",
+        "kind": "third-party",
+        "reference": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Disney.png",
+        "note": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "emby": [
+      {
+        "artifact_sha": "4de453a51768210fa2ebf12226294a46c1eb636d",
+        "kind": "third-party",
+        "reference": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Emby.png",
+        "note": "按 Qure 原图复核绿渐变和白色播放三角；以对照轮廓重做抗锯齿边缘，透明底，等比输出 512 px。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "social": [
+      {
+        "artifact_sha": "1940c5e88132353d06ead898f5f565e902595472",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Social.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "us-media": [
+      {
+        "artifact_sha": "f58d99861662cb16d7bd64ed686c2a61e5226e92",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/US-Media.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "payment": [
+      {
+        "artifact_sha": "8c7eaee91d8d846cbc8b0a77f51502a88ca9e97a",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Payment.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "wifi-calling": [
+      {
+        "artifact_sha": "40bdde7d357a068a8acbe1b935a3df991411aec4",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/WiFi-Calling.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "email": [
+      {
+        "artifact_sha": "b22271e2b797f3da77ce5b2735d4197b27fd2b7c",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Email.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "cloud": [
+      {
+        "artifact_sha": "95b8924b720fa2181734e03e7604f222f222dd69",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Cloud.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "productivity": [
+      {
+        "artifact_sha": "0787664fe9e7dabf7dc48ed69d43bf055136f503",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Productivity.svg",
+        "note": "扩大暖黄夹板在白纸左缘和上缘的露出面积，保留清单和透明外底，不加描边。 通过 24／32 px 深浅底对照。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "conference": [
+      {
+        "artifact_sha": "ecf8ad28e342384f19dded1f2e4e9c5ada30c532",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ab86890b8490f3342e3c296c6e399c0a638dc1b5/IconSet/Qure-Color-Apps/Categories/Vector/Conference.svg",
+        "note": "以 Google Meet 的金色摄像机为参考重新绘制；透明外底、柔和金色光影、高度收窄约 8%，保留圆形白点。在 24／32 px 深浅底核验。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "dev": [
+      {
+        "artifact_sha": "21d1862f92e75d57f8dfed6239470c0309abfc2e",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Developer.svg",
+        "note": "终端窗口收窄约 18%，保留小尺寸下的代码符号。 已查看 24／32 px 深浅底。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "games": [
+      {
+        "artifact_sha": "e4eed7e5b6c439e86ba91848cb962d09ffe7f71d",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8ea5e5e0e3400adc161d582a4e8a85b0ed3f649/IconSet/Qure-Color-Apps/Categories/Vector/Games.svg",
+        "note": "手柄收窄约 15%，保留十字键、按键组与握柄的分离。 已查看 24／32 px 深浅底。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "crypto": [
+      {
+        "artifact_sha": "1443cd8d3168365652ea4b06cfb21c518dfd87e8",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/Crypto.svg",
+        "note": "参考比特币橙色圆币，独立手绘白色双竖线 B，保留轻微币边。 已查看 24／32 px 深浅底。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "speedtest": [
+      {
+        "artifact_sha": "3d5da74378053d407f63f3f9d78106253213325c",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "wechat": [
+      {
+        "artifact_sha": "9f1cb429533e5d8ee4574eae23417a218e08c7cd",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "ai-cn": [
+      {
+        "artifact_sha": "6da51b79957b5254b5a410e8e8d78282ea9a62e9",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cad9f5f0e0d5d39f632a53e28710dbf5fb513725/IconSet/Qure-Color-Apps/Categories/Vector/AI-CN.svg",
+        "note": "DeepSeek 保留圆润哑光蓝鲸，采用浅海蓝到靛紫的哑光配色；眼睛、镂空和轮廓透明度与上一版逐像素相同。 外底透明；按深浅底 24／32 px 查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "local-media": [
+      {
+        "artifact_sha": "c73b02e80d26757c348c23d943b347e27470c5d4",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca1a156ec2132e4e5264723aa531b93d58ae35a4/IconSet/Qure-Color-Apps/Categories/Vector/Local-Media.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "local-games": [
+      {
+        "artifact_sha": "2ad3282da85903b84b89eff0c89f2398d67ae19e",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8ea5e5e0e3400adc161d582a4e8a85b0ed3f649/IconSet/Qure-Color-Apps/Categories/Vector/Local-Games.svg",
+        "note": "鲜明配色、轻拟物、独立轮廓与透明外底；用色块、材质层次和少量高光表达结构，非统一方底。按 24／32 px 深浅底查看。 按 Qure 常用图标的视觉尺寸校准：只调整画布留白、等比例放大并居中，保留原设计及透明背景。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-cn": [
+      {
+        "artifact_sha": "2e86f77203ce9a2b00f1121aa9502d328754ae69",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-hk": [
+      {
+        "artifact_sha": "4f4be839b822b41c2339aea85b0488b315f4a5c2",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-jp": [
+      {
+        "artifact_sha": "5b5e7fbe8101b25bbd99d61430eff06875ffd127",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-sg": [
+      {
+        "artifact_sha": "cd0198293929c4724fc65d0c6ffec80c761c88e0",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-us": [
+      {
+        "artifact_sha": "4d6858e406576f75438fd32eaf5c7140f06c93a5",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-tw": [
+      {
+        "artifact_sha": "0b5eb80ffc3ecdb6670f944b76d276ef84065ca9",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-gb": [
+      {
+        "artifact_sha": "c4978024ad2e537e1601755b09e202a484ea93bf",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-de": [
+      {
+        "artifact_sha": "cba790a1c703d101cac438c4353a8bdb258bab1c",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-kr": [
+      {
+        "artifact_sha": "7cef8ff7f48f858aeabc4c6a17e8bf72f7d48f43",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-ca": [
+      {
+        "artifact_sha": "a62782e1ed13c0f460b462eba1283af251fe9612",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-ru": [
+      {
+        "artifact_sha": "b78f1267cc2d2590332f139a3648f067c6fa53f7",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-in": [
+      {
+        "artifact_sha": "06f2209a3186495cc9dc30131d591a2c336621a8",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-ie": [
+      {
+        "artifact_sha": "f256a0a4d83a58caf39f106033c8f3fa6ddbf54f",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-ch": [
+      {
+        "artifact_sha": "0b006348de8a18969ceebcaab4b8ae4df1470824",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-au": [
+      {
+        "artifact_sha": "991e8c101596a6640ff8d7abfc443d9f71cb54ef",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-fr": [
+      {
+        "artifact_sha": "00d8869fac398c8c4ca81bb97d3bd25e4c6bd07a",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-br": [
+      {
+        "artifact_sha": "46591a3b66fada558f3a9d5405fb3bde21c76ab4",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-tr": [
+      {
+        "artifact_sha": "e5c5b68e131b51783fc9c84b42f1c16b2477be90",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-ar": [
+      {
+        "artifact_sha": "1fae59395f602767a43edb87b8025b5ba876512f",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-nl": [
+      {
+        "artifact_sha": "27f7177992f7b46b4b1c63922d359af7c9a7bafc",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-se": [
+      {
+        "artifact_sha": "9ba2d5fe439f3708219d589c08ae45c70853a056",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-at": [
+      {
+        "artifact_sha": "90851bef37a4a535430b2b94bbef24a4d46a23e6",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-hu": [
+      {
+        "artifact_sha": "ffa8a6080ad27e791c88d9d557f73864fa0216f3",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-bg": [
+      {
+        "artifact_sha": "ef72ea8f70a05f865f001b220c05932a3e320c72",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-ae": [
+      {
+        "artifact_sha": "3e97fb7e9b934752080bed42e84734db47d07d1d",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-id": [
+      {
+        "artifact_sha": "bbd8ce4cf4344ed76d7f164ca8c9cc454f448b01",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ],
+    "flag-cl": [
+      {
+        "artifact_sha": "f92c876b9afd338daea11902b61e904c13d76383",
+        "kind": "flag-adaptation",
+        "reference": "https://github.com/CGC0526/CGC-Icons/blob/d7472c4618021f9ecdcde02f29a540ea42337382/IconSet/Qure-Color-Area-Extended/README.md",
+        "note": "沿用旗帜图源说明所列底图的 Qure 风格适配。",
+        "date": "2026-12-08",
+        "previous_sha": null
+      }
+    ]
+  }
+}
