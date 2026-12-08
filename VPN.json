@@ -1,14 +1,42 @@
 {
   "name": "CGC VPN 与网络代理",
-  "description": "Powered by CGC · Windows / macOS / Android / iOS · 57 款软件（含 Quantumult X）",
+  "description": "Powered by CGC · Windows / macOS / Android / iOS · 57 款软件 · 64 枚图标（含 Surge 内置款）",
   "icons": [
     {
       "name": "Quantumult X",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/QuantumultX-qure-Quantumult-X.png"
     },
     {
-      "name": "Surge",
+      "name": "Surge · Pulse",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surge.png"
+    },
+    {
+      "name": "Surge · Sapphire",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire.png"
+    },
+    {
+      "name": "Surge · Inky",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Inky.png"
+    },
+    {
+      "name": "Surge · Arctic",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Arctic.png"
+    },
+    {
+      "name": "Surge · Surge 5",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge5.png"
+    },
+    {
+      "name": "Surge · Dark",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Dark.png"
+    },
+    {
+      "name": "Surge · Surge 3",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge3.png"
+    },
+    {
+      "name": "Surge · Classic",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Classic.png"
     },
     {
       "name": "Loon",

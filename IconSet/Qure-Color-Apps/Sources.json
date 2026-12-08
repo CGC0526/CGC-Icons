@@ -47423,7 +47423,7 @@
       "style": "primary"
     },
     {
-      "name": "Surge",
+      "name": "Surge · Pulse",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surge.png",
       "app": "Surge",
       "style": "primary",
@@ -47441,11 +47441,160 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "确认原索引的 App Store 主图是 Pulse，原 PNG 与历史链接均不变。按截图中的官方款式名标注。",
       "source_size_px": [
         1024,
         1024
-      ]
+      ],
+      "variant": "Pulse",
+      "visual_reference": "https://www.nssurge.com/surge-ios-6/index.html"
+    },
+    {
+      "name": "Surge · Sapphire",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Sapphire",
+      "style": "built-in-appearance",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
+    },
+    {
+      "name": "Surge · Inky",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Inky.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Inky",
+      "style": "built-in-appearance",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
+    },
+    {
+      "name": "Surge · Arctic",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Arctic.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Arctic",
+      "style": "built-in-appearance",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
+    },
+    {
+      "name": "Surge · Surge 5",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge5.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Surge 5",
+      "style": "classic-alternate",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
+    },
+    {
+      "name": "Surge · Dark",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Dark.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Dark",
+      "style": "built-in-appearance",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
+    },
+    {
+      "name": "Surge · Surge 3",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge3.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Surge 3",
+      "style": "classic-alternate",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
+    },
+    {
+      "name": "Surge · Classic",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Classic.png",
+      "app": "Surge",
+      "region": "海外",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "variant": "Classic",
+      "style": "classic-alternate",
+      "method": "first-party-in-app-picker-vector-reconstruction",
+      "source": "https://www.nssurge.com/surge-ios-6/index.html",
+      "size": 512,
+      "source_size_px": [
+        124,
+        124
+      ],
+      "treatment": "依据用户提供的 Surge 官方应用内图标选择器截图，逐条重建圆角波形并采样原颜色；保留该款底板及比例，非发行方单独发布的 PNG。"
     },
     {
       "name": "Loon",
