@@ -2895,8 +2895,20 @@
       ],
       "brand_family": "Apple",
       "size": 512,
-      "treatment": "基于 180 px 官方 Siri AI 黑银球体；保留原始彩光及内反射，移除底板和外投影，精修透明边缘，输出 512 px。24／32 px 深浅底核验。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aec08fb4a578b1d5d97378e7889964389e69ad38/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
+      "treatment": "基于 180 px 官方 Siri AI 黑银球体；保留原始彩光及内反射，移除底板和外投影，精修透明边缘，输出 512 px。24／32 px 深浅底核验。 尺寸与光球轮廓不变，细修反光。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7fce80781a726035d676639531d7f8e9db388542/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png",
+      "layout_review": {
+        "date": "2026-12-08",
+        "kind": "大尺寸光球精修",
+        "note": "保留已选上一版逐像素相同的透明轮廓；克制修整周边浅色反光与底部过渡，不重设配色。",
+        "rendered_area_px": [
+          20,
+          20,
+          492,
+          492
+        ],
+        "visible_span_px": 472
+      }
     },
     {
       "app": "Siri",
