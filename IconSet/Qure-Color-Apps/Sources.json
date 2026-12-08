@@ -594,7 +594,7 @@
       "group": "办公工具",
       "region": "海外",
       "name": "Apple · Spring Loaded 微光",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3f0360adc95eb522ee180b05c6adaef6282a8023/IconSet/Qure-Color-Apps/Icons/Apple-Spring-Loaded-Gloss.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/Apple-Spring-Loaded-Gloss.png",
       "source": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
       "style": "spring-loaded-satin",
       "method": "source-masked-gloss-variant",
@@ -610,7 +610,21 @@
         "evidence": "https://raw.githubusercontent.com/shindgew/WHATSINStash/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png",
         "note": "加微光的精修备选，非 Apple 新发布的官方图标。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3f0360adc95eb522ee180b05c6adaef6282a8023/IconSet/Qure-Color-Apps/Icons/Apple-Spring-Loaded-Gloss.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "proportional-safe-inset",
+        "treatment": "原图上下贴边；等比轻收至上下约 14 px 安全留白，未更改配色或构形。"
+      }
     },
     {
       "app": "AppStore",
@@ -12462,7 +12476,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/YoutubeTv-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/YoutubeTv-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -12539,7 +12553,21 @@
         "page": "https://apps.apple.com/us/app/id1193350206",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/YoutubeTv.png"
       },
-      "catalog_section": "Google"
+      "catalog_section": "Google",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/YoutubeTv-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "YoutubeCreate",
@@ -21866,7 +21894,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id1087897068",
       "dual_theme_review": {
@@ -21924,7 +21952,7 @@
         "contrast_evidence": [
           [
             74,
-            1.0,
+            1,
             0.986
           ],
           [
@@ -21934,8 +21962,8 @@
           ],
           [
             131,
-            1.0,
-            1.0
+            1,
+            1
           ],
           [
             131,
@@ -21948,7 +21976,21 @@
         "page": "https://apps.apple.com/cn/app/id1087897068",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/WeCom.png"
       },
-      "catalog_section": "社交与通讯"
+      "catalog_section": "社交与通讯",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "LINE",
@@ -28904,7 +28946,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id1618137934",
       "dual_theme_review": {
@@ -28972,7 +29014,7 @@
           ],
           [
             182,
-            1.0,
+            1,
             0.995
           ],
           [
@@ -28986,7 +29028,21 @@
         "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png"
       },
-      "catalog_section": "云服务与网盘"
+      "catalog_section": "云服务与网盘",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "Nutstore",
@@ -29293,7 +29349,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -29350,7 +29406,7 @@
         "contrast_evidence": [
           [
             70,
-            1.0,
+            1,
             0.971
           ],
           [
@@ -29374,7 +29430,21 @@
         "page": "https://apps.apple.com/cn/app/id1242720931",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BaiduCloud.png"
       },
-      "catalog_section": "云服务与网盘"
+      "catalog_section": "云服务与网盘",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "Volcengine",
@@ -35612,7 +35682,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id787130974",
       "dual_theme_review": {
@@ -35694,7 +35764,21 @@
         "page": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MiguVideo.png",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/MiguVideo.png"
       },
-      "catalog_section": "影视与直播"
+      "catalog_section": "影视与直播",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "CCTV",
@@ -42568,7 +42652,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/QQRead-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/QQRead-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id487608658",
       "dual_theme_review": {
@@ -42650,7 +42734,21 @@
         "page": "https://pp.myapp.com/ma_icon/0/icon_10555_1796455184/256",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/QQRead.png"
       },
-      "catalog_section": "阅读与学习"
+      "catalog_section": "阅读与学习",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/QQRead-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "Deepl",
@@ -44830,7 +44928,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id1002355194",
       "dual_theme_review": {
@@ -44898,7 +44996,7 @@
           ],
           [
             386,
-            1.0,
+            1,
             0.979
           ],
           [
@@ -44912,7 +45010,21 @@
         "page": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ZhuanZhuan.png",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan.png"
       },
-      "catalog_section": "购物与零售"
+      "catalog_section": "购物与零售",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "Vipshop",
@@ -48598,7 +48710,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ChinaEastern-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/ChinaEastern-Dual-Theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id419275564",
       "dual_theme_review": {
@@ -48661,8 +48773,8 @@
           ],
           [
             93,
-            1.0,
-            1.0
+            1,
+            1
           ],
           [
             160,
@@ -48671,8 +48783,8 @@
           ],
           [
             160,
-            1.0,
-            1.0
+            1,
+            1
           ]
         ]
       },
@@ -48680,7 +48792,21 @@
         "page": "https://apps.apple.com/cn/app/id419275564",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaEastern.png"
       },
-      "catalog_section": "旅行与住宿"
+      "catalog_section": "旅行与住宿",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ChinaEastern-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      }
     },
     {
       "app": "HainanAirlines",
@@ -50333,7 +50459,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AccuWeather-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/AccuWeather-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -50366,7 +50492,7 @@
         "contrast_evidence": [
           [
             177,
-            1.0,
+            1,
             0.994
           ],
           [
@@ -50376,8 +50502,8 @@
           ],
           [
             276,
-            1.0,
-            1.0
+            1,
+            1
           ],
           [
             276,
@@ -50390,7 +50516,21 @@
         "page": "https://apps.apple.com/us/app/id300048137",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AccuWeather.png"
       },
-      "catalog_section": "天气"
+      "catalog_section": "天气",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AccuWeather-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "reference-matte-with-native-white-ring",
+        "treatment": "净化外缘并按白底原图保留太阳内侧的白圈，不把白圈当成背景挖掉。"
+      }
     },
     {
       "app": "WeatherChannel",
