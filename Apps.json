@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-08（四平台 VPN 与 Surge 图标） · 共 1370 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-08（Surge 内置图标与透明版） · 共 1378 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -5171,32 +5171,64 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surge.png"
     },
     {
+      "name": "Surge · Pulse · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Pulse-Transparent.png"
+    },
+    {
       "name": "Surge · Sapphire",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire.png"
+    },
+    {
+      "name": "Surge · Sapphire · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire-Transparent.png"
     },
     {
       "name": "Surge · Inky",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Inky.png"
     },
     {
+      "name": "Surge · Inky · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Inky-Transparent.png"
+    },
+    {
       "name": "Surge · Arctic",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Arctic.png"
+    },
+    {
+      "name": "Surge · Arctic · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Arctic-Transparent.png"
     },
     {
       "name": "Surge · Surge 5",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge5.png"
     },
     {
+      "name": "Surge · Surge 5 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Surge5-Transparent.png"
+    },
+    {
       "name": "Surge · Dark",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Dark.png"
+    },
+    {
+      "name": "Surge · Dark · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Dark-Transparent.png"
     },
     {
       "name": "Surge · Surge 3",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge3.png"
     },
     {
+      "name": "Surge · Surge 3 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Surge3-Transparent.png"
+    },
+    {
       "name": "Surge · Classic",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Classic.png"
+    },
+    {
+      "name": "Surge · Classic · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Classic-Transparent.png"
     },
     {
       "name": "Loon",
