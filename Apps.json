@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-08（透明款与比例修订）",
+  "description": "Powered by CGC · 更新日期：2026-12-08（透明安全区与官方配色复核） · 共 1307 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -28,7 +28,7 @@
     },
     {
       "name": "App Store · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppStore-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppStore-Dual-Theme.png"
     },
     {
       "name": "Apple Store",
@@ -48,7 +48,7 @@
     },
     {
       "name": "iCloud · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png"
     },
     {
       "name": "iCloud+",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Safari · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Safari-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Safari-Dual-Theme.png"
     },
     {
       "name": "电话 Phone",
@@ -76,7 +76,7 @@
     },
     {
       "name": "电话 Phone · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/ApplePhone-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhone-Dual-Theme.png"
     },
     {
       "name": "信息 Messages",
@@ -84,7 +84,7 @@
     },
     {
       "name": "信息 Messages · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleMessages-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleMessages-Dual-Theme.png"
     },
     {
       "name": "FaceTime",
@@ -92,7 +92,7 @@
     },
     {
       "name": "FaceTime · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleFaceTime-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFaceTime-Dual-Theme.png"
     },
     {
       "name": "Apple Mail",
@@ -120,7 +120,7 @@
     },
     {
       "name": "文件 Files · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleFiles-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFiles-Dual-Theme.png"
     },
     {
       "name": "快捷指令 Shortcuts",
@@ -132,7 +132,7 @@
     },
     {
       "name": "Apple 密码 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ApplePasswords-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePasswords-Dual-Theme.png"
     },
     {
       "name": "Apple 钱包",
@@ -152,7 +152,7 @@
     },
     {
       "name": "查找 Find My · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png"
     },
     {
       "name": "Apple 天气",
@@ -168,11 +168,11 @@
     },
     {
       "name": "Apple 照片",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png"
     },
     {
       "name": "Apple 照片 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png"
     },
     {
       "name": "Photo Booth",
@@ -224,7 +224,7 @@
     },
     {
       "name": "手记 Journal · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png"
     },
     {
       "name": "无边记 Freeform",
@@ -244,7 +244,7 @@
     },
     {
       "name": "Siri AI · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aec08fb4a578b1d5d97378e7889964389e69ad38/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SiriAI-Transparent.png"
     },
     {
       "name": "Siri AI · Apple Intelligence 旧标",
@@ -276,7 +276,7 @@
     },
     {
       "name": "Apple 健康 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10130e4b91bfa3a8589e8d39315fcf79e44e22f8/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png"
     },
     {
       "name": "Apple 健身",
@@ -336,7 +336,7 @@
     },
     {
       "name": "Apple News · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png"
     },
     {
       "name": "Apple News+",
@@ -739,16 +739,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Google.png"
     },
     {
-      "name": "Google · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Google-tile.png"
-    },
-    {
       "name": "Google One",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleOne.png"
     },
     {
       "name": "Google One · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleOne-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleOne-Dual-Theme.png"
     },
     {
       "name": "Google News",
@@ -756,7 +752,7 @@
     },
     {
       "name": "Google News · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleNews-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleNews-Dual-Theme.png"
     },
     {
       "name": "Google Arts & Culture",
@@ -769,10 +765,6 @@
     {
       "name": "Gemini",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0aaace1755d1382dd9aba66a1f2c5b8eae3c73e/IconSet/Qure-Color-Apps/Icons/Gemini.png"
-    },
-    {
-      "name": "Gemini · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Gemini-tile.png"
     },
     {
       "name": "NotebookLM",
@@ -788,15 +780,11 @@
     },
     {
       "name": "Gemini CLI · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Geminicli-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Geminicli-Dual-Theme.png"
     },
     {
       "name": "Gmail",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Gmail.png"
-    },
-    {
-      "name": "Gmail · 白底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-light.png"
     },
     {
       "name": "Google Drive",
@@ -836,7 +824,7 @@
     },
     {
       "name": "Google Forms · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleForms-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleForms-Dual-Theme.png"
     },
     {
       "name": "Google Keep",
@@ -864,7 +852,7 @@
     },
     {
       "name": "Google Contacts · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleContacts-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleContacts-Dual-Theme.png"
     },
     {
       "name": "Google Messages",
@@ -872,7 +860,7 @@
     },
     {
       "name": "Google Messages · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleMessages-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleMessages-Dual-Theme.png"
     },
     {
       "name": "Phone by Google",
@@ -880,7 +868,7 @@
     },
     {
       "name": "Phone by Google · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GooglePhone-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GooglePhone-Dual-Theme.png"
     },
     {
       "name": "Google Voice",
@@ -888,7 +876,7 @@
     },
     {
       "name": "Google Voice · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleVoice-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleVoice-Dual-Theme.png"
     },
     {
       "name": "Google Find Hub",
@@ -896,7 +884,7 @@
     },
     {
       "name": "Google Find Hub · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png"
     },
     {
       "name": "Gboard",
@@ -904,19 +892,11 @@
     },
     {
       "name": "Gboard · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Gboard-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Gboard-Dual-Theme.png"
     },
     {
       "name": "Google Maps",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GoogleMaps.png"
-    },
-    {
-      "name": "Google Maps · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GoogleMaps-original.png"
-    },
-    {
-      "name": "Google Maps · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/GoogleMaps-tile.png"
     },
     {
       "name": "Waze",
@@ -928,7 +908,7 @@
     },
     {
       "name": "Google Earth · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleEarth-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleEarth-Dual-Theme.png"
     },
     {
       "name": "Google Photos",
@@ -940,7 +920,7 @@
     },
     {
       "name": "Google Home · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme.png"
     },
     {
       "name": "Nest",
@@ -952,7 +932,7 @@
     },
     {
       "name": "Google Fit · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleFit-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleFit-Dual-Theme.png"
     },
     {
       "name": "Google Health (Fitbit)",
@@ -960,7 +940,7 @@
     },
     {
       "name": "Google Health (Fitbit) · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleHealthFitbit-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleHealthFitbit-Dual-Theme.png"
     },
     {
       "name": "Google 翻译",
@@ -972,7 +952,7 @@
     },
     {
       "name": "Google Lens · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme.png"
     },
     {
       "name": "Google Authenticator",
@@ -988,7 +968,7 @@
     },
     {
       "name": "Google Ads · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleAds-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleAds-Dual-Theme.png"
     },
     {
       "name": "Google Analytics",
@@ -996,7 +976,7 @@
     },
     {
       "name": "Google Analytics · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleAnalytics-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleAnalytics-Dual-Theme.png"
     },
     {
       "name": "Google Cloud",
@@ -1004,7 +984,7 @@
     },
     {
       "name": "Google Cloud · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleCloud-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleCloud-Dual-Theme.png"
     },
     {
       "name": "Firebase",
@@ -1020,7 +1000,7 @@
     },
     {
       "name": "Google Admin · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleAdmin-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleAdmin-Dual-Theme.png"
     },
     {
       "name": "Google Device Policy",
@@ -1028,7 +1008,7 @@
     },
     {
       "name": "Google Device Policy · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleDevicePolicy-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleDevicePolicy-Dual-Theme.png"
     },
     {
       "name": "Google Play",
@@ -1040,7 +1020,7 @@
     },
     {
       "name": "Google Play Books · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GooglePlayBooks-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GooglePlayBooks-Dual-Theme.png"
     },
     {
       "name": "Google TV",
@@ -1048,7 +1028,7 @@
     },
     {
       "name": "Google TV · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleTV-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleTV-Dual-Theme.png"
     },
     {
       "name": "Google Pay",
@@ -1056,7 +1036,7 @@
     },
     {
       "name": "Google Pay · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GooglePay-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GooglePay-Dual-Theme.png"
     },
     {
       "name": "Google Wallet",
@@ -1064,7 +1044,7 @@
     },
     {
       "name": "Google Wallet · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleWallet-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleWallet-Dual-Theme.png"
     },
     {
       "name": "Google Family Link",
@@ -1072,7 +1052,7 @@
     },
     {
       "name": "Google Family Link · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink-Dual-Theme.png"
     },
     {
       "name": "Chrome Web Store",
@@ -1088,7 +1068,7 @@
     },
     {
       "name": "YouTube · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/YouTube-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/YouTube-Dual-Theme.png"
     },
     {
       "name": "YouTube Shorts",
@@ -1104,7 +1084,7 @@
     },
     {
       "name": "YouTube Kids · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/YoutubeKids-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/YoutubeKids-Dual-Theme.png"
     },
     {
       "name": "YouTube TV",
@@ -1112,7 +1092,7 @@
     },
     {
       "name": "YouTube TV · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/YoutubeTv-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/YoutubeTv-Dual-Theme.png"
     },
     {
       "name": "YouTube Studio",
@@ -1120,7 +1100,7 @@
     },
     {
       "name": "YouTube Studio · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/YoutubeStudio-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/YoutubeStudio-Dual-Theme.png"
     },
     {
       "name": "YouTube Create",
@@ -1128,7 +1108,7 @@
     },
     {
       "name": "YouTube Create · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2b5ccde5c39d832c85da9aa60e06bad66810ecca/IconSet/Qure-Color-Apps/Icons/YoutubeCreate-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/YoutubeCreate-Dual-Theme.png"
     },
     {
       "name": "Google Opinion Rewards",
@@ -1136,7 +1116,7 @@
     },
     {
       "name": "Google Opinion Rewards · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-Dual-Theme.png"
     },
     {
       "name": "Google Scholar",
@@ -1156,7 +1136,7 @@
     },
     {
       "name": "Microsoft 365 Copilot · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Microsoft365Copilot-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Microsoft365Copilot-Dual-Theme.png"
     },
     {
       "name": "Microsoft 365 Admin",
@@ -1164,7 +1144,7 @@
     },
     {
       "name": "Microsoft 365 Admin · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Microsoft365Admin-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Microsoft365Admin-Dual-Theme.png"
     },
     {
       "name": "Microsoft Copilot Studio",
@@ -1176,7 +1156,7 @@
     },
     {
       "name": "Microsoft Word · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png"
     },
     {
       "name": "Microsoft Excel",
@@ -1196,7 +1176,7 @@
     },
     {
       "name": "Outlook · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png"
     },
     {
       "name": "OneDrive",
@@ -1208,7 +1188,7 @@
     },
     {
       "name": "Microsoft Teams · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Teams-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Teams-Dual-Theme.png"
     },
     {
       "name": "Microsoft SharePoint",
@@ -1216,7 +1196,7 @@
     },
     {
       "name": "Microsoft SharePoint · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftSharepoint-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftSharepoint-Dual-Theme.png"
     },
     {
       "name": "Microsoft Loop",
@@ -1224,7 +1204,7 @@
     },
     {
       "name": "Microsoft Loop · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftLoop-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftLoop-Dual-Theme.png"
     },
     {
       "name": "Microsoft Planner",
@@ -1232,7 +1212,7 @@
     },
     {
       "name": "Microsoft Planner · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png"
     },
     {
       "name": "Microsoft Viva Engage",
@@ -1240,7 +1220,7 @@
     },
     {
       "name": "Microsoft Viva Engage · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftVivaEngage-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftVivaEngage-Dual-Theme.png"
     },
     {
       "name": "Microsoft Designer",
@@ -1248,7 +1228,7 @@
     },
     {
       "name": "Microsoft Designer · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme.png"
     },
     {
       "name": "Microsoft Clipchamp",
@@ -1288,7 +1268,7 @@
     },
     {
       "name": "Dynamics 365 Sales · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftDynamics365Sales-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftDynamics365Sales-Dual-Theme.png"
     },
     {
       "name": "Microsoft Edge",
@@ -1300,7 +1280,7 @@
     },
     {
       "name": "Microsoft Bing · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftBing-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftBing-Dual-Theme.png"
     },
     {
       "name": "MSN",
@@ -1308,7 +1288,7 @@
     },
     {
       "name": "MSN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftMSN-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftMSN-Dual-Theme.png"
     },
     {
       "name": "Microsoft Authenticator",
@@ -1316,7 +1296,7 @@
     },
     {
       "name": "Microsoft Authenticator · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftAuthenticator-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftAuthenticator-Dual-Theme.png"
     },
     {
       "name": "Microsoft Defender",
@@ -1324,7 +1304,7 @@
     },
     {
       "name": "Microsoft Defender · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender-Dual-Theme.png"
     },
     {
       "name": "Microsoft Family Safety",
@@ -1332,7 +1312,7 @@
     },
     {
       "name": "Microsoft Family Safety · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftFamilySafety-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftFamilySafety-Dual-Theme.png"
     },
     {
       "name": "Microsoft SwiftKey",
@@ -1351,10 +1331,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/GitHub-wordmark.png"
     },
     {
-      "name": "GitHub · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/GitHub-tile.png"
-    },
-    {
       "name": "GitHub Copilot",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GithubCopilot.png"
     },
@@ -1368,7 +1344,7 @@
     },
     {
       "name": "Microsoft Azure · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png"
     },
     {
       "name": "Intune Company Portal",
@@ -1376,7 +1352,7 @@
     },
     {
       "name": "Intune Company Portal · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftIntune-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftIntune-Dual-Theme.png"
     },
     {
       "name": "Windows App",
@@ -1384,7 +1360,7 @@
     },
     {
       "name": "Windows App · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png"
     },
     {
       "name": "Link to Windows",
@@ -1392,7 +1368,7 @@
     },
     {
       "name": "Link to Windows · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftLinkToWindows-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftLinkToWindows-Dual-Theme.png"
     },
     {
       "name": "LinkedIn",
@@ -1449,10 +1425,6 @@
     {
       "name": "QQ",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/QQ.png"
-    },
-    {
-      "name": "QQ · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/QQ-tile.png"
     },
     {
       "name": "微博 Weibo",
@@ -1512,7 +1484,7 @@
     },
     {
       "name": "企业微信 WeCom · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png"
     },
     {
       "name": "Telegram",
@@ -1568,7 +1540,7 @@
     },
     {
       "name": "Signal · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Signal-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Signal-Dual-Theme.png"
     },
     {
       "name": "Messenger",
@@ -1651,14 +1623,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Snapchat-original.png"
     },
     {
-      "name": "Snapchat · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Snapchat-tile.png"
-    },
-    {
-      "name": "Snapchat · 简标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Snapchat-minimal.png"
-    },
-    {
       "name": "Pinterest",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Pinterest.png"
     },
@@ -1668,7 +1632,7 @@
     },
     {
       "name": "Bluesky · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Bluesky-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Bluesky-Dual-Theme.png"
     },
     {
       "name": "Mastodon",
@@ -1676,7 +1640,7 @@
     },
     {
       "name": "Mastodon · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Mastodon-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Mastodon-Dual-Theme.png"
     },
     {
       "name": "KakaoTalk",
@@ -1724,15 +1688,7 @@
     },
     {
       "name": "抖音 Douyin",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Douyin.png"
-    },
-    {
-      "name": "抖音 Douyin · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Douyin-original.png"
-    },
-    {
-      "name": "抖音 Douyin · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Douyin-tile.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Douyin.png"
     },
     {
       "name": "快手 Kuaishou",
@@ -1792,7 +1748,7 @@
     },
     {
       "name": "QQ音乐 QQ Music · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/QQMusic-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/QQMusic-Dual-Theme.png"
     },
     {
       "name": "喜马拉雅 Ximalaya",
@@ -1811,10 +1767,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok-light.png"
     },
     {
-      "name": "TikTok · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/TikTok-tile.png"
-    },
-    {
       "name": "TikTok · 双色描线",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TikTok-qure-TikTok-1.png"
     },
@@ -1831,16 +1783,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa43c9102f4802e94006c908703dc8b6b9c66e5b/IconSet/Qure-Color-Apps/Icons/Netflix-wordmark.png"
     },
     {
-      "name": "Netflix · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Netflix-tile.png"
-    },
-    {
       "name": "Disney+",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DisneyPlus.png"
-    },
-    {
-      "name": "Disney+ · 深蓝",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DisneyPlus-deepblue.png"
     },
     {
       "name": "Disney+ · 经典字标",
@@ -1896,7 +1840,7 @@
     },
     {
       "name": "Paramount+ · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ParamountPlus-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ParamountPlus-Dual-Theme.png"
     },
     {
       "name": "Peacock",
@@ -2168,7 +2112,7 @@
     },
     {
       "name": "Obsidian · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Obsidian-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Obsidian-Dual-Theme.png"
     },
     {
       "name": "Figma",
@@ -2240,7 +2184,7 @@
     },
     {
       "name": "WPS Office · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/WPS-Transparent.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/WPS-Transparent.png"
     },
     {
       "name": "UC 浏览器",
@@ -2367,16 +2311,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Doubao-original.png"
     },
     {
-      "name": "豆包 Doubao · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Doubao-tile.png"
-    },
-    {
       "name": "腾讯元宝",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Yuanbao.png"
-    },
-    {
-      "name": "腾讯元宝 · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Yuanbao-tile.png"
     },
     {
       "name": "文心 Wenxin",
@@ -2396,7 +2332,7 @@
     },
     {
       "name": "扣子 Coze · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Coze-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Coze-Dual-Theme.png"
     },
     {
       "name": "可灵 Kling",
@@ -2460,7 +2396,7 @@
     },
     {
       "name": "转转 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Zhuanzhuan-Dual-Theme.png"
     },
     {
       "name": "什么值得买",
@@ -2468,7 +2404,7 @@
     },
     {
       "name": "什么值得买 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/SMZDM-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SMZDM-Dual-Theme.png"
     },
     {
       "name": "飞猪旅行",
@@ -2496,7 +2432,7 @@
     },
     {
       "name": "东方航空 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ChinaEastern-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ChinaEastern-Dual-Theme.png"
     },
     {
       "name": "海南航空",
@@ -2508,7 +2444,7 @@
     },
     {
       "name": "春秋航空 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/SpringAirlines-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SpringAirlines-Dual-Theme.png"
     },
     {
       "name": "航旅纵横",
@@ -2528,7 +2464,7 @@
     },
     {
       "name": "搜狗输入法 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/SogouIME-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SogouIME-Dual-Theme.png"
     },
     {
       "name": "百度输入法",
@@ -2540,7 +2476,7 @@
     },
     {
       "name": "讯飞输入法 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/iFlytekIME-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/iFlytekIME-Dual-Theme.png"
     },
     {
       "name": "微信输入法",
@@ -2548,7 +2484,7 @@
     },
     {
       "name": "微信输入法 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/WeChatIME-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/WeChatIME-Dual-Theme.png"
     },
     {
       "name": "腾讯文档",
@@ -2560,7 +2496,7 @@
     },
     {
       "name": "金山文档 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/KingsoftDocs-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/KingsoftDocs-Dual-Theme.png"
     },
     {
       "name": "石墨文档",
@@ -2584,7 +2520,7 @@
     },
     {
       "name": "坚果云 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Nutstore-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Nutstore-Dual-Theme.png"
     },
     {
       "name": "115 网盘",
@@ -2596,7 +2532,7 @@
     },
     {
       "name": "中国移动云盘 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png"
     },
     {
       "name": "天翼云盘",
@@ -2604,7 +2540,7 @@
     },
     {
       "name": "天翼云盘 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png"
     },
     {
       "name": "腾讯微云",
@@ -2624,7 +2560,7 @@
     },
     {
       "name": "flomo 浮墨笔记 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Flomo-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Flomo-Dual-Theme.png"
     },
     {
       "name": "滴答清单 TickTick",
@@ -2632,7 +2568,7 @@
     },
     {
       "name": "滴答清单 TickTick · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme.png"
     },
     {
       "name": "QQ 邮箱",
@@ -2668,7 +2604,7 @@
     },
     {
       "name": "学而思 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Xueersi-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Xueersi-Dual-Theme.png"
     },
     {
       "name": "猿辅导",
@@ -2696,7 +2632,7 @@
     },
     {
       "name": "QQ 阅读 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/QQRead-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/QQRead-Dual-Theme.png"
     },
     {
       "name": "起点读书",
@@ -2728,7 +2664,7 @@
     },
     {
       "name": "咪咕视频 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png"
     },
     {
       "name": "央视频",
@@ -2764,7 +2700,7 @@
     },
     {
       "name": "腾讯新闻 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/TencentNews-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/TencentNews-Dual-Theme.png"
     },
     {
       "name": "网易新闻",
@@ -2792,7 +2728,7 @@
     },
     {
       "name": "荔枝 FM · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/LycheeFM-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/LycheeFM-Dual-Theme.png"
     },
     {
       "name": "小宇宙播客",
@@ -2844,7 +2780,7 @@
     },
     {
       "name": "无他相机 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png"
     },
     {
       "name": "墨迹天气",
@@ -2900,7 +2836,7 @@
     },
     {
       "name": "招商银行 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/CMB-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/CMB-Dual-Theme.png"
     },
     {
       "name": "中信银行",
@@ -2936,7 +2872,7 @@
     },
     {
       "name": "雪球 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Xueqiu-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Xueqiu-Dual-Theme.png"
     },
     {
       "name": "富途牛牛",
@@ -2956,7 +2892,7 @@
     },
     {
       "name": "中国移动 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png"
     },
     {
       "name": "中国联通",
@@ -3092,7 +3028,7 @@
     },
     {
       "name": "阿里云 Alibaba Cloud · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Aliyun-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Aliyun-Dual-Theme.png"
     },
     {
       "name": "腾讯云 Tencent Cloud",
@@ -3108,7 +3044,7 @@
     },
     {
       "name": "百度智能云 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png"
     },
     {
       "name": "火山引擎",
@@ -3148,7 +3084,7 @@
     },
     {
       "name": "Viber · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Viber-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Viber-Dual-Theme.png"
     },
     {
       "name": "Wire",
@@ -3168,7 +3104,7 @@
     },
     {
       "name": "Element · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Element-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Element-Dual-Theme.png"
     },
     {
       "name": "Matrix",
@@ -3180,7 +3116,7 @@
     },
     {
       "name": "Zulip · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Zulip-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Zulip-Dual-Theme.png"
     },
     {
       "name": "Mattermost",
@@ -3188,7 +3124,7 @@
     },
     {
       "name": "Mattermost · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Mattermost-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Mattermost-Dual-Theme.png"
     },
     {
       "name": "Webex",
@@ -3196,7 +3132,7 @@
     },
     {
       "name": "Webex · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Webex-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Webex-Dual-Theme.png"
     },
     {
       "name": "TeamViewer",
@@ -3216,7 +3152,7 @@
     },
     {
       "name": "GroupMe · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Groupme-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Groupme-Dual-Theme.png"
     },
     {
       "name": "Proton Pass",
@@ -3244,7 +3180,7 @@
     },
     {
       "name": "Swarm · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Swarm-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Swarm-Dual-Theme.png"
     },
     {
       "name": "Yelp",
@@ -3272,7 +3208,7 @@
     },
     {
       "name": "Flickr · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2b5ccde5c39d832c85da9aa60e06bad66810ecca/IconSet/Qure-Color-Apps/Icons/Flickr-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Flickr-Dual-Theme.png"
     },
     {
       "name": "DeviantArt",
@@ -3284,7 +3220,7 @@
     },
     {
       "name": "Behance · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Behance-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Behance-Dual-Theme.png"
     },
     {
       "name": "Dribbble",
@@ -3388,7 +3324,7 @@
     },
     {
       "name": "Loom · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Loom-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Loom-Dual-Theme.png"
     },
     {
       "name": "Audible",
@@ -3396,7 +3332,7 @@
     },
     {
       "name": "Audible · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Audible-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Audible-Dual-Theme.png"
     },
     {
       "name": "Pocket Casts",
@@ -3408,7 +3344,7 @@
     },
     {
       "name": "Overcast · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Overcast-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Overcast-Dual-Theme.png"
     },
     {
       "name": "Castbox",
@@ -3416,7 +3352,7 @@
     },
     {
       "name": "Castbox · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Castbox-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Castbox-Dual-Theme.png"
     },
     {
       "name": "Podcast Addict",
@@ -3548,7 +3484,7 @@
     },
     {
       "name": "Brave · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Brave-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Brave-Dual-Theme.png"
     },
     {
       "name": "Vivaldi",
@@ -3556,7 +3492,7 @@
     },
     {
       "name": "Vivaldi · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/VivaldiBadge-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/VivaldiBadge-Dual-Theme.png"
     },
     {
       "name": "Arc",
@@ -3580,7 +3516,7 @@
     },
     {
       "name": "DuckDuckGo · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Duckduckgo-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Duckduckgo-Dual-Theme.png"
     },
     {
       "name": "Ecosia",
@@ -3612,7 +3548,7 @@
     },
     {
       "name": "Thunderbird · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Thunderbird-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Thunderbird-Dual-Theme.png"
     },
     {
       "name": "Evernote",
@@ -3636,7 +3572,7 @@
     },
     {
       "name": "ClickUp · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Clickup-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Clickup-Dual-Theme.png"
     },
     {
       "name": "Notion Calendar",
@@ -3660,7 +3596,7 @@
     },
     {
       "name": "Clockify · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Clockify-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Clockify-Dual-Theme.png"
     },
     {
       "name": "Toggl Track · 经典",
@@ -3676,7 +3612,7 @@
     },
     {
       "name": "Calendly · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Calendly-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Calendly-Dual-Theme.png"
     },
     {
       "name": "Cal.com",
@@ -3688,7 +3624,7 @@
     },
     {
       "name": "Things · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Things-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Things-Dual-Theme.png"
     },
     {
       "name": "Linear",
@@ -3696,7 +3632,7 @@
     },
     {
       "name": "Linear · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Linear-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Linear-Dual-Theme.png"
     },
     {
       "name": "Shortcut",
@@ -3704,7 +3640,7 @@
     },
     {
       "name": "Shortcut · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Shortcut-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Shortcut-Dual-Theme.png"
     },
     {
       "name": "Airtable",
@@ -3712,7 +3648,7 @@
     },
     {
       "name": "Airtable · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Airtable-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Airtable-Dual-Theme.png"
     },
     {
       "name": "Coda",
@@ -3800,7 +3736,7 @@
     },
     {
       "name": "Webflow · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Webflow-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Webflow-Dual-Theme.png"
     },
     {
       "name": "Squarespace",
@@ -3816,7 +3752,7 @@
     },
     {
       "name": "Carrd · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Carrd-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Carrd-Dual-Theme.png"
     },
     {
       "name": "Miro",
@@ -3896,7 +3832,7 @@
     },
     {
       "name": "LanguageTool · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Languagetool-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Languagetool-Dual-Theme.png"
     },
     {
       "name": "DeepL",
@@ -3912,7 +3848,7 @@
     },
     {
       "name": "Quizlet · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Quizlet-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Quizlet-Dual-Theme.png"
     },
     {
       "name": "Kahoot!",
@@ -3928,7 +3864,7 @@
     },
     {
       "name": "Coursera · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Coursera-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Coursera-Dual-Theme.png"
     },
     {
       "name": "Udemy",
@@ -4008,7 +3944,7 @@
     },
     {
       "name": "Open WebUI · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/OpenWebui-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/OpenWebui-Dual-Theme.png"
     },
     {
       "name": "LibreChat",
@@ -4121,10 +4057,6 @@
     {
       "name": "ESPN+",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN.png"
-    },
-    {
-      "name": "ESPN+ · 无底字标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN-1.png"
     },
     {
       "name": "ESPN+ · 深底字标",
@@ -4336,7 +4268,7 @@
     },
     {
       "name": "华住会 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Huazhu-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Huazhu-Dual-Theme.png"
     },
     {
       "name": "广州地铁",
@@ -4400,7 +4332,7 @@
     },
     {
       "name": "vivo商城 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/VIVOMall-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/VIVOMall-Dual-Theme.png"
     },
     {
       "name": "Zepp",
@@ -4436,7 +4368,7 @@
     },
     {
       "name": "和风天气 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/QWeather-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/QWeather-Dual-Theme.png"
     },
     {
       "name": "国家医保服务平台",
@@ -4460,7 +4392,7 @@
     },
     {
       "name": "小米运动健康 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/XiaomiFitness-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/XiaomiFitness-Dual-Theme.png"
     },
     {
       "name": "小米音箱",
@@ -4516,7 +4448,7 @@
     },
     {
       "name": "链家 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Lianjia-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Lianjia-Dual-Theme.png"
     },
     {
       "name": "随申办市民云",
@@ -4592,7 +4524,7 @@
     },
     {
       "name": "美图设计室 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MeituDesign-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MeituDesign-Dual-Theme.png"
     },
     {
       "name": "京东读书",
@@ -4712,7 +4644,7 @@
     },
     {
       "name": "Lyft · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Lyft-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Lyft-Dual-Theme.png"
     },
     {
       "name": "Moovit",
@@ -4772,7 +4704,7 @@
     },
     {
       "name": "Glassdoor · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png"
     },
     {
       "name": "Habitica",
@@ -4788,7 +4720,7 @@
     },
     {
       "name": "Joplin · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Joplin-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Joplin-Dual-Theme.png"
     },
     {
       "name": "Lark",
@@ -4816,7 +4748,7 @@
     },
     {
       "name": "Simplenote · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme.png"
     },
     {
       "name": "Standard Notes",
@@ -4888,7 +4820,7 @@
     },
     {
       "name": "Komoot · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Komoot-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Komoot-Dual-Theme.png"
     },
     {
       "name": "Medisafe",
@@ -4924,7 +4856,7 @@
     },
     {
       "name": "Strava · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Strava-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Strava-Dual-Theme.png"
     },
     {
       "name": "Streaks",
@@ -4960,7 +4892,7 @@
     },
     {
       "name": "AccuWeather · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AccuWeather-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AccuWeather-Dual-Theme.png"
     },
     {
       "name": "CARROT Weather",
@@ -5060,7 +4992,7 @@
     },
     {
       "name": "Substack · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Substack-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Substack-Dual-Theme.png"
     },
     {
       "name": "Battle.net",
@@ -5140,7 +5072,7 @@
     },
     {
       "name": "DoorDash · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/DoorDash-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/DoorDash-Dual-Theme.png"
     },
     {
       "name": "foodpanda",
@@ -5148,7 +5080,7 @@
     },
     {
       "name": "foodpanda · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Foodpanda-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Foodpanda-Dual-Theme.png"
     },
     {
       "name": "Instacart",
@@ -5216,7 +5148,7 @@
     },
     {
       "name": "BandLab · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/BandLab-Dual-Theme.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/BandLab-Dual-Theme.png"
     },
     {
       "name": "Bose",
