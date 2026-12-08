@@ -39160,11 +39160,11 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/soundcloud.svg",
-      "method": "redrawn",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/4f/8d/e54f8dcb-452d-6085-d8de-ae7e13fa5b02/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "method": "official-app-store-artwork-rounded-canvas",
       "brand_source": "https://press.soundcloud.com",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/SoundCloud.png",
+      "treatment": "采用 SoundCloud 美国区 App Store 默认原图，保留橙色底板和黑色云形声波；只统一透明画布留白与外部圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b58fa2ce745f5ca65ea21a35ba0dff59f5fd5cee/IconSet/Qure-Color-Apps/Icons/SoundCloud.png",
       "size": 512,
       "store_reference": {
         "name": "SoundCloud: Discover New Music",
@@ -39176,20 +39176,28 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/4f/8d/e54f8dcb-452d-6085-d8de-ae7e13fa5b02/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8789,
-        "new_visible_span": 0.9727
-      },
+      "original_review": "已改用 1024 px 官方原图；旧透明品牌标仅留历史固定地址，不再显示为库内主图或备选。",
       "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/us/app/soundcloud-discover-new-music/id336353151?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+        "date": "2026-12-08",
+        "status": "official-app-store-default-replaced",
+        "evidence": "https://apps.apple.com/us/app/id336353151"
       },
-      "catalog_section": "音乐与音频"
+      "catalog_section": "音乐与音频",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/SoundCloud.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Deezer",
