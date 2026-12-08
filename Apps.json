@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-08（原标同尺寸透明款返修） · 共 1323 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-08（透明款保色微调） · 共 1331 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -863,6 +863,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleEarth.png"
     },
     {
+      "name": "Google Earth · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/GoogleEarth-Dual-Theme.png"
+    },
+    {
       "name": "Google Photos",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GooglePhotos.png"
     },
@@ -999,6 +1003,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink.png"
     },
     {
+      "name": "Google Family Link · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink-Dual-Theme.png"
+    },
+    {
       "name": "Chrome Web Store",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/ChromeWebStore.png"
     },
@@ -1113,6 +1121,10 @@
     {
       "name": "Outlook",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Outlook.png"
+    },
+    {
+      "name": "Outlook · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png"
     },
     {
       "name": "OneDrive",
@@ -2251,6 +2263,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Coze.png"
     },
     {
+      "name": "扣子 Coze · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Coze-Dual-Theme.png"
+    },
+    {
       "name": "可灵 Kling",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Kling.png"
     },
@@ -2679,6 +2695,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/WutaCamera.png"
     },
     {
+      "name": "无他相机 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png"
+    },
+    {
       "name": "墨迹天气",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/MojiWeather.png"
     },
@@ -2785,6 +2805,10 @@
     {
       "name": "中国移动",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png"
+    },
+    {
+      "name": "中国移动 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png"
     },
     {
       "name": "中国联通",
@@ -4467,6 +4491,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Glassdoor.png"
     },
     {
+      "name": "Glassdoor · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png"
+    },
+    {
       "name": "Habitica",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Habitica.png"
     },
@@ -4573,6 +4601,10 @@
     {
       "name": "Komoot",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Komoot.png"
+    },
+    {
+      "name": "Komoot · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Komoot-Dual-Theme.png"
     },
     {
       "name": "Medisafe",

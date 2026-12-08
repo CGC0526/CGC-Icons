@@ -9099,6 +9099,59 @@
       }
     },
     {
+      "name": "Google Earth · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/GoogleEarth-Dual-Theme.png",
+      "app": "GoogleEarth",
+      "style": "transparent-dual",
+      "group": "办公工具",
+      "region": "海外",
+      "size": 512,
+      "source": "https://apps.apple.com/us/app/id293622097",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "Google Earth",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleEarth.png",
+        "rendered_area_px": [
+          59,
+          59,
+          453,
+          453
+        ],
+        "max_rgb_value_adjustment": 3,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            268,
+            0.993,
+            0.993
+          ],
+          [
+            268,
+            0.817,
+            0.608
+          ],
+          [
+            475,
+            0.994,
+            0.992
+          ],
+          [
+            475,
+            0.827,
+            0.644
+          ]
+        ]
+      }
+    },
+    {
       "app": "GooglePhotos",
       "name": "Google Photos",
       "group": "办公工具",
@@ -10900,6 +10953,59 @@
       }
     },
     {
+      "name": "Google Family Link · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink-Dual-Theme.png",
+      "app": "GoogleFamilyLink",
+      "style": "transparent-dual",
+      "group": "办公工具",
+      "region": "海外",
+      "size": 512,
+      "source": "https://apps.apple.com/us/app/id1150085200",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "Google Family Link",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink.png",
+        "rendered_area_px": [
+          76,
+          75,
+          412,
+          437
+        ],
+        "max_rgb_value_adjustment": 0,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            150,
+            1.0,
+            1.0
+          ],
+          [
+            150,
+            0.727,
+            0.66
+          ],
+          [
+            268,
+            1.0,
+            1.0
+          ],
+          [
+            268,
+            0.72,
+            0.668
+          ]
+        ]
+      }
+    },
+    {
       "app": "ChromeWebStore",
       "name": "Chrome Web Store",
       "group": "办公工具",
@@ -12318,6 +12424,59 @@
         "status": "current-appstore-reference",
         "evidence": "https://apps.apple.com/us/app/microsoft-outlook/id951937596?uo=4",
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      }
+    },
+    {
+      "name": "Outlook · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png",
+      "app": "Outlook",
+      "style": "transparent-dual",
+      "group": "办公工具",
+      "region": "海外",
+      "size": 512,
+      "source": "https://apps.apple.com/us/app/id951937596",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "Outlook",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Outlook.png",
+        "rendered_area_px": [
+          91,
+          91,
+          421,
+          421
+        ],
+        "max_rgb_value_adjustment": 3,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            212,
+            0.976,
+            0.906
+          ],
+          [
+            212,
+            0.675,
+            0.5
+          ],
+          [
+            352,
+            0.969,
+            0.909
+          ],
+          [
+            352,
+            0.767,
+            0.565
+          ]
+        ]
       }
     },
     {
@@ -23453,6 +23612,59 @@
       }
     },
     {
+      "name": "扣子 Coze · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Coze-Dual-Theme.png",
+      "app": "Coze",
+      "style": "transparent-dual",
+      "group": "AI",
+      "region": "国内",
+      "size": 512,
+      "source": "https://apps.apple.com/cn/app/id6747420043",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "扣子 Coze",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Coze.png",
+        "rendered_area_px": [
+          61,
+          65,
+          450,
+          445
+        ],
+        "max_rgb_value_adjustment": 0,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            254,
+            1.0,
+            0.976
+          ],
+          [
+            254,
+            0.61,
+            0.602
+          ],
+          [
+            446,
+            0.993,
+            0.984
+          ],
+          [
+            446,
+            0.623,
+            0.587
+          ]
+        ]
+      }
+    },
+    {
       "app": "Kling",
       "name": "可灵 Kling",
       "group": "AI",
@@ -28300,6 +28512,59 @@
       }
     },
     {
+      "name": "无他相机 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png",
+      "app": "WutaCamera",
+      "style": "transparent-dual",
+      "group": "视频影音",
+      "region": "国内",
+      "size": 512,
+      "source": "https://apps.apple.com/cn/app/id1061534032",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "无他相机",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/WutaCamera.png",
+        "rendered_area_px": [
+          109,
+          111,
+          403,
+          402
+        ],
+        "max_rgb_value_adjustment": 9,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            64,
+            0.953,
+            0.734
+          ],
+          [
+            64,
+            0.969,
+            0.516
+          ],
+          [
+            110,
+            0.991,
+            0.927
+          ],
+          [
+            110,
+            0.991,
+            0.827
+          ]
+        ]
+      }
+    },
+    {
       "app": "MojiWeather",
       "name": "墨迹天气",
       "group": "视频影音",
@@ -29391,6 +29656,59 @@
         "status": "current-appstore-reference",
         "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738?uo=4",
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      }
+    },
+    {
+      "name": "中国移动 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
+      "app": "ChinaMobile",
+      "style": "transparent-dual",
+      "group": "购物出行",
+      "region": "国内",
+      "size": 512,
+      "source": "https://apps.apple.com/cn/app/id583700738",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "中国移动",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png",
+        "rendered_area_px": [
+          107,
+          107,
+          406,
+          406
+        ],
+        "max_rgb_value_adjustment": 12,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            89,
+            0.966,
+            0.697
+          ],
+          [
+            89,
+            0.865,
+            0.551
+          ],
+          [
+            153,
+            1.0,
+            0.922
+          ],
+          [
+            153,
+            0.856,
+            0.745
+          ]
+        ]
       }
     },
     {
@@ -42756,6 +43074,59 @@
       "style": "primary"
     },
     {
+      "name": "Glassdoor · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png",
+      "app": "Glassdoor",
+      "style": "transparent-dual",
+      "group": "办公效率",
+      "region": "海外",
+      "size": 512,
+      "source": "https://apps.apple.com/us/app/id589698942",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "Glassdoor",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Glassdoor.png",
+        "rendered_area_px": [
+          122,
+          115,
+          390,
+          397
+        ],
+        "max_rgb_value_adjustment": 0,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            84,
+            0.917,
+            0.869
+          ],
+          [
+            84,
+            0.988,
+            0.881
+          ],
+          [
+            131,
+            0.992,
+            0.939
+          ],
+          [
+            131,
+            0.992,
+            0.962
+          ]
+        ]
+      }
+    },
+    {
       "app": "Habitica",
       "name": "Habitica",
       "group": "办公效率",
@@ -43403,6 +43774,59 @@
       "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Komoot.png",
       "style": "primary"
+    },
+    {
+      "name": "Komoot · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Komoot-Dual-Theme.png",
+      "app": "Komoot",
+      "style": "transparent-dual",
+      "group": "医疗健康",
+      "region": "海外",
+      "size": 512,
+      "source": "https://apps.apple.com/us/app/id447374873",
+      "method": "matched-primary-subtle-tone-and-matte",
+      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "layout_review": {
+        "paired_with": "Komoot",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Komoot.png",
+        "rendered_area_px": [
+          83,
+          83,
+          427,
+          428
+        ],
+        "max_rgb_value_adjustment": 0,
+        "sizes_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            170,
+            1.0,
+            1.0
+          ],
+          [
+            170,
+            0.971,
+            0.906
+          ],
+          [
+            298,
+            1.0,
+            1.0
+          ],
+          [
+            298,
+            0.94,
+            0.876
+          ]
+        ]
+      }
     },
     {
       "app": "Medisafe",
@@ -48261,33 +48685,15 @@
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       },
       {
-        "name": "Google Earth · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleEarth-Dual-Theme.png",
-        "primary": "Google Earth",
-        "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
-      },
-      {
         "name": "Google Analytics · 透明",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleAnalytics-Dual-Theme.png",
         "primary": "Google Analytics",
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       },
       {
-        "name": "Google Family Link · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleFamilyLink-Dual-Theme.png",
-        "primary": "Google Family Link",
-        "reason": "风筝的浅色尾饰与底板接近，直接去底会漏掉尾饰；原版保留。"
-      },
-      {
         "name": "Google Opinion Rewards · 透明",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-Dual-Theme.png",
         "primary": "Google Opinion Rewards",
-        "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
-      },
-      {
-        "name": "Outlook · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png",
-        "primary": "Outlook",
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       },
       {
@@ -48315,12 +48721,6 @@
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       },
       {
-        "name": "扣子 Coze · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Coze-Dual-Theme.png",
-        "primary": "扣子 Coze",
-        "reason": "去底时容易擦掉吉祥物本来的浅色区域，现有候选未保真。"
-      },
-      {
         "name": "春秋航空 · 透明",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SpringAirlines-Dual-Theme.png",
         "primary": "春秋航空",
@@ -48342,18 +48742,6 @@
         "name": "flomo 浮墨笔记 · 透明",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Flomo-Dual-Theme.png",
         "primary": "flomo 浮墨笔记",
-        "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
-      },
-      {
-        "name": "无他相机 · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png",
-        "primary": "无他相机",
-        "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
-      },
-      {
-        "name": "中国移动 · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
-        "primary": "中国移动",
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       },
       {
@@ -48549,22 +48937,10 @@
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       },
       {
-        "name": "Glassdoor · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png",
-        "primary": "Glassdoor",
-        "reason": "主图的暗色立体边缘与底板相连，候选边缘带残影；不冒充干净透明版。"
-      },
-      {
         "name": "Joplin · 透明",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Joplin-Dual-Theme.png",
         "primary": "Joplin",
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
-      },
-      {
-        "name": "Komoot · 透明",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Komoot-Dual-Theme.png",
-        "primary": "Komoot",
-        "reason": "主图的米色层次和徽标边缘难以完整分离，候选有浅边／局部层次缺失。"
       },
       {
         "name": "Strava · 透明",
@@ -48591,6 +48967,23 @@
         "reason": "按主图的真实配色去底后，至少一个深浅底小尺寸组合仍不够清楚"
       }
     ],
-    "previously_approved_are_unchanged": true
+    "previously_approved_are_unchanged": true,
+    "initial_failed_count": 66
+  },
+  "subtle_tone_retest": {
+    "date": "2026-12-08",
+    "reviewed": 66,
+    "restored": [
+      "Glassdoor · 透明",
+      "Google Earth · 透明",
+      "Google Family Link · 透明",
+      "Komoot · 透明",
+      "Outlook · 透明",
+      "中国移动 · 透明",
+      "扣子 Coze · 透明",
+      "无他相机 · 透明"
+    ],
+    "withheld": 58,
+    "no_change_to_primary_or_previously_passing_entries": true
   }
 }
