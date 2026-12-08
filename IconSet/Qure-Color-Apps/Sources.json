@@ -35585,9 +35585,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/emby/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Emby.png",
+      "method": "vector-edge-render-color-matched",
+      "treatment": "按现有矢量轮廓重渲染外缘及镂空播放三角，保留现用绿调，透明底，等比输出 512 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ab3d8531335e906f95e9d8046861601db12fc508/IconSet/Qure-Color-Apps/Icons/Emby.png",
       "size": 512,
       "store_reference": {
         "name": "Emby",
@@ -35612,7 +35612,25 @@
         "evidence": "https://apps.apple.com/us/app/emby/id992180193?uo=4",
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
       },
-      "catalog_section": "影视与直播"
+      "catalog_section": "影视与直播",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "preview_px": [
+          32,
+          104,
+          144
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "visible_bounds_px": [
+          22,
+          22,
+          490,
+          490
+        ]
+      }
     },
     {
       "app": "Emby",
@@ -35625,19 +35643,27 @@
         144,
         144
       ],
-      "method": "direct-qure-color-source-resample",
-      "treatment": "直接移植 Qure 彩色原图，保留绿色渐变、白色播放三角和原有透明底；只等比重采样为 512 px。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f2197aff69787f8dd7890d2b83022a1c0a8e3f75/IconSet/Qure-Color-Apps/Icons/Emby-qure-Emby.png",
+      "method": "qure-source-matched-edge-reconstruction",
+      "treatment": "按 Qure 原图复核绿渐变和白色播放三角；以对照轮廓重做抗锯齿边缘，透明底，等比输出 512 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ab3d8531335e906f95e9d8046861601db12fc508/IconSet/Qure-Color-Apps/Icons/Emby-qure-Emby.png",
       "size": 512,
       "catalog_section": "影视与直播",
       "edge_recheck": {
         "date": "2026-12-08",
         "preview_px": [
-          104
+          32,
+          104,
+          144
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
+        ],
+        "visible_bounds_px": [
+          22,
+          22,
+          490,
+          490
         ]
       }
     },
