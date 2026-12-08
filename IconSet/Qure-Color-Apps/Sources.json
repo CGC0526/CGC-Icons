@@ -2,6 +2,13 @@
   "canvas_local_px": 512,
   "owner_excluded_variants": [
     {
+      "app": "Kimi",
+      "name": "Kimi · 渐变底",
+      "date": "2026-12-08",
+      "reason": "按用户要求下架自制蓝色渐变备用款，保留截图原版及透明版。",
+      "legacy_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png"
+    },
+    {
       "app": "XiaomiFitness",
       "name": "小米运动健康 · 透明",
       "date": "2026-12-08",
@@ -23264,8 +23271,8 @@
       "style": "transparent-dual",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
       "method": "resize-source-mark-and-tune-dual-theme-tone",
-      "treatment": "保留 K 与蓝点字形，调整主体比例和重心，使用冷灰字标提高深浅底可辨性。旧深色裸字标不再单列。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+      "treatment": "保留现有冷灰 K 字与蓝点颜色；将两部分作为一组等比放大，并按透明轮廓的边界居中。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c490825fc3116148046458e9f14f1327a1e6ba9c/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
@@ -23278,47 +23285,15 @@
           "#252527",
           "#FFFFFF"
         ],
-        "layout": "三款标志主体视觉对齐；K 与蓝点 / 白点作为一组等比布置，保留所需留白。",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi-original.png",
-        "previous_gray_wordmark": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi.png"
-      }
-    },
-    {
-      "app": "Kimi",
-      "name": "Kimi · 渐变底",
-      "group": "AI",
-      "region": "国内",
-      "style": "tile",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi.svg",
-      "method": "redrawn",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "保留蓝色渐变底板，按新原版比例缩小白字组并调整位置；不改变底板圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png",
-      "size": 512,
-      "usage": "渐变底板，颜色或背景与主图不同",
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "alternate",
-        "evidence": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi.svg",
-        "note": "这是可选样式，不作为该应用的现行首选。"
-      },
-      "layout_review": {
-        "date": "2026-12-08",
-        "size": 512,
-        "preview_px": [
-          24,
-          32
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "layout": "三款标志主体视觉对齐；K 与蓝点 / 白点作为一组等比布置，保留所需留白。",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png"
+        "layout": "以 K 与蓝点的整体可见边界为准居中；512 px 画布中主标约占宽 59%。",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+        "previous_gray_wordmark": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi.png",
+        "visible_bbox_xywh": [
+          105,
+          111,
+          302,
+          291
+        ]
       }
     },
     {
