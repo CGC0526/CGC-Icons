@@ -23269,36 +23269,20 @@
       "group": "AI",
       "region": "国内",
       "style": "transparent-dual",
-      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
-      "method": "resize-source-mark-and-tune-dual-theme-tone",
-      "treatment": "保留现有冷灰 K 字与蓝点颜色；将两部分作为一组等比放大，并按透明轮廓的边界居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4c970c1f737aefc8cf582cdaf89c869cef54a03d/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+      "source": "用户提供的 iPhone 截图（仅发布裁出的应用图标）",
+      "method": "owner-screenshot-native-mark-isolation",
+      "treatment": "从黑底银字原图提取银色 K 与蓝点；保留原轮廓和银色渐变，整体等比放大并居中。为浅底可读性轻收银色高光，蓝点仅小幅提亮。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2a002019b571ea56bef03bd85bec69e5103cc25/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "size": 512,
-        "preview_px": [
-          24,
-          32
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "layout": "以 K 与蓝点的整体可见边界为准居中；512 px 画布中主标约占宽 59%。",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
-        "previous_gray_wordmark": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi.png",
         "visible_bbox_xywh": [
-          105,
-          111,
-          302,
-          291
-        ]
-      },
-      "tone_review": {
-        "date": "2026-12-08",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c490825fc3116148046458e9f14f1327a1e6ba9c/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
-        "note": "仅将冷灰 K 字的三个 RGB 通道各提高 10/255；蓝点、透明边界、比例及位置不变。",
+          76,
+          82,
+          359,
+          345
+        ],
         "preview_px": [
           24,
           32
@@ -23306,7 +23290,8 @@
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4c970c1f737aefc8cf582cdaf89c869cef54a03d/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png"
       }
     },
     {
