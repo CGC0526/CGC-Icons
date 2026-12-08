@@ -23272,7 +23272,7 @@
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
       "method": "resize-source-mark-and-tune-dual-theme-tone",
       "treatment": "保留现有冷灰 K 字与蓝点颜色；将两部分作为一组等比放大，并按透明轮廓的边界居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c490825fc3116148046458e9f14f1327a1e6ba9c/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4c970c1f737aefc8cf582cdaf89c869cef54a03d/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
@@ -23293,6 +23293,19 @@
           111,
           302,
           291
+        ]
+      },
+      "tone_review": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c490825fc3116148046458e9f14f1327a1e6ba9c/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+        "note": "仅将冷灰 K 字的三个 RGB 通道各提高 10/255；蓝点、透明边界、比例及位置不变。",
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
         ]
       }
     },
