@@ -39854,6 +39854,42 @@
       }
     },
     {
+      "name": "Quantumult X · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/QuantumultX-Transparent.png",
+      "app": "QuantumultX",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4",
+      "publisher_reference": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/b7/e2/c5b7e22e-31ca-7d1d-5ef6-13cb7d300f8e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "page": "https://apps.apple.com/us/app/quantumult-x/id1443988620?uo=4"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Quantumult X",
+        "rendered_area_px": [
+          109,
+          106,
+          403,
+          360
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "app": "QuantumultX",
       "name": "Quantumult X · 经典款",
       "group": "办公工具",
@@ -47843,6 +47879,43 @@
       "platform_reference": "https://nsloon.bid/en/download"
     },
     {
+      "name": "Loon · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Loon-Transparent.png",
+      "app": "Loon",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS",
+        "macOS（Apple 芯片）"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/4e/35/924e359d-e682-7b80-372b-920fdb8c6d6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1373567447",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/4e/35/924e359d-e682-7b80-372b-920fdb8c6d6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Loon",
+        "rendered_area_px": [
+          133,
+          78,
+          379,
+          434
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Stash",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Stash.png",
       "app": "Stash",
@@ -47866,6 +47939,43 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Stash · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
+      "app": "Stash",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1596063349",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Stash",
+        "rendered_area_px": [
+          95,
+          106,
+          417,
+          405
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "Shadowrocket",
@@ -47892,6 +48002,42 @@
       ]
     },
     {
+      "name": "Shadowrocket · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Shadowrocket-Transparent.png",
+      "app": "Shadowrocket",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/02/4f4c0272-2fe6-777f-be0e-f4fe43c30ce4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id932747118",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/02/4f4c0272-2fe6-777f-be0e-f4fe43c30ce4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Shadowrocket",
+        "rendered_area_px": [
+          157,
+          88,
+          355,
+          426
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Potatso",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Potatso.png",
       "app": "Potatso",
@@ -47914,6 +48060,42 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Potatso · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Potatso-Transparent.png",
+      "app": "Potatso",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/2e/d7/ed2ed78c-023b-90af-1743-2491ab8784db/PoAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1239860606",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/2e/d7/ed2ed78c-023b-90af-1743-2491ab8784db/PoAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Potatso",
+        "rendered_area_px": [
+          112,
+          172,
+          399,
+          340
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "sing-box",
@@ -47943,6 +48125,44 @@
       "store_variant": "sing-box MT（Apple）"
     },
     {
+      "name": "sing-box · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/SingBox-Transparent.png",
+      "app": "SingBox",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/e2/18/4ee21841-6be3-d054-9fc8-f9963d09780b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id6785326793",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/e2/18/4ee21841-6be3-d054-9fc8-f9963d09780b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "sing-box",
+        "rendered_area_px": [
+          106,
+          81,
+          406,
+          423
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Hiddify",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Hiddify.png",
       "app": "Hiddify",
@@ -47968,6 +48188,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Hiddify · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
+      "app": "Hiddify",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ac/3a/a3ac3a57-9b77-b5e8-51ed-c7dd344dcbd8/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id6596777532",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ac/3a/a3ac3a57-9b77-b5e8-51ed-c7dd344dcbd8/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Hiddify",
+        "rendered_area_px": [
+          117,
+          133,
+          401,
+          388
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "Psiphon",
@@ -47996,6 +48255,44 @@
       ]
     },
     {
+      "name": "Psiphon · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Psiphon-Transparent.png",
+      "app": "Psiphon",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Windows",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/cc/dc/6bccdc2e-352e-2b07-c78f-de5e3d33cbeb/Psiphon-Apple-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1276263909",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/cc/dc/6bccdc2e-352e-2b07-c78f-de5e3d33cbeb/Psiphon-Apple-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Psiphon",
+        "rendered_area_px": [
+          162,
+          131,
+          350,
+          379
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
+    },
+    {
       "name": "Karing",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Karing.png",
       "app": "Karing",
@@ -48021,6 +48318,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Karing · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Karing-Transparent.png",
+      "app": "Karing",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/7a/93/5a7a93f2-4ea6-c893-260c-82a91c333f92/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id6472431552",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/7a/93/5a7a93f2-4ea6-c893-260c-82a91c333f92/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Karing",
+        "rendered_area_px": [
+          98,
+          195,
+          414,
+          317
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "Clash Verge Rev",
@@ -48101,6 +48437,45 @@
       ]
     },
     {
+      "name": "Clash Mi · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMi-Transparent.png",
+      "app": "ClashMi",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/KaringX/clashmi/e1d7749d9745c5c43e7ed75658c79a61d932aadc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "publisher_reference": {
+        "page": "https://github.com/KaringX/clashmi",
+        "url": "https://raw.githubusercontent.com/KaringX/clashmi/e1d7749d9745c5c43e7ed75658c79a61d932aadc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Clash Mi",
+        "rendered_area_px": [
+          114,
+          98,
+          398,
+          425
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "浅底"
+      }
+    },
+    {
       "name": "Clash Nyanpasu",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashNyanpasu.png",
       "app": "ClashNyanpasu",
@@ -48175,6 +48550,42 @@
       ]
     },
     {
+      "name": "v2rayNG · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/v2rayNG-Transparent.png",
+      "app": "v2rayNG",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/2dust/v2rayNG/37f3b51615675294e1f7e76a0f2a2fd53f9a53fb/fastlane/metadata/android/en-US/images/icon.png",
+      "publisher_reference": {
+        "page": "https://github.com/2dust/v2rayNG",
+        "url": "https://raw.githubusercontent.com/2dust/v2rayNG/37f3b51615675294e1f7e76a0f2a2fd53f9a53fb/fastlane/metadata/android/en-US/images/icon.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "v2rayNG",
+        "rendered_area_px": [
+          144,
+          138,
+          383,
+          364
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "浅底"
+      }
+    },
+    {
       "name": "NekoBox for Android",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid.png",
       "app": "NekoBoxAndroid",
@@ -48199,6 +48610,42 @@
       ]
     },
     {
+      "name": "NekoBox for Android · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid-Transparent.png",
+      "app": "NekoBoxAndroid",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/MatsuriDayo/NekoBoxForAndroid/5768494d8ae3c74a057bb6d46c0f8dc071b0d821/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "publisher_reference": {
+        "page": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+        "url": "https://raw.githubusercontent.com/MatsuriDayo/NekoBoxForAndroid/5768494d8ae3c74a057bb6d46c0f8dc071b0d821/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "NekoBox for Android",
+        "rendered_area_px": [
+          107,
+          80,
+          403,
+          418
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Clash Meta for Android",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid.png",
       "app": "ClashMetaAndroid",
@@ -48221,6 +48668,42 @@
         192,
         192
       ]
+    },
+    {
+      "name": "Clash Meta for Android · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-Transparent.png",
+      "app": "ClashMetaAndroid",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/6e635124cc72f8c102b7e76d849c384deba28b3f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "publisher_reference": {
+        "page": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/6e635124cc72f8c102b7e76d849c384deba28b3f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Clash Meta for Android",
+        "rendered_area_px": [
+          137,
+          137,
+          377,
+          362
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "GUI.for.Clash",
@@ -48271,6 +48754,43 @@
         512,
         512
       ]
+    },
+    {
+      "name": "Mihomo Party · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/MihomoParty-Transparent.png",
+      "app": "MihomoParty",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/mihomo-party-org/clash-party/052b111868ddfa2cab3d56b8041a1a5e6291d12e/build/icon.png",
+      "publisher_reference": {
+        "page": "https://github.com/mihomo-party-org/clash-party",
+        "url": "https://raw.githubusercontent.com/mihomo-party-org/clash-party/052b111868ddfa2cab3d56b8041a1a5e6291d12e/build/icon.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Mihomo Party",
+        "rendered_area_px": [
+          70,
+          66,
+          436,
+          446
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "浅底"
+      }
     },
     {
       "name": "Shadowsocks for Android",
@@ -48345,6 +48865,42 @@
       ]
     },
     {
+      "name": "Husi · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Husi-Transparent.png",
+      "app": "Husi",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/xchacha20-poly1305/husi/7376d5e6d951ad5e59199084163a01f8f22c71c9/fastlane/metadata/android/en-US/images/icon.png",
+      "publisher_reference": {
+        "page": "https://github.com/xchacha20-poly1305/husi",
+        "url": "https://raw.githubusercontent.com/xchacha20-poly1305/husi/7376d5e6d951ad5e59199084163a01f8f22c71c9/fastlane/metadata/android/en-US/images/icon.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Husi",
+        "rendered_area_px": [
+          129,
+          142,
+          383,
+          371
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "ClashX Meta",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashXMeta.png",
       "app": "ClashXMeta",
@@ -48367,6 +48923,42 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "ClashX Meta · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashXMeta-Transparent.png",
+      "app": "ClashXMeta",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "macOS"
+      ],
+      "region": "海外",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/ClashX.Meta/471b3e04153655374516b8589cacdb6db373d913/ClashX/Images.xcassets/AppIcon.appiconset/icon_512x512%402x.png",
+      "publisher_reference": {
+        "page": "https://github.com/MetaCubeX/ClashX.Meta",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/ClashX.Meta/471b3e04153655374516b8589cacdb6db373d913/ClashX/Images.xcassets/AppIcon.appiconset/icon_512x512%402x.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "ClashX Meta",
+        "rendered_area_px": [
+          109,
+          124,
+          373,
+          379
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "ShadowsocksX-NG",
@@ -48420,6 +49012,45 @@
       ]
     },
     {
+      "name": "Happ · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Happ-Transparent.png",
+      "app": "Happ",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "代理客户端",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ad/3e/52ad3ef0-e7a1-5956-8aae-80a659137245/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id6504287215",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ad/3e/52ad3ef0-e7a1-5956-8aae-80a659137245/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Happ",
+        "rendered_area_px": [
+          135,
+          108,
+          377,
+          405
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
+    },
+    {
       "name": "WireGuard",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/WireGuard.png",
       "app": "WireGuard",
@@ -48445,6 +49076,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "WireGuard · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/WireGuard-Transparent.png",
+      "app": "WireGuard",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/dd/92/18dd9277-aed3-f744-453f-0a9cb9c66f0e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1441195209",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/dd/92/18dd9277-aed3-f744-453f-0a9cb9c66f0e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "WireGuard",
+        "rendered_area_px": [
+          141,
+          73,
+          350,
+          439
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "OpenVPN Connect",
@@ -48474,6 +49144,45 @@
       ]
     },
     {
+      "name": "OpenVPN Connect · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OpenVPNConnect-Transparent.png",
+      "app": "OpenVPNConnect",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/4c/a6/274ca6e1-d3ba-8ad1-0847-9bd91a6d19c2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id590379981",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/4c/a6/274ca6e1-d3ba-8ad1-0847-9bd91a6d19c2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "OpenVPN Connect",
+        "rendered_area_px": [
+          80,
+          85,
+          432,
+          427
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Tailscale",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tailscale.png",
       "app": "Tailscale",
@@ -48499,6 +49208,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Tailscale · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Tailscale-Transparent.png",
+      "app": "Tailscale",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/eb/48/21eb480a-1232-57a7-3f4e-b7548e5911c0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1470499037",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/eb/48/21eb480a-1232-57a7-3f4e-b7548e5911c0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Tailscale",
+        "rendered_area_px": [
+          109,
+          110,
+          403,
+          403
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "ZeroTier One",
@@ -48528,6 +49276,45 @@
       ]
     },
     {
+      "name": "ZeroTier One · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ZeroTier-Transparent.png",
+      "app": "ZeroTier",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/89/62/8c896223-0adf-3733-79c3-8903de0268ce/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1084101492",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/89/62/8c896223-0adf-3733-79c3-8903de0268ce/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "ZeroTier One",
+        "rendered_area_px": [
+          118,
+          132,
+          396,
+          409
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "浅底"
+      }
+    },
+    {
       "name": "Cloudflare WARP（1.1.1.1）",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CloudflareWarp.png",
       "app": "CloudflareWarp",
@@ -48553,6 +49340,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Cloudflare WARP（1.1.1.1） · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CloudflareWarp-Transparent.png",
+      "app": "CloudflareWarp",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/f9/f1/d6f9f1f7-0417-3ab7-095d-2988dcc9a11b/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1423538627",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/f9/f1/d6f9f1f7-0417-3ab7-095d-2988dcc9a11b/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Cloudflare WARP（1.1.1.1）",
+        "rendered_area_px": [
+          160,
+          122,
+          376,
+          404
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "AmneziaVPN",
@@ -48582,6 +49408,45 @@
       ]
     },
     {
+      "name": "AmneziaVPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/AmneziaVPN-Transparent.png",
+      "app": "AmneziaVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/97/b9/8f97b992-f0e0-0d6a-e920-80d861d55e2a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1600529900",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/97/b9/8f97b992-f0e0-0d6a-e920-80d861d55e2a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "AmneziaVPN",
+        "rendered_area_px": [
+          78,
+          68,
+          436,
+          414
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Outline Client",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/OutlineClient.png",
       "app": "OutlineClient",
@@ -48607,6 +49472,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Outline Client · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OutlineClient-Transparent.png",
+      "app": "OutlineClient",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c7/bf/02c7bf3d-cf69-f27a-3a14-b607c4f56b04/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1356177741",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c7/bf/02c7bf3d-cf69-f27a-3a14-b607c4f56b04/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Outline Client",
+        "rendered_area_px": [
+          123,
+          126,
+          391,
+          384
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "Tunnelblick",
@@ -48655,6 +49559,42 @@
         512,
         512
       ]
+    },
+    {
+      "name": "strongSwan VPN Client · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent.png",
+      "app": "StrongSwanVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://play-lh.googleusercontent.com/B8ONupmdAlEBQujeSv05dJCZSe_aKLbz42tqeOoAmhTeatZM_lo35_qHeZQZlezQJcS8ZYrjiRJJO-j144Ii=s512",
+      "publisher_reference": {
+        "page": "https://play.google.com/store/apps/details?hl=en&id=org.strongswan.android",
+        "url": "https://play-lh.googleusercontent.com/B8ONupmdAlEBQujeSv05dJCZSe_aKLbz42tqeOoAmhTeatZM_lo35_qHeZQZlezQJcS8ZYrjiRJJO-j144Ii=s512"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "strongSwan VPN Client",
+        "rendered_area_px": [
+          141,
+          95,
+          381,
+          384
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "AirVPN Eddie",
@@ -48706,6 +49646,42 @@
       ]
     },
     {
+      "name": "OpenVPN for Android · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OpenVPNForAndroid-Transparent.png",
+      "app": "OpenVPNForAndroid",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "通用 VPN 与组网",
+      "platforms": [
+        "Android"
+      ],
+      "region": "海外",
+      "source": "https://play-lh.googleusercontent.com/4E1WPA2oIRHlUkkAijlncok7e25I5e8tiSqlbc0k__oU7O7R7Dug9n709glWD49oJCfkcem4aXIpaUHtVg1fgIQ=s512",
+      "publisher_reference": {
+        "page": "https://play.google.com/store/apps/details?hl=en&id=de.blinkt.openvpn",
+        "url": "https://play-lh.googleusercontent.com/4E1WPA2oIRHlUkkAijlncok7e25I5e8tiSqlbc0k__oU7O7R7Dug9n709glWD49oJCfkcem4aXIpaUHtVg1fgIQ=s512"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "OpenVPN for Android",
+        "rendered_area_px": [
+          124,
+          125,
+          388,
+          387
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Proton VPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ProtonVPN.png",
       "app": "ProtonVPN",
@@ -48731,6 +49707,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Proton VPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent.png",
+      "app": "ProtonVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1437005085",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Proton VPN",
+        "rendered_area_px": [
+          106,
+          119,
+          406,
+          392
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "Mullvad VPN",
@@ -48760,6 +49775,45 @@
       ]
     },
     {
+      "name": "Mullvad VPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/MullvadVPN-Transparent.png",
+      "app": "MullvadVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/67/e7/4f67e730-30dd-a1fe-ebc2-a766a1d9392c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1488466513",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/67/e7/4f67e730-30dd-a1fe-ebc2-a766a1d9392c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Mullvad VPN",
+        "rendered_area_px": [
+          84,
+          102,
+          390,
+          427
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "NordVPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NordVPN.png",
       "app": "NordVPN",
@@ -48785,6 +49839,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "NordVPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/NordVPN-Transparent.png",
+      "app": "NordVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/6d/89/e36d8956-50bc-c72c-acba-8c12bb69db66/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id905953485",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/6d/89/e36d8956-50bc-c72c-acba-8c12bb69db66/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "NordVPN",
+        "rendered_area_px": [
+          127,
+          94,
+          385,
+          410
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "ExpressVPN",
@@ -48814,6 +49907,45 @@
       ]
     },
     {
+      "name": "ExpressVPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ExpressVPN-Transparent.png",
+      "app": "ExpressVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/09/7f/53097fec-0a7a-af15-f6fc-a44c95d11c83/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id886492891",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/09/7f/53097fec-0a7a-af15-f6fc-a44c95d11c83/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "ExpressVPN",
+        "rendered_area_px": [
+          86,
+          123,
+          415,
+          389
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
+    },
+    {
       "name": "Surfshark",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surfshark.png",
       "app": "Surfshark",
@@ -48841,6 +49973,45 @@
       ]
     },
     {
+      "name": "Surfshark · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Surfshark-Transparent.png",
+      "app": "Surfshark",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/2a/53/4d2a53e6-e638-52a3-d8e3-2c40bcbdb9aa/iOS_AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1391782046",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/2a/53/4d2a53e6-e638-52a3-d8e3-2c40bcbdb9aa/iOS_AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Surfshark",
+        "rendered_area_px": [
+          120,
+          87,
+          396,
+          425
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Windscribe",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Windscribe.png",
       "app": "Windscribe",
@@ -48866,6 +50037,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Windscribe · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Windscribe-Transparent.png",
+      "app": "Windscribe",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/ac/d7/30acd72c-1729-5486-10b1-e9f133d8a1cc/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1129435228",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/ac/d7/30acd72c-1729-5486-10b1-e9f133d8a1cc/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Windscribe",
+        "rendered_area_px": [
+          77,
+          77,
+          435,
+          435
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "TunnelBear",
@@ -48922,6 +50132,45 @@
       ]
     },
     {
+      "name": "IVPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
+      "app": "IVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/97/e0/4f97e0e8-6c49-b5a4-65f8-0abfaaee9873/AppIcon-0-0-1x_U007emarketing-0-8-0-512MB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1193122683",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/97/e0/4f97e0e8-6c49-b5a4-65f8-0abfaaee9873/AppIcon-0-0-1x_U007emarketing-0-8-0-512MB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "IVPN",
+        "rendered_area_px": [
+          100,
+          203,
+          412,
+          309
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "CyberGhost VPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CyberGhostVPN.png",
       "app": "CyberGhostVPN",
@@ -48947,6 +50196,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "CyberGhost VPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CyberGhostVPN-Transparent.png",
+      "app": "CyberGhostVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/58/51/e25851ec-359b-c4c7-c7ba-cae2967ecb61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id583009522",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/58/51/e25851ec-359b-c4c7-c7ba-cae2967ecb61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "CyberGhost VPN",
+        "rendered_area_px": [
+          135,
+          114,
+          376,
+          397
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "浅底"
+      }
     },
     {
       "name": "Private Internet Access",
@@ -48976,6 +50264,45 @@
       ]
     },
     {
+      "name": "Private Internet Access · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent.png",
+      "app": "PrivateInternetAccess",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/fb/e3/52fbe3e1-a2f5-95b6-03e2-62930720b38c/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id955626407",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/fb/e3/52fbe3e1-a2f5-95b6-03e2-62930720b38c/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Private Internet Access",
+        "rendered_area_px": [
+          145,
+          103,
+          366,
+          399
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "IPVanish",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/IPVanish.png",
       "app": "IPVanish",
@@ -49001,6 +50328,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "IPVanish · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IPVanish-Transparent.png",
+      "app": "IPVanish",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/02/8d/fa028d19-b56b-8aa8-be99-9e3a83e6813f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id763638165",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/02/8d/fa028d19-b56b-8aa8-be99-9e3a83e6813f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "IPVanish",
+        "rendered_area_px": [
+          103,
+          88,
+          413,
+          418
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
     },
     {
       "name": "AdGuard VPN",
@@ -49030,6 +50396,45 @@
       ]
     },
     {
+      "name": "AdGuard VPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/AdGuardVPN-Transparent.png",
+      "app": "AdGuardVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/c2/35/90c23575-27bd-73ba-90bf-321bd59c0712/VPN-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1525373602",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/c2/35/90c23575-27bd-73ba-90bf-321bd59c0712/VPN-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "AdGuard VPN",
+        "rendered_area_px": [
+          128,
+          87,
+          385,
+          433
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Hotspot Shield",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/HotspotShield.png",
       "app": "HotspotShield",
@@ -49055,6 +50460,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Hotspot Shield · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent.png",
+      "app": "HotspotShield",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/c2/1d/c6c21d8a-3061-9c2a-528a-497b9e50f412/AppIcon-v2-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id443369807",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/c2/1d/c6c21d8a-3061-9c2a-528a-497b9e50f412/AppIcon-v2-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Hotspot Shield",
+        "rendered_area_px": [
+          113,
+          106,
+          399,
+          407
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "VPN Unlimited",
@@ -49084,6 +50528,45 @@
       ]
     },
     {
+      "name": "VPN Unlimited · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/VPNUnlimited-Transparent.png",
+      "app": "VPNUnlimited",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "商用 VPN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/67/4d/e7674d0b-91ce-8c52-19d6-bf8e6f8073af/AppIcon-Default-0-0-1x_U007epad-0-11-0-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id694633015",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/67/4d/e7674d0b-91ce-8c52-19d6-bf8e6f8073af/AppIcon-Default-0-0-1x_U007epad-0-11-0-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "VPN Unlimited",
+        "rendered_area_px": [
+          102,
+          67,
+          402,
+          431
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
+    },
+    {
       "name": "Cloudflare One Agent",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CloudflareOneAgent.png",
       "app": "CloudflareOneAgent",
@@ -49109,6 +50592,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Cloudflare One Agent · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CloudflareOneAgent-Transparent.png",
+      "app": "CloudflareOneAgent",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "企业接入",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/73/24/1a7324f8-3cbf-c078-d8c9-8f5edd20c6fd/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id6443476492",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/73/24/1a7324f8-3cbf-c078-d8c9-8f5edd20c6fd/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Cloudflare One Agent",
+        "rendered_area_px": [
+          148,
+          118,
+          364,
+          399
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "Cisco Secure Client（AnyConnect）",
@@ -49138,6 +50660,45 @@
       ]
     },
     {
+      "name": "Cisco Secure Client（AnyConnect） · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CiscoSecureClient-Transparent.png",
+      "app": "CiscoSecureClient",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "企业接入",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/cf/18/1acf182c-d4e4-bb87-858b-155e405bf137/SCIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1135064690",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/cf/18/1acf182c-d4e4-bb87-858b-155e405bf137/SCIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Cisco Secure Client（AnyConnect）",
+        "rendered_area_px": [
+          60,
+          60,
+          452,
+          452
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "浅底"
+      }
+    },
+    {
       "name": "FortiClient VPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/FortiClientVPN.png",
       "app": "FortiClientVPN",
@@ -49165,6 +50726,45 @@
       ]
     },
     {
+      "name": "FortiClient VPN · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/FortiClientVPN-Transparent.png",
+      "app": "FortiClientVPN",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "企业接入",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/56/02/6f56027e-6787-8e9e-11a1-827d3f443b7d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1474294106",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/56/02/6f56027e-6787-8e9e-11a1-827d3f443b7d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "FortiClient VPN",
+        "rendered_area_px": [
+          106,
+          81,
+          406,
+          432
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深底"
+      }
+    },
+    {
       "name": "GlobalProtect",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/GlobalProtect.png",
       "app": "GlobalProtect",
@@ -49190,6 +50790,45 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "GlobalProtect · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/GlobalProtect-Transparent.png",
+      "app": "GlobalProtect",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "企业接入",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/04/fa/0404fafc-329d-e672-d637-7e4ac8710b0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id1400555706",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/04/fa/0404fafc-329d-e672-d637-7e4ac8710b0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "GlobalProtect",
+        "rendered_area_px": [
+          79,
+          80,
+          444,
+          426
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "name": "Zscaler Client Connector",
@@ -49241,6 +50880,42 @@
         1024,
         1024
       ]
+    },
+    {
+      "name": "Check Point Capsule Connect · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CheckPointCapsuleConnect-Transparent.png",
+      "app": "CheckPointCapsuleConnect",
+      "style": "transparent-dual",
+      "variant": "透明",
+      "group": "VPN 与网络代理",
+      "subcategory": "企业接入",
+      "platforms": [
+        "iOS"
+      ],
+      "region": "海外",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/15/3c/69153cb8-dd96-1867-d8b8-84e1fd846204/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png",
+      "publisher_reference": {
+        "page": "https://apps.apple.com/us/app/id506669652",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/15/3c/69153cb8-dd96-1867-d8b8-84e1fd846204/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png"
+      },
+      "size": 512,
+      "method": "official-mark-tile-separation",
+      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "Check Point Capsule Connect",
+        "rendered_area_px": [
+          81,
+          67,
+          431,
+          343
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "recommended_background": "深浅底"
+      }
     },
     {
       "app": "Category:AI",
@@ -49477,5 +51152,14 @@
       "iOS"
     ],
     "note": "平台支持按产品或发行方，图标以每个产品一个代表性官方原图为准。"
+  },
+  "vpn_transparent_review": {
+    "date": "2026-12-08",
+    "reviewed_apps": 57,
+    "added_non_surge": 44,
+    "surge_transparent_retained": 8,
+    "native_unframed_retained": 10,
+    "framed_only_retained": 2,
+    "no_unverified_recolors": true
   }
 }
