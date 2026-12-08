@@ -22,15 +22,12 @@ def build(text, *, read_json=read_json):
         raise ValueError("README overview markers must occur once")
     a, rest = text.split(BEGIN, 1)
     _, b = rest.split(END, 1)
-    sections = read_json("IconSet/Qure-Color-Apps/Sources.json")["catalog_sections"]
-    stable = read_json("Stable/Index.json")["icons"]
-    new = ["## 三套图标库", "", "| 图标库 | 数量 | 详情 / 预览 | 导入 |", "| --- | ---: | --- | --- |"]
+    new = ["## 图标库", "", "| 图标库 | 图标数 | 导入 |", "| --- | ---: | --- |"]
     for name, filename, preview in ROWS:
         size = len(read_json(filename)["icons"])
         raw = BASE + filename
         loon = "https://www.nsloon.com/openloon/import?iconset=" + quote(raw, safe="")
-        new.append(f"| {name} | {size:,} | [查看]({preview}) | [JSON 地址]({raw}) · [Loon 一键导入]({loon}) |")
-    new.extend(("", f"应用库共 **{len(sections)} 类**。另有 **{len(stable)} 个**可选的稳定单图地址。VPN 专库是应用库的精选子集，不计入总数两次。"))
+        new.append(f"| [{name}]({preview}) | {size:,} | [Surge / JSON]({raw}) · [Loon]({loon}) |")
     return a + BEGIN + "\n" + "\n".join(new) + "\n" + END + b
 
 def main():
