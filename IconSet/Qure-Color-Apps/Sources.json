@@ -23271,15 +23271,15 @@
       "style": "transparent-dual",
       "source": "用户提供的 iPhone 截图（仅发布裁出的应用图标）",
       "method": "owner-screenshot-native-mark-isolation",
-      "treatment": "从黑底银字原图提取银色 K 与蓝点；保留原轮廓和银色渐变，整体等比放大并居中。为浅底可读性轻收银色高光，蓝点仅小幅提亮。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2a002019b571ea56bef03bd85bec69e5103cc25/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+      "treatment": "从黑底银字原图提取银色 K 与蓝点。以 K 字本身居中，两者一起平移，保持上一版的尺寸、银色渐变、亮度和蓝点相对位置。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d0a5e41f39bf213fc367603757d74c80f8155260/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "size": 512,
         "visible_bbox_xywh": [
-          76,
-          82,
+          118,
+          55,
           359,
           345
         ],
@@ -23291,7 +23291,17 @@
           "#252527",
           "#FFFFFF"
         ],
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4c970c1f737aefc8cf582cdaf89c869cef54a03d/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png"
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2a002019b571ea56bef03bd85bec69e5103cc25/IconSet/Qure-Color-Apps/Icons/Kimi-Transparent.png",
+        "letter_bbox_xywh": [
+          118,
+          113,
+          276,
+          287
+        ],
+        "translation_px": [
+          42,
+          -27
+        ]
       }
     },
     {
