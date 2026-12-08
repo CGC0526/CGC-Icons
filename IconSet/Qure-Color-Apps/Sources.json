@@ -669,10 +669,10 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://www.apple.com/apps/",
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/iCloud.png",
+      "source": "https://www.apple.com/v/apps/f/images/overview/apps/tier1/chiclets/icloud_chiclet__gf9x6hrim466_xlarge_2x.png",
+      "method": "native-source-outline-and-white-plate-recomp",
+      "treatment": "按 Apple 原图重建云边抗锯齿；用原白底外轮廓复合，同位同尺寸。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/iCloud.png",
       "size": 512,
       "brand_family": "Apple",
       "publisher_reference": {
@@ -689,7 +689,18 @@
         "evidence": "https://www.apple.com/apps/",
         "note": "官方当前页面仍引用相同图源。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/iCloud.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "iCloud",
@@ -698,10 +709,10 @@
       "region": "海外",
       "brand_family": "Apple",
       "source": "https://www.apple.com/v/apps/f/images/overview/apps/tier1/chiclets/icloud_chiclet__gf9x6hrim466_xlarge_2x.png",
-      "method": "publisher-mark-faithful-proportions",
+      "method": "native-source-outline-and-dual-background-matte",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
+      "treatment": "用与白底原版相同的云标轮廓重新分离透明；去除锯齿、浅边并让透明版回到原图比例。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -745,14 +756,29 @@
         "kind": "边距",
         "note": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
         "rendered_area_px": [
-          56,
-          128,
-          457,
-          386
+          74,
+          132,
+          438,
+          367
         ],
         "visible_span_px": 401
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "source_size_px": [
+        144,
+        144
+      ],
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Safari",
@@ -933,10 +959,10 @@
         "store": "us",
         "version": "3.6"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "official-high-resolution-clean-petal-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
+      "treatment": "以 1024 px 官方图源重新分离花瓣并清除外围白边；保留花瓣颜色、内部高光与中央透明叠层。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -975,8 +1001,8 @@
         "rendered_area_px": [
           81,
           81,
-          437,
-          439
+          431,
+          431
         ],
         "preview_px": [
           24,
@@ -989,8 +1015,8 @@
         "contrast_evidence": [
           [
             184,
-            1.0,
-            1.0
+            1,
+            1
           ],
           [
             184,
@@ -999,7 +1025,7 @@
           ],
           [
             339,
-            1.0,
+            1,
             0.997
           ],
           [
@@ -1017,7 +1043,18 @@
         "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/79/726e7943-4a7d-091d-3c55-1d46477cdf08/photosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "AppleCamera",
@@ -1037,15 +1074,15 @@
         "version": "1.9"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCamera.png",
-      "source": "https://apps.apple.com/us/app/id1584216193",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/AppleCamera.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/d6/b2/fdd6b24d-071d-b41d-045c-b72aa99cf9fa/cameraCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
       "size": 512,
       "source_size_px": [
-        512,
-        512
+        1024,
+        1024
       ],
-      "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。",
+      "method": "official-high-resolution-optics-resample",
+      "treatment": "改用 1024 px 官方原图，保持尺寸及镜头玻璃原色，抑制缩小后的软边。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -1057,7 +1094,18 @@
         "evidence": "https://apps.apple.com/us/app/camera/id1584216193?uo=4",
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCamera.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "ApplePhone",
@@ -14968,7 +15016,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id1091505266",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/8b/e3/238be348-075c-2dc0-8b67-2ff4bc519665/SharePointAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Microsoft SharePoint",
         "developer": "Microsoft Corporation",
@@ -14979,10 +15027,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/8b/e3/238be348-075c-2dc0-8b67-2ff4bc519665/SharePointAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftSharepoint-Dual-Theme.png",
+      "treatment": "沿用同款微软原色与白色 S，去除下缘最明显的白灰残影，圆瓣渐变保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftSharepoint-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15023,7 +15071,7 @@
         "contrast_evidence": [
           [
             207,
-            1.0,
+            1,
             0.971
           ],
           [
@@ -15033,7 +15081,7 @@
           ],
           [
             356,
-            1.0,
+            1,
             0.994
           ],
           [
@@ -15047,7 +15095,23 @@
         "page": "https://apps.apple.com/us/app/id1091505266",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftSharepoint.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id1091505266",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftSharepoint-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftDefender",
@@ -15067,11 +15131,11 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/8c/6b/378c6b68-96be-6d52-346f-bebc9b8cf787/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
-      "source": "https://apps.apple.com/us/app/id1526737990",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/8c/6b/378c6b68-96be-6d52-346f-bebc9b8cf787/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender.png",
       "size": 512,
-      "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
+      "method": "publisher-1024-lossless-native-scale",
+      "treatment": "改用同款 1024 PNG 直接缩放，旧版白底外轮廓保留；盾牌内部亮暗分层不重绘。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -15083,7 +15147,23 @@
         "evidence": "https://apps.apple.com/us/app/microsoft-defender-security/id1526737990?uo=4",
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id1526737990",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftDefender",
@@ -15091,7 +15171,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id1526737990",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/8c/6b/378c6b68-96be-6d52-346f-bebc9b8cf787/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Microsoft Defender: Security",
         "developer": "Microsoft Corporation",
@@ -15102,10 +15182,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/8c/6b/378c6b68-96be-6d52-346f-bebc9b8cf787/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender-Dual-Theme.png",
+      "treatment": "保留蓝盾三层渐变，只净化轮廓与降低白底取色造成的浅边。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15170,7 +15250,23 @@
         "page": "https://apps.apple.com/us/app/id1526737990",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id1526737990",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftDefender-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "Powerbi",
@@ -15254,7 +15350,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id1219013620",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.png",
       "store_reference": {
         "name": "Microsoft Azure",
         "developer": "Microsoft Corporation",
@@ -15265,10 +15361,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
+      "treatment": "同款 A 字几何与留白不变，清除轮廓像素中的白底噪声，不改蓝色渐变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15349,7 +15445,23 @@
         "page": "https://apps.apple.com/us/app/id1219013620",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id1219013620",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftPlanner",
@@ -15369,11 +15481,11 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/0f/ee/760feeb8-1b0d-12d2-a62c-a007c122b4b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
-      "source": "https://apps.apple.com/us/app/id1219301037",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/0f/ee/760feeb8-1b0d-12d2-a62c-a007c122b4b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner.png",
       "size": 512,
-      "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
+      "method": "publisher-1024-lossless-native-scale",
+      "treatment": "改用同款 1024 PNG 直接缩放，旧版底板外轮廓保留，不加锐化滤镜。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -15385,7 +15497,23 @@
         "evidence": "https://apps.apple.com/us/app/microsoft-planner/id1219301037?uo=4",
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id1219301037",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftPlanner",
@@ -15393,7 +15521,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id1219301037",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/0f/ee/760feeb8-1b0d-12d2-a62c-a007c122b4b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Microsoft Planner",
         "developer": "Microsoft Corporation",
@@ -15404,10 +15532,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/0f/ee/760feeb8-1b0d-12d2-a62c-a007c122b4b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
+      "treatment": "去掉图块下方遗留的白色底影，原绿阶、外形与三层叠片保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15484,7 +15612,23 @@
         "page": "https://apps.apple.com/us/app/id1219301037",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id1219301037",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftClipchamp",
@@ -15560,7 +15704,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id6443686328",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/fd/e4/7afde4d0-5909-e224-738b-4e73e21e689c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Link to Windows",
         "developer": "Microsoft Corporation",
@@ -15571,10 +15715,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/fd/e4/7afde4d0-5909-e224-738b-4e73e21e689c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftLinkToWindows-Dual-Theme.png",
+      "treatment": "净化手机底部和屏幕支架周围的浅色残边，保留屏幕、摄像头和两侧微渐变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftLinkToWindows-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15651,7 +15795,23 @@
         "page": "https://apps.apple.com/us/app/id6443686328",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftLinkToWindows.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id6443686328",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftLinkToWindows-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftWindowsApp",
@@ -15671,11 +15831,11 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e1/bc/00e1bcea-1c76-feb4-a912-f51606720325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
-      "source": "https://apps.apple.com/us/app/id714464092",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp.png",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e1/bc/00e1bcea-1c76-feb4-a912-f51606720325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp.png",
       "size": 512,
-      "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底。",
+      "method": "publisher-1024-lossless-native-scale",
+      "treatment": "改用同款 1024 PNG 直接缩放，旧版底板外轮廓保留，四格内部材质和光效保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -15687,7 +15847,23 @@
         "evidence": "https://apps.apple.com/us/app/windows-app-mobile/id714464092?uo=4",
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id714464092",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftWindowsApp",
@@ -15695,7 +15871,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Microsoft",
-      "source": "https://apps.apple.com/us/app/id714464092",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e1/bc/00e1bcea-1c76-feb4-a912-f51606720325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
       "store_reference": {
         "name": "Windows App Mobile",
         "developer": "Microsoft Corporation",
@@ -15706,10 +15882,10 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e1/bc/00e1bcea-1c76-feb4-a912-f51606720325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "publisher-1024-original-edge-clean-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
+      "treatment": "净化四格间隙与最外层浅色底边，保留蓝色实格的原生渐变和高光。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15762,8 +15938,8 @@
         "contrast_evidence": [
           [
             195,
-            1.0,
-            1.0
+            1,
+            1
           ],
           [
             195,
@@ -15772,8 +15948,8 @@
           ],
           [
             320,
-            1.0,
-            1.0
+            1,
+            1
           ],
           [
             320,
@@ -15786,7 +15962,23 @@
         "page": "https://apps.apple.com/us/app/id714464092",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "verification_reference": "https://apps.apple.com/us/app/id714464092",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "app": "MicrosoftSwiftKey",
