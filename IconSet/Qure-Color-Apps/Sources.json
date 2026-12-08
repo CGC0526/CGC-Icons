@@ -49890,7 +49890,7 @@
     },
     {
       "name": "Check Point Capsule Connect · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CheckPointCapsuleConnect-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b735d438442c999b73e6433220f4f211bdfeb139/IconSet/Qure-Color-Apps/Icons/CheckPointCapsuleConnect-Transparent.png",
       "app": "CheckPointCapsuleConnect",
       "style": "transparent-dual",
       "variant": "透明",
@@ -49907,21 +49907,22 @@
       },
       "size": 512,
       "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "treatment": "去底保留粉色主体与细节，在 512 px 画布内下移 51 px 使居中；未改颜色、比例或轮廓。",
       "layout_review": {
         "date": "2026-12-08",
         "paired_with": "Check Point Capsule Connect",
         "rendered_area_px": [
           81,
-          67,
+          118,
           431,
-          343
+          394
         ],
         "preview_px": [
           24,
           32
         ],
-        "recommended_background": "深浅底"
+        "recommended_background": "深浅底",
+        "change": "仅向下平移 51 px，画布、尺寸与配色不变。"
       },
       "dual_theme_check": {
         "date": "2026-12-08",
