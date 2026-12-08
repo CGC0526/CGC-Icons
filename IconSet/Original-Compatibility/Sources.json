@@ -1,0 +1,149 @@
+{
+  "name": "Qure Color / Orz-3 mini 原图兼容素材",
+  "notes": [
+    "原样保留源 PNG 的尺寸、像素和透明度；不替换 CGC 的精修版。",
+    "图源分别为 Koolson/Qure 和 Orz-3/mini。商标归相应权利人；仅供个人非商业使用。"
+  ],
+  "icons": [
+    {
+      "file": "Orz3-Mini/AAEX.png",
+      "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/AAEX.png",
+      "sha": "5923472c19f92d4f6babed578537976bc05484b6"
+    },
+    {
+      "file": "Orz3-Mini/SWCloud.png",
+      "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/SWCloud.png",
+      "sha": "77dae53796534e7a43408461f78a63937d529870"
+    },
+    {
+      "file": "Qure-Color/Australia.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Australia.png",
+      "sha": "991e8c101596a6640ff8d7abfc443d9f71cb54ef"
+    },
+    {
+      "file": "Qure-Color/Auto.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Auto.png",
+      "sha": "ff2f0ac9310145c382496b947bf779fc0ec82a09"
+    },
+    {
+      "file": "Qure-Color/Brazil.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Brazil.png",
+      "sha": "46591a3b66fada558f3a9d5405fb3bde21c76ab4"
+    },
+    {
+      "file": "Qure-Color/China.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China.png",
+      "sha": "2e86f77203ce9a2b00f1121aa9502d328754ae69"
+    },
+    {
+      "file": "Qure-Color/Copilot.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Copilot.png",
+      "sha": "30bc5be6668be981e6b46b1cbf245e7a56848c75"
+    },
+    {
+      "file": "Qure-Color/Discord.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Discord.png",
+      "sha": "c66cd9519d6265105709a69151ad90ff9292a5cb"
+    },
+    {
+      "file": "Qure-Color/Final.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Final.png",
+      "sha": "0ef2529f5200eebe58a6bd61c762366286ef0f2e"
+    },
+    {
+      "file": "Qure-Color/Germany.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Germany.png",
+      "sha": "cba790a1c703d101cac438c4353a8bdb258bab1c"
+    },
+    {
+      "file": "Qure-Color/Hong_Kong.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Hong_Kong.png",
+      "sha": "4f4be839b822b41c2339aea85b0488b315f4a5c2"
+    },
+    {
+      "file": "Qure-Color/India.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/India.png",
+      "sha": "06f2209a3186495cc9dc30131d591a2c336621a8"
+    },
+    {
+      "file": "Qure-Color/Korea.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Korea.png",
+      "sha": "7cef8ff7f48f858aeabc4c6a17e8bf72f7d48f43"
+    },
+    {
+      "file": "Qure-Color/Netflix.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Netflix.png",
+      "sha": "e2738263e87cef66ca26d8c778b5f95dd94704db"
+    },
+    {
+      "file": "Qure-Color/Nfcloud.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Nfcloud.png",
+      "sha": "d85f1276a3dff863ee3eebdb2da9f8e7e41729fb"
+    },
+    {
+      "file": "Qure-Color/Proxy.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Proxy.png",
+      "sha": "7a6528d2e245080cb205f3d7ddde1de94a569c88"
+    },
+    {
+      "file": "Qure-Color/Singapore.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Singapore.png",
+      "sha": "cd0198293929c4724fc65d0c6ffec80c761c88e0"
+    },
+    {
+      "file": "Qure-Color/Speedtest.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Speedtest.png",
+      "sha": "3d5da74378053d407f63f3f9d78106253213325c"
+    },
+    {
+      "file": "Qure-Color/Spotify.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Spotify.png",
+      "sha": "e56498218e79f1df823f34ea23468a26ce102151"
+    },
+    {
+      "file": "Qure-Color/Telegram_X.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Telegram_X.png",
+      "sha": "eacc5530c4564cd3e0664d3372a53bd268800549"
+    },
+    {
+      "file": "Qure-Color/TikTok_1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
+      "sha": "7e8082246bc58c9045fc032de4ae8d1cc57dacf7"
+    },
+    {
+      "file": "Qure-Color/Turkey.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Turkey.png",
+      "sha": "e5c5b68e131b51783fc9c84b42f1c16b2477be90"
+    },
+    {
+      "file": "Qure-Color/United_Kingdom.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_Kingdom.png",
+      "sha": "c4978024ad2e537e1601755b09e202a484ea93bf"
+    },
+    {
+      "file": "Qure-Color/United_States_Map.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
+      "sha": "4607efda9b9e31b2e56a6aab3a44aa0edab994ac"
+    },
+    {
+      "file": "Qure-Color/United_States.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States.png",
+      "sha": "4d6858e406576f75438fd32eaf5c7140f06c93a5"
+    },
+    {
+      "file": "Qure-Color/WeChat.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/WeChat.png",
+      "sha": "9f1cb429533e5d8ee4574eae23417a218e08c7cd"
+    },
+    {
+      "file": "Qure-Color/X.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/X.png",
+      "sha": "fef44f2162d9dfe2fc8d9d0f6592c3221e153583"
+    },
+    {
+      "file": "Qure-Color/YouTube.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/YouTube.png",
+      "sha": "20b18cf8ade89df8df3bd1be31434c331d0e8dfb"
+    }
+  ]
+}
