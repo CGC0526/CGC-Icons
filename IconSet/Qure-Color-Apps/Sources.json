@@ -1,5 +1,13 @@
 {
   "canvas_local_px": 512,
+  "owner_excluded_variants": [
+    {
+      "app": "AppleHealth",
+      "name": "Apple 健康 · 透明",
+      "date": "2026-12-08",
+      "reason": "按用户要求从应用导入索引移除；仅保留原版，旧 PNG 路径继续有效。"
+    }
+  ],
   "primary_apps": 1056,
   "pending_brand_identity": [
     {
@@ -2932,108 +2940,7 @@
         "date": "2026-12-07",
         "status": "current-appstore-reference",
         "evidence": "https://apps.apple.com/us/app/apple-health/id1242545199?uo=4",
-        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
-      }
-    },
-    {
-      "app": "AppleHealth",
-      "name": "Apple 健康 · 透明",
-      "group": "生活健康",
-      "region": "海外",
-      "brand_family": "Apple",
-      "source": "https://apps.apple.com/us/app/id1242545199",
-      "store_reference": {
-        "page": "https://apps.apple.com/us/app/id1242545199",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/38/d1/c438d148-1fe2-67a3-c768-6158621cc13f/healthCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-        "id": 1242545199,
-        "name": "Apple Health",
-        "developer": "Apple",
-        "bundle": "com.apple.Health",
-        "store": "us",
-        "version": "2.9"
-      },
-      "method": "published-primary-native-scale-matte",
-      "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png",
-      "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "status": "visual-pass-after-optical-revision",
-        "visible_span": [
-          430,
-          406
-        ]
-      },
-      "optical_review": {
-        "date": "2026-12-08",
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "px": [
-          24,
-          32
-        ],
-        "note": "按同系列的小图视觉重量略收主体；保留原始宽高比、配色和轮廓，居中且无不透明外底。",
-        "old_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png",
-        "visible_512": [
-          430,
-          406
-        ]
-      },
-      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png",
-      "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Apple 健康",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHealth.png",
-        "rendered_area_px": [
-          202,
-          88,
-          426,
-          296
-        ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "contrast_evidence": [
-          [
-            74,
-            1.0,
-            0.986
-          ],
-          [
-            74,
-            1.0,
-            0.973
-          ],
-          [
-            131,
-            1.0,
-            0.992
-          ],
-          [
-            131,
-            0.985,
-            0.947
-          ]
-        ]
-      },
-      "publisher_reference": {
-        "page": "https://apps.apple.com/us/app/id1242545199",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHealth.png"
+        "note": "与现行同一商店、同一平台的正式图源地址一致。"
       }
     },
     {
