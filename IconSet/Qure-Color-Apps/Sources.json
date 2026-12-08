@@ -2,6 +2,12 @@
   "canvas_local_px": 512,
   "owner_excluded_variants": [
     {
+      "app": "XiaomiFitness",
+      "name": "小米运动健康 · 透明",
+      "date": "2026-12-08",
+      "reason": "按用户要求下架：去掉外底后只剩橙色圆环，小尺寸不易辨识；保留白底原版和历史链接。"
+    },
+    {
       "app": "AppleHealth",
       "name": "Apple 健康 · 透明",
       "date": "2026-12-08",
@@ -34493,7 +34499,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Brave-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Brave-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -34573,6 +34579,19 @@
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id1052879175",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Brave.png"
+      },
+      "edge_refinement": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Brave-Dual-Theme.png",
+        "note": "按白底原版恢复狮标的完整下尖角、移除右下粉白残影；白色狮脸与原色不变。",
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
       }
     },
     {
@@ -41261,85 +41280,6 @@
       "style": "primary"
     },
     {
-      "app": "XiaomiFitness",
-      "name": "小米运动健康 · 透明",
-      "group": "生活服务",
-      "region": "国内",
-      "source": "https://apps.apple.com/cn/app/id1493500777",
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id1493500777",
-        "name": "小米运动健康",
-        "store": "cn",
-        "id": 1493500777,
-        "version": null,
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/65/ce/8265ceb7-7cf1-1040-5f7c-a9de6e3b2e3b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512Icon.ApSiOS01-75.webp",
-        "developer": "Beijing Xiaomi Co., Ltd",
-        "bundle": "com.xiaomi.miwatch.pro",
-        "chart_rank": 1,
-        "chart_category": "6013"
-      },
-      "method": "published-primary-native-scale-matte",
-      "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/XiaomiFitness-Dual-Theme.png",
-      "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ]
-      },
-      "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "小米运动健康",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/XiaomiFitness.png",
-        "rendered_area_px": [
-          95,
-          97,
-          417,
-          419
-        ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "contrast_evidence": [
-          [
-            123,
-            1.0,
-            1.0
-          ],
-          [
-            123,
-            0.902,
-            0.829
-          ],
-          [
-            208,
-            1.0,
-            1.0
-          ],
-          [
-            208,
-            0.952,
-            0.913
-          ]
-        ]
-      },
-      "publisher_reference": {
-        "page": "https://apps.apple.com/cn/app/id1493500777",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/XiaomiFitness.png"
-      }
-    },
-    {
       "app": "XiaoAiSpeaker",
       "name": "小米音箱",
       "group": "生活服务",
@@ -46171,7 +46111,7 @@
     },
     {
       "name": "Hiddify",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Hiddify.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Hiddify.png",
       "app": "Hiddify",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -46190,15 +46130,28 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白。",
       "source_size_px": [
         1024,
         1024
-      ]
+      ],
+      "edge_refinement": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Hiddify.png",
+        "note": "轻收白底外圈的锯齿，并淡化贴近标志的浅蓝外影，保留官方主体形状和色彩。",
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      }
     },
     {
       "name": "Hiddify · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
       "app": "Hiddify",
       "style": "transparent-dual",
       "variant": "透明",
@@ -46245,6 +46198,19 @@
           "#FFFFFF"
         ],
         "status": "kept-readable-on-both"
+      },
+      "edge_refinement": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
+        "note": "依据白底原版分离准确轮廓，剥离白色残影，保留蓝紫内高光和主体位置。",
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
       }
     },
     {
