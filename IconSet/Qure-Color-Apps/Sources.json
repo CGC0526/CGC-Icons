@@ -3513,7 +3513,7 @@
       "method": "published-primary-native-scale-matte",
       "size": 512,
       "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -3593,6 +3593,25 @@
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id1066498020",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNews-qure-Apple-News.png"
+      },
+      "edge_refinement": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
+        "note": "从白底主图的原色边缘恢复透明覆盖，移除右下残留的粉白底色；内部渐变和高光像素不变。",
+        "rendered_area_px": [
+          113,
+          113,
+          399,
+          399
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
       }
     },
     {
@@ -3875,7 +3894,7 @@
       "method": "store-artwork-adapted",
       "brand_source": "https://shazam.com",
       "treatment": "按已核对的现行 iPhone App Store 图案修正轮廓和配色；仅去除外底，内部白色保留。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Shazam.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/Shazam.png",
       "size": 512,
       "store_reference": {
         "page": "https://apps.apple.com/us/app/id284993459",
@@ -3902,6 +3921,25 @@
         "status": "current-appstore-reference",
         "evidence": "https://apps.apple.com/us/app/shazam-find-music-concerts/id284993459?uo=4",
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+      },
+      "edge_refinement": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Shazam.png",
+        "note": "按现有蓝色圆形边界做抗锯齿，清除下缘和右下缘的白色碎边；保留内部白色标志和蓝色渐变。",
+        "rendered_area_px": [
+          25,
+          22,
+          488,
+          485
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
       }
     },
     {
