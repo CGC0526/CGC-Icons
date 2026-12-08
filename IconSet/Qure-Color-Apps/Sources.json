@@ -645,23 +645,34 @@
         "page": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
         "url": "https://ipcdn-web.apple.com/assets/v2/web/6bf7600d-97cb-4cef-be76-bd595ccc9a62"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSettings.png",
-      "source": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7382758a6ee4843eeef6d2ef360a3ff4a987a3a2/IconSet/Qure-Color-Apps/Icons/AppleSettings.png",
+      "source": "用户提供的 iPhone 相册与设置截图（仅发布裁出的应用图标）",
       "size": 512,
       "source_size_px": [
-        60,
-        60
+        225,
+        225
       ],
-      "method": "official-apple-publisher-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。保留发布方原透明外边。",
+      "method": "owner-screenshot-native-icon-crop",
+      "treatment": "按用户截图提取 iPhone 设置的灰底、亮银双齿轮与三辐结构；只清理壁纸、外轮廓和画布留白，不用 Mac 设置图替代。",
       "apple_platform": "iPhone iOS",
       "currency_review": {
-        "date": "2026-12-07",
-        "status": "last-verified-held",
-        "evidence": "https://support.apple.com/en-mide/guide/iphone/iph079e1fe9d/27/ios/27",
-        "note": "尚未锁定可替换的现行独立图源，暂保留已有款式，不标成最新版。"
+        "date": "2026-12-08",
+        "status": "owner-screenshot-reference",
+        "note": "用户指定本轮用截图中显示的样式。之前的 Apple 参考仅保留用于识别，不是本次图像的像素来源。"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleSettings.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "reference": "按用户本轮提交的 iPhone 图标细节修订。"
+      }
     },
     {
       "app": "iCloud",
@@ -670,9 +681,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://www.apple.com/v/apps/f/images/overview/apps/tier1/chiclets/icloud_chiclet__gf9x6hrim466_xlarge_2x.png",
-      "method": "native-source-outline-and-white-plate-recomp",
-      "treatment": "按 Apple 原图重建云边抗锯齿；用原白底外轮廓复合，同位同尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/iCloud.png",
+      "method": "native-cloud-vector-outline-with-reference-matched-glass-and-white-plate",
+      "treatment": "以 Apple 官方图形和用户白底参考校对云形、青蓝渐变和层叠高光；重建平滑轮廓和细浅灰圆角压边，移除方底外的旧杂边。不采用订阅版的文字外环。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7382758a6ee4843eeef6d2ef360a3ff4a987a3a2/IconSet/Qure-Color-Apps/Icons/iCloud.png",
       "size": 512,
       "brand_family": "Apple",
       "publisher_reference": {
@@ -692,14 +703,16 @@
       "catalog_section": "Apple",
       "clarity_recheck": {
         "date": "2026-12-08",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/iCloud.png",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/iCloud.png",
         "preview_px": [
-          104
+          104,
+          240
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "reference": "按用户本轮提交的 iPhone 图标细节修订。"
       }
     },
     {
@@ -709,10 +722,10 @@
       "region": "海外",
       "brand_family": "Apple",
       "source": "https://www.apple.com/v/apps/f/images/overview/apps/tier1/chiclets/icloud_chiclet__gf9x6hrim466_xlarge_2x.png",
-      "method": "native-source-outline-and-dual-background-matte",
+      "method": "shared-native-cloud-vector-outline-and-edge-decontamination",
       "size": 512,
-      "treatment": "用与白底原版相同的云标轮廓重新分离透明；去除锯齿、浅边并让透明版回到原图比例。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
+      "treatment": "与白底 iCloud 共用同位同尺寸云层，保留青蓝至深蓝原有过渡、内侧高光和层叠；清除透明外沿锯齿和白底残边，不新增订阅标记。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7382758a6ee4843eeef6d2ef360a3ff4a987a3a2/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -761,7 +774,11 @@
           438,
           367
         ],
-        "visible_span_px": 401
+        "visible_span_px": 401,
+        "preview_px": [
+          104,
+          240
+        ]
       },
       "catalog_section": "Apple",
       "source_size_px": [
@@ -770,14 +787,16 @@
       ],
       "clarity_recheck": {
         "date": "2026-12-08",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/iCloud-Dual-Theme.png",
         "preview_px": [
-          104
+          104,
+          240
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "reference": "按用户本轮提交的 iPhone 图标细节修订。"
       }
     },
     {
@@ -908,25 +927,24 @@
         "version": "3.6"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/79/726e7943-4a7d-091d-3c55-1d46477cdf08/photosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7382758a6ee4843eeef6d2ef360a3ff4a987a3a2/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png",
+      "source": "用户提供的 iPhone 相册与设置截图（仅发布裁出的应用图标）",
       "size": 512,
       "source_size_px": [
-        1024,
-        1024
+        225,
+        225
       ],
-      "method": "official-1024-store-artwork",
-      "treatment": "以 Apple 1024 px PNG 单次重采样；保留官方花瓣和白底，不叠加虚化或描边。仅在有色花瓣上做克制的局部提清，不锐化外框。",
+      "method": "owner-screenshot-native-icon-crop",
+      "treatment": "按用户截图提取白底相册，保留八色花瓣的原色、占比、透明交叠和本身的阴影；不复刻壁纸。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
         "blur": false
       },
       "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/us/app/photos/id1584215428?uo=4",
-        "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
+        "date": "2026-12-08",
+        "status": "owner-screenshot-reference",
+        "note": "用户指定本轮用截图中显示的样式。之前的 Apple 参考仅保留用于识别，不是本次图像的像素来源。"
       },
       "layout_review": {
         "date": "2026-12-08",
@@ -940,7 +958,19 @@
         ],
         "visible_span_px": 436
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "reference": "按用户本轮提交的 iPhone 图标细节修订。"
+      }
     },
     {
       "app": "ApplePhotos",
@@ -948,7 +978,7 @@
       "group": "办公工具",
       "region": "海外",
       "brand_family": "Apple",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/79/726e7943-4a7d-091d-3c55-1d46477cdf08/photosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "source": "用户提供的 iPhone 相册与设置截图（仅发布裁出的应用图标）",
       "store_reference": {
         "page": "https://apps.apple.com/us/app/id1584215428",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/79/726e7943-4a7d-091d-3c55-1d46477cdf08/photosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
@@ -959,10 +989,10 @@
         "store": "us",
         "version": "3.6"
       },
-      "method": "official-high-resolution-clean-petal-matte",
+      "method": "owner-screenshot-registered-photo-matte",
       "size": 512,
-      "treatment": "以 1024 px 官方图源重新分离花瓣并清除外围白边；保留花瓣颜色、内部高光与中央透明叠层。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
+      "treatment": "从同一张相册截图提取花瓣，去掉白底与外圈残白，白底版与透明版同位同尺寸；保留中央叠色和内部花瓣高光。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7382758a6ee4843eeef6d2ef360a3ff4a987a3a2/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -999,14 +1029,13 @@
         "paired_with": "Apple 照片",
         "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhotos.png",
         "rendered_area_px": [
-          81,
-          81,
-          431,
-          431
+          64,
+          61,
+          451,
+          451
         ],
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
@@ -1036,8 +1065,8 @@
         ]
       },
       "source_size_px": [
-        1024,
-        1024
+        225,
+        225
       ],
       "publisher_reference": {
         "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/79/726e7943-4a7d-091d-3c55-1d46477cdf08/photosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
@@ -1046,14 +1075,20 @@
       "catalog_section": "Apple",
       "clarity_recheck": {
         "date": "2026-12-08",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/ApplePhotos-Dual-Theme.png",
         "preview_px": [
           104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "reference": "按用户本轮提交的 iPhone 图标细节修订。"
+      },
+      "currency_review": {
+        "date": "2026-12-08",
+        "status": "owner-screenshot-reference",
+        "note": "用户指定本轮用截图中显示的样式。之前的 Apple 参考仅保留用于识别，不是本次图像的像素来源。"
       }
     },
     {
