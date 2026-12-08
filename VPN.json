@@ -1,46 +1,26 @@
 {
   "name": "CGC VPN 与网络代理",
-  "description": "Powered by CGC · Windows / macOS / Android / iOS · 57 款软件 · 116 枚图标（含内置与透明款）",
+  "description": "Powered by CGC · Windows / macOS / Android / iOS · 57 款软件 · 83 枚图标（含 19 枚两种底色均可辨认的透明款）",
   "icons": [
     {
       "name": "Quantumult X",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/QuantumultX-qure-Quantumult-X.png"
     },
     {
-      "name": "Quantumult X · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/QuantumultX-Transparent.png"
-    },
-    {
       "name": "Surge · Pulse",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surge.png"
-    },
-    {
-      "name": "Surge · Pulse · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Pulse-Transparent.png"
     },
     {
       "name": "Surge · Sapphire",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire.png"
     },
     {
-      "name": "Surge · Sapphire · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire-Transparent.png"
-    },
-    {
       "name": "Surge · Inky",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Inky.png"
     },
     {
-      "name": "Surge · Inky · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Inky-Transparent.png"
-    },
-    {
       "name": "Surge · Arctic",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Arctic.png"
-    },
-    {
-      "name": "Surge · Arctic · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Arctic-Transparent.png"
     },
     {
       "name": "Surge · Surge 5",
@@ -53,10 +33,6 @@
     {
       "name": "Surge · Dark",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Dark.png"
-    },
-    {
-      "name": "Surge · Dark · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Dark-Transparent.png"
     },
     {
       "name": "Surge · Surge 3",
@@ -95,24 +71,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Shadowrocket.png"
     },
     {
-      "name": "Shadowrocket · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Shadowrocket-Transparent.png"
-    },
-    {
       "name": "Potatso",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Potatso.png"
     },
     {
-      "name": "Potatso · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Potatso-Transparent.png"
-    },
-    {
       "name": "sing-box",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/SingBox.png"
-    },
-    {
-      "name": "sing-box · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/SingBox-Transparent.png"
     },
     {
       "name": "Hiddify",
@@ -127,16 +91,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Psiphon.png"
     },
     {
-      "name": "Psiphon · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Psiphon-Transparent.png"
-    },
-    {
       "name": "Karing",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Karing.png"
-    },
-    {
-      "name": "Karing · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Karing-Transparent.png"
     },
     {
       "name": "Clash Verge Rev",
@@ -151,10 +107,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashMi.png"
     },
     {
-      "name": "Clash Mi · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMi-Transparent.png"
-    },
-    {
       "name": "Clash Nyanpasu",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashNyanpasu.png"
     },
@@ -167,16 +119,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/v2rayNG.png"
     },
     {
-      "name": "v2rayNG · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/v2rayNG-Transparent.png"
-    },
-    {
       "name": "NekoBox for Android",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid.png"
-    },
-    {
-      "name": "NekoBox for Android · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid-Transparent.png"
     },
     {
       "name": "Clash Meta for Android",
@@ -193,10 +137,6 @@
     {
       "name": "Mihomo Party",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/MihomoParty.png"
-    },
-    {
-      "name": "Mihomo Party · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/MihomoParty-Transparent.png"
     },
     {
       "name": "Shadowsocks for Android",
@@ -219,10 +159,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashXMeta.png"
     },
     {
-      "name": "ClashX Meta · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashXMeta-Transparent.png"
-    },
-    {
       "name": "ShadowsocksX-NG",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ShadowsocksXNG.png"
     },
@@ -231,16 +167,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Happ.png"
     },
     {
-      "name": "Happ · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Happ-Transparent.png"
-    },
-    {
       "name": "WireGuard",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/WireGuard.png"
-    },
-    {
-      "name": "WireGuard · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/WireGuard-Transparent.png"
     },
     {
       "name": "OpenVPN Connect",
@@ -255,40 +183,20 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tailscale.png"
     },
     {
-      "name": "Tailscale · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Tailscale-Transparent.png"
-    },
-    {
       "name": "ZeroTier One",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ZeroTier.png"
-    },
-    {
-      "name": "ZeroTier One · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ZeroTier-Transparent.png"
     },
     {
       "name": "Cloudflare WARP（1.1.1.1）",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CloudflareWarp.png"
     },
     {
-      "name": "Cloudflare WARP（1.1.1.1） · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CloudflareWarp-Transparent.png"
-    },
-    {
       "name": "AmneziaVPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/AmneziaVPN.png"
     },
     {
-      "name": "AmneziaVPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/AmneziaVPN-Transparent.png"
-    },
-    {
       "name": "Outline Client",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/OutlineClient.png"
-    },
-    {
-      "name": "Outline Client · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OutlineClient-Transparent.png"
     },
     {
       "name": "Tunnelblick",
@@ -335,32 +243,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NordVPN.png"
     },
     {
-      "name": "NordVPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/NordVPN-Transparent.png"
-    },
-    {
       "name": "ExpressVPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ExpressVPN.png"
-    },
-    {
-      "name": "ExpressVPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ExpressVPN-Transparent.png"
     },
     {
       "name": "Surfshark",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surfshark.png"
     },
     {
-      "name": "Surfshark · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Surfshark-Transparent.png"
-    },
-    {
       "name": "Windscribe",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Windscribe.png"
-    },
-    {
-      "name": "Windscribe · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Windscribe-Transparent.png"
     },
     {
       "name": "TunnelBear",
@@ -379,10 +271,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CyberGhostVPN.png"
     },
     {
-      "name": "CyberGhost VPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CyberGhostVPN-Transparent.png"
-    },
-    {
       "name": "Private Internet Access",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess.png"
     },
@@ -395,16 +283,8 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/IPVanish.png"
     },
     {
-      "name": "IPVanish · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IPVanish-Transparent.png"
-    },
-    {
       "name": "AdGuard VPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/AdGuardVPN.png"
-    },
-    {
-      "name": "AdGuard VPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/AdGuardVPN-Transparent.png"
     },
     {
       "name": "Hotspot Shield",
@@ -427,24 +307,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CloudflareOneAgent.png"
     },
     {
-      "name": "Cloudflare One Agent · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CloudflareOneAgent-Transparent.png"
-    },
-    {
       "name": "Cisco Secure Client（AnyConnect）",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/CiscoSecureClient.png"
     },
     {
-      "name": "Cisco Secure Client（AnyConnect） · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CiscoSecureClient-Transparent.png"
-    },
-    {
       "name": "FortiClient VPN",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/FortiClientVPN.png"
-    },
-    {
-      "name": "FortiClient VPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/FortiClientVPN-Transparent.png"
     },
     {
       "name": "GlobalProtect",
