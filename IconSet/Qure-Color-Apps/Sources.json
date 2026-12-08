@@ -2,6 +2,13 @@
   "canvas_local_px": 512,
   "owner_excluded_variants": [
     {
+      "app": "AppleFitnessPlus",
+      "name": "Apple Fitness+ · 经典跑步",
+      "date": "2026-12-08",
+      "reason": "用户要求两个绿色运动人形图标只保留一个；保留 Apple Watch 官方体能训练 Workout，移除同形的 Qure 经典跑步备选。Apple Fitness+ 字标及 Apple 健身圆环原版照旧。",
+      "legacy_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-classic.png"
+    },
+    {
       "app": "Kimi",
       "name": "Kimi · 渐变底",
       "date": "2026-12-08",
@@ -260,16 +267,16 @@
     {
       "section": "Apple",
       "start": 1,
-      "end": 177,
-      "icons": 177,
+      "end": 176,
+      "icons": 176,
       "apps": 157,
       "first": "Apple",
       "last": "数码测色计"
     },
     {
       "section": "Google",
-      "start": 178,
-      "end": 266,
+      "start": 177,
+      "end": 265,
       "icons": 89,
       "apps": 65,
       "first": "Google",
@@ -277,8 +284,8 @@
     },
     {
       "section": "Microsoft",
-      "start": 267,
-      "end": 375,
+      "start": 266,
+      "end": 374,
       "icons": 109,
       "apps": 47,
       "first": "Microsoft",
@@ -286,16 +293,16 @@
     },
     {
       "section": "通用策略图标",
-      "start": 376,
-      "end": 391,
+      "start": 375,
+      "end": 390,
       "icons": 16,
       "first": "类别 · AI",
       "last": "类别 · 数字资产"
     },
     {
       "section": "AI",
-      "start": 392,
-      "end": 462,
+      "start": 391,
+      "end": 461,
       "icons": 71,
       "apps": 49,
       "first": "ChatGPT",
@@ -303,8 +310,8 @@
     },
     {
       "section": "社交与通讯",
-      "start": 463,
-      "end": 560,
+      "start": 462,
+      "end": 559,
       "icons": 98,
       "apps": 56,
       "first": "微信 WeChat",
@@ -312,8 +319,8 @@
     },
     {
       "section": "邮箱与会议",
-      "start": 561,
-      "end": 576,
+      "start": 560,
+      "end": 575,
       "icons": 16,
       "apps": 13,
       "first": "QQ 邮箱",
@@ -321,8 +328,8 @@
     },
     {
       "section": "办公与效率",
-      "start": 577,
-      "end": 640,
+      "start": 576,
+      "end": 639,
       "icons": 64,
       "apps": 55,
       "first": "WPS Office",
@@ -330,8 +337,8 @@
     },
     {
       "section": "浏览器与搜索",
-      "start": 641,
-      "end": 660,
+      "start": 640,
+      "end": 659,
       "icons": 20,
       "apps": 17,
       "first": "百度 Baidu",
@@ -339,8 +346,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 661,
-      "end": 677,
+      "start": 660,
+      "end": 676,
       "icons": 17,
       "apps": 15,
       "first": "Speedtest by Ookla",
@@ -348,8 +355,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 678,
-      "end": 696,
+      "start": 677,
+      "end": 695,
       "icons": 19,
       "apps": 15,
       "first": "百度网盘 Baidu Netdisk",
@@ -357,8 +364,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 697,
-      "end": 780,
+      "start": 696,
+      "end": 779,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -366,8 +373,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 781,
-      "end": 847,
+      "start": 780,
+      "end": 846,
       "icons": 67,
       "apps": 63,
       "first": "剪映",
@@ -375,8 +382,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 848,
-      "end": 965,
+      "start": 847,
+      "end": 964,
       "icons": 118,
       "apps": 78,
       "first": "哔哩哔哩 Bilibili",
@@ -384,8 +391,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 966,
-      "end": 1017,
+      "start": 965,
+      "end": 1016,
       "icons": 52,
       "apps": 42,
       "first": "网易云音乐",
@@ -393,8 +400,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1018,
-      "end": 1049,
+      "start": 1017,
+      "end": 1048,
       "icons": 32,
       "apps": 28,
       "first": "Steam",
@@ -402,8 +409,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1050,
-      "end": 1072,
+      "start": 1049,
+      "end": 1071,
       "icons": 23,
       "apps": 22,
       "first": "今日头条",
@@ -411,8 +418,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1073,
-      "end": 1122,
+      "start": 1072,
+      "end": 1121,
       "icons": 50,
       "apps": 47,
       "first": "微信读书",
@@ -420,8 +427,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1123,
-      "end": 1165,
+      "start": 1122,
+      "end": 1164,
       "icons": 43,
       "apps": 36,
       "first": "淘宝 Taobao",
@@ -429,8 +436,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1166,
-      "end": 1225,
+      "start": 1165,
+      "end": 1224,
       "icons": 60,
       "apps": 55,
       "first": "美团 Meituan",
@@ -438,8 +445,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1226,
-      "end": 1249,
+      "start": 1225,
+      "end": 1248,
       "icons": 24,
       "apps": 22,
       "first": "高德地图 Amap",
@@ -447,8 +454,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1250,
-      "end": 1280,
+      "start": 1249,
+      "end": 1279,
       "icons": 31,
       "apps": 30,
       "first": "携程旅行",
@@ -456,8 +463,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1281,
-      "end": 1320,
+      "start": 1280,
+      "end": 1319,
       "icons": 40,
       "apps": 39,
       "first": "Keep 运动",
@@ -465,8 +472,8 @@
     },
     {
       "section": "天气",
-      "start": 1321,
-      "end": 1329,
+      "start": 1320,
+      "end": 1328,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -474,8 +481,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1330,
-      "end": 1370,
+      "start": 1329,
+      "end": 1369,
       "icons": 41,
       "apps": 37,
       "first": "支付宝 Alipay",
@@ -483,8 +490,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1371,
-      "end": 1374,
+      "start": 1370,
+      "end": 1373,
       "icons": 4,
       "apps": 4,
       "first": "Coinbase",
@@ -3289,40 +3296,6 @@
         "status": "current-official-page",
         "evidence": "https://www.apple.com/apple-fitness-plus/",
         "note": "在官网当前页面或 Google Play 核对过对应品牌素材；保留现有尺寸适配。"
-      },
-      "catalog_section": "Apple"
-    },
-    {
-      "app": "AppleFitnessPlus",
-      "name": "Apple Fitness+ · 经典跑步",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "legacy-apple-design",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-classic.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
-      "qure_reference": {
-        "project": "Koolson/Qure",
-        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
-        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
-        "width_px": 144,
-        "height_px": 144
-      },
-      "method": "qure-derived-reviewed",
-      "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "brand_family": "Apple",
-      "usage": "有意保留的历史版式，不称为现行主图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同款 Qure Apple_Fitness+.png",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.9023
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "alternate",
-        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
-        "note": "用作备选、字标或经典设计，不作为最新主图的凭据。"
       },
       "catalog_section": "Apple"
     },
