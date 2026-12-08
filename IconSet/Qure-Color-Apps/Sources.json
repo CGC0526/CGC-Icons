@@ -13291,26 +13291,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        151,
+        151
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-White.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-White.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-White.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13321,26 +13322,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        151,
+        151
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Rainbow.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Rainbow.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Rainbow.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13351,26 +13353,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        151,
+        151
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RainbowBlack.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RainbowBlack.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RainbowBlack.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13381,26 +13384,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        151,
+        151
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RainbowWhite.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RainbowWhite.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RainbowWhite.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13411,26 +13415,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        151,
+        151
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-MidnightMatte.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-MidnightMatte.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-MidnightMatte.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13441,56 +13446,58 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        151,
+        151
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-MidnightFantasy.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-MidnightFantasy.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-MidnightFantasy.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · 卡拉 OK 幻场",
+      "name": "GitHub · 卡拉 OK 幻想",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Karaoke.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Karaoke.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Karaoke.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13501,86 +13508,89 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://github.blog/changelog/2020-06-22-github-for-mobile-1-2-is-now-available-with-improvements-to-files-changed-and-reviewing-code/",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RetroTechnology.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RetroTechnology.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-RetroTechnology.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · GT 芯片",
+      "name": "GitHub · G1 芯片",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-GTChip.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-GTChip.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-GTChip.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · 早起鸟",
+      "name": "GitHub · 早起者",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-EarlyBird.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-EarlyBird.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-EarlyBird.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13591,26 +13601,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Hyperspace.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Hyperspace.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Hyperspace.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13621,26 +13632,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Holographic.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Holographic.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Holographic.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13651,116 +13663,120 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Crimson.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Crimson.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Crimson.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · 棕金",
+      "name": "GitHub · 查找",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Tan.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Tan.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Tan.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · 石墨灰",
+      "name": "GitHub · 替换",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Graphite.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Graphite.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Graphite.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · 太阳耀斑",
+      "name": "GitHub · 太阳能波",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-SolarFlare.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-SolarFlare.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-SolarFlare.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13771,26 +13787,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-NeonNight.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-NeonNight.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-NeonNight.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13801,56 +13818,58 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Leaf.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Leaf.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Leaf.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
       "app": "GitHub",
-      "name": "GitHub · 陨石",
+      "name": "GitHub · 卵石",
       "group": "办公工具",
       "region": "海外",
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Mineral.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Mineral.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Mineral.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13861,26 +13880,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Nostalgia.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Nostalgia.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Nostalgia.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13891,26 +13911,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotDriver.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotDriver.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotDriver.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13921,26 +13942,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotNavigator.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotNavigator.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotNavigator.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13951,26 +13973,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2026CosmicPicnic.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2026CosmicPicnic.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2026CosmicPicnic.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -13981,26 +14004,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://github.blog/changelog/2024-11-25-whats-new-in-mobile-november-update/",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024Copilot.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024Copilot.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024Copilot.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14011,26 +14035,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://github.blog/changelog/2024-11-25-whats-new-in-mobile-november-update/",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024NovaMona.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024NovaMona.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024NovaMona.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14041,26 +14066,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://github.blog/changelog/2024-11-25-whats-new-in-mobile-november-update/",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024Quack.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024Quack.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2024Quack.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14071,26 +14097,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2023GalacticPurr.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2023GalacticPurr.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2023GalacticPurr.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14101,26 +14128,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2022Diffraction.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2022Diffraction.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2022Diffraction.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14131,26 +14159,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2021Zen.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2021Zen.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2021Zen.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14161,26 +14190,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2021Flow.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2021Flow.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2021Flow.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14191,26 +14221,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020PolarSunrise.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020PolarSunrise.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020PolarSunrise.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14221,26 +14252,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020FrozenMelon.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020FrozenMelon.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020FrozenMelon.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14251,26 +14283,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020ArcticVibes.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020ArcticVibes.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020ArcticVibes.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14281,26 +14314,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020Honeydew.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020Honeydew.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020Honeydew.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14311,26 +14345,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020LifeOnMars.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020LifeOnMars.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020LifeOnMars.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
@@ -14341,26 +14376,27 @@
       "style": "built-in-appearance",
       "brand_family": "Microsoft",
       "catalog_section": "Microsoft",
-      "source": "用户提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的图标）",
+      "source": "用户分张提供的 GitHub Mobile 应用图标设置截图（仅发布裁出的单枚图标）",
       "source_size_px": [
-        34,
-        34
+        113,
+        113
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
-      "method": "settings-screenshot-native-icon-isolation",
-      "treatment": "从用户截图中独立截取此款，整理外圆角与透明画布留白，保留截图中对应配色与构形。截图有效原始分辨率约 34 px，不标称官方高清源。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020BerrySmoothie.png",
+      "method": "full-screen-settings-screenshot-native-icon-isolation",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020BerrySmoothie.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
-          24,
-          32
+          104
         ],
         "backgrounds": [
           "#252527",
           "#FFFFFF"
-        ]
+        ],
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Universe2020BerrySmoothie.png",
+        "note": "按接近选择器实际显示大小检查，避免仅按 24/32 px 验收。"
       }
     },
     {
