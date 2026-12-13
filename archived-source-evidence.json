@@ -7414,5 +7414,155 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-peng.png",
     "source": "https://apps.apple.com/cn/app/id1331318404",
     "note": "主体自适应前的同款连续圆角。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/route-auto.png": {
+    "blob": "6f91694527cb981aab4b07c0a263f3db5d4d8492",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/route-auto.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "原图左右贴边，等比略收，让自动策略的轮廓在小尺寸保留可见留白。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/route-final.png": {
+    "blob": "5ade8c5fd1b50a7a5a29e620eba7c497a963147f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/route-final.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "原图左右贴边，等比略收，避免兜底策略的横向字形紧贴显示范围。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/map-us.png": {
+    "blob": "13563baf8a4b55c0dc0712858d5af5b7a483d584",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/map-us.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "地图横向原本只留约 2 像素安全边，等比略收；不是旗帜。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/copilot.png": {
+    "blob": "e5f7598377a6108d90927369ab83abee28695f9d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/copilot.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "彩色块视觉体量偏重且横向几乎贴边，等比略收，保留原颜色。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme-LibraryFit.png": {
+    "blob": "9b75af7ddcbd8330a0c5ea9c76dd2ac429de6979",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme-LibraryFit.png",
+    "source": "https://apps.apple.com/us/app/id1066498020",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme-Optical.png": {
+    "blob": "99361792d4d8f11615a5e4c6105b1ab746010ea0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d3c7ebc8578c0a873355b27ab046af051bd102/IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme-Optical.png",
+    "source": "https://play.google.com/store/apps/details?id=com.google.ar.lens&hl=en_US",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme-LibraryFit.png": {
+    "blob": "3299d50756960fab36c7e67d3d0dd23406adb323",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e1/bc/00e1bcea-1c76-feb4-a912-f51606720325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/LmStudio.png": {
+    "blob": "046a670fdc8236ad04fa11cc63318d5c90cf5ff7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/LmStudio.png",
+    "source": "https://thesvg.org/icons/lm-studio/mono.svg",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Surge5-Transparent-FamilyFit.png": {
+    "blob": "650fb663ec517f4c4ba437b3954c9029e9f16bdd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/20fe969599235a6302f87287b842f8bc1a8edb8d/IconSet/Qure-Color-Apps/Icons/Surge-Surge5-Transparent-FamilyFit.png",
+    "source": "用户提供的 Surge 应用内图标选择器截图",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Surge3-Transparent-FamilyFit.png": {
+    "blob": "16ad8d9c6c7da65906f022de45c65dd26737f6a9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/20fe969599235a6302f87287b842f8bc1a8edb8d/IconSet/Qure-Color-Apps/Icons/Surge-Surge3-Transparent-FamilyFit.png",
+    "source": "用户提供的 Surge 应用内图标选择器截图",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Classic-Transparent-FamilyFit.png": {
+    "blob": "6a77c78d5b9d8be600d5543d0f89f220eab475c1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/20fe969599235a6302f87287b842f8bc1a8edb8d/IconSet/Qure-Color-Apps/Icons/Surge-Classic-Transparent-FamilyFit.png",
+    "source": "用户提供的 Surge 应用内图标选择器截图",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-Transparent-Optical.png": {
+    "blob": "b7f4b1ceeeab23348a9af14d6f312d57887146af",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d3c7ebc8578c0a873355b27ab046af051bd102/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-Transparent-Optical.png",
+    "source": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/6e635124cc72f8c102b7e76d849c384deba28b3f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent-LibraryFit.png": {
+    "blob": "751e36adccc4ef1dd2ba294f03adcff429f385b6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ac/3a/a3ac3a57-9b77-b5e8-51ed-c7dd344dcbd8/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent-LibraryFit.png": {
+    "blob": "19a4ef9731ff8cd3643450887e0844b761bf0b5e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent-LibraryFit.png": {
+    "blob": "556e6e6d0bebb2053d9655ad489023e7be50a760",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/fb/e3/52fbe3e1-a2f5-95b6-03e2-62930720b38c/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/OpenVPNForAndroid-Transparent-Optical.png": {
+    "blob": "58b5b9484e64824aa6f2c4c587d1293df65e8069",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d3c7ebc8578c0a873355b27ab046af051bd102/IconSet/Qure-Color-Apps/Icons/OpenVPNForAndroid-Transparent-Optical.png",
+    "source": "https://play-lh.googleusercontent.com/4E1WPA2oIRHlUkkAijlncok7e25I5e8tiSqlbc0k__oU7O7R7Dug9n709glWD49oJCfkcem4aXIpaUHtVg1fgIQ=s512",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent-LibraryFit.png": {
+    "blob": "56ca9c69f26cd13d12c340d1c4fd43ed22a844bf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/c2/1d/c6c21d8a-3061-9c2a-528a-497b9e50f412/AppIcon-v2-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Husi-Transparent-Optical.png": {
+    "blob": "01c22952bb965876f5e05a761096eb983bfbcebc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d3c7ebc8578c0a873355b27ab046af051bd102/IconSet/Qure-Color-Apps/Icons/Husi-Transparent-Optical.png",
+    "source": "https://raw.githubusercontent.com/xchacha20-poly1305/husi/7376d5e6d951ad5e59199084163a01f8f22c71c9/fastlane/metadata/android/en-US/images/icon.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent-LibraryFit.png": {
+    "blob": "1269092e1af00a1434592ac354eff68536b955bf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent-LibraryFit.png",
+    "source": "https://play-lh.googleusercontent.com/B8ONupmdAlEBQujeSv05dJCZSe_aKLbz42tqeOoAmhTeatZM_lo35_qHeZQZlezQJcS8ZYrjiRJJO-j144Ii=s512",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme-Optical.png": {
+    "blob": "a9f6321458741d64f7834fa98317fbf560c5810f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d3c7ebc8578c0a873355b27ab046af051bd102/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme-Optical.png",
+    "source": "https://apps.apple.com/cn/app/id1061534032",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme-Optical.png": {
+    "blob": "4cd3566effd745a07b41df985b936ed9a462cc96",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d3c7ebc8578c0a873355b27ab046af051bd102/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme-Optical.png",
+    "source": "https://apps.apple.com/us/app/id589698942",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QureColor-Drill.png": {
+    "blob": "bc8633a73086166ba8380e3f2868d802cb29cd1f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Drill.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Drill.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Orz3Mini-CCCat.png": {
+    "blob": "43e00383be4d16e3b4ac5c4413c08274068307e7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-CCCat.png",
+    "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/CCCat.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Orz3Mini-Thunder.png": {
+    "blob": "fbe2b2df90765effc84956de77d70b13c6c4f7c3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Thunder.png",
+    "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/Thunder.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QureColor-Bamboo.png": {
+    "blob": "3b0cb465c5eb81bff84375680256884c96a9b8ee",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Bamboo.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bamboo.png",
+    "note": "视觉比例微调前的同款固定图。"
   }
 }

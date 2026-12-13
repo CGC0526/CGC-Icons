@@ -9,6 +9,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "6f91694527cb981aab4b07c0a263f3db5d4d8492",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 原图左右贴边，等比略收，让自动策略的轮廓在小尺寸保留可见留白。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Auto.png",
+        "date": "2026-12-14",
+        "previous_sha": "ff2f0ac9310145c382496b947bf779fc0ec82a09"
       }
     ],
     "route-proxy": [
@@ -39,6 +47,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "5ade8c5fd1b50a7a5a29e620eba7c497a963147f",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 原图左右贴边，等比略收，避免兜底策略的横向字形紧贴显示范围。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Final.png",
+        "date": "2026-12-14",
+        "previous_sha": "0ef2529f5200eebe58a6bd61c762366286ef0f2e"
       }
     ],
     "map-us": [
@@ -49,6 +65,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "13563baf8a4b55c0dc0712858d5af5b7a483d584",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 地图横向原本只留约 2 像素安全边，等比略收；不是旗帜。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/United_States_Map.png",
+        "date": "2026-12-14",
+        "previous_sha": "4607efda9b9e31b2e56a6aab3a44aa0edab994ac"
       }
     ],
     "nacy": [
@@ -119,6 +143,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "e5f7598377a6108d90927369ab83abee28695f9d",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 彩色块视觉体量偏重且横向几乎贴边，等比略收，保留原颜色。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Copilot.png",
+        "date": "2026-12-14",
+        "previous_sha": "30bc5be6668be981e6b46b1cbf245e7a56848c75"
       }
     ],
     "youtube": [
