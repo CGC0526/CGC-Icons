@@ -45,6 +45,7 @@ jobs:
             /IconSet/Qure-Color-Apps/Continuous/
             /IconSet/Qure-Color-Apps/Optical/
             /IconSet/Qure-Color-Apps/Adaptive/
+            /IconSet/Qure-Color-Apps/Reference/
             /scripts/
             /Stable/
       - name: Validate catalog structure, aliases and local PNG integrity
