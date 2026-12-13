@@ -184,6 +184,11 @@ def main():
         verify_snapshot_transition(old_snapshot,new_snapshot)
     except (ValueError, subprocess.CalledProcessError) as exc:
         raise SystemExit(f"SNAPSHOTS: {exc}") from None
+    from release_impact import report as release_impact
+    try:
+        release_impact(root, a.base_ref, a.head_ref)
+    except ValueError as exc:
+        raise SystemExit(f"RELEASE IMPACT: {exc}") from None
     old,oldtree=snapshot(root,a.base_ref)
     new,newtree=snapshot(root,a.head_ref)
     policy=json.loads(git(root,"show",f"{a.head_ref}:{EVIDENCE}"))

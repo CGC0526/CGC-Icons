@@ -54,7 +54,9 @@ jobs:
           BASE_REF: ${{ github.event.pull_request.base.sha }}
         run: python3 scripts/check_artwork_changes.py --base-ref "$BASE_REF"
       - name: Test artwork change policy
-        run: python3 -m unittest discover -s tests -p 'test_artwork_changes.py'
+        run: |
+          python3 -m unittest discover -s tests -p 'test_artwork_changes.py'
+          python3 -m unittest discover -s tests -p 'test_release_impact.py'
       - name: Check artwork source and rights register
         run: python3 scripts/build_rights_register.py --check
       - name: Check canonical catalog projections
