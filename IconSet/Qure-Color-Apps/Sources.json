@@ -330,25 +330,25 @@
     {
       "section": "AI",
       "start": 643,
-      "end": 713,
-      "icons": 71,
-      "apps": 49,
+      "end": 714,
+      "icons": 72,
+      "apps": 50,
       "first": "ChatGPT",
-      "last": "Together AI"
+      "last": "Muse from Meta"
     },
     {
       "section": "社交与通讯",
-      "start": 714,
-      "end": 820,
-      "icons": 107,
-      "apps": 56,
+      "start": 715,
+      "end": 823,
+      "icons": 109,
+      "apps": 58,
       "first": "微信 WeChat",
-      "last": "Zulip"
+      "last": "frenzy – friends only"
     },
     {
       "section": "邮箱与会议",
-      "start": 821,
-      "end": 838,
+      "start": 824,
+      "end": 841,
       "icons": 18,
       "apps": 14,
       "first": "QQ 邮箱",
@@ -356,17 +356,17 @@
     },
     {
       "section": "办公与效率",
-      "start": 839,
-      "end": 903,
-      "icons": 65,
-      "apps": 55,
+      "start": 842,
+      "end": 908,
+      "icons": 67,
+      "apps": 57,
       "first": "WPS Office",
-      "last": "Toggl Track · 经典"
+      "last": "Claude Duet"
     },
     {
       "section": "浏览器与搜索",
-      "start": 904,
-      "end": 924,
+      "start": 909,
+      "end": 929,
       "icons": 21,
       "apps": 17,
       "first": "百度 Baidu",
@@ -374,8 +374,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 925,
-      "end": 940,
+      "start": 930,
+      "end": 945,
       "icons": 16,
       "apps": 14,
       "first": "Speedtest by Ookla",
@@ -383,8 +383,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 941,
-      "end": 959,
+      "start": 946,
+      "end": 964,
       "icons": 19,
       "apps": 15,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 960,
-      "end": 1043,
+      "start": 965,
+      "end": 1048,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1044,
-      "end": 1110,
+      "start": 1049,
+      "end": 1115,
       "icons": 67,
       "apps": 63,
       "first": "剪映",
@@ -410,17 +410,17 @@
     },
     {
       "section": "影视与直播",
-      "start": 1111,
-      "end": 1251,
-      "icons": 141,
-      "apps": 80,
+      "start": 1116,
+      "end": 1259,
+      "icons": 144,
+      "apps": 83,
       "first": "哔哩哔哩 Bilibili",
-      "last": "Star+（迪士尼旧服务） · Qure"
+      "last": "PineDrama"
     },
     {
       "section": "音乐与音频",
-      "start": 1252,
-      "end": 1306,
+      "start": 1260,
+      "end": 1314,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,17 +428,17 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1307,
-      "end": 1361,
-      "icons": 55,
-      "apps": 47,
+      "start": 1315,
+      "end": 1370,
+      "icons": 56,
+      "apps": 48,
       "first": "Steam",
-      "last": "Ingress"
+      "last": "Netflix Game Controller"
     },
     {
       "section": "新闻资讯",
-      "start": 1362,
-      "end": 1384,
+      "start": 1371,
+      "end": 1393,
       "icons": 23,
       "apps": 22,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1385,
-      "end": 1434,
+      "start": 1394,
+      "end": 1443,
       "icons": 50,
       "apps": 46,
       "first": "微信读书",
@@ -455,26 +455,26 @@
     },
     {
       "section": "购物与零售",
-      "start": 1435,
-      "end": 1482,
-      "icons": 48,
-      "apps": 37,
+      "start": 1444,
+      "end": 1499,
+      "icons": 56,
+      "apps": 45,
       "first": "淘宝 Taobao",
-      "last": "旺旺 · 红色字标 · Qure"
+      "last": "Temu"
     },
     {
       "section": "生活服务",
-      "start": 1483,
-      "end": 1533,
-      "icons": 51,
-      "apps": 46,
+      "start": 1500,
+      "end": 1551,
+      "icons": 52,
+      "apps": 47,
       "first": "美团 Meituan",
-      "last": "Yelp"
+      "last": "TikTok Pro – Events"
     },
     {
       "section": "交通与地图",
-      "start": 1534,
-      "end": 1557,
+      "start": 1552,
+      "end": 1575,
       "icons": 24,
       "apps": 22,
       "first": "高德地图 Amap",
@@ -482,8 +482,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1558,
-      "end": 1588,
+      "start": 1576,
+      "end": 1606,
       "icons": 31,
       "apps": 30,
       "first": "携程旅行",
@@ -491,8 +491,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1589,
-      "end": 1624,
+      "start": 1607,
+      "end": 1642,
       "icons": 36,
       "apps": 35,
       "first": "Keep 运动",
@@ -500,8 +500,8 @@
     },
     {
       "section": "天气",
-      "start": 1625,
-      "end": 1633,
+      "start": 1643,
+      "end": 1651,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,17 +509,17 @@
     },
     {
       "section": "金融与支付",
-      "start": 1634,
-      "end": 1675,
-      "icons": 42,
-      "apps": 37,
+      "start": 1652,
+      "end": 1695,
+      "icons": 44,
+      "apps": 39,
       "first": "支付宝 Alipay",
-      "last": "YNAB"
+      "last": "Kalshi"
     },
     {
       "section": "数字资产",
-      "start": 1676,
-      "end": 1683,
+      "start": 1696,
+      "end": 1703,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -527,8 +527,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 1684,
-      "end": 1689,
+      "start": 1704,
+      "end": 1709,
       "icons": 6,
       "apps": 6,
       "first": "米家 Mi Home",
@@ -536,8 +536,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 1690,
-      "end": 1695,
+      "start": 1710,
+      "end": 1715,
       "icons": 6,
       "apps": 6,
       "first": "丁香医生",
@@ -545,8 +545,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 1696,
-      "end": 1699,
+      "start": 1716,
+      "end": 1719,
       "icons": 4,
       "apps": 4,
       "first": "GitLab",
@@ -554,21 +554,21 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 1700,
-      "end": 1704,
-      "icons": 5,
-      "apps": 5,
+      "start": 1720,
+      "end": 1725,
+      "icons": 6,
+      "apps": 6,
       "first": "学信网",
-      "last": "国家医保服务平台"
+      "last": "国家网络身份认证"
     },
     {
       "section": "智能汽车与充电",
-      "start": 1705,
-      "end": 1710,
-      "icons": 6,
-      "apps": 6,
+      "start": 1726,
+      "end": 1732,
+      "icons": 7,
+      "apps": 7,
       "first": "比亚迪汽车",
-      "last": "Open Charge Map"
+      "last": "Tesla Robotaxi"
     }
   ],
   "icons": [
@@ -30985,6 +30985,21 @@
       "catalog_section": "AI"
     },
     {
+      "app": "MuseFromMeta",
+      "name": "Muse from Meta",
+      "group": "AI",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/MuseFromMeta.svg",
+      "brand_source": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：星座＋对话，不用 Meta 标识。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/MuseFromMeta.png",
+      "size": 512,
+      "catalog_section": "AI",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
       "app": "WeChat",
       "name": "微信 WeChat",
       "group": "社交通讯",
@@ -34882,6 +34897,36 @@
       "catalog_section": "社交与通讯"
     },
     {
+      "app": "Duoshan",
+      "name": "多闪",
+      "group": "社交与通讯",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Duoshan.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：气泡＋回声闪点。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Duoshan.png",
+      "size": 512,
+      "catalog_section": "社交与通讯",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "FrenzyFriends",
+      "name": "frenzy – friends only",
+      "group": "社交与通讯",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/FrenzyFriends.svg",
+      "brand_source": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：双气泡＋双点。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/FrenzyFriends.png",
+      "size": 512,
+      "catalog_section": "社交与通讯",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
       "app": "QQMail",
       "name": "QQ 邮箱",
       "group": "办公工具",
@@ -38138,6 +38183,36 @@
         "date": "2026-12-08"
       },
       "catalog_section": "办公与效率"
+    },
+    {
+      "app": "WorkBuddy",
+      "name": "WorkBuddy",
+      "group": "办公与效率",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/WorkBuddy.svg",
+      "brand_source": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：办公清单＋星芒。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/WorkBuddy.png",
+      "size": 512,
+      "catalog_section": "办公与效率",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "ClaudeDuet",
+      "name": "Claude Duet",
+      "group": "办公与效率",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/ClaudeDuet.svg",
+      "brand_source": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：两块重叠界面＋指针，不用 Claude 标识。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/ClaudeDuet.png",
+      "size": 512,
+      "catalog_section": "办公与效率",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
     },
     {
       "app": "Baidu",
@@ -50521,6 +50596,51 @@
       }
     },
     {
+      "app": "HongguoManju",
+      "name": "红果漫剧",
+      "group": "影视与直播",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/HongguoManju.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7-%E7%83%AD%E9%97%A8%E7%B2%BE%E5%BD%A9%E6%BC%AB%E5%89%A7/id6745890963",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：漫画分格＋星点。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/HongguoManju.png",
+      "size": 512,
+      "catalog_section": "影视与直播",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "HongguoShortDramas",
+      "name": "红果短剧",
+      "group": "影视与直播",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/HongguoShortDramas.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：竖屏剧场＋播放。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/HongguoShortDramas.png",
+      "size": 512,
+      "catalog_section": "影视与直播",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "PineDrama",
+      "name": "PineDrama",
+      "group": "影视与直播",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/PineDrama.svg",
+      "brand_source": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：竖屏场记板＋播放。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/PineDrama.png",
+      "size": 512,
+      "catalog_section": "影视与直播",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
       "app": "NetEaseMusic",
       "name": "网易云音乐",
       "group": "视频影音",
@@ -54335,6 +54455,21 @@
         "date": "2026-12-08"
       },
       "catalog_section": "游戏与动漫"
+    },
+    {
+      "app": "NetflixGameController",
+      "name": "Netflix Game Controller",
+      "group": "游戏与动漫",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/NetflixGameController.svg",
+      "brand_source": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：手机手柄＋方向键，不用 Netflix 标识。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/NetflixGameController.png",
+      "size": 512,
+      "catalog_section": "游戏与动漫",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
     },
     {
       "app": "Toutiao",
@@ -58579,6 +58714,126 @@
       }
     },
     {
+      "app": "DouyinMall",
+      "name": "抖音商城",
+      "group": "购物与零售",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/DouyinMall.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：购物袋＋方形商品。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/DouyinMall.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Doushengsheng",
+      "name": "抖省省",
+      "group": "购物与零售",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Doushengsheng.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：优惠券＋折扣。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Doushengsheng.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Weidian",
+      "name": "微店",
+      "group": "购物与零售",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Weidian.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E5%BE%AE%E5%BA%97/id860384719",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：店铺＋遮阳篷。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Weidian.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Alibaba1688",
+      "name": "阿里巴巴 1688",
+      "group": "购物与零售",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Alibaba1688.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-1688-%E8%B4%A7%E6%BA%90%E6%89%B9%E5%8F%91%E9%87%87%E8%B4%AD%E8%BF%9B%E8%B4%A7%E5%B8%82%E5%9C%BA/id507097717",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：三只批发纸箱，不复制数字标。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Alibaba1688.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Vinted",
+      "name": "Vinted",
+      "group": "购物与零售",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Vinted.svg",
+      "brand_source": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：二手衣架＋循环提示。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Vinted.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "ShopByShopify",
+      "name": "Shop（Shopify）",
+      "group": "购物与零售",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/ShopByShopify.svg",
+      "brand_source": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：物流包裹＋追踪路线。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/ShopByShopify.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Whatnot",
+      "name": "Whatnot",
+      "group": "购物与零售",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Whatnot.svg",
+      "brand_source": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：竞拍牌＋直播信号。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Whatnot.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Temu",
+      "name": "Temu",
+      "group": "购物与零售",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Temu.svg",
+      "brand_source": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：购物车＋购物袋，不用 Temu 字标。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Temu.png",
+      "size": 512,
+      "catalog_section": "购物与零售",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
       "app": "Meituan",
       "name": "美团 Meituan",
       "group": "购物出行",
@@ -60139,6 +60394,21 @@
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
       },
       "catalog_section": "生活服务"
+    },
+    {
+      "app": "TikTokProEvents",
+      "name": "TikTok Pro – Events",
+      "group": "生活服务",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/TikTokProEvents.svg",
+      "brand_source": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：活动票券＋星芒，不用 TikTok 标识。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/TikTokProEvents.png",
+      "size": 512,
+      "catalog_section": "生活服务",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
     },
     {
       "app": "Amap",
@@ -64527,6 +64797,36 @@
       "catalog_section": "金融与支付"
     },
     {
+      "app": "TrumpAccounts",
+      "name": "Trump Accounts",
+      "group": "金融与支付",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/TrumpAccounts.svg",
+      "brand_source": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：储蓄罐＋增长嫩芽，不用官方印章。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/TrumpAccounts.png",
+      "size": 512,
+      "catalog_section": "金融与支付",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
+      "app": "Kalshi",
+      "name": "Kalshi",
+      "group": "金融与支付",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/Kalshi.svg",
+      "brand_source": "https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：概率柱＋事件节点。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/Kalshi.png",
+      "size": 512,
+      "catalog_section": "金融与支付",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
       "app": "Coinbase",
       "name": "Coinbase",
       "group": "数字资产",
@@ -65271,6 +65571,21 @@
       "catalog_section": "政务与公共服务"
     },
     {
+      "app": "NationalNetworkIdentity",
+      "name": "国家网络身份认证",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/NationalNetworkIdentity.svg",
+      "brand_source": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E7%BD%91%E7%BB%9C%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81/id1588080869",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：身份卡＋对勾，不用任何官方徽记。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/NationalNetworkIdentity.png",
+      "size": 512,
+      "catalog_section": "政务与公共服务",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
+    },
+    {
       "app": "BYD",
       "name": "比亚迪汽车",
       "group": "智能汽车与充电",
@@ -65455,6 +65770,21 @@
       "license_status": "provisional",
       "license_evidence": "https://github.com/openchargemap/ocm-app/blob/9ed6f943b0956bb23b6683cba2f32283dabea258/LICENSE",
       "artwork_credit": "Open Charge Map contributors"
+    },
+    {
+      "app": "TeslaRobotaxi",
+      "name": "Tesla Robotaxi",
+      "group": "智能汽车与充电",
+      "region": "美国",
+      "style": "self-drawn",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/TeslaRobotaxi.svg",
+      "brand_source": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048",
+      "method": "original-vector",
+      "treatment": "本库独立绘制的用途识别图，不是官方图样：通用车形＋雷达，不用 Tesla 标识。512 px 等比例渲染。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/TeslaRobotaxi.png",
+      "size": 512,
+      "catalog_section": "智能汽车与充电",
+      "source_note": "完整说明见 CN-US-TOP25-SOURCES.md。"
     }
   ],
   "vpn_expansion": {
