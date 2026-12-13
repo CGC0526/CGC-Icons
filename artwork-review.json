@@ -2,12 +2,11 @@
   "schema_version": 1,
   "reviews": {
     "app:File Browser": {
-      "fingerprint": "5deeddbef91600be65169e01c0786ffcbb58caa00c9c672ae2538e21452bcafa",
-      "status": "upstream-terms",
-      "source": "https://raw.githubusercontent.com/filebrowser/logo/7165c2c4d2281f4d733896752f41ef8bb1b864b2/icon_raw.svg",
-      "evidence": "https://github.com/filebrowser/logo/tree/7165c2c4d2281f4d733896752f41ef8bb1b864b2",
+      "fingerprint": "6613742095a9518c354d75ee7448e71d225b0a9484fb64cca26bc740c13ad49e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/FileBrowser.png",
       "reviewed_on": "2026-12-14",
-      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
     },
     "app:filex": {
       "fingerprint": "a43485e0be2f8542d8c6c5716437c61eea2e9c3bdfe2d091c3803fbe2eca0153",
@@ -26,12 +25,11 @@
       "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
     },
     "app:R Project": {
-      "fingerprint": "98b63d77f7360edb8b5b1e2b252f188d5b0682df91f9fc824396c4d9b7a26b14",
-      "status": "upstream-terms",
-      "source": "https://www.r-project.org/logo/Rlogo.svg",
-      "evidence": "https://www.r-project.org/logo/",
+      "fingerprint": "a9435c2ebb14179a876c33c829e012bdaaf7b165aedb4d92a34d6041fcbb7997",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/RProject.png",
       "reviewed_on": "2026-12-14",
-      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
     },
     "app:Galaxy Project": {
       "fingerprint": "2a2584ff508d81ce4d64b3d24902131dd2c3499b2a3157f925dc515fd86b8a1f",
@@ -42,12 +40,11 @@
       "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
     },
     "app:copyparty": {
-      "fingerprint": "e14a244dcbe86b4090961c71e79646f397e61e250176965a2ea948684deed640",
-      "status": "upstream-terms",
-      "source": "https://raw.githubusercontent.com/9001/copyparty/95157d02c9b8977b33409b658470ab27d6ea1ed1/docs/logo.svg",
-      "evidence": "https://github.com/9001/copyparty/blob/95157d02c9b8977b33409b658470ab27d6ea1ed1/LICENSE",
+      "fingerprint": "322a92c897fb857df2ada950d4e25e51d91355bf4108591e3f5c349358b8da28",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Copyparty.png",
       "reviewed_on": "2026-12-14",
-      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
     },
     "app:SimbaDroid": {
       "fingerprint": "e0f92a4ebc8c7082ef15c41f448afad2ff8408d0fae6565ff23c40ec3eac18c4",
@@ -77,14 +74,11 @@
       "approved_on": "2026-12-14"
     },
     "app:DevToys": {
-      "fingerprint": "39513afd15ba6d397153227863b17eb796e0c9fc65337c95fd84a8208ed9b022",
-      "status": "provisional",
-      "source": "https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
-      "evidence": "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/LICENSE.md",
+      "fingerprint": "9379d2ea8cf665bbfcce6c841ba9f7adf71960b067d1c228cbcef403158b061e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/DevToys.png",
       "reviewed_on": "2026-12-14",
-      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
-      "approved_by": "CGC0526",
-      "approved_on": "2026-12-14"
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
     },
     "app:EVMap": {
       "fingerprint": "80aa86e912ec04134798ae01caf232e9b0cb7c01b9e67fbd2160a59982f9ad9f",
@@ -884,6 +878,258 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Classic-Transparent.png",
       "reviewed_on": "2026-12-14",
       "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Apple News · 透明": {
+      "fingerprint": "a0af6dc2df4d700745022177c6ed481e9c5fa9f5740ee03d60757432e2ada3f2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:手记 Journal · 透明": {
+      "fingerprint": "f5adfe4f851a2cb56dd537f59310132cb98229e03ba6766a2d6fc430aca2bb9f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Google Home · 透明": {
+      "fingerprint": "398269560c16ae1ed6ef406d891363e57e69f9202a49c3a870fd250d9dcbb40d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Outlook · 透明": {
+      "fingerprint": "d3c35204101e5f02c8940fed64585e5a0db951c73650941d16fa35e23d704e95",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Microsoft Azure · 透明": {
+      "fingerprint": "05f3a77175024fcbf6521860eb482828a00c5273e50147ea3fca8fffaa6ca981",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Microsoft Planner · 透明": {
+      "fingerprint": "b90359befd31ca07cfd8e0814a84f8bf32a9e1497fd5c63f37987ddd648c5784",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Windows App · 透明": {
+      "fingerprint": "7fcd44075d8a6867215c88905a3b12c8dc3138f724fa0b8a31e098622390dc9c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Microsoft Designer · 透明": {
+      "fingerprint": "2dee8d0ecb7c7cc7f79f4bb4aed838be572652a3cf26b4a932548e09f42b201f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:策略 · 静态 · 勾选 · Qure": {
+      "fingerprint": "c67a189be605383cb77ddf1b60acb4cb9faec107e5750e3d475d676ef14ae420",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Static-5f-1.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:策略 · 轮询 · 三点 · Qure": {
+      "fingerprint": "a956a898423cac4924242611f9ea8cc55302f95d3b266e95452ab4a4201371fc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Round-5f-Robin-5f-1.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:策略 · 负载均衡 · 星标 · Qure": {
+      "fingerprint": "5a6d2380c93c92105998b98fa927cfa4ab9cb10bce62c841cce14385808e0892",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:策略 · 负载均衡 · 柱状 · Qure": {
+      "fingerprint": "a311b39b4a765ae89742624b004d0bbeeada8ddc82da51f21cfc688107a869c1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB-5f-1.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Blinkload · 字母 · Qure": {
+      "fingerprint": "166313e30ee7703c4df77685bcd5364544b081f75fc05d4938859c0e13f222aa",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Blinkload-5f-1.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Boom · Orz-3 mini": {
+      "fingerprint": "19d7cfdff2c563be10736d61120fd3668676f21ed73d81750f9c379fa7e0b942",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Boom.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Kuai · Orz-3 mini": {
+      "fingerprint": "f65ba4abc7a59938a95534cc538aa59885b9481b4ca32a2572b238c342408cd4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Kuai.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Midjourney": {
+      "fingerprint": "7398419ef8c41468fd8158e842540e14357d70601fb76a16f89baa462133a031",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Jitsi": {
+      "fingerprint": "c68bf93340569bd179fc0446b6b8c86571af9a08d8c440e6f4a60c386d195b13",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:滴答清单 TickTick · 透明": {
+      "fingerprint": "e53ab74188b86ea68f0ccb8ef0a96832b1e964f14db8fbb4567da2582b820b51",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:iA Writer": {
+      "fingerprint": "280a5f8bbe0baa4c8e5fef4bb025db5900effade567a5aa642e8e53b8d08c410",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/IAWriter.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Simplenote · 透明": {
+      "fingerprint": "29b07d2de664b1a994bbddb44ad83d1316652f82a7fbc3502be19c38bbd72b5c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:百度智能云 · 透明": {
+      "fingerprint": "ac8e5cd130b095c149989cd7cde4dd4f2c26893677ec2d5356809f9a5a71d0d4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Stash · 透明": {
+      "fingerprint": "95ab0b954e3ce7cacc82744488c033f7f6b0a5ccbce69eb53ea84627135e27dd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Clash Meta for Android": {
+      "fingerprint": "45717928314e33f7b477c68338b86e9027856d865f9a7663d8dd812acbbcdd0f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Hiddify · 透明": {
+      "fingerprint": "a9155e50776382aac10625ec4437bd1a07bc480a3cf65aecfe3e87b94a24ab90",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:v2rayNG": {
+      "fingerprint": "22364aaf89a09fbd7d8731c25d01a685719682b3a36f20d8b23d1def1e41bce7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/v2rayNG.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Proton VPN · 透明": {
+      "fingerprint": "14c4591c766b05e3ab400086c45e82a7473cafdf7f15841912fb1be8cb5f4241",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:NekoBox for Android": {
+      "fingerprint": "e44460683ea4dd2d8347ed499e1417d2959f93cf8359e8f743278d05b5e74a9c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Private Internet Access · 透明": {
+      "fingerprint": "801b86e1ba40b2e88f648451d4dd4aaeb0859752b2f5a1ec96fc0c811a200cf3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Hotspot Shield · 透明": {
+      "fingerprint": "a7ce0bbb90631bcb596aaafb8c0285e61908d848ae2a60f0d85c2db2fe6871d4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:IVPN · 透明": {
+      "fingerprint": "dc1d80f1a60651f86d1d2abf9cd7ba4c1ea2378d3fff8fa59b5324f1d74d15fa",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Shadowsocks for Android": {
+      "fingerprint": "54f186531af679bd3420ae0c47ea319f52038b6dea9f8001525e62137c164ff8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ShadowsocksAndroid.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:strongSwan VPN Client · 透明": {
+      "fingerprint": "f0494ec83d20f3c0ae67af46786f6e2f21b9b6ed0a04f01949d3225423c9bb3a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:Tunnelblick": {
+      "fingerprint": "7de1fca44e874c2b6e0bce8a6434148cca018a59f4f67d7cda69a622fb396a42",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tunnelblick.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:抖音 Douyin": {
+      "fingerprint": "65dc4a46ba821bd0cf638732d45328b8e12750508dfcd71bb898c718af45b248",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Douyin.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:咪咕视频 · 透明": {
+      "fingerprint": "a3ad3d28c89bb9d95ed40e9aaa7c3a944a88e426177276a823c06a5df7e8e0d5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+    },
+    "app:中国移动 · 透明": {
+      "fingerprint": "34ac96d8b7f801228a62bddc6fc394bb17222ddfd9be73d041d928cab1f0ed81",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
     }
   },
   "removals": {

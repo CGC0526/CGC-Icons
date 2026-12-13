@@ -4254,85 +4254,37 @@
         "store": "us",
         "version": "5.0"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          466,
-          466
-        ],
-        "visibility24": [
-          [
-            1,
-            301
-          ],
-          [
-            1,
-            299
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            552
-          ],
-          [
-            1,
-            550
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Apple News",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNews-qure-Apple-News.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
         "rendered_area_px": [
-          112,
-          112,
-          407,
-          407
+          102,
+          102,
+          410,
+          410
         ],
-        "preview_px": [
+        "previous_rendered_area_px": [
+          112,
+          113,
+          400,
+          400
+        ],
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            120,
-            1.0,
-            1.0
-          ],
-          [
-            120,
-            0.983,
-            0.925
-          ],
-          [
-            221,
-            1.0,
-            1.0
-          ],
-          [
-            221,
-            0.959,
-            0.855
-          ]
-        ]
+        "paired_with": "Apple News",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleNews-qure-Apple-News.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id1066498020",
@@ -4357,7 +4309,23 @@
           "#FFFFFF"
         ]
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
+      "source_sha256": "eddc64ffe5754f994479d4c69d78d2daf2423a496ff70ebeb53451081a3280c5",
+      "source_version": "既有固定版 9afdb352 · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "AppleNews",
@@ -4778,87 +4746,59 @@
         "store": "us",
         "version": "1.12"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visibility24": [
-          [
-            0.997,
-            327
-          ],
-          [
-            0.729,
-            239
-          ]
-        ],
-        "visibility32": [
-          [
-            0.991,
-            578
-          ],
-          [
-            0.739,
-            431
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "手记 Journal",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleJournal.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png",
         "rendered_area_px": [
-          94,
-          88,
-          418,
+          84,
+          80,
+          429,
+          432
+        ],
+        "previous_rendered_area_px": [
+          93,
+          87,
+          421,
           421
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            179,
-            0.95,
-            0.927
-          ],
-          [
-            179,
-            0.799,
-            0.626
-          ],
-          [
-            297,
-            0.97,
-            0.929
-          ],
-          [
-            297,
-            0.879,
-            0.704
-          ]
-        ]
+        "paired_with": "手记 Journal",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleJournal.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id6447391597",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleJournal.png"
       },
-      "catalog_section": "Apple"
+      "catalog_section": "Apple",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png",
+      "source_sha256": "0957ac4cca9d87580251bd014e1bb3c49e040817d05283e145619ed80e679d6f",
+      "source_version": "既有固定版 9fd61187 · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "AppleFreeform",
@@ -10297,91 +10237,59 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/88/cf/9188cf10-80bf-1f38-e04a-38c1b1056145/logo_home_app_color-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          451,
-          466
-        ],
-        "visibility24": [
-          [
-            1,
-            282
-          ],
-          [
-            0.881,
-            246
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            488
-          ],
-          [
-            0.889,
-            415
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Google Home",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleHome.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme.png",
         "rendered_area_px": [
-          93,
+          80,
           81,
-          418,
-          406
+          430,
+          430
         ],
-        "preview_px": [
+        "previous_rendered_area_px": [
+          92,
+          81,
+          419,
+          407
+        ],
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            152,
-            1.0,
-            1.0
-          ],
-          [
-            152,
-            0.763,
-            0.632
-          ],
-          [
-            256,
-            1.0,
-            1.0
-          ],
-          [
-            256,
-            0.789,
-            0.715
-          ]
-        ]
+        "paired_with": "Google Home",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleHome.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id680819774",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleHome.png"
       },
-      "catalog_section": "Google"
+      "catalog_section": "Google",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleHome-Dual-Theme.png",
+      "source_sha256": "cda5932568a6651268200e7b8cd01f0d87938364704017a471e9b4eb041fc6c0",
+      "source_version": "既有固定版 9fd61187 · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "Gboard",
@@ -13764,57 +13672,59 @@
     },
     {
       "name": "Outlook · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme-LibraryFit.png",
       "app": "Outlook",
       "style": "transparent-dual",
       "group": "办公工具",
       "region": "海外",
       "size": 512,
       "source": "https://apps.apple.com/us/app/id951937596",
-      "method": "matched-primary-subtle-tone-and-matte",
-      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "method": "matched-primary-subtle-tone-and-matte;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "paired_with": "Outlook",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Outlook.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png",
         "rendered_area_px": [
-          91,
+          80,
+          79,
+          433,
+          432
+        ],
+        "previous_rendered_area_px": [
+          90,
           91,
           421,
-          421
+          422
         ],
-        "max_rgb_value_adjustment": 3,
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            212,
-            0.976,
-            0.906
-          ],
-          [
-            212,
-            0.675,
-            0.5
-          ],
-          [
-            352,
-            0.969,
-            0.909
-          ],
-          [
-            352,
-            0.767,
-            0.565
-          ]
-        ]
+        "paired_with": "Outlook",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Outlook.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Outlook-Dual-Theme.png",
+      "source_sha256": "1cb8e05b29fb83eaa230cc79d4bf6236a21b41463dd08e88ee02e60a4a22c0ac",
+      "source_version": "既有固定版 e0d3349f · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "MicrosoftEdge",
@@ -16575,85 +16485,37 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
       },
-      "method": "publisher-1024-original-edge-clean-matte",
+      "method": "publisher-1024-original-edge-clean-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "同款 A 字几何与留白不变，清除轮廓像素中的白底噪声，不改蓝色渐变。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          466,
-          466
-        ],
-        "visibility24": [
-          [
-            0.959,
-            307
-          ],
-          [
-            0.978,
-            317
-          ]
-        ],
-        "visibility32": [
-          [
-            0.972,
-            552
-          ],
-          [
-            0.978,
-            557
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Microsoft Azure",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
         "rendered_area_px": [
+          88,
+          98,
+          424,
+          414
+        ],
+        "previous_rendered_area_px": [
           100,
           109,
           412,
           403
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            133,
-            0.947,
-            0.865
-          ],
-          [
-            133,
-            0.947,
-            0.865
-          ],
-          [
-            243,
-            0.938,
-            0.831
-          ],
-          [
-            243,
-            0.967,
-            0.864
-          ]
-        ]
+        "paired_with": "Microsoft Azure",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id1219013620",
@@ -16675,6 +16537,22 @@
           "#252527",
           "#FFFFFF"
         ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme.png",
+      "source_sha256": "8ab971576f7e4706800c914b0733fb604bc5fde12802216522f7779fa6db53f6",
+      "source_version": "既有固定版 2739707b · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
       }
     },
     {
@@ -16781,81 +16659,37 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/0f/ee/760feeb8-1b0d-12d2-a62c-a007c122b4b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
-      "method": "publisher-1024-original-edge-clean-matte",
+      "method": "publisher-1024-original-edge-clean-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "去掉图块下方遗留的白色底影，原绿阶、外形与三层叠片保留。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visibility24": [
-          [
-            0.994,
-            359
-          ],
-          [
-            0.978,
-            353
-          ]
-        ],
-        "visibility32": [
-          [
-            0.985,
-            636
-          ],
-          [
-            0.937,
-            605
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Microsoft Planner",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
         "rendered_area_px": [
-          115,
-          100,
-          408,
-          424
+          99,
+          87,
+          412,
+          425
         ],
-        "preview_px": [
+        "previous_rendered_area_px": [
+          117,
+          100,
+          406,
+          412
+        ],
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            174,
-            0.954,
-            0.793
-          ],
-          [
-            174,
-            0.966,
-            0.897
-          ],
-          [
-            318,
-            0.953,
-            0.83
-          ],
-          [
-            318,
-            0.94,
-            0.852
-          ]
-        ]
+        "paired_with": "Microsoft Planner",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id1219301037",
@@ -16877,6 +16711,22 @@
           "#252527",
           "#FFFFFF"
         ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftPlanner-Dual-Theme.png",
+      "source_sha256": "b089b91c635d4932cce8c4a315e37a4bf8839512d01ba0dc319ad11718e8c121",
+      "source_version": "既有固定版 2739707b · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
       }
     },
     {
@@ -17131,81 +16981,37 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e1/bc/00e1bcea-1c76-feb4-a912-f51606720325/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "method": "publisher-1024-original-edge-clean-matte",
+      "method": "publisher-1024-original-edge-clean-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "净化四格间隙与最外层浅色底边，保留蓝色实格的原生渐变和高光。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visibility24": [
-          [
-            1,
-            448
-          ],
-          [
-            0.875,
-            392
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            780
-          ],
-          [
-            0.856,
-            668
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Windows App",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
         "rendered_area_px": [
+          94,
+          94,
+          418,
+          417
+        ],
+        "previous_rendered_area_px": [
           110,
           111,
           401,
           401
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            195,
-            1,
-            1
-          ],
-          [
-            195,
-            0.887,
-            0.646
-          ],
-          [
-            320,
-            1,
-            1
-          ],
-          [
-            320,
-            0.816,
-            0.784
-          ]
-        ]
+        "paired_with": "Windows App",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id714464092",
@@ -17227,6 +17033,22 @@
           "#252527",
           "#FFFFFF"
         ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2739707bfbf965a1c39d41d48659faabaf8f32a0/IconSet/Qure-Color-Apps/Icons/MicrosoftWindowsApp-Dual-Theme.png",
+      "source_sha256": "09893dac4020ee9767f947d709a50fb317790719bea9d9b0d271d489f6a9ee5e",
+      "source_version": "既有固定版 2739707b · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
       }
     },
     {
@@ -17748,75 +17570,59 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/d8/2a/88d82afc-c47c-02c4-6701-74e08cbec6cc/AppIcon-0-1x_U007ephone-0-1-0-0-85-220-0.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          404,
-          462
-        ],
-        "reference_native": [
-          70,
-          80
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Microsoft Designer",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme.png",
         "rendered_area_px": [
-          113,
-          91,
+          103,
+          80,
+          409,
+          431
+        ],
+        "previous_rendered_area_px": [
+          112,
+          90,
           402,
           421
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            174,
-            0.908,
-            0.839
-          ],
-          [
-            174,
-            0.954,
-            0.874
-          ],
-          [
-            302,
-            0.894,
-            0.825
-          ],
-          [
-            302,
-            0.974,
-            0.914
-          ]
-        ]
+        "paired_with": "Microsoft Designer",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id6448308247",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner.png"
       },
-      "catalog_section": "Microsoft"
+      "catalog_section": "Microsoft",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/MicrosoftDesigner-Dual-Theme.png",
+      "source_sha256": "def2ad51d1b26b035e8a15107d4573f6333707a0512ecd53fe29a799f6b818f6",
+      "source_version": "既有固定版 9fd61187 · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "MicrosoftPowerPlatform",
@@ -19134,9 +18940,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Static-5f-1.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "勾选标志原来比相邻的静态方框看着偏小；等比放大，不改变勾线形态。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/QureColor-Static-5f-1-StrategyFit.png",
       "size": 512,
       "catalog_section": "通用策略图标",
       "size_review": {
@@ -19153,6 +18959,34 @@
         "backgrounds": [
           "#252527",
           "#FFFFFF"
+        ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Static-5f-1.png",
+      "source_sha256": "2c7eb1b0930f684248d7e7475cfc1e824c331fdd6da6d703231f0a2acdf9e898",
+      "source_version": "既有固定版 bbe92674 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Static-5f-1.png",
+        "rendered_area_px": [
+          27,
+          61,
+          483,
+          452
+        ],
+        "previous_rendered_area_px": [
+          43,
+          74,
+          469,
+          438
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ]
       }
     },
@@ -19204,9 +19038,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Round-5f-Robin-5f-1.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "三点标志的视觉分量小于相邻的轮询环形；等比放大，不改三点间距比例。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/QureColor-Round-5f-Robin-5f-1-StrategyFit.png",
       "size": 512,
       "catalog_section": "通用策略图标",
       "size_review": {
@@ -19223,6 +19057,34 @@
         "backgrounds": [
           "#252527",
           "#FFFFFF"
+        ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Round-5f-Robin-5f-1.png",
+      "source_sha256": "8a23e7dd9e6f61c3c9c190b5c0888dda26c65975fb7a479c3573638eebecb938",
+      "source_version": "既有固定版 bbe92674 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Round-5f-Robin-5f-1.png",
+        "rendered_area_px": [
+          28,
+          50,
+          485,
+          461
+        ],
+        "previous_rendered_area_px": [
+          41,
+          63,
+          470,
+          449
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ]
       }
     },
@@ -20254,9 +20116,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "同组负载均衡标志宽度偏小；星标与柱状按同一视觉尺寸调整。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/QureColor-ULB-StrategyFit.png",
       "size": 512,
       "catalog_section": "通用策略图标",
       "size_review": {
@@ -20274,6 +20136,34 @@
           "#252527",
           "#FFFFFF"
         ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB.png",
+      "source_sha256": "d7d6ce2edac1815d800e7c44aee2d05381408bc38a78bc28d51663c539156124",
+      "source_version": "既有固定版 bbe92674 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB.png",
+        "rendered_area_px": [
+          26,
+          70,
+          486,
+          444
+        ],
+        "previous_rendered_area_px": [
+          38,
+          80,
+          473,
+          434
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
       }
     },
     {
@@ -20289,9 +20179,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB-5f-1.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "同组负载均衡标志宽度偏小；星标与柱状按同一视觉尺寸调整。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/QureColor-ULB-5f-1-StrategyFit.png",
       "size": 512,
       "catalog_section": "通用策略图标",
       "size_review": {
@@ -20308,6 +20198,34 @@
         "backgrounds": [
           "#252527",
           "#FFFFFF"
+        ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB-5f-1.png",
+      "source_sha256": "9b13ebc0433d4d47dd24e4615c42e399e886b96351d14f9ecf350ab9c84ad495",
+      "source_version": "既有固定版 bbe92674 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ULB-5f-1.png",
+        "rendered_area_px": [
+          26,
+          51,
+          489,
+          462
+        ],
+        "previous_rendered_area_px": [
+          38,
+          62,
+          476,
+          452
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ]
       }
     },
@@ -22979,9 +22897,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Blinkload-5f-1.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "比相邻字母标志偏瘦小；只提高整体尺寸，笔画、颜色和透明外边保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/QureColor-Blinkload-5f-1-StrategyFit.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -22998,6 +22916,34 @@
         "backgrounds": [
           "#252527",
           "#FFFFFF"
+        ]
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Blinkload-5f-1.png",
+      "source_sha256": "313fd79938255e0f4e0657a4a540fe62e12d52b55eb8fccd04119e70c4af440a",
+      "source_version": "既有固定版 bbe92674 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Blinkload-5f-1.png",
+        "rendered_area_px": [
+          116,
+          28,
+          395,
+          485
+        ],
+        "previous_rendered_area_px": [
+          124,
+          41,
+          387,
+          470
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ]
       }
     },
@@ -24907,9 +24853,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Boom.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "圆形主体和星点并排时显小；轻微放大整枚图案，保留原有星点和留白。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Boom-StrategyFit.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -24946,6 +24892,34 @@
           "32": 1,
           "104": 0.9993
         }
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Boom.png",
+      "source_sha256": "c729a01d88b39e7defd0d3af70c2fd36cffcc40fe0a4ad0a700b91a66811770f",
+      "source_version": "既有固定版 84fdadfa · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Boom.png",
+        "rendered_area_px": [
+          65,
+          22,
+          446,
+          491
+        ],
+        "previous_rendered_area_px": [
+          72,
+          32,
+          438,
+          481
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
       }
     },
     {
@@ -26867,9 +26841,9 @@
         144,
         144
       ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Kuai.png",
+      "method": "source-preserving-alpha-edge-optical-normalization;existing-optical-refinement",
+      "treatment": "在同组服务商图标中主体略紧；等比放大，保留猫头轮廓及原配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Kuai-StrategyFit.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -26910,6 +26884,34 @@
           "32": 1,
           "104": 0.9972
         }
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Kuai.png",
+      "source_sha256": "645c6fa4d6abce582b4a16b7baa73c97e7e6d2c09f018a6d06f8df1376cd32cf",
+      "source_version": "既有固定版 84fdadfa · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Kuai.png",
+        "rendered_area_px": [
+          58,
+          26,
+          454,
+          486
+        ],
+        "previous_rendered_area_px": [
+          72,
+          41,
+          441,
+          471
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
       }
     },
     {
@@ -29491,9 +29493,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/midjourney.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
+      "method": "redrawn;existing-optical-refinement",
+      "treatment": "细线在 24 px 较弱；轻托原色边缘的抗锯齿，保留线条走向与原有孔隙，不加描边和底板。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Midjourney-LibraryFit.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -29515,7 +29517,35 @@
         "source_type": "发布者官网图档",
         "date": "2026-12-08"
       },
-      "catalog_section": "AI"
+      "catalog_section": "AI",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
+      "source_sha256": "d9dab9ace3a9889e696080745f1cd012ce82330101e6d91e1a8683a01f274087",
+      "source_version": "既有固定版 994b0b37 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
+        "rendered_area_px": [
+          11,
+          51,
+          502,
+          460
+        ],
+        "previous_rendered_area_px": [
+          12,
+          52,
+          500,
+          458
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "Wenxin",
@@ -35598,9 +35628,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/jitsi/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
+      "method": "redrawn;existing-optical-refinement",
+      "treatment": "细线在 24 px 较弱；轻托原色边缘的抗锯齿，保留线条走向与原有孔隙，不加描边和底板。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Jitsi-LibraryFit.png",
       "size": 512,
       "publisher_reference": {
         "page": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg",
@@ -35619,7 +35649,35 @@
         "evidence": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg",
         "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
       },
-      "catalog_section": "邮箱与会议"
+      "catalog_section": "邮箱与会议",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
+      "source_sha256": "e087256fac534148d3eebc57f9647f08806ae73e1b6bcb7d83062a3c0f88cd55",
+      "source_version": "既有固定版 994b0b37 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
+        "rendered_area_px": [
+          90,
+          10,
+          421,
+          501
+        ],
+        "previous_rendered_area_px": [
+          91,
+          12,
+          419,
+          500
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "QurePolicy:Mail",
@@ -36142,91 +36200,59 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/b3/8b/7eb38b09-24c2-c4df-99cc-5f9f0b3c28e0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          466,
-          466
-        ],
-        "visibility24": [
-          [
-            1,
-            171
-          ],
-          [
-            1,
-            171
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            309
-          ],
-          [
-            1,
-            303
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "滴答清单 TickTick",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/DidaTodo.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme.png",
         "rendered_area_px": [
-          91,
-          90,
-          424,
-          424
+          80,
+          79,
+          433,
+          433
         ],
-        "preview_px": [
+        "previous_rendered_area_px": [
+          90,
+          90,
+          425,
+          425
+        ],
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            90,
-            1.0,
-            1.0
-          ],
-          [
-            90,
-            0.611,
-            0.533
-          ],
-          [
-            148,
-            1.0,
-            1.0
-          ],
-          [
-            148,
-            0.615,
-            0.574
-          ]
-        ]
+        "paired_with": "滴答清单 TickTick",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/DidaTodo.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id626144601",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/DidaTodo.png"
       },
-      "catalog_section": "办公与效率"
+      "catalog_section": "办公与效率",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/DidaTodo-Dual-Theme.png",
+      "source_sha256": "540619e271a4a2934ffb489eb9b2cd73fa9f27e9dc2ec73f964005e98dd5f2f3",
+      "source_version": "既有固定版 9fd61187 · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "KingsoftDocs",
@@ -37765,12 +37791,41 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/7e/1e/117e1e03-520e-05ca-874c-25f523f64565/Writer-0-0-85-220-0-0-6-0-2x-sRGB-0-0-0.png/512x512bb.png",
         "store": "us"
       },
-      "method": "official-app-store-artwork",
+      "method": "official-app-store-artwork;existing-optical-refinement",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/IAWriter.png",
+      "treatment": "旧方形底板偏小或上下留白不齐；套用统一 464 × 464 px、R104 圆角外轮廓，保留原图案比例与配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/IAWriter-LibraryFit.png",
       "style": "primary",
-      "catalog_section": "办公与效率"
+      "catalog_section": "办公与效率",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/IAWriter.png",
+      "source_sha256": "4456ac764ecc6dac80de96e1fe845f4f36c636e88b2b789784403517bc1fbc6b",
+      "source_version": "既有固定版 1160a284 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/IAWriter.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "previous_rendered_area_px": [
+          49,
+          45,
+          461,
+          461
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      },
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Ifttt",
@@ -38024,67 +38079,59 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/45/67/7045673b-5e74-76ae-a026-af4b96071bed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "store": "us"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Simplenote",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Simplenote.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme.png",
         "rendered_area_px": [
+          84,
+          84,
+          428,
+          428
+        ],
+        "previous_rendered_area_px": [
           95,
           95,
           417,
           417
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            128,
-            0.953,
-            0.852
-          ],
-          [
-            128,
-            1.0,
-            0.984
-          ],
-          [
-            226,
-            0.973,
-            0.92
-          ],
-          [
-            226,
-            1.0,
-            0.978
-          ]
-        ]
+        "paired_with": "Simplenote",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Simplenote.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/us/app/id289429962",
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Simplenote.png"
       },
-      "catalog_section": "办公与效率"
+      "catalog_section": "办公与效率",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/Simplenote-Dual-Theme.png",
+      "source_sha256": "5d4eff8f4e0af612b8aaeefc3fa03d59f3176d33585727b5cbd47c70cadf8733",
+      "source_version": "既有固定版 9fd61187 · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "StandardNotes",
@@ -40472,85 +40519,37 @@
         "store": "cn",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/5b/ea/9d5bea90-88d5-0934-71ec-36cd9c6972d2/AppIcon-0-0-1x_U007emarketing-0-5-0-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          414,
-          466
-        ],
-        "visibility24": [
-          [
-            1,
-            197
-          ],
-          [
-            0.894,
-            173
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            350
-          ],
-          [
-            0.942,
-            324
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "百度智能云",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BaiduCloud.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
         "rendered_area_px": [
-          120,
-          105,
-          391,
+          108,
+          91,
+          403,
+          421
+        ],
+        "previous_rendered_area_px": [
+          119,
+          104,
+          392,
           408
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            70,
-            1,
-            0.971
-          ],
-          [
-            70,
-            0.8,
-            0.614
-          ],
-          [
-            141,
-            0.943,
-            0.901
-          ],
-          [
-            141,
-            0.851,
-            0.582
-          ]
-        ]
+        "paired_with": "百度智能云",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BaiduCloud.png"
       },
       "publisher_reference": {
         "page": "https://apps.apple.com/cn/app/id1242720931",
@@ -40570,6 +40569,22 @@
         ],
         "method": "edge-only-alpha-uncomposite-from-matching-primary",
         "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme.png",
+      "source_sha256": "790f1ec0720d7b0f865e4fbd85512bce3d1fea0736703272ec41c1881d860f5a",
+      "source_version": "既有固定版 8f12212a · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
       }
     },
     {
@@ -41347,7 +41362,7 @@
     },
     {
       "name": "Stash · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Stash-Transparent-LibraryFit.png",
       "app": "Stash",
       "style": "transparent-dual",
       "variant": "透明",
@@ -41364,36 +41379,51 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Stash",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
         "rendered_area_px": [
+          85,
+          96,
+          428,
+          416
+        ],
+        "previous_rendered_area_px": [
           95,
           106,
-          417,
+          416,
           405
         ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "Stash"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
+      "source_sha256": "417fa85fcfb3c3672073698c2fbf04b59e1f82989496655d11045609a8fa55f2",
+      "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修"
     },
     {
       "name": "Shadowrocket",
@@ -41517,7 +41547,7 @@
     },
     {
       "name": "Clash Meta for Android",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-LibraryFit.png",
       "app": "ClashMetaAndroid",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -41531,14 +41561,43 @@
         "page": "https://github.com/MetaCubeX/ClashMetaForAndroid",
         "url": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/6e635124cc72f8c102b7e76d849c384deba28b3f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
       },
-      "method": "official-upstream-app-icon",
+      "method": "official-upstream-app-icon;existing-optical-refinement",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "旧方形底板偏小或上下留白不齐；套用统一 464 × 464 px、R104 圆角外轮廓，保留原图案比例与配色。",
       "source_size_px": [
         192,
         192
       ],
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid.png",
+      "source_sha256": "c3c3ad52dd27bf2f98ab3722404474e40fb5663879746bfc502f2f228990566e",
+      "source_version": "既有固定版 fca5d914 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "previous_rendered_area_px": [
+          52,
+          45,
+          460,
+          462
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      },
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "name": "Clash Meta for Android · 透明",
@@ -41647,7 +41706,7 @@
     },
     {
       "name": "Hiddify · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent-LibraryFit.png",
       "app": "Hiddify",
       "style": "transparent-dual",
       "variant": "透明",
@@ -41666,32 +41725,44 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ac/3a/a3ac3a57-9b77-b5e8-51ed-c7dd344dcbd8/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Hiddify",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
         "rendered_area_px": [
-          117,
-          133,
-          401,
-          388
+          100,
+          115,
+          410,
+          395
         ],
-        "preview_px": [
-          24,
-          32
+        "previous_rendered_area_px": [
+          120,
+          134,
+          393,
+          380
         ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "Hiddify"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
@@ -41708,7 +41779,10 @@
           "#FFFFFF"
         ]
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/efe621df6c13419bdf8067019c799dbc19fc7507/IconSet/Qure-Color-Apps/Icons/Hiddify-Transparent.png",
+      "source_sha256": "4a244628ef7c8bfdc85fe7af24ad193cb14a553bac36d6415ef04eefdad87896",
+      "source_version": "既有固定版 efe621df · 2026-12-14 光学精修"
     },
     {
       "name": "sing-box",
@@ -41766,7 +41840,7 @@
     },
     {
       "name": "v2rayNG",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/v2rayNG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/v2rayNG-LibraryFit.png",
       "app": "v2rayNG",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -41780,14 +41854,43 @@
         "page": "https://github.com/2dust/v2rayNG",
         "url": "https://raw.githubusercontent.com/2dust/v2rayNG/37f3b51615675294e1f7e76a0f2a2fd53f9a53fb/fastlane/metadata/android/en-US/images/icon.png"
       },
-      "method": "official-upstream-app-icon",
+      "method": "official-upstream-app-icon;existing-optical-refinement",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "旧方形底板偏小或上下留白不齐；套用统一 464 × 464 px、R104 圆角外轮廓，保留原图案比例与配色。",
       "source_size_px": [
         512,
         512
       ],
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/v2rayNG.png",
+      "source_sha256": "376ec1b961c8efabbec8122b81ff6f9507a268347ad5ca86e25894576dd2bf25",
+      "source_version": "既有固定版 fca5d914 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/v2rayNG.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "previous_rendered_area_px": [
+          52,
+          44,
+          459,
+          462
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      },
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "name": "FlClash",
@@ -42035,7 +42138,7 @@
     },
     {
       "name": "Proton VPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent-LibraryFit.png",
       "app": "ProtonVPN",
       "style": "transparent-dual",
       "variant": "透明",
@@ -42054,36 +42157,51 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Proton VPN",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent.png",
         "rendered_area_px": [
+          92,
+          107,
+          420,
+          404
+        ],
+        "previous_rendered_area_px": [
           106,
           119,
           406,
           392
         ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "Proton VPN"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ProtonVPN-Transparent.png",
+      "source_sha256": "0f6768450f59fee3d5e52f183e0139eb6b6f4d7e899656e846c88212a44c9315",
+      "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修"
     },
     {
       "name": "NordVPN",
@@ -42291,7 +42409,7 @@
     },
     {
       "name": "NekoBox for Android",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid-LibraryFit.png",
       "app": "NekoBoxAndroid",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -42305,14 +42423,43 @@
         "page": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
         "url": "https://raw.githubusercontent.com/MatsuriDayo/NekoBoxForAndroid/5768494d8ae3c74a057bb6d46c0f8dc071b0d821/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
       },
-      "method": "official-upstream-app-icon",
+      "method": "official-upstream-app-icon;existing-optical-refinement",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "旧方形底板偏小或上下留白不齐；套用统一 464 × 464 px、R104 圆角外轮廓，保留原图案比例与配色。",
       "source_size_px": [
         192,
         192
       ],
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid.png",
+      "source_sha256": "f340652aade13a9c30a45ab6288adaa07ace49552e71371503b9c4d3ff8ca6bb",
+      "source_version": "既有固定版 fca5d914 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "previous_rendered_area_px": [
+          52,
+          45,
+          460,
+          462
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      },
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "name": "Clash Mi",
@@ -42510,7 +42657,7 @@
     },
     {
       "name": "Private Internet Access · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent-LibraryFit.png",
       "app": "PrivateInternetAccess",
       "style": "transparent-dual",
       "variant": "透明",
@@ -42529,36 +42676,51 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/fb/e3/52fbe3e1-a2f5-95b6-03e2-62930720b38c/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Private Internet Access",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent.png",
         "rendered_area_px": [
-          145,
+          135,
+          94,
+          376,
+          418
+        ],
+        "previous_rendered_area_px": [
+          146,
           103,
           366,
           399
         ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "Private Internet Access"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/PrivateInternetAccess-Transparent.png",
+      "source_sha256": "76c8eb6f20264abbd670481843ab37110606d77c1f4b1c31fe79512b11a3aa27",
+      "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修"
     },
     {
       "name": "Windscribe",
@@ -43065,7 +43227,7 @@
     },
     {
       "name": "Hotspot Shield · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent-LibraryFit.png",
       "app": "HotspotShield",
       "style": "transparent-dual",
       "variant": "透明",
@@ -43084,36 +43246,51 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/c2/1d/c6c21d8a-3061-9c2a-528a-497b9e50f412/AppIcon-v2-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "Hotspot Shield",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent.png",
         "rendered_area_px": [
+          98,
+          90,
+          413,
+          420
+        ],
+        "previous_rendered_area_px": [
           113,
           106,
           399,
           407
         ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "Hotspot Shield"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/HotspotShield-Transparent.png",
+      "source_sha256": "3a772ce9417a5b21a077a77af728f6c8cf2f46d8b9a4fba70dd01f7bb4273286",
+      "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修"
     },
     {
       "name": "Husi",
@@ -43262,7 +43439,7 @@
     },
     {
       "name": "IVPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent-LibraryFit.png",
       "app": "IVPN",
       "style": "transparent-dual",
       "variant": "透明",
@@ -43281,36 +43458,51 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/97/e0/4f97e0e8-6c49-b5a4-65f8-0abfaaee9873/AppIcon-0-0-1x_U007emarketing-0-8-0-512MB-85-220.png/1024x1024bb.png"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "IVPN",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
         "rendered_area_px": [
+          88,
+          200,
+          423,
+          312
+        ],
+        "previous_rendered_area_px": [
           100,
           203,
           412,
           309
         ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "IVPN"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
+      "source_sha256": "2090f56bd81073ed509e5fb5012d4faaa025cc7bd0f60c73612be3321c927a7f",
+      "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修"
     },
     {
       "name": "Mihomo Party",
@@ -43420,7 +43612,7 @@
     },
     {
       "name": "Shadowsocks for Android",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ShadowsocksAndroid.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ShadowsocksAndroid-LibraryFit.png",
       "app": "ShadowsocksAndroid",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -43434,14 +43626,42 @@
         "page": "https://github.com/shadowsocks/shadowsocks-android",
         "url": "https://raw.githubusercontent.com/shadowsocks/shadowsocks-android/ae28fd91931fe4d2d5aab044de9ceaf9ed07ad56/core/ic_launcher-web.png"
       },
-      "method": "official-upstream-app-icon",
+      "method": "official-upstream-app-icon;existing-optical-refinement",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "原生轮廓在同类中偏小；保留圆形或异形，等比微调可见尺寸，不添加方底。",
       "source_size_px": [
         512,
         512
       ],
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ShadowsocksAndroid.png",
+      "source_sha256": "3c0dc11679d324bf24abd22acbb628ca1a4bac9afd37377b5520f556db32652e",
+      "source_version": "既有固定版 fca5d914 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ShadowsocksAndroid.png",
+        "rendered_area_px": [
+          38,
+          33,
+          473,
+          478
+        ],
+        "previous_rendered_area_px": [
+          51,
+          44,
+          460,
+          462
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "name": "Shadowsocks for Windows",
@@ -43520,7 +43740,7 @@
     },
     {
       "name": "strongSwan VPN Client · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent-LibraryFit.png",
       "app": "StrongSwanVPN",
       "style": "transparent-dual",
       "variant": "透明",
@@ -43536,40 +43756,55 @@
         "url": "https://play-lh.googleusercontent.com/B8ONupmdAlEBQujeSv05dJCZSe_aKLbz42tqeOoAmhTeatZM_lo35_qHeZQZlezQJcS8ZYrjiRJJO-j144Ii=s512"
       },
       "size": 512,
-      "method": "official-mark-tile-separation",
-      "treatment": "仅分离 App 官方图标中的品牌主体；保留配色与原比例，不放大，不重涂。",
+      "method": "official-mark-tile-separation;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "strongSwan VPN Client",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent.png",
         "rendered_area_px": [
+          126,
+          98,
+          387,
+          414
+        ],
+        "previous_rendered_area_px": [
           141,
           95,
           381,
           384
         ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "recommended_background": "深浅底"
-      },
-      "dual_theme_check": {
-        "date": "2026-12-08",
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "strongSwan VPN Client"
+      },
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
         ],
         "status": "kept-readable-on-both"
       },
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN-Transparent.png",
+      "source_sha256": "e1d8cccd8a40b49e1eca1d85c712648c6ffb7b8ae2458926c27415dc180a62d2",
+      "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修"
     },
     {
       "name": "Tunnelblick",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tunnelblick.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Tunnelblick-LibraryFit.png",
       "app": "Tunnelblick",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -43583,14 +43818,42 @@
         "page": "https://github.com/Tunnelblick/Tunnelblick",
         "url": "https://raw.githubusercontent.com/Tunnelblick/Tunnelblick/2aa14e080f64370fc783cd3819dc783eab22d7db/tunnelblick/tunnelblick.icns"
       },
-      "method": "official-upstream-app-icon",
+      "method": "official-upstream-app-icon;existing-optical-refinement",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。",
+      "treatment": "原生轮廓在同类中偏小；保留圆形或异形，等比微调可见尺寸，不添加方底。",
       "source_size_px": [
         512,
         512
       ],
-      "catalog_section": "VPN 与网络代理"
+      "catalog_section": "VPN 与网络代理",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tunnelblick.png",
+      "source_sha256": "8067dae86418cbeb0c0817f3f7bc41da48e908bc912daee67ea8b717fc37d51f",
+      "source_version": "既有固定版 fca5d914 · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tunnelblick.png",
+        "rendered_area_px": [
+          33,
+          61,
+          479,
+          451
+        ],
+        "previous_rendered_area_px": [
+          44,
+          71,
+          467,
+          441
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "name": "VPN Unlimited",
@@ -46170,9 +46433,9 @@
       "region": "国内",
       "style": "primary",
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/1024x1024bb.png",
-      "method": "official-1024-store-artwork",
+      "method": "official-1024-store-artwork;existing-optical-refinement",
       "brand_source": "https://tiktok.com",
-      "treatment": "采用中国区 App Store 当期实色官方图，以黑底青红白标志为准，移除无出处蓝色备选。",
+      "treatment": "旧方形底板偏小或上下留白不齐；套用统一 464 × 464 px、R104 圆角外轮廓，保留原图案比例与配色。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -46186,7 +46449,7 @@
         "version": "41.4.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Douyin.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Douyin-LibraryFit.png",
       "size": 512,
       "currency_review": {
         "date": "2026-12-07",
@@ -46195,22 +46458,39 @@
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
       },
       "layout_review": {
-        "date": "2026-12-08",
-        "kind": "官方主图",
-        "note": "采用中国区 App Store 当期实色官方图，以黑底青红白标志为准，移除无出处蓝色备选。",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Douyin.png",
         "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "previous_rendered_area_px": [
           38,
           38,
           474,
           474
         ],
-        "visible_span_px": 436
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
       },
       "source_size_px": [
         1024,
         1024
       ],
-      "catalog_section": "影视与直播"
+      "catalog_section": "影视与直播",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Douyin.png",
+      "source_sha256": "b5879d660d576a56547d8942313ede82200bb8385bce2cddaabb9e87f8a51214",
+      "source_version": "既有固定版 871ca108 · 2026-12-14 光学精修",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "TencentVideo",
@@ -47351,86 +47631,38 @@
         "store": "cn",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/c7/56/bfc756b6-df23-1114-d3e7-e2d37b6c1e35/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "method": "published-primary-native-scale-matte",
+      "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme-LibraryFit.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id787130974",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          469,
-          405
-        ],
-        "visibility24": [
-          [
-            0.995,
-            225
-          ],
-          [
-            1,
-            232
-          ]
-        ],
-        "visibility32": [
-          [
-            0.997,
-            361
-          ],
-          [
-            1,
-            429
-          ]
-        ]
-      },
       "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "咪咕视频",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/MiguVideo.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
         "rendered_area_px": [
-          104,
+          90,
+          113,
+          421,
+          398
+        ],
+        "previous_rendered_area_px": [
+          103,
           124,
           409,
           388
         ],
-        "preview_px": [
+        "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            91,
-            0.967,
-            0.956
-          ],
-          [
-            91,
-            0.956,
-            0.901
-          ],
-          [
-            174,
-            0.914,
-            0.822
-          ],
-          [
-            174,
-            0.983,
-            0.931
-          ]
-        ]
+        "paired_with": "咪咕视频",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/MiguVideo.png"
       },
       "publisher_reference": {
         "page": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MiguVideo.png",
@@ -47450,6 +47682,22 @@
         ],
         "method": "edge-only-alpha-uncomposite-from-matching-primary",
         "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      },
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/MiguVideo-Dual-Theme.png",
+      "source_sha256": "f4dd51250616520fc8eb672b3aa64ce5eadc1c8509e3d2dc775b620a9c4d6ffd",
+      "source_version": "既有固定版 8f12212a · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
       }
     },
     {
@@ -59870,57 +60118,59 @@
     },
     {
       "name": "中国移动 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
       "app": "ChinaMobile",
       "style": "transparent-dual",
       "group": "购物出行",
       "region": "国内",
       "size": 512,
       "source": "https://apps.apple.com/cn/app/id583700738",
-      "method": "matched-primary-subtle-tone-and-matte",
-      "treatment": "仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。",
+      "method": "matched-primary-subtle-tone-and-matte;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
       "layout_review": {
-        "paired_with": "中国移动",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png",
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
         "rendered_area_px": [
-          107,
-          107,
-          406,
-          406
+          92,
+          92,
+          420,
+          420
         ],
-        "max_rgb_value_adjustment": 12,
+        "previous_rendered_area_px": [
+          106,
+          106,
+          406,
+          407
+        ],
         "sizes_px": [
           24,
-          32
+          32,
+          104
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#1C1C1E"
         ],
-        "contrast_evidence": [
-          [
-            89,
-            0.966,
-            0.697
-          ],
-          [
-            89,
-            0.865,
-            0.551
-          ],
-          [
-            153,
-            1.0,
-            0.922
-          ],
-          [
-            153,
-            0.856,
-            0.745
-          ]
-        ]
+        "paired_with": "中国移动",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png"
       },
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
+      "source_sha256": "581f51222a9d53bd80d82f6cca71cbeda3d8b1cb661418a2d8bf90de23bdc613",
+      "source_version": "既有固定版 e0d3349f · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      }
     },
     {
       "app": "ChinaUnicom",
@@ -66162,13 +66412,41 @@
       "style": "original",
       "source": "https://raw.githubusercontent.com/filebrowser/logo/7165c2c4d2281f4d733896752f41ef8bb1b864b2/icon_raw.svg",
       "brand_source": "https://raw.githubusercontent.com/filebrowser/logo/7165c2c4d2281f4d733896752f41ef8bb1b864b2/icon_raw.svg",
-      "method": "published-upstream-artwork-proportional-render",
-      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/FileBrowser.png",
+      "method": "published-upstream-artwork-proportional-render;existing-optical-refinement",
+      "treatment": "独立轮廓触及画布边界；等比收边并居中，保留原圆形或异形，不增加方底。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/FileBrowser-LibraryFit.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
       "license_evidence": "https://github.com/filebrowser/logo/tree/7165c2c4d2281f4d733896752f41ef8bb1b864b2#license",
-      "artwork_credit": "File Browser logo contributors（Henrique Dias / hacdias 等）"
+      "artwork_credit": "File Browser logo contributors（Henrique Dias / hacdias 等）",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/FileBrowser.png",
+      "source_sha256": "26568fd0187e261a93002bba54b56e59a984622da7581a6f889a545d120e2896",
+      "source_version": "既有固定版 fa1581df · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/FileBrowser.png",
+        "rendered_area_px": [
+          15,
+          15,
+          496,
+          496
+        ],
+        "previous_rendered_area_px": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "Filex",
@@ -66199,13 +66477,41 @@
       "style": "original",
       "source": "https://raw.githubusercontent.com/9001/copyparty/95157d02c9b8977b33409b658470ab27d6ea1ed1/docs/logo.svg",
       "brand_source": "https://raw.githubusercontent.com/9001/copyparty/95157d02c9b8977b33409b658470ab27d6ea1ed1/docs/logo.svg",
-      "method": "published-upstream-artwork-proportional-render",
-      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Copyparty.png",
+      "method": "published-upstream-artwork-proportional-render;existing-optical-refinement",
+      "treatment": "独立轮廓触及画布边界；等比收边并居中，保留原圆形或异形，不增加方底。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Copyparty-LibraryFit.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
       "license_evidence": "https://github.com/9001/copyparty/blob/95157d02c9b8977b33409b658470ab27d6ea1ed1/LICENSE",
-      "artwork_credit": "© 2019 ed / 9001"
+      "artwork_credit": "© 2019 ed / 9001",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Copyparty.png",
+      "source_sha256": "d6f7eb917b384d9e8a12b7c309a681564e4ff278c5d1ea4abb40a1ca46a6ddb9",
+      "source_version": "既有固定版 fa1581df · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Copyparty.png",
+        "rendered_area_px": [
+          15,
+          90,
+          496,
+          422
+        ],
+        "previous_rendered_area_px": [
+          0,
+          79,
+          512,
+          432
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "SimbaDroid",
@@ -66372,13 +66678,41 @@
       "style": "original",
       "source": "https://www.r-project.org/logo/Rlogo.svg",
       "brand_source": "https://www.r-project.org/logo/Rlogo.svg",
-      "method": "published-upstream-artwork-proportional-render",
-      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/RProject.png",
+      "method": "published-upstream-artwork-proportional-render;existing-optical-refinement",
+      "treatment": "独立轮廓触及画布边界；等比收边并居中，保留原圆形或异形，不增加方底。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/RProject-LibraryFit.png",
       "size": 512,
       "catalog_section": "医学与科研",
       "license_evidence": "https://www.r-project.org/logo/",
-      "artwork_credit": "© 2016 The R Foundation"
+      "artwork_credit": "© 2016 The R Foundation",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/RProject.png",
+      "source_sha256": "056536c1c78be483d583f1d58cdc327fdd59348b6ab6e083a589b092b46f9b97",
+      "source_version": "既有固定版 fa1581df · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/RProject.png",
+        "rendered_area_px": [
+          13,
+          68,
+          499,
+          443
+        ],
+        "previous_rendered_area_px": [
+          0,
+          59,
+          511,
+          453
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "GalaxyProject",
@@ -66568,13 +66902,41 @@
       "style": "original",
       "source": "https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
       "brand_source": "https://devtoys.app/",
-      "method": "published-upstream-artwork-proportional-render",
-      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/DevToys.png",
+      "method": "published-upstream-artwork-proportional-render;existing-optical-refinement",
+      "treatment": "独立轮廓触及画布边界；等比收边并居中，保留原圆形或异形，不增加方底。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/DevToys-LibraryFit.png",
       "size": 512,
       "catalog_section": "开发运维与网络诊断",
       "license_evidence": "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/LICENSE.md",
-      "artwork_credit": "DevToys contributors"
+      "artwork_credit": "DevToys contributors",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/DevToys.png",
+      "source_sha256": "be61fd16ad88a2a2c6e4db768fda711a11e5b8ee5e28b78057d8473a804ed960",
+      "source_version": "既有固定版 fa1581df · 2026-12-14 光学精修",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/DevToys.png",
+        "rendered_area_px": [
+          15,
+          73,
+          496,
+          438
+        ],
+        "previous_rendered_area_px": [
+          0,
+          64,
+          512,
+          452
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "CHSI",
