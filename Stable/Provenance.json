@@ -161,6 +161,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "4c7417e1f7d4b0dc53d37af1fe5ce47ea9fb6603",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 和同排影音策略比，宽的红色底形太贴近两侧；只等比略收，播放三角保留。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/YouTube.png",
+        "date": "2026-12-14",
+        "previous_sha": "20b18cf8ade89df8df3bd1be31434c331d0e8dfb"
       }
     ],
     "telegram-x": [
@@ -171,6 +179,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "e77fc95d0c8bb95be28eeba5e2b4c1bc5c6d0b8f",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 纸飞机宽翼的视觉重心明显偏右；只向左少量移并微向下，保留上扬方向。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Telegram_X.png",
+        "date": "2026-12-14",
+        "previous_sha": "eacc5530c4564cd3e0664d3372a53bd268800549"
       }
     ],
     "x": [
@@ -371,6 +387,14 @@
         "note": "沿用 Qure Color 兼容存档，原始 PNG 字节不变；这是集合素材，不等于官方启动图。",
         "date": "2026-12-08",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "301aa23cbc9055b05bcb52c3d906c94729a9224d",
+        "kind": "third-party",
+        "reference": "https://github.com/Koolson/Qure",
+        "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。 和 Telegram、Discord 双底并排核对，气泡对比强且旧图左右很紧，整体略收。 上一版固定图：https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/WeChat.png",
+        "date": "2026-12-14",
+        "previous_sha": "9f1cb429533e5d8ee4574eae23417a218e08c7cd"
       }
     ],
     "ai-cn": [

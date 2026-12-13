@@ -130,18 +130,18 @@
       "name": "YouTube · Qure 渐变播放键",
       "path": "Stable/Icons/youtube.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/youtube.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/YouTube.png",
-      "source_type": "compatibility-original",
-      "sha": "20b18cf8ade89df8df3bd1be31434c331d0e8dfb"
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/stable/youtube.png",
+      "source_type": "repository-pinned",
+      "sha": "4c7417e1f7d4b0dc53d37af1fe5ce47ea9fb6603"
     },
     {
       "id": "telegram-x",
       "name": "Telegram X",
       "path": "Stable/Icons/telegram-x.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/telegram-x.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Telegram_X.png",
-      "source_type": "compatibility-original",
-      "sha": "eacc5530c4564cd3e0664d3372a53bd268800549"
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/stable/telegram-x.png",
+      "source_type": "repository-pinned",
+      "sha": "e77fc95d0c8bb95be28eeba5e2b4c1bc5c6d0b8f"
     },
     {
       "id": "x",
@@ -337,13 +337,13 @@
       "name": "微信 WeChat · Qure 双色气泡",
       "path": "Stable/Icons/wechat.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/wechat.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/WeChat.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/stable/wechat.png",
       "match_names": [
         "微信 WeChat",
         "WeChat"
       ],
-      "source_type": "compatibility-original",
-      "sha": "9f1cb429533e5d8ee4574eae23417a218e08c7cd"
+      "source_type": "repository-pinned",
+      "sha": "301aa23cbc9055b05bcb52c3d906c94729a9224d"
     },
     {
       "id": "ai-cn",

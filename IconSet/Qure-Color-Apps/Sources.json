@@ -2187,8 +2187,8 @@
       },
       "method": "publisher-mark-unframed-contrast-tuned",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
+      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-apple-find-my-dual-theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -2236,7 +2236,14 @@
         "visible_span_px": 401
       },
       "catalog_section": "Apple",
-      "icon_id": "app-apple-find-my-dual-theme"
+      "icon_id": "app-apple-find-my-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
+        "scale": 1.1,
+        "dx_fraction": 0.00390625,
+        "dy_fraction": 0.0,
+        "reason": "与原底和 Qure 同款雷达并看，透明版从约 400 px 放至 440 px，保留四周留白。"
+      }
     },
     {
       "app": "AppleFindMy",
@@ -13628,8 +13635,8 @@
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.adm&hl=en_US",
       "method": "published-primary-native-scale-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png",
+      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-google-find-hub-dual-theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -13707,7 +13714,14 @@
         "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleFindHub.png"
       },
       "catalog_section": "Google",
-      "icon_id": "app-google-find-hub-dual-theme"
+      "icon_id": "app-google-find-hub-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png",
+        "scale": 1.085,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与 Find Hub 有底版和 Lens 同类透明图对照，略放四段彩色标记，保留中央镂空。"
+      }
     },
     {
       "app": "GoogleNest",
@@ -15069,8 +15083,8 @@
       },
       "method": "microsoft-native-alpha",
       "size": 512,
-      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png",
+      "treatment": "保留品牌图原比例和配色；按标记形状校正视觉尺寸，清除离散边缘杂点、限制在圆角安全区；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-microsoft-word-dual-theme.png",
       "style": "transparent-dual",
       "dual_theme_review": {
         "backgrounds": [
@@ -15103,7 +15117,14 @@
         "visible_span_px": 394
       },
       "catalog_section": "Microsoft",
-      "icon_id": "app-microsoft-word-dual-theme"
+      "icon_id": "app-microsoft-word-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png",
+        "scale": 1.105,
+        "dx_fraction": 0.001953125,
+        "dy_fraction": 0.0,
+        "reason": "与 Word 有底版、Excel 和 PowerPoint 同系列并看，略放较小的透明版，不拉伸笔画。"
+      }
     },
     {
       "app": "MicrosoftExcel",
@@ -15191,7 +15212,7 @@
       "style": "primary",
       "source": "https://thesvg.org/icons/microsoft-onedrive/default.svg",
       "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
       "store_reference": {
         "name": "Microsoft OneDrive",
         "developer": "Microsoft Corporation",
@@ -15202,7 +15223,7 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/38/4a/fc384a3a-582e-e581-7693-2b22b89daddf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/OneDrive.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-one-drive.png",
       "size": 512,
       "brand_family": "Microsoft",
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
@@ -15225,7 +15246,14 @@
         "note": "与现行同一商店、同一平台的正式图源地址一致；透明适配保留。"
       },
       "catalog_section": "Microsoft",
-      "icon_id": "app-one-drive"
+      "icon_id": "app-one-drive",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/OneDrive.png",
+        "scale": 0.944,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与 Qure OneDrive 和 iCloud 透明云并排，原云宽近贴边，等比略收，保留原渐变。"
+      }
     },
     {
       "app": "OneDrive",
@@ -18619,8 +18647,8 @@
       },
       "method": "publisher-1024-original-edge-clean-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme-LibraryFit.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-microsoft-azure-dual-theme.png",
       "style": "transparent-dual",
       "layout_review": {
         "date": "2026-12-14",
@@ -18686,7 +18714,14 @@
         ],
         "status": "kept-readable-on-both"
       },
-      "icon_id": "app-microsoft-azure-dual-theme"
+      "icon_id": "app-microsoft-azure-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme-LibraryFit.png",
+        "scale": 1.13,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与 Azure 有底版和 Qure 同款对照，把偏小的透明字形略放大，不改字体。"
+      }
     },
     {
       "app": "MicrosoftAzure",
@@ -21933,8 +21968,8 @@
         144
       ],
       "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Cellular.png",
+      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-qure-color-cellular.png",
       "size": 512,
       "catalog_section": "通用策略图标",
       "size_review": {
@@ -21953,7 +21988,14 @@
           "#FFFFFF"
         ]
       },
-      "icon_id": "app-qure-color-cellular"
+      "icon_id": "app-qure-color-cellular",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Cellular.png",
+        "scale": 1,
+        "dx_fraction": -0.01953125,
+        "dy_fraction": -0.015625,
+        "reason": "与同组 Wi‑Fi／SSID 图并排时，右侧高柱让蜂窝信号整体偏右下。保留柱高和顺序，向左上作轻移。"
+      }
     },
     {
       "app": "QurePolicy:SSID",
@@ -22817,8 +22859,8 @@
         144
       ],
       "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Lab.png",
+      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-qure-color-lab.png",
       "size": 512,
       "catalog_section": "通用策略图标",
       "size_review": {
@@ -22837,7 +22879,14 @@
           "#FFFFFF"
         ]
       },
-      "icon_id": "app-qure-color-lab"
+      "icon_id": "app-qure-color-lab",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Lab.png",
+        "scale": 1,
+        "dx_fraction": 0.0,
+        "dy_fraction": -0.01953125,
+        "reason": "和相邻技术／学术图比较，烧杯实色明显压在底部。微微上移，不动烧杯、液面或颜色。"
+      }
     },
     {
       "app": "QurePolicy:Scholar",
@@ -25086,8 +25135,8 @@
         144
       ],
       "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Nexitally.png",
+      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-orz3-mini-nexitally.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -25125,7 +25174,14 @@
           "104": 1
         }
       },
-      "icon_id": "app-orz3-mini-nexitally"
+      "icon_id": "app-orz3-mini-nexitally",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Nexitally.png",
+        "scale": 1.05,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "同家在库已有 NACY；只放大 Orz-3 Nexitally 从 432 到约 454 px。NACY 定稿一字节不动，仍保留两个形态。"
+      }
     },
     {
       "app": "Provider:ZZSJ",
@@ -25588,8 +25644,8 @@
         144
       ],
       "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Catnet.png",
+      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-qure-color-catnet.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -25608,7 +25664,14 @@
           "#FFFFFF"
         ]
       },
-      "icon_id": "app-qure-color-catnet"
+      "icon_id": "app-qure-color-catnet",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Catnet.png",
+        "scale": 0.978,
+        "dx_fraction": 0.01953125,
+        "dy_fraction": 0.0,
+        "reason": "与紧邻的 Orz-3 Catnet 并看，金色猫身视觉滞左；向右移少量，略收以给右侧尾部留出安全边距，不改品牌图形。"
+      }
     },
     {
       "app": "Provider:Catnet",
@@ -25884,8 +25947,8 @@
         144
       ],
       "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-SSlinks.png",
+      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-orz3-mini-s-slinks.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -25923,7 +25986,14 @@
           "104": 0.9987
         }
       },
-      "icon_id": "app-orz3-mini-s-slinks"
+      "icon_id": "app-orz3-mini-s-slinks",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-SSlinks.png",
+        "scale": 1.038,
+        "dx_fraction": -0.001953125,
+        "dy_fraction": 0.0,
+        "reason": "同一波浪标识的紧邻 Qure 版本；原版透明主体高 453 px、同家族 Qure 高 474 px，等比适度放大至约 470 px，保持 Orz-3 的原色与轮廓。"
+      }
     },
     {
       "app": "Provider:Renzhe",
@@ -36047,8 +36117,8 @@
       },
       "method": "published-primary-native-scale-matte",
       "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
+      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-we-com-dual-theme.png",
       "style": "transparent-dual",
       "brand_source": "https://apps.apple.com/cn/app/id1087897068",
       "dual_theme_review": {
@@ -36145,7 +36215,14 @@
         "method": "edge-only-alpha-uncomposite-from-matching-primary",
         "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
       },
-      "icon_id": "app-we-com-dual-theme"
+      "icon_id": "app-we-com-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
+        "scale": 1.085,
+        "dx_fraction": -0.005859375,
+        "dy_fraction": -0.001953125,
+        "reason": "与企业微信有底版和同类消息气泡看齐，略放并校重心，保留开口和四色标。"
+      }
     },
     {
       "app": "LINE",
@@ -45010,8 +45087,8 @@
       },
       "method": "published-primary-native-scale-matte;existing-optical-refinement",
       "size": 512,
-      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme-LibraryFit.png",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-baidu-cloud-dual-theme.png",
       "style": "transparent-dual",
       "layout_review": {
         "date": "2026-12-14",
@@ -45075,7 +45152,14 @@
         ],
         "status": "kept-readable-on-both"
       },
-      "icon_id": "app-baidu-cloud-dual-theme"
+      "icon_id": "app-baidu-cloud-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme-LibraryFit.png",
+        "scale": 1.11,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与百度智能云有底版、Google Cloud 和管理控制台并排，放大偏小的三色轮廓，不填中空。"
+      }
     },
     {
       "app": "Volcengine",
@@ -45961,7 +46045,7 @@
     },
     {
       "name": "Stash · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Stash-Transparent-LibraryFit.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-stash-transparent.png",
       "app": "Stash",
       "style": "transparent-dual",
       "variant": "透明",
@@ -45979,7 +46063,7 @@
       },
       "size": 512,
       "method": "official-mark-tile-separation;existing-optical-refinement",
-      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
       "layout_review": {
         "date": "2026-12-14",
         "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
@@ -46023,7 +46107,14 @@
       "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Stash-Transparent.png",
       "source_sha256": "417fa85fcfb3c3672073698c2fbf04b59e1f82989496655d11045609a8fa55f2",
       "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修",
-      "icon_id": "app-stash-transparent"
+      "icon_id": "app-stash-transparent",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Stash-Transparent-LibraryFit.png",
+        "scale": 1.09,
+        "dx_fraction": 0.0,
+        "dy_fraction": -0.005859375,
+        "reason": "与 Stash 有底版及 OpenVPN、Proton 同类透明标志并看，略放三环，保留原镂空。"
+      }
     },
     {
       "name": "Shadowrocket",
@@ -48535,7 +48626,7 @@
     },
     {
       "name": "IVPN · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent-LibraryFit.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-ivpn-transparent.png",
       "app": "IVPN",
       "style": "transparent-dual",
       "variant": "透明",
@@ -48555,7 +48646,7 @@
       },
       "size": 512,
       "method": "official-mark-tile-separation;existing-optical-refinement",
-      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
       "layout_review": {
         "date": "2026-12-14",
         "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
@@ -48599,7 +48690,14 @@
       "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent.png",
       "source_sha256": "2090f56bd81073ed509e5fb5012d4faaa025cc7bd0f60c73612be3321c927a7f",
       "source_version": "既有固定版 1fc02900 · 2026-12-14 光学精修",
-      "icon_id": "app-ivpn-transparent"
+      "icon_id": "app-ivpn-transparent",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent-LibraryFit.png",
+        "scale": 1.145,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与 IVPN 有底版及同样细长的无底字标对照，将偏小字标等比放大，不改倾斜和字距。"
+      }
     },
     {
       "name": "Mihomo Party",
@@ -68358,7 +68456,7 @@
     },
     {
       "name": "中国移动 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-china-mobile-dual-theme.png",
       "app": "ChinaMobile",
       "style": "transparent-dual",
       "group": "购物出行",
@@ -68366,7 +68464,7 @@
       "size": 512,
       "source": "https://apps.apple.com/cn/app/id583700738",
       "method": "matched-primary-subtle-tone-and-matte;existing-optical-refinement",
-      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明。",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
       "layout_review": {
         "date": "2026-12-14",
         "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
@@ -68411,7 +68509,14 @@
         ],
         "status": "kept-readable-on-both"
       },
-      "icon_id": "app-china-mobile-dual-theme"
+      "icon_id": "app-china-mobile-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
+        "scale": 1.13,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与中国移动有底版和联通、电信的无底版本并排，略放主体，保留蓝绿线条间距。"
+      }
     },
     {
       "app": "ChinaUnicom",
