@@ -11100,8 +11100,8 @@
       "style": "primary",
       "source": "https://play.google.com/store/apps/details?id=com.google.ar.lens&hl=en_US",
       "method": "official-brand-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-lens.png",
+      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-google-lens.png",
       "size": 512,
       "brand_family": "Google",
       "publisher_reference": {
@@ -11130,7 +11130,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleLens.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleLens.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-lens.png",
+        "scale": 1.055,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.19792,
+          0.20833,
+          0.79167,
+          0.80208
+        ],
+        "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "GoogleLens",
@@ -12790,10 +12803,10 @@
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
       "source": "https://apps.apple.com/us/app/id881599038",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-analytics.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-google-analytics.png",
       "size": 512,
       "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -12814,7 +12827,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleAnalytics.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleAnalytics.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-analytics.png",
+        "scale": 1.032,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.16667,
+          0.125,
+          0.83333,
+          0.875
+        ],
+        "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "GoogleColab",
@@ -13087,10 +13113,10 @@
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
       "source": "https://apps.apple.com/us/app/id1050970557",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-arts-culture.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-google-arts-culture.png",
       "size": 512,
       "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -13111,7 +13137,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleArtsCulture.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/GoogleArtsCulture.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-arts-culture.png",
+        "scale": 1.045,
+        "dx": -4,
+        "dy": 0,
+        "motif_box": [
+          0.26042,
+          0.17708,
+          0.80208,
+          0.82292
+        ],
+        "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "GoogleFlow",
@@ -14708,11 +14747,11 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-opinion-rewards-qure-google-opinion-rewards.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-google-opinion-rewards-qure-google-opinion-rewards.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.paidtasks&hl=en",
       "method": "official-brand-artwork-adapted",
       "size": 512,
-      "treatment": "使用 Google Play 现行官方蓝底奖杯图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "使用 Google Play 现行官方蓝底奖杯图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "brand_family": "Google",
       "publisher_reference": {
         "page": "https://play.google.com/store/apps/details?id=com.google.android.apps.paidtasks&hl=en",
@@ -14733,7 +14772,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-qure-Google-Opinion-Rewards.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-qure-Google-Opinion-Rewards.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-opinion-rewards-qure-google-opinion-rewards.png",
+        "scale": 1.05,
+        "dx": 0,
+        "dy": -4,
+        "motif_box": [
+          0.20833,
+          0.27083,
+          0.79167,
+          0.79167
+        ],
+        "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "GoogleOpinionRewards",
@@ -15760,10 +15812,10 @@
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
       "source": "https://apps.apple.com/us/app/id345323231",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-microsoft-bing.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-microsoft-bing.png",
       "size": 512,
       "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -15784,7 +15836,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftBing.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/MicrosoftBing.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-microsoft-bing.png",
+        "scale": 1.05,
+        "dx": -3,
+        "dy": 0,
+        "motif_box": [
+          0.27083,
+          0.13542,
+          0.77083,
+          0.85417
+        ],
+        "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "MicrosoftBing",
@@ -16797,8 +16862,8 @@
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
       "method": "full-screen-settings-screenshot-native-icon-isolation",
-      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-copilot-driver.png",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-git-hub-mobile-copilot-driver.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
@@ -16820,7 +16885,20 @@
         495,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotDriver.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotDriver.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-copilot-driver.png",
+        "scale": 1.034,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.11458,
+          0.1875,
+          0.88542,
+          0.82292
+        ],
+        "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "GitHub",
@@ -16837,8 +16915,8 @@
       ],
       "verification_reference": "https://apps.apple.com/us/app/id1477376905",
       "method": "full-screen-settings-screenshot-native-icon-isolation",
-      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-copilot-navigator.png",
+      "treatment": "使用较清晰的分张原截图，只裁出该款图标，保留原色、光效和构形，清理界面底色并统一外缘透明留白；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-git-hub-mobile-copilot-navigator.png",
       "size": 512,
       "layout_review": {
         "date": "2026-12-08",
@@ -16860,7 +16938,20 @@
         495,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotNavigator.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-CopilotNavigator.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-copilot-navigator.png",
+        "scale": 1.034,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.11458,
+          0.17708,
+          0.88542,
+          0.82292
+        ],
+        "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "GitHub",
@@ -20459,10 +20550,10 @@
       },
       "brand_review": "对照 App Store 或发行方当前图形；与现款一致时保留原造型。",
       "source": "https://apps.apple.com/us/app/id1507406707",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-xbox-family-settings.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-xbox-family-settings.png",
       "size": 512,
       "method": "store-artwork-adapted",
-      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "使用对应产品最新已核对的官方图形，保留品牌元素、颜色和比例。主图采用统一实色圆角底；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -20483,7 +20574,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/XboxFamilySettings.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b08dd316f3e1925481c74f07fe6bd5aa44a2c8dc/IconSet/Qure-Color-Apps/Icons/XboxFamilySettings.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-xbox-family-settings.png",
+        "scale": 1.044,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.1875,
+          0.21875,
+          0.8125,
+          0.78125
+        ],
+        "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "MinecraftEducation",
@@ -31933,7 +32037,7 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "store_reference": {
         "name": "Perplexity: AI Agent & Search",
         "store": "us",
@@ -31942,7 +32046,7 @@
         "version": "26.48.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d4/63/7fd4634b-0c07-1902-ae9a-6741299f8611/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-perplexity-tile.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-perplexity-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同",
       "edge_review": {
@@ -31965,7 +32069,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Perplexity-tile.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Perplexity-tile.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-perplexity-tile.png",
+        "scale": 1.045,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.1875,
+          0.14583,
+          0.8125,
+          0.85417
+        ],
+        "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Perplexity",
@@ -32262,8 +32379,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/cn/app/id6670396916",
       "method": "store-artwork-adapted",
-      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-kling.png",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-kling.png",
       "size": 512,
       "store_reference": {
         "page": "https://apps.apple.com/cn/app/id6670396916",
@@ -32296,7 +32413,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Kling.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Kling.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-kling.png",
+        "scale": 1.054,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.17708,
+          0.16667,
+          0.82292,
+          0.83333
+        ],
+        "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Suno",
@@ -33372,8 +33502,8 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-groq-rounded-fit.png",
+      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-groq-rounded-fit.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://groq.com/favicon.svg",
@@ -33403,7 +33533,20 @@
         491,
         491
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/Groq-RoundedFit.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/Groq-RoundedFit.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-groq-rounded-fit.png",
+        "scale": 1.04,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.25,
+          0.11458,
+          0.75,
+          0.88542
+        ],
+        "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Ideogram",
@@ -33817,8 +33960,8 @@
       "style": "primary",
       "source": "https://www.together.ai/brand",
       "method": "official-brand-artwork-adapted",
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-together-ai.png",
+      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-together-ai.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png",
@@ -33853,7 +33996,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/TogetherAi.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/TogetherAi.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-together-ai.png",
+        "scale": 1.055,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.25,
+          0.27083,
+          0.76042,
+          0.75
+        ],
+        "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "WeChat",
@@ -34748,9 +34904,9 @@
       ],
       "verification_reference": "https://apps.apple.com/us/app/ime-ai-messenger/id1450480822",
       "method": "owner-screenshot-native-icon-crop",
-      "treatment": "按用户截图保留蓝色渐变与原白纸飞机，清理周围壁纸，仅统一边缘及留白。App Store 当前图有不同外观，本款不是当前商店图的重绘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按用户截图保留蓝色渐变与原白纸飞机，清理周围壁纸，仅统一边缘及留白。App Store 当前图有不同外观，本款不是当前商店图的重绘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "size": 512,
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-i-me.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-i-me.png",
       "layout_review": {
         "date": "2026-12-08",
         "preview_px": [
@@ -34770,7 +34926,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/iMe.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eebf2788aac5ea7e0c163689a84b5d9d1bb24d65/IconSet/Qure-Color-Apps/Icons/iMe.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-i-me.png",
+        "scale": 1.044,
+        "dx": 4,
+        "dy": -2,
+        "motif_box": [
+          0.19792,
+          0.23958,
+          0.73958,
+          0.79167
+        ],
+        "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "WhatsApp",
@@ -34951,7 +35120,7 @@
       "method": "alternate-brand-artwork",
       "brand_source": "https://x.com",
       "brand_guidelines": "https://about.x.com/en/who-we-are/brand-toolkit",
-      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "核对的 App Store 版，统一圆角；与主图是不同的实际构图；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "variant_source": "https://apps.apple.com/us/app/id333903271",
       "store_reference": {
         "name": "X",
@@ -34961,7 +35130,7 @@
         "version": "12.49",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-store-tile.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-x-store-tile.png",
       "size": 512,
       "usage": "保留商店原有底板；仅在已验证原样时可称官方原版",
       "currency_review": {
@@ -34979,7 +35148,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X-store-tile.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X-store-tile.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-store-tile.png",
+        "scale": 1.045,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.19792,
+          0.19792,
+          0.80208,
+          0.80208
+        ],
+        "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "X",
@@ -35033,7 +35215,7 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "store_reference": {
         "name": "X",
         "store": "us",
@@ -35042,7 +35224,7 @@
         "version": "12.49",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-tile.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-x-tile.png",
       "size": 512,
       "usage": "渐变底板，颜色或背景与主图不同",
       "edge_review": {
@@ -35065,7 +35247,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/X-tile.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/X-tile.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-tile.png",
+        "scale": 0.969,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.15625,
+          0.14583,
+          0.84375,
+          0.85417
+        ],
+        "reason": "社交、服务的同类轻字标与 X 的两款底板对照。较饱满的图形略收，留出与同组相称的空间。"
+      }
     },
     {
       "app": "X",
@@ -38218,8 +38413,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id930944768",
       "method": "store-artwork-adapted",
-      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wire.png",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-wire.png",
       "size": 512,
       "store_reference": {
         "name": "Wire • Secure Messenger",
@@ -38253,7 +38448,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Wire.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Wire.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wire.png",
+        "scale": 1.042,
+        "dx": 0,
+        "dy": -4,
+        "motif_box": [
+          0.15625,
+          0.25,
+          0.83333,
+          0.80208
+        ],
+        "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "YYLite",
@@ -40972,8 +41180,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id1451094657",
       "method": "store-artwork-adapted",
-      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-calendly.png",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-calendly.png",
       "size": 512,
       "store_reference": {
         "name": "Calendly: Meeting Scheduling",
@@ -41006,7 +41214,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Calendly.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Calendly.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-calendly.png",
+        "scale": 0.965,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.11458,
+          0.11458,
+          0.88542,
+          0.88542
+        ],
+        "reason": "生产力的同类字标、线圈和云形对照。较饱满的图形略收，留出与同组相称的空间。"
+      }
     },
     {
       "app": "NotionCalendar",
@@ -41372,8 +41593,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id1304431926",
       "method": "store-artwork-adapted",
-      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-clockify.png",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-clockify.png",
       "size": 512,
       "store_reference": {
         "page": "https://apps.apple.com/us/app/id1304431926",
@@ -41406,7 +41627,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Clockify.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/Clockify.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-clockify.png",
+        "scale": 1.045,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.22917,
+          0.19792,
+          0.76042,
+          0.79167
+        ],
+        "reason": "生产力的同类字标、线圈和云形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Coda",
@@ -41763,8 +41997,8 @@
       "style": "primary",
       "source": "https://languagetool.org/",
       "method": "official-brand-artwork-adapted",
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-languagetool.png",
+      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-languagetool.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://languagetool.org/images/favicons/apple-touch-icon-180x180.png",
@@ -41789,7 +42023,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Languagetool.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Languagetool.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-languagetool.png",
+        "scale": 1.036,
+        "dx": 0,
+        "dy": -3,
+        "motif_box": [
+          0.19792,
+          0.28125,
+          0.80208,
+          0.75
+        ],
+        "reason": "生产力的同类字标、线圈和云形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Linear",
@@ -41921,8 +42168,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-raindrop-io.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-raindrop-io.png",
       "style": "primary",
       "catalog_section": "办公与效率",
       "icon_id": "app-raindrop-io",
@@ -41933,7 +42180,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/RaindropIO.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/RaindropIO.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-raindrop-io.png",
+        "scale": 0.972,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.125,
+          0.19792,
+          0.875,
+          0.80208
+        ],
+        "reason": "生产力的同类字标、线圈和云形对照。较饱满的图形略收，留出与同组相称的空间。"
+      }
     },
     {
       "app": "Shortcut",
@@ -44680,8 +44940,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/cn/app/id1242720931",
       "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-baidu-cloud.png",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-baidu-cloud.png",
       "size": 512,
       "store_reference": {
         "name": "百度智能云-智能时代基础设施",
@@ -44717,7 +44977,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BaiduCloud.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BaiduCloud.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-baidu-cloud.png",
+        "scale": 1.045,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.20833,
+          0.1875,
+          0.78125,
+          0.8125
+        ],
+        "reason": "云服务、出行的同类独立标志对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "BaiduCloud",
@@ -45754,7 +46027,7 @@
     },
     {
       "name": "Shadowrocket",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-shadowrocket.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-shadowrocket.png",
       "app": "Shadowrocket",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -45770,7 +46043,7 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "source_size_px": [
         1024,
         1024
@@ -45784,7 +46057,20 @@
         474,
         474
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Shadowrocket.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Shadowrocket.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-shadowrocket.png",
+        "scale": 1.048,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.27083,
+          0.11458,
+          0.72917,
+          0.88542
+        ],
+        "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "QuantumultX",
@@ -47193,7 +47479,7 @@
     },
     {
       "name": "ZeroTier One",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zero-tier.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-zero-tier.png",
       "app": "ZeroTier",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -47212,7 +47498,7 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "source_size_px": [
         1024,
         1024
@@ -47226,7 +47512,20 @@
         474,
         474
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ZeroTier.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/ZeroTier.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zero-tier.png",
+        "scale": 1.043,
+        "dx": 0,
+        "dy": -4,
+        "motif_box": [
+          0.17708,
+          0.20833,
+          0.82292,
+          0.85417
+        ],
+        "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "name": "Private Internet Access",
@@ -48030,7 +48329,7 @@
     },
     {
       "name": "Husi",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-husi.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-husi.png",
       "app": "Husi",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -48046,7 +48345,7 @@
       },
       "method": "official-upstream-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "source_size_px": [
         512,
         512
@@ -48060,7 +48359,20 @@
         474,
         474
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Husi.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Husi.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-husi.png",
+        "scale": 1.05,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.20833,
+          0.23958,
+          0.79167,
+          0.76042
+        ],
+        "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "name": "Husi · 透明",
@@ -48397,7 +48709,7 @@
     },
     {
       "name": "Psiphon",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-psiphon.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-psiphon.png",
       "app": "Psiphon",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -48415,7 +48727,7 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "source_size_px": [
         1024,
         1024
@@ -48429,7 +48741,20 @@
         474,
         474
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Psiphon.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Psiphon.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-psiphon.png",
+        "scale": 1.045,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.29167,
+          0.21875,
+          0.70833,
+          0.78125
+        ],
+        "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "name": "Shadowsocks for Android",
@@ -48539,7 +48864,7 @@
     },
     {
       "name": "strongSwan VPN Client",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-strong-swan-vpn.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-strong-swan-vpn.png",
       "app": "StrongSwanVPN",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -48555,7 +48880,7 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "source_size_px": [
         512,
         512
@@ -48569,7 +48894,20 @@
         474,
         474
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/StrongSwanVPN.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-strong-swan-vpn.png",
+        "scale": 1.044,
+        "dx": 0,
+        "dy": 4,
+        "motif_box": [
+          0.23958,
+          0.13542,
+          0.78125,
+          0.79167
+        ],
+        "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "name": "strongSwan VPN Client · 透明",
@@ -49249,8 +49587,8 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-premierepro.png",
+      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-premierepro.png",
       "size": 512,
       "edge_review": {
         "method": "保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃。",
@@ -49290,7 +49628,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Premierepro.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Premierepro.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-premierepro.png",
+        "scale": 1.028,
+        "dx": 0,
+        "dy": 6,
+        "motif_box": [
+          0.23958,
+          0.20833,
+          0.78125,
+          0.70833
+        ],
+        "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Procreate",
@@ -49597,8 +49948,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/cn/app/id1061534032",
       "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wuta-camera.png",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-wuta-camera.png",
       "size": 512,
       "store_reference": {
         "name": "无他相机-怎么拍都好看",
@@ -49634,7 +49985,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/WutaCamera.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/WutaCamera.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wuta-camera.png",
+        "scale": 1.05,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.1875,
+          0.19792,
+          0.8125,
+          0.80208
+        ],
+        "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "name": "无他相机 · 透明",
@@ -49885,8 +50249,8 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-adobe-indesign.png",
+      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-adobe-indesign.png",
       "size": 512,
       "currency_review": {
         "date": "2026-12-07",
@@ -49920,7 +50284,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AdobeIndesign.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/AdobeIndesign.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-adobe-indesign.png",
+        "scale": 1.029,
+        "dx": 0,
+        "dy": 5,
+        "motif_box": [
+          0.25,
+          0.19792,
+          0.76042,
+          0.72917
+        ],
+        "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Miro",
@@ -51060,8 +51437,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-procreate-dreams.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-procreate-dreams.png",
       "style": "primary",
       "catalog_section": "设计、摄影与创作",
       "icon_id": "app-procreate-dreams",
@@ -51072,7 +51449,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ProcreateDreams.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/ProcreateDreams.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-procreate-dreams.png",
+        "scale": 1.04,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.15625,
+          0.15625,
+          0.84375,
+          0.84375
+        ],
+        "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Removedotbg",
@@ -52640,7 +53030,7 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "以核对的 iPhone App Store 原图替换早期候选，加统一无描边圆角；不重绘标志；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "以核对的 iPhone App Store 原图替换早期候选，加统一无描边圆角；不重绘标志；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "store_reference": {
         "name": "Amazon Prime Video",
         "store": "us",
@@ -52649,7 +53039,7 @@
         "version": "10.160.1",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/ed/f9/0cedf99c-1027-712a-004c-144de99133b1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-prime-video.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-prime-video.png",
       "size": 512,
       "currency_review": {
         "date": "2026-12-07",
@@ -52666,7 +53056,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PrimeVideo.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PrimeVideo.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-prime-video.png",
+        "scale": 1.045,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.19792,
+          0.19792,
+          0.80208,
+          0.80208
+        ],
+        "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "PrimeVideo",
@@ -53864,8 +54267,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-vlc.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-vlc.png",
       "style": "primary",
       "catalog_section": "影视与直播",
       "icon_id": "app-vlc",
@@ -53876,7 +54279,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/VLC.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/VLC.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-vlc.png",
+        "scale": 1.046,
+        "dx": 0,
+        "dy": 3,
+        "motif_box": [
+          0.19792,
+          0.16667,
+          0.80208,
+          0.80208
+        ],
+        "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Kodi",
@@ -56090,8 +56506,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id1508186374",
       "method": "store-artwork-adapted",
-      "treatment": "按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-peacock.png",
+      "treatment": "按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-peacock.png",
       "size": 512,
       "store_reference": {
         "name": "Peacock TV: Stream TV & Movies",
@@ -56124,7 +56540,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Peacock.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Peacock.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-peacock.png",
+        "scale": 1.04,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.1875,
+          0.1875,
+          0.8125,
+          0.8125
+        ],
+        "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Peacock",
@@ -59167,8 +59596,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-muse-score.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-muse-score.png",
       "style": "primary",
       "catalog_section": "音乐与音频",
       "icon_id": "app-muse-score",
@@ -59179,7 +59608,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MuseScore.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MuseScore.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-muse-score.png",
+        "scale": 1.048,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.25,
+          0.17708,
+          0.76042,
+          0.82292
+        ],
+        "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Overcast",
@@ -60392,8 +60834,8 @@
       "method": "store-artwork-adapted",
       "brand_source": "https://www.roblox.com",
       "brand_guidelines": "https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Community-Usage-Guidelines",
-      "treatment": "按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-roblox.png",
+      "treatment": "按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-roblox.png",
       "size": 512,
       "store_reference": {
         "name": "Roblox",
@@ -60426,7 +60868,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Roblox.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Roblox.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-roblox.png",
+        "scale": 0.967,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.11458,
+          0.11458,
+          0.88542,
+          0.88542
+        ],
+        "reason": "视频、资讯和游戏平台的同类图形对照。较饱满的图形略收，留出与同组相称的空间。"
+      }
     },
     {
       "app": "DeltaForceCN",
@@ -60652,8 +61107,8 @@
       ],
       "publisher": "Electronic Arts",
       "method": "issuer-steam-client-icon",
-      "treatment": "保留官方客户端图形与配色，等比输出，仅修外圆角与透明留白；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-game-apex-legends.png",
+      "treatment": "保留官方客户端图形与配色，等比输出，仅修外圆角与透明留白；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-game-apex-legends.png",
       "size": 512,
       "catalog_section": "游戏与动漫",
       "size_review": {
@@ -60680,7 +61135,20 @@
         480,
         480
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ApexLegends.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-ApexLegends.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-game-apex-legends.png",
+        "scale": 1.047,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.22917,
+          0.21875,
+          0.77083,
+          0.76042
+        ],
+        "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Overwatch",
@@ -62486,8 +62954,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/cn/app/id462149227",
       "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zaker.png",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-zaker.png",
       "size": 512,
       "store_reference": {
         "name": "ZAKER",
@@ -62523,7 +62991,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Zaker.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Zaker.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zaker.png",
+        "scale": 1.05,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.26042,
+          0.27083,
+          0.73958,
+          0.72917
+        ],
+        "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "ChinaDaily",
@@ -62882,7 +63363,7 @@
         "stroke": false,
         "blur": false
       },
-      "treatment": "原底板留作备选；无底主版与此版不是同一构图。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "原底板留作备选；无底主版与此版不是同一构图。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
       "store_reference": {
         "name": "Wikipedia",
         "store": "us",
@@ -62891,7 +63372,7 @@
         "version": "2026.12.02",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/51/f4/2f51f446-37f8-efc2-3f44-bb5fbc2b3bed/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wikipedia-previous-frame.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-wikipedia-previous-frame.png",
       "size": 512,
       "usage": "保留早期构图或底板",
       "edge_review": {
@@ -62914,7 +63395,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Wikipedia-previous-frame.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Wikipedia-previous-frame.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wikipedia-previous-frame.png",
+        "scale": 1.035,
+        "dx": 0,
+        "dy": -5,
+        "motif_box": [
+          0.13542,
+          0.30208,
+          0.86458,
+          0.77083
+        ],
+        "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Duolingo",
@@ -63725,8 +64219,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id736535961",
       "method": "store-artwork-adapted",
-      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-coursera.png",
+      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-coursera.png",
       "size": 512,
       "store_reference": {
         "name": "Coursera: Grow your career",
@@ -63759,7 +64253,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Coursera.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Coursera.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-coursera.png",
+        "scale": 1.042,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.19792,
+          0.1875,
+          0.78125,
+          0.8125
+        ],
+        "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Anki",
@@ -69358,8 +69865,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-upwork.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-upwork.png",
       "style": "primary",
       "catalog_section": "生活服务",
       "icon_id": "app-upwork",
@@ -69370,7 +69877,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Upwork.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Upwork.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-upwork.png",
+        "scale": 1.044,
+        "dx": 0,
+        "dy": -5,
+        "motif_box": [
+          0.17708,
+          0.33333,
+          0.82292,
+          0.75
+        ],
+        "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Yelp",
@@ -69804,8 +70324,8 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 03333ac3",
       "source_sha256": "e1164d6574aaad085569ec4364494df81d2c8079deef9221f04c2ab6451fd121",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-e-hi-car.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-e-hi-car.png",
       "size": 512,
       "catalog_section": "交通与地图",
       "layout_profile": "CGC-Continuous-Corner-v1",
@@ -69816,7 +70336,20 @@
         488,
         488
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/eHiCar-StoreCGC.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/eHiCar-StoreCGC.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-e-hi-car.png",
+        "scale": 1.03,
+        "dx": 0,
+        "dy": -6,
+        "motif_box": [
+          0.125,
+          0.38542,
+          0.875,
+          0.70833
+        ],
+        "reason": "云服务、出行的同类独立标志对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Huaxiaozhu",
@@ -70162,8 +70695,8 @@
       },
       "method": "official-apple-store-artwork",
       "size": 512,
-      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-cao-cao.png",
+      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-cao-cao.png",
       "style": "primary",
       "catalog_section": "交通与地图",
       "icon_id": "app-cao-cao",
@@ -70174,7 +70707,20 @@
         494,
         494
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/CaoCao.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/CaoCao.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-cao-cao.png",
+        "scale": 1.047,
+        "dx": 3,
+        "dy": 0,
+        "motif_box": [
+          0.21875,
+          0.17708,
+          0.75,
+          0.82292
+        ],
+        "reason": "云服务、出行的同类独立标志对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "T3Go",
@@ -72234,8 +72780,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-fitness-pal.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-my-fitness-pal.png",
       "style": "primary",
       "catalog_section": "运动与健康",
       "icon_id": "app-my-fitness-pal",
@@ -72246,7 +72792,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MyFitnessPal.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MyFitnessPal.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-fitness-pal.png",
+        "scale": 1.057,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.14583,
+          0.21875,
+          0.85417,
+          0.75
+        ],
+        "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "Oura",
@@ -72266,8 +72825,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-oura.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-oura.png",
       "style": "primary",
       "catalog_section": "运动与健康",
       "icon_id": "app-oura",
@@ -72278,7 +72837,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Oura.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Oura.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-oura.png",
+        "scale": 1.051,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.22917,
+          0.17708,
+          0.78125,
+          0.83333
+        ],
+        "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+      }
     },
     {
       "app": "AutoSleep",
@@ -72771,8 +73343,8 @@
       },
       "method": "official-app-store-artwork",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-doximity.png",
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-doximity.png",
       "style": "primary",
       "catalog_section": "运动与健康",
       "icon_id": "app-doximity",
@@ -72783,7 +73355,20 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Doximity.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Doximity.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-doximity.png",
+        "scale": 1.043,
+        "dx": 4,
+        "dy": 3,
+        "motif_box": [
+          0.16667,
+          0.16667,
+          0.77083,
+          0.80208
+        ],
+        "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+      }
     },
     {
       "app": "Epocrates",
