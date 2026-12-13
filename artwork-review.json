@@ -10,12 +10,12 @@
       "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
     },
     "app:filex": {
-      "fingerprint": "b8ae99074cb7686b5d2f003aec2ca2890393a086f73970c6d8d2e6fbe0168f3c",
+      "fingerprint": "383b6415fffb53d9a01ce4f239a1f48ceb5bcdf38a4a37ad4ce589dc28519168",
       "status": "upstream-terms",
       "source": "https://raw.githubusercontent.com/BRF-Tech/filex/f7f7f4641e75d13ea55a5cc92c462eb774228752/desktop/build/icons/512x512.png",
       "evidence": "https://github.com/BRF-Tech/filex/blob/f7f7f4641e75d13ea55a5cc92c462eb774228752/README.md",
       "reviewed_on": "2026-12-14",
-      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。"
     },
     "app:Weasis": {
       "fingerprint": "15c3075f43f5f031284ab56c3b4125ffffd1b7724e7dff840a723b1532e35de1",
@@ -50,12 +50,12 @@
       "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
     },
     "app:SimbaDroid": {
-      "fingerprint": "157b3c7d7b5c6bc3fece391e39dad5c5fef4d67b3f58466f36d9e82ab4fc3ab1",
+      "fingerprint": "edcfb25f7a3f0c53d67713d97a1262e99553608fa20d09932df1a4c384ec3b6b",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/buttercookie42/SimbaDroid/051d3320c5c7050f245238f0e626dda8d2d9ebbc/fastlane/metadata/android/en-US/images/icon.png",
-      "evidence": "https://github.com/buttercookie42/SimbaDroid/blob/051d3320c5c7050f245238f0e626dda8d2d9ebbc/README.md",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
@@ -90,22 +90,22 @@
       "approved_on": "2026-12-14"
     },
     "app:EVMap": {
-      "fingerprint": "b3ff4caf10ba4fb8096d64c0e5279e5e9ecc9bb5a23ab04ce1a53dadc4a14d0b",
+      "fingerprint": "af61fca3ee76547c40d9303531e6720c46a43b32a4444c54732f148019392604",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/ev-map/EVMap/de169e074876dfe82f8111f28d4a627643b05cc8/_img/ic_launcher-playstore.png",
-      "evidence": "https://github.com/ev-map/EVMap/blob/de169e074876dfe82f8111f28d4a627643b05cc8/LICENSE",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
     "app:Open Charge Map": {
-      "fingerprint": "9452051c13a01edfb261a64d8d75af67dd13efd51adeda20b2b9f28255f93a08",
+      "fingerprint": "39a31d6f1d64e5665cfa234d611a0411f15878a036888c90d3431262b972e9ee",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/openchargemap/ocm-app/9ed6f943b0956bb23b6683cba2f32283dabea258/resources/ios/Assets/AppIcon.appiconset/AppIcon-marketing-1024x1024.png",
-      "evidence": "https://github.com/openchargemap/ocm-app/blob/9ed6f943b0956bb23b6683cba2f32283dabea258/LICENSE",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
@@ -288,6 +288,36 @@
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/CN-US-TOP25-SOURCES.md",
       "reviewed_on": "2026-12-14",
       "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
+    },
+    "app:Groq": {
+      "fingerprint": "0b85e9672a9ec4da934a3fdc779a75fbde90a044f8d756e0b2f62c7e228e72a6",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Groq.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
+      "reviewed_on": "2026-12-14",
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:Thunderbird": {
+      "fingerprint": "9ca4a094e5bf0d43cec8b2732652521874f2954e403d4fcd7f06310c2def93e6",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Thunderbird.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
+      "reviewed_on": "2026-12-14",
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:diagrams.net": {
+      "fingerprint": "8a913e214b1f8978b63eb6ae029ed2cae8d2eca6bea975d2b1869f297537fb25",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
+      "reviewed_on": "2026-12-14",
+      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
     }
   },
   "removals": {
@@ -410,6 +440,12 @@
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14",
       "reason": "仓库所有者明确要求移除这批中美榜单自绘版；仅下架导入及图册；物理文件、既有直链与官方原图保留。"
+    },
+    "app:Bruno API Client": {
+      "fingerprint": "f105202c270c59ae8278609d3fe3717475d132cd61d6f77ef9a1fc2746a8dab9",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14",
+      "reason": "仓库所有者以截图指定移除 Bruno API Client；仅下架目录条目与图册，不删原图文件与旧固定链接。"
     }
   }
 }

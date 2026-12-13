@@ -546,16 +546,16 @@
     {
       "section": "开发运维与网络诊断",
       "start": 1697,
-      "end": 1700,
-      "icons": 4,
-      "apps": 4,
+      "end": 1699,
+      "icons": 3,
+      "apps": 3,
       "first": "GitLab",
       "last": "DevToys"
     },
     {
       "section": "政务与公共服务",
-      "start": 1701,
-      "end": 1706,
+      "start": 1700,
+      "end": 1705,
       "icons": 6,
       "apps": 6,
       "first": "学信网",
@@ -563,8 +563,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 1707,
-      "end": 1712,
+      "start": 1706,
+      "end": 1711,
       "icons": 6,
       "apps": 6,
       "first": "比亚迪汽车",
@@ -30559,7 +30559,7 @@
         "blur": false
       },
       "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Groq.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Groq-RoundedTile.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://groq.com/favicon.svg",
@@ -30575,7 +30575,11 @@
         "evidence": "https://groq.com/",
         "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
       },
-      "catalog_section": "AI"
+      "catalog_section": "AI",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Groq.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 89,
+      "corner_visible_size": 470
     },
     {
       "app": "Ideogram",
@@ -35231,7 +35235,7 @@
       "source": "https://www.thunderbird.net/",
       "method": "official-brand-artwork-adapted",
       "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Thunderbird.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Thunderbird-RoundedTile.png",
       "size": 512,
       "publisher_reference": {
         "url": "https://www.thunderbird.net/media/img/thunderbird/ios-icon-180.png",
@@ -35247,7 +35251,11 @@
         "evidence": "https://www.thunderbird.net/",
         "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
       },
-      "catalog_section": "邮箱与会议"
+      "catalog_section": "邮箱与会议",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Thunderbird.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 89,
+      "corner_visible_size": 470
     },
     {
       "app": "Thunderbird",
@@ -44525,7 +44533,7 @@
       "source": "https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg",
       "method": "official-brand-artwork-adapted",
       "treatment": "采用发行方矢量或原画透明标记，规范图形留白与视觉大小。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet-RoundedTile.png",
       "size": 512,
       "publisher_reference": {
         "page": "https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg",
@@ -44544,7 +44552,11 @@
         "evidence": "https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg",
         "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
       },
-      "catalog_section": "设计、摄影与创作"
+      "catalog_section": "设计、摄影与创作",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 75,
+      "corner_visible_size": 457
     },
     {
       "app": "DJIMimo",
@@ -64880,12 +64892,16 @@
       "brand_source": "https://raw.githubusercontent.com/BRF-Tech/filex/f7f7f4641e75d13ea55a5cc92c462eb774228752/desktop/build/icons/512x512.png",
       "method": "published-upstream-artwork-proportional-render",
       "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Filex.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Filex-RoundedTile.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
       "license_status": "verified",
       "license_evidence": "https://github.com/BRF-Tech/filex/blob/f7f7f4641e75d13ea55a5cc92c462eb774228752/README.md#license",
-      "artwork_credit": "BRF-Tech / filex contributors"
+      "artwork_credit": "BRF-Tech / filex contributors",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Filex.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 89,
+      "corner_visible_size": 470
     },
     {
       "app": "Copyparty",
@@ -64914,12 +64930,17 @@
       "brand_source": "https://f-droid.org/packages/de.buttercookie.simbadroid/",
       "method": "published-upstream-artwork-proportional-render",
       "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/SimbaDroid.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/SimbaDroid-RoundedTile.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
       "license_status": "provisional",
       "license_evidence": "https://github.com/buttercookie42/SimbaDroid/blob/051d3320c5c7050f245238f0e626dda8d2d9ebbc/README.md",
-      "artwork_credit": "Jan Henning；狮子元素 Gabriel Baudon / Noun Project（CC BY 3.0），完整图仍待核"
+      "artwork_credit": "Jan Henning；狮子元素 Gabriel Baudon / Noun Project（CC BY 3.0），完整图仍待核",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/SimbaDroid.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 89,
+      "corner_visible_size": 470,
+      "license_note": "既有图样仅调整底板圆角，完整素材许可仍待核；见逐图圆角复核。"
     },
     {
       "app": "DingXiangDoctor",
@@ -65103,23 +65124,6 @@
       "license_status": "provisional",
       "license_evidence": "https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcBinary.html",
       "artwork_credit": "Wireshark Foundation"
-    },
-    {
-      "app": "Bruno",
-      "name": "Bruno API Client",
-      "group": "开发运维与网络诊断",
-      "region": "海外",
-      "style": "original",
-      "source": "https://raw.githubusercontent.com/usebruno/bruno/35ab398e3b1fb1ea9cd276b2e2f16ee2734fa85e/packages/bruno-electron/resources/icons/png/512x512.png",
-      "brand_source": "https://www.usebruno.com/",
-      "method": "published-upstream-artwork-proportional-render",
-      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Bruno.png",
-      "size": 512,
-      "catalog_section": "开发运维与网络诊断",
-      "license_status": "provisional",
-      "license_evidence": "https://github.com/usebruno/bruno/blob/35ab398e3b1fb1ea9cd276b2e2f16ee2734fa85e/license.md",
-      "artwork_credit": "Bruno contributors"
     },
     {
       "app": "DevToys",
@@ -65470,12 +65474,17 @@
       "brand_source": "https://github.com/ev-map/EVMap",
       "method": "published-upstream-artwork-proportional-render",
       "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/EVMap.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/EVMap-RoundedTile.png",
       "size": 512,
       "catalog_section": "智能汽车与充电",
       "license_status": "provisional",
       "license_evidence": "https://github.com/ev-map/EVMap/blob/de169e074876dfe82f8111f28d4a627643b05cc8/LICENSE",
-      "artwork_credit": "EVMap contributors"
+      "artwork_credit": "EVMap contributors",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/EVMap.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 89,
+      "corner_visible_size": 470,
+      "license_note": "既有图样仅调整底板圆角，完整素材许可仍待核；见逐图圆角复核。"
     },
     {
       "app": "OpenChargeMap",
@@ -65487,12 +65496,17 @@
       "brand_source": "https://openchargemap.org/",
       "method": "published-upstream-artwork-proportional-render",
       "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/OpenChargeMap.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/OpenChargeMap-RoundedTile.png",
       "size": 512,
       "catalog_section": "智能汽车与充电",
       "license_status": "provisional",
       "license_evidence": "https://github.com/openchargemap/ocm-app/blob/9ed6f943b0956bb23b6683cba2f32283dabea258/LICENSE",
-      "artwork_credit": "Open Charge Map contributors"
+      "artwork_credit": "Open Charge Map contributors",
+      "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/OpenChargeMap.png",
+      "corner_audit": "Apps-Corner-Audit.md",
+      "corner_radius": 89,
+      "corner_visible_size": 470,
+      "license_note": "既有图样仅调整底板圆角，完整素材许可仍待核；见逐图圆角复核。"
     }
   ],
   "vpn_expansion": {

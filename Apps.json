@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1712 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1711 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -2808,7 +2808,7 @@
     },
     {
       "name": "Groq",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Groq.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Groq-RoundedTile.png"
     },
     {
       "name": "Ideogram",
@@ -3320,7 +3320,7 @@
     },
     {
       "name": "Thunderbird",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Thunderbird.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Thunderbird-RoundedTile.png"
     },
     {
       "name": "Thunderbird · 透明",
@@ -4340,7 +4340,7 @@
     },
     {
       "name": "diagrams.net",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Diagramsdotnet-RoundedTile.png"
     },
     {
       "name": "DJI Mimo",
@@ -6752,7 +6752,7 @@
     },
     {
       "name": "filex",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Filex.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Filex-RoundedTile.png"
     },
     {
       "name": "copyparty",
@@ -6760,7 +6760,7 @@
     },
     {
       "name": "SimbaDroid",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/SimbaDroid.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/SimbaDroid-RoundedTile.png"
     },
     {
       "name": "丁香医生",
@@ -6793,10 +6793,6 @@
     {
       "name": "Wireshark",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Wireshark.png"
-    },
-    {
-      "name": "Bruno API Client",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Bruno.png"
     },
     {
       "name": "DevToys",
@@ -6844,11 +6840,11 @@
     },
     {
       "name": "EVMap",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/EVMap.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/EVMap-RoundedTile.png"
     },
     {
       "name": "Open Charge Map",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/OpenChargeMap.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/OpenChargeMap-RoundedTile.png"
     }
   ]
 }
