@@ -1,0 +1,587 @@
+{
+  "app-groq-rounded-fit": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-groq-rounded-fit.png",
+    "motif": [
+      0.25,
+      0.11458,
+      0.75,
+      0.88542
+    ],
+    "scale": 1.04,
+    "dx": 0,
+    "dy": 0,
+    "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-kling": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-kling.png",
+    "motif": [
+      0.17708,
+      0.16667,
+      0.82292,
+      0.83333
+    ],
+    "scale": 1.054,
+    "dx": 0,
+    "dy": 0,
+    "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-together-ai": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-together-ai.png",
+    "motif": [
+      0.25,
+      0.27083,
+      0.76042,
+      0.75
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 0,
+    "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-perplexity-tile": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-perplexity-tile.png",
+    "motif": [
+      0.1875,
+      0.14583,
+      0.8125,
+      0.85417
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "AI 同类细字标与同款原底／渐变底对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-google-lens": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-lens.png",
+    "motif": [
+      0.19792,
+      0.20833,
+      0.79167,
+      0.80208
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 0,
+    "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-google-arts-culture": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-arts-culture.png",
+    "motif": [
+      0.26042,
+      0.17708,
+      0.80208,
+      0.82292
+    ],
+    "scale": 1.045,
+    "dx": -4,
+    "dy": 0,
+    "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-google-opinion-rewards-qure-google-opinion-rewards": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-opinion-rewards-qure-google-opinion-rewards.png",
+    "motif": [
+      0.20833,
+      0.27083,
+      0.79167,
+      0.79167
+    ],
+    "scale": 1.05,
+    "dx": 0,
+    "dy": -4,
+    "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-google-analytics": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-google-analytics.png",
+    "motif": [
+      0.16667,
+      0.125,
+      0.83333,
+      0.875
+    ],
+    "scale": 1.032,
+    "dx": 0,
+    "dy": 0,
+    "reason": "Google 同类独立轮廓与 Lens 透明版对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-microsoft-bing": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-microsoft-bing.png",
+    "motif": [
+      0.27083,
+      0.13542,
+      0.77083,
+      0.85417
+    ],
+    "scale": 1.05,
+    "dx": -3,
+    "dy": 0,
+    "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-xbox-family-settings": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-xbox-family-settings.png",
+    "motif": [
+      0.1875,
+      0.21875,
+      0.8125,
+      0.78125
+    ],
+    "scale": 1.044,
+    "dx": 0,
+    "dy": 0,
+    "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-git-hub-mobile-copilot-driver": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-copilot-driver.png",
+    "motif": [
+      0.11458,
+      0.1875,
+      0.88542,
+      0.82292
+    ],
+    "scale": 1.034,
+    "dx": 0,
+    "dy": 0,
+    "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-git-hub-mobile-copilot-navigator": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-copilot-navigator.png",
+    "motif": [
+      0.11458,
+      0.17708,
+      0.88542,
+      0.82292
+    ],
+    "scale": 1.034,
+    "dx": 0,
+    "dy": 0,
+    "reason": "Microsoft 与 GitHub 同系列图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-shadowrocket": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-shadowrocket.png",
+    "motif": [
+      0.27083,
+      0.11458,
+      0.72917,
+      0.88542
+    ],
+    "scale": 1.048,
+    "dx": 0,
+    "dy": 0,
+    "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-husi": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-husi.png",
+    "motif": [
+      0.20833,
+      0.23958,
+      0.79167,
+      0.76042
+    ],
+    "scale": 1.05,
+    "dx": 0,
+    "dy": 0,
+    "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-zero-tier": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zero-tier.png",
+    "motif": [
+      0.17708,
+      0.20833,
+      0.82292,
+      0.85417
+    ],
+    "scale": 1.043,
+    "dx": 0,
+    "dy": -4,
+    "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-psiphon": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-psiphon.png",
+    "motif": [
+      0.29167,
+      0.21875,
+      0.70833,
+      0.78125
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-strong-swan-vpn": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-strong-swan-vpn.png",
+    "motif": [
+      0.23958,
+      0.13542,
+      0.78125,
+      0.79167
+    ],
+    "scale": 1.044,
+    "dx": 0,
+    "dy": 4,
+    "reason": "VPN 同类细线图案与同款透明版本对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-baidu-cloud": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-baidu-cloud.png",
+    "motif": [
+      0.20833,
+      0.1875,
+      0.78125,
+      0.8125
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "云服务、出行的同类独立标志对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-cao-cao": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-cao-cao.png",
+    "motif": [
+      0.21875,
+      0.17708,
+      0.75,
+      0.82292
+    ],
+    "scale": 1.047,
+    "dx": 3,
+    "dy": 0,
+    "reason": "云服务、出行的同类独立标志对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-e-hi-car": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-e-hi-car.png",
+    "motif": [
+      0.125,
+      0.38542,
+      0.875,
+      0.70833
+    ],
+    "scale": 1.03,
+    "dx": 0,
+    "dy": -6,
+    "reason": "云服务、出行的同类独立标志对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-clockify": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-clockify.png",
+    "motif": [
+      0.22917,
+      0.19792,
+      0.76042,
+      0.79167
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "生产力的同类字标、线圈和云形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-languagetool": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-languagetool.png",
+    "motif": [
+      0.19792,
+      0.28125,
+      0.80208,
+      0.75
+    ],
+    "scale": 1.036,
+    "dx": 0,
+    "dy": -3,
+    "reason": "生产力的同类字标、线圈和云形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-calendly": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-calendly.png",
+    "motif": [
+      0.11458,
+      0.11458,
+      0.88542,
+      0.88542
+    ],
+    "scale": 0.965,
+    "dx": 0,
+    "dy": 0,
+    "reason": "生产力的同类字标、线圈和云形对照。较饱满的图形略收，留出与同组相称的空间。"
+  },
+  "app-raindrop-io": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-raindrop-io.png",
+    "motif": [
+      0.125,
+      0.19792,
+      0.875,
+      0.80208
+    ],
+    "scale": 0.972,
+    "dx": 0,
+    "dy": 0,
+    "reason": "生产力的同类字标、线圈和云形对照。较饱满的图形略收，留出与同组相称的空间。"
+  },
+  "app-vlc": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-vlc.png",
+    "motif": [
+      0.19792,
+      0.16667,
+      0.80208,
+      0.80208
+    ],
+    "scale": 1.046,
+    "dx": 0,
+    "dy": 3,
+    "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-prime-video": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-prime-video.png",
+    "motif": [
+      0.19792,
+      0.19792,
+      0.80208,
+      0.80208
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-peacock": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-peacock.png",
+    "motif": [
+      0.1875,
+      0.1875,
+      0.8125,
+      0.8125
+    ],
+    "scale": 1.04,
+    "dx": 0,
+    "dy": 0,
+    "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-zaker": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zaker.png",
+    "motif": [
+      0.26042,
+      0.27083,
+      0.73958,
+      0.72917
+    ],
+    "scale": 1.05,
+    "dx": 0,
+    "dy": 0,
+    "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-roblox": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-roblox.png",
+    "motif": [
+      0.11458,
+      0.11458,
+      0.88542,
+      0.88542
+    ],
+    "scale": 0.967,
+    "dx": 0,
+    "dy": 0,
+    "reason": "视频、资讯和游戏平台的同类图形对照。较饱满的图形略收，留出与同组相称的空间。"
+  },
+  "app-game-apex-legends": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-game-apex-legends.png",
+    "motif": [
+      0.22917,
+      0.21875,
+      0.77083,
+      0.76042
+    ],
+    "scale": 1.047,
+    "dx": 0,
+    "dy": 0,
+    "reason": "视频、资讯和游戏平台的同类图形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-upwork": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-upwork.png",
+    "motif": [
+      0.17708,
+      0.33333,
+      0.82292,
+      0.75
+    ],
+    "scale": 1.044,
+    "dx": 0,
+    "dy": -5,
+    "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-i-me": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-i-me.png",
+    "motif": [
+      0.19792,
+      0.23958,
+      0.73958,
+      0.79167
+    ],
+    "scale": 1.044,
+    "dx": 4,
+    "dy": -2,
+    "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-wire": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wire.png",
+    "motif": [
+      0.15625,
+      0.25,
+      0.83333,
+      0.80208
+    ],
+    "scale": 1.042,
+    "dx": 0,
+    "dy": -4,
+    "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-x-store-tile": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-store-tile.png",
+    "motif": [
+      0.19792,
+      0.19792,
+      0.80208,
+      0.80208
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "社交、服务的同类轻字标与 X 的两款底板对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-x-tile": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-tile.png",
+    "motif": [
+      0.15625,
+      0.14583,
+      0.84375,
+      0.85417
+    ],
+    "scale": 0.969,
+    "dx": 0,
+    "dy": 0,
+    "reason": "社交、服务的同类轻字标与 X 的两款底板对照。较饱满的图形略收，留出与同组相称的空间。"
+  },
+  "app-procreate-dreams": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-procreate-dreams.png",
+    "motif": [
+      0.15625,
+      0.15625,
+      0.84375,
+      0.84375
+    ],
+    "scale": 1.04,
+    "dx": 0,
+    "dy": 0,
+    "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-wuta-camera": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wuta-camera.png",
+    "motif": [
+      0.1875,
+      0.19792,
+      0.8125,
+      0.80208
+    ],
+    "scale": 1.05,
+    "dx": 0,
+    "dy": 0,
+    "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-premierepro": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-premierepro.png",
+    "motif": [
+      0.23958,
+      0.20833,
+      0.78125,
+      0.70833
+    ],
+    "scale": 1.028,
+    "dx": 0,
+    "dy": 6,
+    "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-adobe-indesign": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-adobe-indesign.png",
+    "motif": [
+      0.25,
+      0.19792,
+      0.76042,
+      0.72917
+    ],
+    "scale": 1.029,
+    "dx": 0,
+    "dy": 5,
+    "reason": "创作工具同类细字与 Adobe 同系列字形对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-my-fitness-pal": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-fitness-pal.png",
+    "motif": [
+      0.14583,
+      0.21875,
+      0.85417,
+      0.75
+    ],
+    "scale": 1.057,
+    "dx": 0,
+    "dy": 0,
+    "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-oura": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-oura.png",
+    "motif": [
+      0.22917,
+      0.17708,
+      0.78125,
+      0.83333
+    ],
+    "scale": 1.051,
+    "dx": 0,
+    "dy": 0,
+    "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-doximity": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-doximity.png",
+    "motif": [
+      0.16667,
+      0.16667,
+      0.77083,
+      0.80208
+    ],
+    "scale": 1.043,
+    "dx": 4,
+    "dy": 3,
+    "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-wikipedia-previous-frame": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wikipedia-previous-frame.png",
+    "motif": [
+      0.13542,
+      0.30208,
+      0.86458,
+      0.77083
+    ],
+    "scale": 1.035,
+    "dx": 0,
+    "dy": -5,
+    "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。重心轻移，不改变原图案比例。"
+  },
+  "app-coursera": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-coursera.png",
+    "motif": [
+      0.19792,
+      0.1875,
+      0.78125,
+      0.8125
+    ],
+    "scale": 1.042,
+    "dx": 0,
+    "dy": 0,
+    "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  },
+  "app-muse-score": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-muse-score.png",
+    "motif": [
+      0.25,
+      0.17708,
+      0.76042,
+      0.82292
+    ],
+    "scale": 1.048,
+    "dx": 0,
+    "dy": 0,
+    "reason": "健康、阅读和音乐同类轻量图案对照。稀疏、偏细的图形略放，保留原色和完整笔画。"
+  }
+}
