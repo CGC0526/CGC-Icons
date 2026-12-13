@@ -36098,10 +36098,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 e4781ca9",
       "source_sha256": "7b9fc47ee106e9584c821b9b0735dcfc666736efb7305578b736247833c6fdbb",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/CamScanner-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/CamScanner-StoreCGC.png",
       "size": 512,
-      "catalog_section": "办公与效率"
+      "catalog_section": "办公与效率",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "DaysMatter",
@@ -36114,10 +36115,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 93c5bb7f",
       "source_sha256": "87640d26bc8fa5271a34880986d895194c3f820f5ab086764fae15409ea79045",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/DaysMatter-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/DaysMatter-StoreCGC.png",
       "size": 512,
-      "catalog_section": "办公与效率"
+      "catalog_section": "办公与效率",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "DidaTodo",
@@ -39991,10 +39993,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 6362d56d",
       "source_sha256": "8b4c1cee57022d9b9b24ec23c060596180b1fac5b931a597e696da1581e1fce0",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/QuarkCloudDrive-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/QuarkCloudDrive-StoreCGC.png",
       "size": 512,
-      "catalog_section": "云服务与网盘"
+      "catalog_section": "云服务与网盘",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "TencentWeiyun",
@@ -54909,10 +54912,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 c5383521",
       "source_sha256": "88c2a8176cb769532bae878dc9c558405362fe7c88e2ae501a7fd2306e4b8ec8",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/NewYorkTimes-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/NewYorkTimes-StoreCGC.png",
       "size": 512,
-      "catalog_section": "新闻资讯"
+      "catalog_section": "新闻资讯",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "WallStreetJournal",
@@ -54925,10 +54929,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 8f77e0d8",
       "source_sha256": "8a1b39595b3af85561631827cccd45bd6c81529c55f0d74de3ed221a265d00e6",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/WallStreetJournal-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/WallStreetJournal-StoreCGC.png",
       "size": 512,
-      "catalog_section": "新闻资讯"
+      "catalog_section": "新闻资讯",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "ITHome",
@@ -57426,10 +57431,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 9e33f14c",
       "source_sha256": "de209bf8d23c7b83a88a4da7909b9fb6be745249f64e502d3af2e57f4a4d2207",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/WalmartUS-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/WalmartUS-StoreCGC.png",
       "size": 512,
-      "catalog_section": "购物与零售"
+      "catalog_section": "购物与零售",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Depop",
@@ -57442,10 +57448,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 7244b640",
       "source_sha256": "db325fc00860fa00f84a060a2c987eb4595bfa090f51ad3eb71c7f9d6e40a931",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Depop-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Depop-StoreCGC.png",
       "size": 512,
-      "catalog_section": "购物与零售"
+      "catalog_section": "购物与零售",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Amazon",
@@ -59299,10 +59306,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 447032c3",
       "source_sha256": "fdb93630ef5b86aa9308ca3de56f7c5ba3a79936fd7f0b0679364a3a758c2cf8",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/McDonaldsCN-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/McDonaldsCN-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "KFCCN",
@@ -59315,10 +59323,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 3ccbe2a3",
       "source_sha256": "89c8704509bf8ef358eb5f7375282a92aa08813939fff080ee6c3454a3e7d3c9",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/KFCCN-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/KFCCN-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "LuckinCoffee",
@@ -59331,10 +59340,11 @@
       "source_version": "官网常态品牌标志 · 素材 SHA-256 d38736f79153",
       "source_sha256": "d38736f79153c4e63d459a5d225567dfa08e15a37e95d39583ec60f2ebdd58a2",
       "method": "publisher-artwork-cgc-tile",
-      "treatment": "使用发行方常态鹿标，保留完整鹿角与官方配色，去除商店宣传条。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/LuckinCoffee-StoreCGC.png",
+      "treatment": "使用发行方常态鹿标，保留完整鹿角与官方配色，去除商店宣传条；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/LuckinCoffee-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "StarbucksCN",
@@ -59347,10 +59357,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 91abba08",
       "source_sha256": "b0b73835f2c32706aa65daecc0906a51715aa927c97bb990caede359b199ab38",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/StarbucksCN-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/StarbucksCN-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "DingdongMaicai",
@@ -59363,10 +59374,11 @@
       "source_version": "官网常态品牌标志 · 素材 SHA-256 922c3bf96b81",
       "source_sha256": "922c3bf96b8167f06415c6b0875103821f1bc49250d4903bcf28104a44faac6a",
       "method": "publisher-artwork-cgc-tile",
-      "treatment": "采用发行方的非活动品牌主标，未使用商店的季节主题素材；统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/DingdongMaicai-StoreCGC.png",
+      "treatment": "采用发行方的非活动品牌主标，未使用商店的季节主题素材；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/DingdongMaicai-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "PupuSupermarket",
@@ -59379,10 +59391,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 34b8d584",
       "source_sha256": "d76a68e7c92633f324ecf94dcac370d3323c6e330065ffed7abe35a513f8ff75",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/PupuSupermarket-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/PupuSupermarket-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "XiaoxiangMarket",
@@ -59395,10 +59408,11 @@
       "source_version": "官网常态品牌标志 · 素材 SHA-256 3359f2402130",
       "source_sha256": "3359f24021309b8eaf63bee88d158a1b0da2f4ef7795fde779c179d8ccf2f8bb",
       "method": "publisher-artwork-cgc-tile",
-      "treatment": "采用发行方的非活动品牌主标，未使用商店的季节主题素材；统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/XiaoxiangMarket-StoreCGC.png",
+      "treatment": "采用发行方的非活动品牌主标，未使用商店的季节主题素材；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/XiaoxiangMarket-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "58Tongcheng",
@@ -59411,10 +59425,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 f69c4c69",
       "source_sha256": "895ea269fe111a0f39af910de2d408fbdff5c74e16e2ecb72e04440a4e0a3d34",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/58Tongcheng-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/58Tongcheng-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Anjuke",
@@ -59427,10 +59442,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 07815fa0",
       "source_sha256": "a990e1761973205d9998258feb05d2ad38039962d2f27a5422a01a81fec3981c",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Anjuke-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Anjuke-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "MyVerizon",
@@ -59443,10 +59459,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 504c5298",
       "source_sha256": "864dd5bd57e3ff77a306d34033011eb2a26b679295a9f5cf1fc94757d68f43a3",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/MyVerizon-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MyVerizon-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "TLife",
@@ -59459,10 +59476,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 0082a776",
       "source_sha256": "8d55c0b171bff078ef24235fa4f62f260a0c9a21ff6eba0413e72ca810cbb37c",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/TLife-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/TLife-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Starlink",
@@ -59475,10 +59493,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 e39739f0",
       "source_sha256": "59dc6ce618cb23c143fd0262d83353b4239a5ff18ff4e01ccd0f81c2f32ae81a",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Starlink-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Starlink-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "MyATT",
@@ -59491,10 +59510,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 52af92c1",
       "source_sha256": "5d3258acad1db1c848d2319b32225190e7fd94592fff8a6d8fe3d77e2cda0bcf",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/MyATT-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MyATT-StoreCGC.png",
       "size": 512,
-      "catalog_section": "生活服务"
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "ChinaMobile",
@@ -61095,10 +61115,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 90b1d750",
       "source_sha256": "77719508017e18f65414c6fa68c1a4f00580d4e814894ffa2a7bf261f08b5378",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/CARInc-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/CARInc-StoreCGC.png",
       "size": 512,
-      "catalog_section": "交通与地图"
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "eHiCar",
@@ -61111,10 +61132,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 03333ac3",
       "source_sha256": "e1164d6574aaad085569ec4364494df81d2c8079deef9221f04c2ab6451fd121",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/367b8703fceed1262aa21e4d83c9460be7b54ec4/IconSet/Qure-Color-Apps/Icons/eHiCar-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/eHiCar-StoreCGC.png",
       "size": 512,
-      "catalog_section": "交通与地图"
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Huaxiaozhu",
@@ -61127,10 +61149,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 f19da71f",
       "source_sha256": "d05bc90e2e277e77c7cb300017d62240216d14f7ea8a83b023372885cf94b23f",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Huaxiaozhu-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Huaxiaozhu-StoreCGC.png",
       "size": 512,
-      "catalog_section": "交通与地图"
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "DidaChuxing",
@@ -61143,10 +61166,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 8fce521c",
       "source_sha256": "d0b0cfa14195efe99c8eea039715a48e40ec90a49656734e34c2577580810be4",
       "method": "store-artwork-cgc-tile",
-      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并统一圆角与可见尺寸。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/DidaChuxing-StoreCGC.png",
+      "treatment": "从国区正式版提取原有标志或字标，移除活动装饰或宣传副文案；保持核心识别色并；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/DidaChuxing-StoreCGC.png",
       "size": 512,
-      "catalog_section": "交通与地图"
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Waymo",
@@ -61159,10 +61183,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 6b9a441f",
       "source_sha256": "a4f3b517aa4ed10035ebd6983ed068ae14cd1a9a5215bc59c82de021e868dfdc",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Waymo-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Waymo-StoreCGC.png",
       "size": 512,
-      "catalog_section": "交通与地图"
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Lyft",
@@ -61878,10 +61903,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 07d3f3a4",
       "source_sha256": "dbaf53570c30dc6aa16bf10f9b46df80b76a8622d8405821c0dab1956e33ed5d",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/FlyDelta-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/FlyDelta-StoreCGC.png",
       "size": 512,
-      "catalog_section": "旅行与住宿"
+      "catalog_section": "旅行与住宿",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "UnitedAirlines",
@@ -61894,10 +61920,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 6b5d3a0b",
       "source_sha256": "651f5feb355877f9c4fdd9d5cacb1faf0de39fb1fbbf289dd0b5af96f68f15d0",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/UnitedAirlines-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/UnitedAirlines-StoreCGC.png",
       "size": 512,
-      "catalog_section": "旅行与住宿"
+      "catalog_section": "旅行与住宿",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "SouthwestAirlines",
@@ -61910,10 +61937,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 2eadccdf",
       "source_sha256": "732b1869a7338bd1101b118bc96be7c59e932e03bd7efa44594be761528e8372",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/SouthwestAirlines-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/SouthwestAirlines-StoreCGC.png",
       "size": 512,
-      "catalog_section": "旅行与住宿"
+      "catalog_section": "旅行与住宿",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "HiltonHonors",
@@ -61926,10 +61954,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 93724633",
       "source_sha256": "dad6a3793b54fb6076c5a07316001318bb6605966124f763aa11ffbcb4140959",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/HiltonHonors-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/HiltonHonors-StoreCGC.png",
       "size": 512,
-      "catalog_section": "旅行与住宿"
+      "catalog_section": "旅行与住宿",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "MarriottBonvoy",
@@ -61942,10 +61971,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 67d2808e",
       "source_sha256": "f793cf8f327957be1457146b7b84ebdf9bbc2b6d24510868c8c3fe50d392cbf2",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/MarriottBonvoy-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MarriottBonvoy-StoreCGC.png",
       "size": 512,
-      "catalog_section": "旅行与住宿"
+      "catalog_section": "旅行与住宿",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Agoda",
@@ -62921,10 +62951,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 86735571",
       "source_sha256": "532fd0c4dc4bcdbac4078eff77d075e3eee6f0438038eca5097b8ee43b37b4aa",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/GarminConnect-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/GarminConnect-StoreCGC.png",
       "size": 512,
-      "catalog_section": "运动与健康"
+      "catalog_section": "运动与健康",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Zepp",
@@ -64337,10 +64368,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 c439ec09",
       "source_sha256": "ac80d84105eb5114d125f615c77940382d12b7641a8b7792d409508300395c16",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/BankOfCommunications-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/BankOfCommunications-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "JDFinance",
@@ -64353,10 +64385,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 0ee36bd7",
       "source_sha256": "0541ccdb353b6511c6ca3f277fe60bfd2c98c9d3ed6d37e7822acd42921fa84c",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/JDFinance-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/JDFinance-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "CMBLife",
@@ -64369,10 +64402,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 e16e3afd",
       "source_sha256": "e24856241786ce2b2b33a66a717681367b559f332e7ccb39abc5e8df444e620c",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/CMBLife-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/CMBLife-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "PingAnPocketBank",
@@ -64385,10 +64419,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 f2e0c201",
       "source_sha256": "9b676924750949adc01b0a7ac3ca86bb5fdf418634792395e89e885801abed51",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/PingAnPocketBank-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/PingAnPocketBank-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "CapitalOneMobile",
@@ -64401,10 +64436,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 94a73a34",
       "source_sha256": "75d93dc88636d074d208e04758179e3c73955ebb883795801d02fdeee3895529",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/CapitalOneMobile-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/CapitalOneMobile-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "CitiMobile",
@@ -64417,10 +64453,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 df85a4e8",
       "source_sha256": "89123f37b9d9e62beb3b00c62efdc5fca4b1da0f14c40c6be9eb643573bc6d16",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/CitiMobile-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/CitiMobile-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "WellsFargoMobile",
@@ -64433,10 +64470,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 f691954e",
       "source_sha256": "292b12f1b4774a431631a50927dbd82c76426cd026a9e92fcbdd04550d023af4",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/WellsFargoMobile-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/WellsFargoMobile-StoreCGC.png",
       "size": 512,
-      "catalog_section": "金融与支付"
+      "catalog_section": "金融与支付",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "DigitalRMB",
@@ -65882,10 +65920,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 0daec1c8",
       "source_sha256": "383dd4a5c2b3687280fb5a827c63ee802be80071dada4da71c1e149de42fe2c7",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/GoveeHome-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/GoveeHome-StoreCGC.png",
       "size": 512,
-      "catalog_section": "智能家居与 NAS"
+      "catalog_section": "智能家居与 NAS",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "RingAlwaysHome",
@@ -65898,10 +65937,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 d26d41f2",
       "source_sha256": "b12a943a4cc9f583ab3caeae44b96d01881085c7634d39ecf9e043f6c75a9a6d",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/RingAlwaysHome-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/RingAlwaysHome-StoreCGC.png",
       "size": 512,
-      "catalog_section": "智能家居与 NAS"
+      "catalog_section": "智能家居与 NAS",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "DingXiangDoctor",
@@ -66048,10 +66088,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 9034f4ce",
       "source_sha256": "2312feab71ded14a84fbe0519980739519506cb107a88f106962f3433f8cb2f1",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Haodf-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Haodf-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "YijiaoManagement",
@@ -66064,10 +66105,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 13f5e8ac",
       "source_sha256": "277274e09cac99456eb5146c587e9aa485321b30804ff20816f0cdf7be83c442",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/YijiaoManagement-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/YijiaoManagement-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "AnytimeYuwell",
@@ -66080,10 +66122,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 a417593c",
       "source_sha256": "14e8e8f07a4cea6b24824ce62a503c1a1a971f813486c33c9ba18383bce2c01c",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/AnytimeYuwell-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/AnytimeYuwell-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "CVSHealth",
@@ -66096,10 +66139,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 ce6861df",
       "source_sha256": "f43bacbed286ee18419fd6e0a642a1686cfbbe84affaec9bebbf4d3169c821a8",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/CVSHealth-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/CVSHealth-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "Walgreens",
@@ -66112,10 +66156,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 3b1f6597",
       "source_sha256": "6acc2b3263cff5de1f2bc6882c48703c6a0da61b2403881a1fa8a54c1ef86514",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/Walgreens-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Walgreens-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "UnitedHealthcare",
@@ -66128,10 +66173,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 b78fee00",
       "source_sha256": "d9b662b3a1ecc1a66147827cdaa83270994712388ff74bc0cee2546f295066b5",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/UnitedHealthcare-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/UnitedHealthcare-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "TeladocHealth",
@@ -66144,10 +66190,11 @@
       "source_version": "美国区正式版 · 2026-12-14 · 素材 ddb8b990",
       "source_sha256": "cbaa3bdd56e4978fe7b69ed1ba9e697cfa30a24705a6dc8fd44e1c29df93d2a6",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/TeladocHealth-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/TeladocHealth-StoreCGC.png",
       "size": 512,
-      "catalog_section": "医学与科研"
+      "catalog_section": "医学与科研",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "GitLab",
@@ -66389,10 +66436,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 ae511150",
       "source_sha256": "03a8cd2321f5b9386689aab67e1ee073bf5d6bb6647d2ffa2df10cbadbb95d36",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/ChinaETax-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/ChinaETax-StoreCGC.png",
       "size": 512,
-      "catalog_section": "政务与公共服务"
+      "catalog_section": "政务与公共服务",
+      "layout_profile": "CGC-Round-464-R104"
     },
     {
       "app": "BYD",
@@ -66615,10 +66663,11 @@
       "source_version": "中国区正式版 · 2026-12-14 · 素材 ead5443d",
       "source_sha256": "fbbe197bf33876ee34a0ebdbac9b3c993447f96ffcec3de8fec643910b5e0b00",
       "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/69e57e4e108012091175c3f8bc5be4c5bb28ee8e/IconSet/Qure-Color-Apps/Icons/PingAnAutoOwner-StoreCGC.png",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/PingAnAutoOwner-StoreCGC.png",
       "size": 512,
-      "catalog_section": "智能汽车与充电"
+      "catalog_section": "智能汽车与充电",
+      "layout_profile": "CGC-Round-464-R104"
     }
   ],
   "vpn_expansion": {
