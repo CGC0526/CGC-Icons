@@ -192,12 +192,14 @@
       "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
     },
     "app:Muse from Meta": {
-      "fingerprint": "45d9e6ca9ee11e0d545bd423c88b99cbb71fd3b55d2137848362a461247c325c",
-      "status": "project-owned",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/MuseFromMeta.svg",
-      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/CN-US-TOP25-SOURCES.md",
+      "fingerprint": "d6a95ddca366aaeeeb04662271337dab82ce3956b705b68f377e5db34c3f8bb9",
+      "status": "provisional",
+      "source": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14",
+      "note": "用户明确确认其提供的图片有授权，并要求本项目精修后公开入库；不宣称第三方获得额外许可。品牌页只核对身份。"
     },
     "app:TikTok Pro – Events": {
       "fingerprint": "527510be59b79e679f355e54317f59152bc89ae949adba743b0e190d10c755f3",
@@ -318,6 +320,16 @@
       "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
+    },
+    "app:Grok Bot": {
+      "fingerprint": "514aa5d2dc17bbb6acf72749ff1c5dbbb1582e43911559a85496b1c59a632d84",
+      "status": "provisional",
+      "source": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
+      "reviewed_on": "2026-12-14",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14",
+      "note": "用户明确确认其提供的图片有授权，并要求本项目精修后公开入库；不宣称第三方获得额外许可。品牌页只核对身份。"
     }
   },
   "removals": {
