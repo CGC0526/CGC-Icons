@@ -267,16 +267,16 @@
     {
       "section": "Apple",
       "start": 1,
-      "end": 186,
-      "icons": 186,
-      "apps": 158,
+      "end": 187,
+      "icons": 187,
+      "apps": 159,
       "first": "Apple",
       "last": "数码测色计"
     },
     {
       "section": "Google",
-      "start": 187,
-      "end": 281,
+      "start": 188,
+      "end": 282,
       "icons": 95,
       "apps": 65,
       "first": "Google",
@@ -284,8 +284,8 @@
     },
     {
       "section": "Microsoft",
-      "start": 282,
-      "end": 398,
+      "start": 283,
+      "end": 399,
       "icons": 117,
       "apps": 47,
       "first": "Microsoft",
@@ -293,8 +293,8 @@
     },
     {
       "section": "通用策略图标",
-      "start": 399,
-      "end": 485,
+      "start": 400,
+      "end": 486,
       "icons": 87,
       "apps": 79,
       "first": "类别 · AI",
@@ -302,8 +302,8 @@
     },
     {
       "section": "地区与地图策略图标",
-      "start": 486,
-      "end": 524,
+      "start": 487,
+      "end": 525,
       "icons": 39,
       "apps": 39,
       "first": "世界地图 · Qure",
@@ -311,8 +311,8 @@
     },
     {
       "section": "网络服务商图标",
-      "start": 525,
-      "end": 626,
+      "start": 526,
+      "end": 627,
       "icons": 102,
       "apps": 92,
       "first": "TAG · Qure",
@@ -320,8 +320,8 @@
     },
     {
       "section": "趣味策略图标",
-      "start": 627,
-      "end": 642,
+      "start": 628,
+      "end": 643,
       "icons": 16,
       "apps": 16,
       "first": "Qure · Qure",
@@ -329,8 +329,8 @@
     },
     {
       "section": "AI",
-      "start": 643,
-      "end": 715,
+      "start": 644,
+      "end": 716,
       "icons": 73,
       "apps": 51,
       "first": "ChatGPT",
@@ -338,8 +338,8 @@
     },
     {
       "section": "社交与通讯",
-      "start": 716,
-      "end": 824,
+      "start": 717,
+      "end": 825,
       "icons": 109,
       "apps": 58,
       "first": "微信 WeChat",
@@ -347,8 +347,8 @@
     },
     {
       "section": "邮箱与会议",
-      "start": 825,
-      "end": 842,
+      "start": 826,
+      "end": 843,
       "icons": 18,
       "apps": 14,
       "first": "QQ 邮箱",
@@ -356,8 +356,8 @@
     },
     {
       "section": "办公与效率",
-      "start": 843,
-      "end": 911,
+      "start": 844,
+      "end": 912,
       "icons": 69,
       "apps": 59,
       "first": "WPS Office",
@@ -365,8 +365,8 @@
     },
     {
       "section": "浏览器与搜索",
-      "start": 912,
-      "end": 932,
+      "start": 913,
+      "end": 933,
       "icons": 21,
       "apps": 17,
       "first": "百度 Baidu",
@@ -374,8 +374,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 933,
-      "end": 948,
+      "start": 934,
+      "end": 949,
       "icons": 16,
       "apps": 14,
       "first": "Speedtest by Ookla",
@@ -383,8 +383,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 949,
-      "end": 968,
+      "start": 950,
+      "end": 969,
       "icons": 20,
       "apps": 16,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 969,
-      "end": 1052,
+      "start": 970,
+      "end": 1053,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1053,
-      "end": 1119,
+      "start": 1054,
+      "end": 1120,
       "icons": 67,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1120,
-      "end": 1263,
+      "start": 1121,
+      "end": 1264,
       "icons": 144,
       "apps": 83,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1264,
-      "end": 1318,
+      "start": 1265,
+      "end": 1319,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1319,
-      "end": 1374,
+      "start": 1320,
+      "end": 1375,
       "icons": 56,
       "apps": 48,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1375,
-      "end": 1399,
+      "start": 1376,
+      "end": 1400,
       "icons": 25,
       "apps": 24,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1400,
-      "end": 1449,
+      "start": 1401,
+      "end": 1450,
       "icons": 50,
       "apps": 46,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1450,
-      "end": 1507,
+      "start": 1451,
+      "end": 1508,
       "icons": 58,
       "apps": 47,
       "first": "淘宝 Taobao",
@@ -464,8 +464,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1508,
-      "end": 1572,
+      "start": 1509,
+      "end": 1573,
       "icons": 65,
       "apps": 60,
       "first": "美团 Meituan",
@@ -473,8 +473,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1573,
-      "end": 1601,
+      "start": 1574,
+      "end": 1602,
       "icons": 29,
       "apps": 27,
       "first": "高德地图 Amap",
@@ -482,8 +482,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1602,
-      "end": 1637,
+      "start": 1603,
+      "end": 1638,
       "icons": 36,
       "apps": 35,
       "first": "携程旅行",
@@ -491,8 +491,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1638,
-      "end": 1674,
+      "start": 1639,
+      "end": 1675,
       "icons": 37,
       "apps": 36,
       "first": "Keep 运动",
@@ -500,8 +500,8 @@
     },
     {
       "section": "天气",
-      "start": 1675,
-      "end": 1683,
+      "start": 1676,
+      "end": 1684,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,8 +509,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1684,
-      "end": 1734,
+      "start": 1685,
+      "end": 1735,
       "icons": 51,
       "apps": 46,
       "first": "支付宝 Alipay",
@@ -518,8 +518,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1735,
-      "end": 1742,
+      "start": 1736,
+      "end": 1743,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -527,8 +527,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 1743,
-      "end": 1750,
+      "start": 1744,
+      "end": 1751,
       "icons": 8,
       "apps": 8,
       "first": "米家 Mi Home",
@@ -536,8 +536,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 1751,
-      "end": 1763,
+      "start": 1752,
+      "end": 1764,
       "icons": 13,
       "apps": 13,
       "first": "丁香医生",
@@ -545,8 +545,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 1764,
-      "end": 1766,
+      "start": 1765,
+      "end": 1767,
       "icons": 3,
       "apps": 3,
       "first": "GitLab",
@@ -554,8 +554,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 1767,
-      "end": 1773,
+      "start": 1768,
+      "end": 1774,
       "icons": 7,
       "apps": 7,
       "first": "学信网",
@@ -563,8 +563,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 1774,
-      "end": 1781,
+      "start": 1775,
+      "end": 1782,
       "icons": 8,
       "apps": 8,
       "first": "比亚迪汽车",
@@ -1477,7 +1477,7 @@
         "version": "4.12"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-messages.png",
       "source": "https://apps.apple.com/us/app/id1146560473",
       "size": 512,
       "source_size_px": [
@@ -1485,7 +1485,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -1511,7 +1511,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleMessages.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleMessages.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/8d/32/fc8d32a0-86a7-83d8-7045-57b4b3e71a0b/messagesCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleHealth",
@@ -1580,7 +1587,7 @@
         "version": "5.4"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-watch.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-watch.png",
       "source": "https://apps.apple.com/us/app/id1069511734",
       "size": 512,
       "source_size_px": [
@@ -1588,7 +1595,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -1614,7 +1621,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWatch.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWatch.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-watch.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-watch.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/82/36/a0823696-693e-f0e4-bbd9-f57a46d1776c/watch.companionCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleShortcuts",
@@ -1838,6 +1852,35 @@
       "icon_id": "app-siri-qure-siri-classic"
     },
     {
+      "app": "Apple Intelligence",
+      "name": "Apple 智能 · 白底",
+      "group": "办公工具",
+      "region": "海外",
+      "style": "user-screenshot",
+      "source": "用户提供的 Apple 智能白底图标截图（仅使用底板图案）",
+      "method": "owner-screenshot-native-icon-crop",
+      "size": 512,
+      "brand_family": "Apple",
+      "source_size_px": [
+        180,
+        180
+      ],
+      "catalog_section": "Apple",
+      "icon_id": "app-apple-intelligence-white",
+      "reference_geometry": {
+        "mode": "whole-screenshot-isotropic-crop",
+        "plate_bounds": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "note": "按 180×180 截图底板整图等比输出；不移动、不单独缩放环形标志。"
+      },
+      "treatment": "沿用截图原白底、圆角、虹环颜色和主体留白；只清除图标外部手机背景，再整图等比缩放。不是对官方版本的识别声明。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/AppleIntelligence-White.png"
+    },
+    {
       "app": "AppleWallet",
       "name": "Apple 钱包",
       "region": "海外",
@@ -1855,7 +1898,7 @@
         "version": "6.11"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-wallet.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-wallet.png",
       "source": "https://apps.apple.com/us/app/id1160481993",
       "size": 512,
       "source_size_px": [
@@ -1863,7 +1906,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -1889,7 +1932,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWallet.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWallet.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-wallet.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-wallet.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/62/70/d5627022-54a9-0a77-03f0-bcdd4e86c8ac/walletCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "ApplePay",
@@ -1949,7 +1999,7 @@
         "page": "https://www.apple.com/apps/",
         "url": "https://www.apple.com/v/apps/f/images/overview/apps/tier1/chiclets/maps_chiclet__b825c0yhl64i_xlarge_2x.png"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-maps.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-maps.png",
       "source": "https://apps.apple.com/us/app/id915056765",
       "size": 512,
       "source_size_px": [
@@ -1957,7 +2007,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -1983,7 +2033,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleMaps.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleMaps.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-maps.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-maps.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/53/2e/98532ed4-879d-02f7-5021-84082f28593e/mapsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleMusic",
@@ -2137,7 +2194,7 @@
         "version": "5.12"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-find-my.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-find-my.png",
       "source": "https://apps.apple.com/us/app/id1514844621",
       "size": 512,
       "source_size_px": [
@@ -2145,7 +2202,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -2166,7 +2223,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFindMy.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFindMy.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-find-my.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-find-my.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleFindMy",
@@ -2299,7 +2363,7 @@
         "version": "2.8"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-weather.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-weather.png",
       "source": "https://apps.apple.com/us/app/id1069513131",
       "size": 512,
       "source_size_px": [
@@ -2307,7 +2371,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -2333,7 +2397,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWeather.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWeather.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-weather.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-weather.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/d6/cf/66d6cf2c-91a7-6c10-8bd6-54b2dc7b558e/weatherCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleCalendar",
@@ -2570,7 +2641,7 @@
         "version": "2.6"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-face-time.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-face-time.png",
       "source": "https://apps.apple.com/us/app/id1110145091",
       "size": 512,
       "source_size_px": [
@@ -2578,7 +2649,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -2604,7 +2675,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleFaceTime.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleFaceTime.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-face-time.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-face-time.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/05/6a/b1056a9b-6401-b268-31db-89e724d65054/facetimeCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleMail",
@@ -2727,7 +2805,7 @@
         "version": "1.5"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-passwords.png",
       "source": "https://apps.apple.com/us/app/id6473799789",
       "size": 512,
       "source_size_px": [
@@ -2735,7 +2813,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -2761,7 +2839,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePasswords.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePasswords.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/0b/aa/260baa30-47e3-7c3e-220f-9a3efff5728b/passwordsCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "ApplePasswords",
@@ -2884,7 +2969,7 @@
         "version": "1.12"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-contacts.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-contacts.png",
       "source": "https://apps.apple.com/us/app/id1069512615",
       "size": 512,
       "source_size_px": [
@@ -2892,7 +2977,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -2913,7 +2998,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleContacts.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleContacts.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-contacts.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-contacts.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/00/f5/db00f5fc-c446-f84c-29b9-1a46bb028ca6/contactsCalistoga-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleClock",
@@ -2982,7 +3074,7 @@
         "version": "2.7"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-calculator.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-calculator.png",
       "source": "https://apps.apple.com/us/app/id1069511488",
       "size": 512,
       "source_size_px": [
@@ -2990,7 +3082,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -3011,7 +3103,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCalculator.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCalculator.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-calculator.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-calculator.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleFinder",
@@ -3058,8 +3157,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id525463029",
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-podcasts.png",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-podcasts.png",
       "size": 512,
       "store_reference": {
         "page": "https://apps.apple.com/us/app/id525463029",
@@ -3107,7 +3206,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePodcasts.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePodcasts.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-podcasts.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-podcasts.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0a/f3/e80af3fc-6a6b-35c6-1931-272745ed02e7/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleTV",
@@ -3299,7 +3405,7 @@
       "group": "视频影音",
       "region": "海外",
       "style": "primary",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-qure-apple-fitness.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-fitness-qure-apple-fitness.png",
       "source": "https://apps.apple.com/us/app/id1208224953",
       "qure_reference": {
         "project": "Koolson/Qure",
@@ -3310,7 +3416,7 @@
       },
       "method": "official-apple-store-artwork",
       "size": 512,
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "brand_family": "Apple",
       "store_reference": {
         "page": "https://apps.apple.com/us/app/id1208224953",
@@ -3351,7 +3457,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFitness-qure-Apple-Fitness.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFitness-qure-Apple-Fitness.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-qure-apple-fitness.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-qure-apple-fitness.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/48/75/5b487566-14e4-804f-609b-1a57e7d69c78/fitnessCalistoga-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleFitness",
@@ -3768,7 +3881,7 @@
         "version": "8.17"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-books.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-books.png",
       "source": "https://apps.apple.com/us/app/id364709193",
       "size": 512,
       "source_size_px": [
@@ -3776,7 +3889,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -3802,7 +3915,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleBooks.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleBooks.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-books.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-books.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/33/db/5833dbdb-b7fd-4638-f028-dec268a4ab8b/booksCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleSupport",
@@ -3930,7 +4050,7 @@
         "version": "2.14"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-home.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-home.png",
       "source": "https://apps.apple.com/us/app/id1110145103",
       "size": 512,
       "source_size_px": [
@@ -3938,7 +4058,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -3959,7 +4079,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHome.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHome.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-home.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-home.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/9a/a1/959aa187-4f53-49d8-b416-2c09f4500ec1/homeCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleIPhoneMirroring",
@@ -6098,7 +6225,7 @@
         "version": "3.13.2"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-music-for-artists.png",
       "source": "https://apps.apple.com/us/app/id1366467972",
       "size": 512,
       "source_size_px": [
@@ -6106,7 +6233,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -6127,7 +6254,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/14/94/7e14947d-d1c8-f110-8dc5-9814ecc13000/AppIcon-0-1x_U007ephone-0-1-0-85-220-0.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleBeatsPill",
@@ -6333,7 +6467,7 @@
         "version": "4.0"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-logic-pro.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-logic-pro.png",
       "source": "https://apps.apple.com/us/app/id1615087040",
       "size": 512,
       "source_size_px": [
@@ -6341,7 +6475,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -6367,7 +6501,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleLogicPro.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleLogicPro.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-logic-pro.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-logic-pro.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/45/be/e745be65-c76f-32b9-34c4-ab4216234ac3/AppIcon-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220-0.png/1024x1024bb.png"
+      }
     },
     {
       "app": "AppleLogicRemote",
@@ -6573,7 +6714,7 @@
         "version": "5.0"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-pixelmator-pro.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-pixelmator-pro.png",
       "source": "https://apps.apple.com/us/app/id6746662575",
       "size": 512,
       "source_size_px": [
@@ -6581,7 +6722,7 @@
         1024
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理。 从 Apple App Store 同版 1024×1024 PNG 重新输出，保留官方高光、图案和颜色；保持原尺寸及留白，以 8 倍面积覆盖取样细化边缘；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -6607,7 +6748,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePixelmatorPro.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePixelmatorPro.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-pixelmator-pro.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-pixelmator-pro.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/70/80/0f7080d6-595f-99a0-cac6-33e026ccab0f/PixelmatorPro-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png"
+      }
     },
     {
       "app": "ApplePixelmatorClassic",
@@ -6676,7 +6824,7 @@
         "version": "3.4.15"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-photomator.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-photomator.png",
       "source": "https://apps.apple.com/us/app/id1444636541",
       "size": 512,
       "source_size_px": [
@@ -6684,7 +6832,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -6705,7 +6853,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotomator.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotomator.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-photomator.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-photomator.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/f1/e0/d6f1e04a-c39a-cacb-e84e-c6838878f65c/AppIcon-0-0-1x_U007epad-0-0-0-11-0-0-sRGB-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleSwiftPlayground",
@@ -7327,7 +7482,7 @@
         "version": "1.6"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-reality-composer.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-reality-composer.png",
       "source": "https://apps.apple.com/us/app/id1462358802",
       "size": 512,
       "source_size_px": [
@@ -7335,7 +7490,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用 Apple 当期公开原图；保持图案、内部材质与着色，只统一外部留白。外轮廓以统一圆角处理；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。；上一版固定链接继续保留。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -7356,7 +7511,14 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleRealityComposer.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleRealityComposer.png",
+      "reference_geometry": {
+        "reference_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-reality-composer.png",
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-reality-composer.png",
+        "mode": "official-canvas",
+        "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。",
+        "official_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ec/d6/d6/ecd6d609-3c53-043f-9e41-e9435020de80/AppIcon-1x_U007emarketing-0-0-0-7-0-0-P3-85-220-0.png/512x512bb.jpg"
+      }
     },
     {
       "app": "AppleImmersiveVideoUtility",
