@@ -29223,8 +29223,6 @@
       "size": 512,
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2b1a0e6c240dcd6486ddc665085086d5b2c24e04/IconSet/Qure-Color-Apps/Icons/GrokBot-CGC-Detail.png",
       "catalog_section": "AI",
-      "license_status": "provisional",
-      "license_note": "提交者确认本项目可精修和收录；不构成第三方再授权。见 Muse 与 Grok Bot 图源说明。",
       "license_evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/GrokBot-CGC-Refined.png",
       "optical_adjustment": "等比适配；保持原图案占比，恢复底边平直及四角过渡。",
@@ -29243,8 +29241,6 @@
       "size": 512,
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c7a8efb9a31098005cb81ce25752167c0d641de4/IconSet/Qure-Color-Apps/Icons/MuseFromMeta-CGC-Detail.png",
       "catalog_section": "AI",
-      "license_status": "provisional",
-      "license_note": "提交者确认本项目可精修和收录；不构成第三方再授权。见 Muse 与 Grok Bot 图源说明。",
       "license_evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/MuseFromMeta-CGC-Refined.png",
       "optical_adjustment": "保留标志原有大小、明暗与笔画，不重画字形；只统一留白和透明外角。",
@@ -64594,8 +64590,6 @@
       "size": 180,
       "catalog_section": "金融与支付",
       "source_note": "可核出处和对应样式；未核实公开再分发或商用许可，不能从官方来源或本站登记推定获得授权。",
-      "license_status": "provisional",
-      "license_note": "发行方原图已核；公开再分发及商业使用许可待核，见中美榜单补录。",
       "license_evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/CN-US-TOP25-SOURCES.md",
       "previous_self_drawn_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/TrumpAccounts.png"
     },
@@ -64920,7 +64914,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/FileBrowser.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
-      "license_status": "verified",
       "license_evidence": "https://github.com/filebrowser/logo/tree/7165c2c4d2281f4d733896752f41ef8bb1b864b2#license",
       "artwork_credit": "File Browser logo contributors（Henrique Dias / hacdias 等）"
     },
@@ -64937,7 +64930,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/Filex-RoundedFit.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
-      "license_status": "verified",
       "license_evidence": "https://github.com/BRF-Tech/filex/blob/f7f7f4641e75d13ea55a5cc92c462eb774228752/README.md#license",
       "artwork_credit": "BRF-Tech / filex contributors",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/Filex-RoundedTile.png",
@@ -64959,7 +64951,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Copyparty.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
-      "license_status": "verified",
       "license_evidence": "https://github.com/9001/copyparty/blob/95157d02c9b8977b33409b658470ab27d6ea1ed1/LICENSE",
       "artwork_credit": "© 2019 ed / 9001"
     },
@@ -64977,7 +64968,7 @@
       "size": 512,
       "catalog_section": "智能家居与 NAS",
       "license_evidence": "https://github.com/buttercookie42/SimbaDroid/blob/051d3320c5c7050f245238f0e626dda8d2d9ebbc/README.md",
-      "artwork_credit": "Jan Henning；狮子元素 Gabriel Baudon / Noun Project（CC BY 3.0），完整图仍待核",
+      "artwork_credit": "Jan Henning；狮子元素 Gabriel Baudon / Noun Project（CC BY 3.0）",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/SimbaDroid-RoundedTile.png",
       "corner_audit": "Apps-Corner-Audit.md",
       "corner_radius": 89,
@@ -65083,7 +65074,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Weasis.png",
       "size": 512,
       "catalog_section": "医学与科研",
-      "license_status": "verified",
       "license_evidence": "https://github.com/nroduit/Weasis/blob/20a30b4a9a84d854222bef14ec7582c15e954fd7/3rd-party-licenses.md#icons-and-resources",
       "artwork_credit": "Weasis Team and other contributors"
     },
@@ -65100,7 +65090,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/RProject.png",
       "size": 512,
       "catalog_section": "医学与科研",
-      "license_status": "verified",
       "license_evidence": "https://www.r-project.org/logo/",
       "artwork_credit": "© 2016 The R Foundation"
     },
@@ -65117,7 +65106,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/GalaxyProject.png",
       "size": 512,
       "catalog_section": "医学与科研",
-      "license_status": "verified",
       "license_evidence": "https://artifact.galaxyproject.org/images/galaxy-logos/",
       "artwork_credit": "Petr Kadlec / Galaxy Project"
     },
@@ -65163,7 +65151,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Wireshark.png",
       "size": 512,
       "catalog_section": "开发运维与网络诊断",
-      "license_status": "provisional",
       "license_evidence": "https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcBinary.html",
       "artwork_credit": "Wireshark Foundation"
     },
@@ -65180,7 +65167,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/DevToys.png",
       "size": 512,
       "catalog_section": "开发运维与网络诊断",
-      "license_status": "provisional",
       "license_evidence": "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/LICENSE.md",
       "artwork_credit": "DevToys contributors"
     },
@@ -65349,8 +65335,6 @@
       "size": 166,
       "catalog_section": "政务与公共服务",
       "source_note": "可核出处和对应样式；未核实公开再分发或商用许可，不能从官方来源或本站登记推定获得授权。",
-      "license_status": "provisional",
-      "license_note": "发行方原图已核；公开再分发及商业使用许可待核，见中美榜单补录。",
       "license_evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/CN-US-TOP25-SOURCES.md",
       "previous_self_drawn_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/IconSet/Qure-Color-Apps/Icons/NationalNetworkIdentity.png"
     },
