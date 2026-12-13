@@ -1,0 +1,128 @@
+{
+  "stable:youtube": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/YouTube.png",
+    "scale": 0.965,
+    "dx": 0,
+    "dy": 0,
+    "reason": "和同排影音策略比，宽的红色底形太贴近两侧；只等比略收，播放三角保留。"
+  },
+  "stable:telegram-x": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Telegram_X.png",
+    "scale": 1,
+    "dx": -0.0208,
+    "dy": 0.00695,
+    "reason": "纸飞机宽翼的视觉重心明显偏右；只向左少量移并微向下，保留上扬方向。"
+  },
+  "stable:wechat": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/WeChat.png",
+    "scale": 0.97,
+    "dx": 0,
+    "dy": 0,
+    "reason": "和 Telegram、Discord 双底并排核对，气泡对比强且旧图左右很紧，整体略收。"
+  },
+  "apps:app-apple-find-my-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
+    "scale": 1.1,
+    "dx": 0.00390625,
+    "dy": 0.0,
+    "reason": "与原底和 Qure 同款雷达并看，透明版从约 400 px 放至 440 px，保留四周留白。"
+  },
+  "apps:app-google-find-hub-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png",
+    "scale": 1.085,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "与 Find Hub 有底版和 Lens 同类透明图对照，略放四段彩色标记，保留中央镂空。"
+  },
+  "apps:app-microsoft-word-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png",
+    "scale": 1.105,
+    "dx": 0.001953125,
+    "dy": 0.0,
+    "reason": "与 Word 有底版、Excel 和 PowerPoint 同系列并看，略放较小的透明版，不拉伸笔画。"
+  },
+  "apps:app-one-drive": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/OneDrive.png",
+    "scale": 0.944,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "与 Qure OneDrive 和 iCloud 透明云并排，原云宽近贴边，等比略收，保留原渐变。"
+  },
+  "apps:app-microsoft-azure-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme-LibraryFit.png",
+    "scale": 1.13,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "与 Azure 有底版和 Qure 同款对照，把偏小的透明字形略放大，不改字体。"
+  },
+  "apps:app-we-com-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
+    "scale": 1.085,
+    "dx": -0.005859375,
+    "dy": -0.001953125,
+    "reason": "与企业微信有底版和同类消息气泡看齐，略放并校重心，保留开口和四色标。"
+  },
+  "apps:app-baidu-cloud-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme-LibraryFit.png",
+    "scale": 1.11,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "与百度智能云有底版、Google Cloud 和管理控制台并排，放大偏小的三色轮廓，不填中空。"
+  },
+  "apps:app-stash-transparent": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Stash-Transparent-LibraryFit.png",
+    "scale": 1.09,
+    "dx": 0.0,
+    "dy": -0.005859375,
+    "reason": "与 Stash 有底版及 OpenVPN、Proton 同类透明标志并看，略放三环，保留原镂空。"
+  },
+  "apps:app-ivpn-transparent": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent-LibraryFit.png",
+    "scale": 1.145,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "与 IVPN 有底版及同样细长的无底字标对照，将偏小字标等比放大，不改倾斜和字距。"
+  },
+  "apps:app-china-mobile-dual-theme": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
+    "scale": 1.13,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "与中国移动有底版和联通、电信的无底版本并排，略放主体，保留蓝绿线条间距。"
+  },
+  "apps:app-orz3-mini-s-slinks": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-SSlinks.png",
+    "scale": 1.038,
+    "dx": -0.001953125,
+    "dy": 0.0,
+    "reason": "同一波浪标识的紧邻 Qure 版本；原版透明主体高 453 px、同家族 Qure 高 474 px，等比适度放大至约 470 px，保持 Orz-3 的原色与轮廓。"
+  },
+  "apps:app-qure-color-catnet": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Catnet.png",
+    "scale": 0.978,
+    "dx": 0.01953125,
+    "dy": 0.0,
+    "reason": "与紧邻的 Orz-3 Catnet 并看，金色猫身视觉滞左；向右移少量，略收以给右侧尾部留出安全边距，不改品牌图形。"
+  },
+  "apps:app-qure-color-cellular": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Cellular.png",
+    "scale": 1,
+    "dx": -0.01953125,
+    "dy": -0.015625,
+    "reason": "与同组 Wi‑Fi／SSID 图并排时，右侧高柱让蜂窝信号整体偏右下。保留柱高和顺序，向左上作轻移。"
+  },
+  "apps:app-qure-color-lab": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Lab.png",
+    "scale": 1,
+    "dx": 0.0,
+    "dy": -0.01953125,
+    "reason": "和相邻技术／学术图比较，烧杯实色明显压在底部。微微上移，不动烧杯、液面或颜色。"
+  },
+  "apps:app-orz3-mini-nexitally": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Nexitally.png",
+    "scale": 1.05,
+    "dx": 0.0,
+    "dy": 0.0,
+    "reason": "同家在库已有 NACY；只放大 Orz-3 Nexitally 从 432 到约 454 px。NACY 定稿一字节不动，仍保留两个形态。"
+  }
+}
