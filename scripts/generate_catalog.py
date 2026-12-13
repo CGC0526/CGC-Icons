@@ -18,6 +18,7 @@ import sys
 import unicodedata
 
 import refresh_overview
+from catalog_identity import verify_policy, STABLE
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = "IconSet/Qure-Color-Apps/Sources.json"
@@ -103,7 +104,7 @@ def derive_sections(rows):
 
 
 def derive_vpn(rows, policy):
-    eligible = {row["name"]: row for row in rows if row["catalog_section"] == VPN_SECTION}
+    eligible = {row["icon_id"]: row for row in rows if row["catalog_section"] == VPN_SECTION}
     if not eligible:
         raise ValueError(f"{SOURCES}: expected category {VPN_SECTION!r}")
     exclusions = policy.get("vpn_category_exclusions")
@@ -112,20 +113,20 @@ def derive_vpn(rows, policy):
     excluded = set()
     for item in exclusions:
         if not isinstance(item, dict):
-            raise ValueError(f"{POLICY}: each VPN exclusion needs a name and reason")
-        name = nonempty_text(item.get("name"), f"{POLICY}: exclusion name")
+            raise ValueError(f"{POLICY}: each VPN exclusion needs an icon_id and reason")
+        name = nonempty_text(item.get("icon_id"), f"{POLICY}: exclusion icon_id")
         nonempty_text(item.get("reason"), f"{POLICY}: exclusion reason")
         if name not in eligible or name in excluded:
             raise ValueError(f"{POLICY}: stale or duplicate VPN exclusion {name!r}")
         excluded.add(name)
     remaining = {name: row for name, row in eligible.items() if name not in excluded}
 
-    order = policy.get("vpn_preferred_order")
+    order = policy.get("vpn_preferred_ids")
     if not isinstance(order, list):
-        raise ValueError(f"{POLICY}: expected vpn_preferred_order array")
+        raise ValueError(f"{POLICY}: expected vpn_preferred_ids array")
     ordered, warnings, seen = [], [], set()
     for raw in order:
-        name = nonempty_text(raw, f"{POLICY}: VPN preference name")
+        name = nonempty_text(raw, f"{POLICY}: VPN preference icon_id")
         if name in seen:
             raise ValueError(f"{POLICY}: duplicate VPN preference {name!r}")
         seen.add(name)
@@ -156,6 +157,7 @@ def plan(root):
     source = read_json(root, SOURCES)
     policy = read_json(root, POLICY)
     rows = validate_rows(source)
+    verify_policy(rows, policy, read_json(root, "Flags.json")["icons"], read_json(root, STABLE)["icons"])
     vpn, warnings = derive_vpn(rows, policy)
     sections = derive_sections(rows)
     updated = policy.get("apps_updated_on")

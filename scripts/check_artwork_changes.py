@@ -4,6 +4,7 @@ import argparse
 from datetime import date
 import hashlib
 import json
+import os
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
@@ -160,10 +161,29 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--base-ref",required=True)
     p.add_argument("--head-ref",default="HEAD")
+    p.add_argument("--network", action="store_true",
+                   help="verify changed pins online (also required in GitHub Actions)")
     a=p.parse_args()
     if not HEX.fullmatch(a.base_ref) or (a.head_ref!="HEAD" and not HEX.fullmatch(a.head_ref)):
         p.error("use complete commit hashes, or HEAD for --head-ref")
     root=Path(__file__).resolve().parents[1]
+    from catalog_identity import check_transition
+    try:
+        old_rows=json.loads(git(root,"show",f"{a.base_ref}:{APP}"))["icons"]
+        new_rows=json.loads(git(root,"show",f"{a.head_ref}:{APP}"))["icons"]
+        catalog_policy=json.loads(git(root,"show",f"{a.head_ref}:catalog-policy.json"))
+        check_transition(old_rows,new_rows,catalog_policy)
+    except ValueError as exc:
+        raise SystemExit(f"ICON ID: {exc}") from None
+    from restore_app_icon import SNAPSHOTS, verify_snapshot_transition
+    try:
+        old_snapshot = {"version": 1, "snapshots": []}
+        if git(root,"ls-tree",a.base_ref,"--",SNAPSHOTS).strip():
+            old_snapshot=json.loads(git(root,"show",f"{a.base_ref}:{SNAPSHOTS}"))
+        new_snapshot=json.loads(git(root,"show",f"{a.head_ref}:{SNAPSHOTS}"))
+        verify_snapshot_transition(old_snapshot,new_snapshot)
+    except (ValueError, subprocess.CalledProcessError) as exc:
+        raise SystemExit(f"SNAPSHOTS: {exc}") from None
     old,oldtree=snapshot(root,a.base_ref)
     new,newtree=snapshot(root,a.head_ref)
     policy=json.loads(git(root,"show",f"{a.head_ref}:{EVIDENCE}"))
@@ -173,6 +193,12 @@ def main():
     failures=validate(c,d,policy)
     if failures:
         raise SystemExit("\n".join(failures))
+    if a.network or os.environ.get("GITHUB_ACTIONS")=="true":
+        from check_release_links import verify_changed_links
+        count, failures=verify_changed_links(root,a.base_ref,a.head_ref)
+        if failures:
+            raise SystemExit("\n".join(failures))
+        print(f"Release links: {count} new/changed pinned PNG(s) verified against release bytes.")
     print(f"Artwork review: {len(c)} added/changed identities; {len(d)} removals with recorded approval.")
 
 

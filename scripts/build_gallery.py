@@ -2,13 +2,17 @@
 """Generate the website-only snapshot from the canonical catalog files.
 
 Snapshot schema v1: rows in each collection contain
-[name, URL index, app?, category?, style?, region?, per-icon aliases?].
-The stable mapping is indexed by the exact pinned URL, not by app name.
+[name, URL index, app?, category?, style?, region?, per-icon aliases?, icon_id?].
+Legacy stable matches use the exact pinned URL; stable_links is keyed by permanent icon_id.
 """
 import argparse
 import gzip
 import json
+import subprocess
 from pathlib import Path
+
+from catalog_identity import alias_projection, flag_id
+from restore_app_icon import validate_snapshot_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs/catalog.json"
@@ -50,7 +54,7 @@ def snapshot():
                     urls.append([prefix_ids[prefix], filename])
                 else:
                     urls.append(url)
-            record = {} if key == "flags" else by_url.get(url) or by_name.get(name, {})
+            record = {"icon_id":flag_id(row)} if key == "flags" else by_name.get(name) or by_url.get(url, {})
             record = {**record, **row}
             app = record.get("app")
             if app in (name, name.split(" · ")[0]):
@@ -59,18 +63,40 @@ def snapshot():
                             if record.get(k) is not None), None)
             category = record.get("catalog_section") or record.get("group")
             entry = [name, ids[url], app, category, record.get("style"),
-                     record.get("region"), optional_strings(aliases) or None]
+                     record.get("region"), optional_strings(aliases) or None, record.get("icon_id")]
             while len(entry) > 2 and not entry[-1]:
                 entry.pop()
             entries.append(entry)
     stable = {}
-    for row in load("stable")["icons"]:
+    stable_rows = load("stable")["icons"]
+    for row in stable_rows:
         pinned = row.get("pinned_url")
         target = row.get("url")
         if pinned in ids and isinstance(target, str) and target.startswith(REPO + "main/"):
             stable[str(ids[pinned])] = target.removeprefix(REPO + "main/")
+    policy = load("policy")
+    stable_ids = {row["id"]: row for row in stable_rows}
+    stable_links = {}
+    for identity, sid in policy["stable_links_by_id"].items():
+        row = stable_ids[sid]
+        stable_links[identity] = {k: row[k] for k in ("id", "path", "pinned_url")}
     return {"v": 1, "prefixes": prefixes, "urls": urls, "collections": collections,
-            "stable": stable, "aliases": load("policy").get("search_aliases", {})}
+            "stable": stable, "stable_links": stable_links, "aliases": alias_projection(meta, policy)}
+
+
+def check_snapshots():
+    path = "docs/catalog-snapshots.json"
+    local = ROOT / path
+    if local.is_file():
+        content = local.read_bytes()
+    else:
+        # The existing CI checkout may be sparse. Missing from the commit is an
+        # error; missing from the working tree alone is not.
+        try:
+            content = subprocess.check_output(["git", "show", f"HEAD:{path}"], cwd=ROOT)
+        except subprocess.CalledProcessError as exc:
+            raise ValueError(f"Missing {path}") from exc
+    validate_snapshot_manifest(json.loads(content))
 
 
 def main():
@@ -78,6 +104,10 @@ def main():
     parser.add_argument("--check", action="store_true",
                         help="exit nonzero if the checked-in gallery snapshot is stale")
     args = parser.parse_args()
+    try:
+        check_snapshots()
+    except (OSError, ValueError) as error:
+        parser.exit(1, f"Catalog snapshots: {error}\n")
     result = (json.dumps(snapshot(), ensure_ascii=False, separators=(",", ":"), allow_nan=False)
               + "\n").encode()
     if args.check:

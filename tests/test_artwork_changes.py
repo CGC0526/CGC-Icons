@@ -90,5 +90,15 @@ class ArtworkChanges(unittest.TestCase):
         self.assertEqual(changes(old,new,{"IconSet/a.png":"sha"},{"IconSet/a.png":"sha"}),({},{"app:A":"old"}))
 
 
+def load_tests(loader, suite, pattern):
+    # Keep focused identity, preflight and rollback tests in the existing PR
+    # workflow. Ordinary discovery already collects their test files separately.
+    if pattern == "test_artwork_changes.py":
+        suite.addTests(loader.loadTestsFromNames([
+            "test_catalog_identity", "test_release_links", "test_restore_app_icon"
+        ]))
+    return suite
+
+
 if __name__=="__main__":
     unittest.main()

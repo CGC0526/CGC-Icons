@@ -22,12 +22,12 @@
 
 **Surge**：复制 JSON 地址，在策略组的图标选择器中添加图标库。 **Loon**：点击表中对应的入口即可导入。
 
-[常用策略组图标](Stable/README.md) · [搜索图册源码](docs/index.html) · [更新日志](CHANGELOG.md)
+[常用策略组图标](Stable/README.md) · [在线搜索图册](https://cgc-icon-catalog.pristinegenet1.chatgpt.site/) · [更新日志](CHANGELOG.md)
 
 <details>
 <summary>使用与维护说明</summary>
 
-- 想保持图标外观不变，用带提交号的单图链接；想随精修更新，用稳定单图链接。
+- 分享当前图案选「固定版本」；想随维护更新，只对已登记的款选「跟随新版」。两者版本不同的，先在图册对照。三套常用导入地址不变；临时还原旧目录可在图册选固定版本快照。
 - VPN 专库是应用库的精选子集，不重复计入图标总数。
 - [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md) · [使用示例](docs/PUBLIC-EXAMPLES.md)
 
