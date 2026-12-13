@@ -1,27 +1,1280 @@
 {
-  "IconSet/Qure-Color-Apps/Icons/Weibo-original.png": {
-    "blob": "8aedcffbe6739ca3610cbff8b9dd67dcf93835e0",
-    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-original.png",
-    "source": "https://apps.apple.com/cn/app/id350962117"
+  "IconSet/Qure-Color-Apps/Icons/AdGuardVPN-Transparent.png": {
+    "blob": "0365e25406f9e201171da17556fb1dcca23475ab",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/AdGuardVPN-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/c2/35/90c23575-27bd-73ba-90bf-321bd59c0712/VPN-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
   },
-  "IconSet/Qure-Color-Apps/Icons/SiriAI-Glass.png": {
-    "blob": "45b6d14d1a82ca5e5ea1733a12f060addc61b70c",
-    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/40dd1900779d05253a6bf3dcbff645004068007b/IconSet/Qure-Color-Apps/Icons/SiriAI-Glass.png",
-    "source": "https://support.apple.com/en-us/105020"
+  "IconSet/Qure-Color-Apps/Icons/Airtable-Dual-Theme.png": {
+    "blob": "f528eb27355184455faa3450bc8927803eb769a3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Airtable-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/airtable.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
   },
-  "IconSet/Qure-Color-Apps/Icons/MicrosoftExcel-Dual-Theme.png": {
-    "blob": "14ff191089e361897cc1c25f6bb13911cf13da67",
-    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftExcel-Dual-Theme.png",
-    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6"
+  "IconSet/Qure-Color-Apps/Icons/Alipay-light.png": {
+    "blob": "909641d0325f06cef3220822a1c864ddd4a98a82",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Alipay-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/alipay.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
   },
-  "IconSet/Qure-Color-Apps/Icons/MicrosoftOnenote-Dual-Theme.png": {
-    "blob": "5bc00f7fb0240c887a7b6a57831762a70ee4a0fc",
-    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftOnenote-Dual-Theme.png",
-    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6"
+  "IconSet/Qure-Color-Apps/Icons/Alipay-original.png": {
+    "blob": "b55b9f99f77027e149b0b0f76f0584a4f6c19921",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Alipay-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/alipay.svg",
+    "source_manifest_commit": "16c585f3eb9b1d380e1f51e05d4c8c1aafd53f61"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Aliyun-Dual-Theme.png": {
+    "blob": "1d257150b655b2310cd6986f6ef132e96129c73d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Aliyun-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/aliyun.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Amazon-light.png": {
+    "blob": "f9a60020b7b909c63eec35f1f1c0de6f40cd2ca3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Amazon-light.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/amazon.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AmneziaVPN-Transparent.png": {
+    "blob": "d6330424dd30bbea24cae02e42c9a724992694c8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/AmneziaVPN-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/97/b9/8f97b992-f0e0-0d6a-e920-80d861d55e2a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppStore-Dual-Theme.png": {
+    "blob": "310bc3e239f6975de3191302cf8880e2600619df",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppStore-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/appstore.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Apple-original.png": {
+    "blob": "1c38209f35ccb5d26d0d85646f852adeacaac465",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Apple-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/apple.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleFaceTime-Dual-Theme.png": {
+    "blob": "5005584262e8f891a32268fbc4cb8adfc7ba56d3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFaceTime-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/05/6a/b1056a9b-6401-b268-31db-89e724d65054/facetimeCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-Letter.png": {
+    "blob": "56308988735931ec72800faa7f521bee42c9ed4b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-Letter.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B_Letter.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-classic.png": {
+    "blob": "20b4cd8c7e94df59745639db4f0be19a44c96df7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/AppleFitnessPlus-qure-Apple-Fitness-classic.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Apple_Fitness%2B.png",
+    "source_manifest_commit": "a4b6d070084431825192c088ca6ac02cf3e90c07"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png": {
+    "blob": "65d109cdda02ef2dd55e97a9c29e68cdc56786a9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleHealth-Dual-Theme.png",
+    "source": "https://apps.apple.com/us/app/id1242545199",
+    "source_manifest_commit": "370f85622d133dee22877dfee98fef681c85d4fb"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleMessages-Dual-Theme.png": {
+    "blob": "727771dbf15f2b61047c1302f329321c0e1a31f5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleMessages-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/8d/32/fc8d32a0-86a7-83d8-7045-57b4b3e71a0b/messagesCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleMusic-classic.png": {
+    "blob": "77287da12268074a59760ba1a5c2d5680e78c212",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/AppleMusic-classic.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/applemusic.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ApplePhone-Dual-Theme.png": {
+    "blob": "f27d7397158993e9dc24ee6b69ffcae61eb46488",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePhone-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/68/84/a36884f9-3c1d-7424-aa64-eb9523b99c33/phoneCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Audible-Dual-Theme.png": {
+    "blob": "d62ae0fd8666dcf2a7083d0e15678f9e86c1eae3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Audible-Dual-Theme.png",
+    "source": "https://thesvg.org/icons/audible/default.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Baidu-previous-frame.png": {
+    "blob": "9bd43daab6a7c5fb04a40dccb950f719261f2af1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Baidu-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/baidu.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/BaiduIME-store-tile.png": {
+    "blob": "1a79084ce27d61a9ec6b15e570510fa7b9695453",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduIME-store-tile.png",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/keyboard.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/BaiduNetdisk-white-tile.png": {
+    "blob": "0d9f9d4bd57b21f6cea9ebdf0e5652963de77611",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk-white-tile.png",
+    "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduNetDisk.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/BaiduTieba-store-tile.png": {
+    "blob": "ede94888bab4ba42bd284f74f4176996ec55691c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduTieba-store-tile.png",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/message-circle.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/BaiduTranslate-store-tile.png": {
+    "blob": "4a640af8d853e5636eda1feb3ed1977300015cbe",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/BaiduTranslate-store-tile.png",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/languages.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/BandLab-Dual-Theme.png": {
+    "blob": "4f02f84d2a41e3be615dc5f36cf6ae7e8c3e83a4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/BandLab-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/bandlab.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Behance-Dual-Theme.png": {
+    "blob": "59939560d7dc5a04f4239be46e22f66f887c02a5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Behance-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/behance.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Bluesky-Dual-Theme.png": {
+    "blob": "a539ecc3815163b4f3faa65a09761743e27faed8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Bluesky-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/bluesky.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Calendly-Dual-Theme.png": {
+    "blob": "10616c57b4cbb247cb666711a25130fb2b9820a3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Calendly-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/calendly.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Carrd-Dual-Theme.png": {
+    "blob": "30593b835e7a1f95faf201904485e6cfa1ac6b1e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Carrd-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/carrd.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Castbox-Dual-Theme.png": {
+    "blob": "c0fa06e9ba57a8784b606292bdedd1e89ec4d9e2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Castbox-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/castbox.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ChatGPT-previous-frame.png": {
+    "blob": "fed71a38bd91cc13818a9cddf9d59460baa51372",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ChatGPT-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/openai.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Chrome-store-tile.png": {
+    "blob": "1cd4aab605fd58da7946f71a721d3084a63ec3b0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Chrome-store-tile.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-chrome.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/CiscoSecureClient-Transparent.png": {
+    "blob": "7875b7e229e20ab1c2762150a7f5587ae954752f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CiscoSecureClient-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/cf/18/1acf182c-d4e4-bb87-858b-155e405bf137/SCIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ClashMi-Transparent.png": {
+    "blob": "d9ad48efdcd2610c1053ded1a17b360738a6c5f4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMi-Transparent.png",
+    "source": "https://raw.githubusercontent.com/KaringX/clashmi/e1d7749d9745c5c43e7ed75658c79a61d932aadc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ClashXMeta-Transparent.png": {
+    "blob": "ade375104703127384ebb7ffe042e996997dbd36",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashXMeta-Transparent.png",
+    "source": "https://raw.githubusercontent.com/MetaCubeX/ClashX.Meta/471b3e04153655374516b8589cacdb6db373d913/ClashX/Images.xcassets/AppIcon.appiconset/icon_512x512%402x.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Claude-light.png": {
+    "blob": "4b6333b15394db21c7bdea60b42b2994be8c23cc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/claude.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Claude-tile.png": {
+    "blob": "21a4ba6e2512e21074f074a1fe31b087a0fc8d40",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Claude-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/claude.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Clockify-Dual-Theme.png": {
+    "blob": "78251cfb96f32a30e8abb5a494a5ea6056f1f37e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Clockify-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/clockify.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/CloudflareOneAgent-Transparent.png": {
+    "blob": "bd2d67b19523a1c2d8f26b8cc530b79257b26dd6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CloudflareOneAgent-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/73/24/1a7324f8-3cbf-c078-d8c9-8f5edd20c6fd/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/CloudflareWarp-Transparent.png": {
+    "blob": "f0f4a6f5e82b22637983d8a1f80c123f7ced8c4d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CloudflareWarp-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/f9/f1/d6f9f1f7-0417-3ab7-095d-2988dcc9a11b/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Copilot-light.png": {
+    "blob": "61936856ee46057936d862928c31af0ab1b1f9bd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Copilot-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/copilot-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Copilot-original.png": {
+    "blob": "796156fe93c59e085366f0fbd2512273342c839f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Copilot-original.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/copilot-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Coursera-Dual-Theme.png": {
+    "blob": "61f082759a7a1861ce4c63068fc8a62880252ec4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Coursera-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/coursera.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/CyberGhostVPN-Transparent.png": {
+    "blob": "ec78ec922f7aed5c09152fef79c2c022faa8f0c6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/CyberGhostVPN-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/58/51/e25851ec-359b-c4c7-c7ba-cae2967ecb61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/DeepSeek-light.png": {
+    "blob": "ba44c25fc4431444d2bc5af3ebb6d80791eeac28",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/DeepSeek-original.png": {
+    "blob": "917bffa7a31e37fc6693576ab5febf35f43dc1b2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DeepSeek-original.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/DeepSeek-store-tile.png": {
+    "blob": "be6f2a8fcb9d0826fb57446f0f932c2f20066cdb",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DeepSeek-store-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/deepseek-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/DiDi-store-tile.png": {
+    "blob": "b161faa52f8e3fed6b8a2d50ed78fad611e89578",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/DiDi-store-tile.png",
+    "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/DiDi.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Discord-tile.png": {
+    "blob": "0062671ded6c320a4a90408a41737aa2b8e71a04",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Discord-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/discord.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/DisneyPlus-deepblue.png": {
+    "blob": "588c7ce3cca17a4cca9b791a5eaad77def82740c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DisneyPlus-deepblue.png",
+    "source": "https://thesvg.org/icons/disneyplus/default.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/DisneyPlus-original.png": {
+    "blob": "4bfcac268c74478f8c2e791554fc535a0fe1868c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DisneyPlus-original.png",
+    "source": "https://thesvg.org/icons/disneyplus/default.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Doubao-tile.png": {
+    "blob": "9512459f89d05b9c069586a935a49717b4041448",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Doubao-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/doubao.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Douyin-original.png": {
+    "blob": "079cdffe301c1cae4cfbc587a57ee4f2939fbe52",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Douyin-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Douyin-tile.png": {
+    "blob": "137e3190533141966fa158ee7f166d3187a19432",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Douyin-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Duckduckgo-Dual-Theme.png": {
+    "blob": "2cd3550806af60e681031157e218b028449cbf28",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Duckduckgo-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/duckduckgo.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN-1.png": {
+    "blob": "20789ca7c830e9c90a755267622477e3bd83c9a0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ESPNPlus-qure-ESPN-1.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ESPN%2B_1.png",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Edge.png": {
+    "blob": "4716e969b5e68d69514ed836616debfd442f7728",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Edge.png",
+    "source": "https://thesvg.org/icons/edge/default.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Element-Dual-Theme.png": {
+    "blob": "fa6c9aa379cb141729b63e862daf000c59c0a8df",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Element-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/element.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ExpressVPN-Transparent.png": {
+    "blob": "40e48f9168d2b561c275f76b7312d7debdc083c9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ExpressVPN-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/09/7f/53097fec-0a7a-af15-f6fc-a44c95d11c83/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Facebook-minimal.png": {
+    "blob": "b87686017fe39b5de2891fa34bc693839f6b6cd2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Facebook-minimal.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/facebook.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Facebook-tile.png": {
+    "blob": "7e47425d1ef82eecf46e750346551652bf93e422",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Facebook-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/facebook.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Feishu-light.png": {
+    "blob": "982673db65c32daccd26f5b857d3abe8dc40ab24",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Feishu-light.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/lark.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Feishu-original.png": {
+    "blob": "79e4fee8c5bb54e6fa709dd1b999667d36cdad40",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Feishu-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/lark.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Figma-light.png": {
+    "blob": "9844acdf73dd8375e658f890213873564fd97cf9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Figma-light.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/figma.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Figma-original.png": {
+    "blob": "8fd55af3eda88a6d73c7dd8656bdf133366eae0a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Figma-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/figma.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Firefox-store-tile.png": {
+    "blob": "6d724f8f88bb722586e9b080496b2e33d160e93e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Firefox-store-tile.png",
+    "source": "https://thesvg.org/icons/firefox/default.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Flomo-Dual-Theme.png": {
+    "blob": "9a9f23a0ac3039773fdb793a007364ca82df147d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Flomo-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/d0/c9/7ad0c90e-e6d6-9dcd-8dc5-72bd18d98e34/AppIcon26-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Foodpanda-Dual-Theme.png": {
+    "blob": "b4932d62c415e3bf3ab49145c6a508f514b37c41",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Foodpanda-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/foodpanda.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/FortiClientVPN-Transparent.png": {
+    "blob": "b4ceb323d9dd67a230673146e31407599d9c27a8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/FortiClientVPN-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/56/02/6f56027e-6787-8e9e-11a1-827d3f443b7d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gemini-light.png": {
+    "blob": "fe8520c8f361a8d866ea01279b1d41dde8531f33",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gemini-original.png": {
+    "blob": "35d643d6b5de8fbc6f0eee41ca4fb4b643cdfec0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Gemini-original.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gemini-store-tile.png": {
+    "blob": "29f7c2b0aeba9f3ba22e3614949c5618d0f7a733",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gemini-store-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gemini-tile.png": {
+    "blob": "5f670af352f68c127e8513002eac93c6efbbe3d1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Gemini-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/gemini.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Geminicli-Dual-Theme.png": {
+    "blob": "1e0b3630cfda665e1029f0bf57fa2a0cfeb8b1bf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Geminicli-Dual-Theme.png",
+    "source": "https://geminicli.com/_astro/icon.Bo4M5sF3.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GitHub-previous-frame.png": {
+    "blob": "4b68607ecf0efa0e1ae5e45178ef34230c0230fc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GitHub-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GitHub-tile.png": {
+    "blob": "1ad3fd98ecae935f2ef4ffb3bc927a72229cbf6e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/GitHub-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gmail-light.png": {
+    "blob": "51f85333fa42148e0712168f99b457c08e679089",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/gmail.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gmail-original.png": {
+    "blob": "a9682fc2cf4f88f0dcc4bb09b1b09947e4a7ae6f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Gmail-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/gmail.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Gmail-store-tile.png": {
+    "blob": "8b81250521b0b450dc4d17959dc4c63aa26d67b8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-store-tile.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/gmail.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Google-original.png": {
+    "blob": "4d3159a9b53b2e83ae8dac22d106a57f942306f9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Google-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Google-store-tile.png": {
+    "blob": "9ee84d3453650f96100a42a1ba22f9d11047c8c5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Google-store-tile.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Google-tile.png": {
+    "blob": "b6c06a240d1f27ba7fc6de691001bca48806b0e4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Google-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/google.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleAnalytics-Dual-Theme.png": {
+    "blob": "4f54685f6f1eb7ffcca7814fc0155030bd00d0bf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleAnalytics-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-analytics.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleContacts-Dual-Theme.png": {
+    "blob": "e34f9153b4f29fc452a23c282ea01f634fb65e1d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleContacts-Dual-Theme.png",
+    "source": "https://play-lh.googleusercontent.com/Ojx9mA-MvK6RMsiLR9RqNuXldBBlFLGCBakylruyouG9L4GDadjgO4-T9CpbHpo4N7Y7YshMkcgdtPH48YFgSw=s512",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleDrive-store-white-tile.png": {
+    "blob": "95813f48c5259326bad80447b3de0968508e65f5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleDrive-store-white-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googledrive.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleForms-Dual-Theme.png": {
+    "blob": "2dff40047b7c68a2dc8582d43249f17d341438d4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleForms-Dual-Theme.png",
+    "source": "https://thesvg.org/icons/google-forms-2026/default.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleMaps-original.png": {
+    "blob": "09e6264393ae133e5766ab6cfa3ebb94952239ca",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GoogleMaps-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleMaps-store-white-tile.png": {
+    "blob": "c158dbe1716d4ac71545d006f49bc31a22e9f207",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleMaps-store-white-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleMaps-tile.png": {
+    "blob": "c0fe9c39ed5987545c12abd069e5b00ecc7674fe",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/GoogleMaps-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlemaps.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleMessages-Dual-Theme.png": {
+    "blob": "34dd572895adbc8013c90fc435c169c0034d43f6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleMessages-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-messages.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-Dual-Theme.png": {
+    "blob": "7c1395e565dfce4473db0a89226dc432ed9c5715",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleOpinionRewards-Dual-Theme.png",
+    "source": "https://play-lh.googleusercontent.com/aEgrhfirdM9TIE4e2oIjLBoEzcXZHTlQPI8gtmXAb4SByvOidO_Aqss5-KqTYjv1rk1vmS2Q1IdnU6SHT4BQ=s512",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GooglePhone-Dual-Theme.png": {
+    "blob": "0430120f7efd2d8fec102e78bd1adbefb12fcfde",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GooglePhone-Dual-Theme.png",
+    "source": "https://play-lh.googleusercontent.com/Q8H3qzqdVjWtyUGYAK6DoDJBYbtSmfmnIPfB5mRKRq01aWiIVRIxvlgDx6mbvkzanEczMTWL_7Ak0sLwe5GCEA=s512",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GooglePhotos-store-white-tile.png": {
+    "blob": "a87146af20dfe4b8f0e5597443b642a3e829f67a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GooglePhotos-store-white-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googlephotos.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleTranslate-previous-frame.png": {
+    "blob": "71919ed291b967f1ad54ab46c8e41ce447d1f60b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/GoogleTranslate-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/googletranslate.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleVoice-Dual-Theme.png": {
+    "blob": "798973762926bd990db986e7e87ef0c9a4dfdcee",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleVoice-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/google-voice.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Grok-light.png": {
+    "blob": "0211a33caa0a6f24501fc052c114b7576212dccd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/grok.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Grok-minimal.png": {
+    "blob": "b487105278d0e571a194d671beac03c5663fe49c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Grok-minimal.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/grok.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Groupme-Dual-Theme.png": {
+    "blob": "bac08b96a4a4b744bb8f9025cca1c45bcf27e708",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Groupme-Dual-Theme.png",
+    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Happ-Transparent.png": {
+    "blob": "fbe4fde9c387100a22b48fc707f199e3a5a157c4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Happ-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ad/3e/52ad3ef0-e7a1-5956-8aae-80a659137245/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Huazhu-Dual-Theme.png": {
+    "blob": "875a3b71d3a8f55c23f469eef672e953033c0e35",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Huazhu-Dual-Theme.png",
+    "source": "https://apps.apple.com/cn/app/id556808349",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/IPVanish-Transparent.png": {
+    "blob": "7e3301ee1275ea6c3ae9db52ccf41da5984c7489",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/IPVanish-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/02/8d/fa028d19-b56b-8aa8-be99-9e3a83e6813f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ITVX-qure-ITV-1.png": {
+    "blob": "dd08b6dac5e529435db2a9ce197106da81873d86",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/ITVX-qure-ITV-1.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ITV_1.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Instagram-store-tile.png": {
+    "blob": "03ce54c03278b2a7292621b6a082896da056caee",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Instagram-store-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/instagram.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Joplin-Dual-Theme.png": {
+    "blob": "d724805bd4f2c7b0909f2467dba69604be18c23b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Joplin-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/joplin.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Karing-Transparent.png": {
+    "blob": "205574d39e565ae90d78f2b7cdc460d4088ea7c4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Karing-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/7a/93/5a7a93f2-4ea6-c893-260c-82a91c333f92/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Kimi-light.png": {
+    "blob": "4d244e14243cf622a5ee609d21832a85288e5bf7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Kimi-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Kimi-original.png": {
+    "blob": "4c40029d25f45205ffe73c69d5c47b2a8885f7f4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Kimi-original.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi-color.svg",
+    "source_manifest_commit": "0e4b2dddc986dabfbf7db2b4fd905d1b8a5db734"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Kimi-tile.png": {
+    "blob": "1d67c9eec8a7f417c9a19924d10fd44d3c7e6808",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1d1dbc3a58d25a24a510e2604053dffa303cc08/IconSet/Qure-Color-Apps/Icons/Kimi-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/kimi.svg",
+    "source_manifest_commit": "3416bf0c4165ac5f197b28970b1352805a8b060c"
+  },
+  "IconSet/Qure-Color-Apps/Icons/LINE-minimal.png": {
+    "blob": "8721480ea22504d5261b859e0098831895817f59",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/LINE-minimal.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/line.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Languagetool-Dual-Theme.png": {
+    "blob": "0ba2f9d250b6335b5c85503a3cb38abebc4bf028",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Languagetool-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/languagetool.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Lianjia-Dual-Theme.png": {
+    "blob": "4131548e7d8fdedbdde30cecd4347ccbc8a1a7a3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Lianjia-Dual-Theme.png",
+    "source": "https://apps.apple.com/cn/app/id405882753",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Linear-Dual-Theme.png": {
+    "blob": "f466a7314747d6d1a84a6cb8055266973d32b4fe",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Linear-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/linear.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/LinkedIn-store-tile.png": {
+    "blob": "9e4b1b4a072a9998dd9d05c2b6a2ad773b5b6877",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/LinkedIn-store-tile.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/linkedin.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Loom-Dual-Theme.png": {
+    "blob": "6e5f0a3203a9aa3b6962860b31bd52a57db5a395",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Loom-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/loom.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Lyft-Dual-Theme.png": {
+    "blob": "c184ed628208f928b3934a06654567c0ffcd2c61",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Lyft-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/lyft.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Mattermost-Dual-Theme.png": {
+    "blob": "1b633413e45ce78ce97365d4c6ef21212b450b52",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Mattermost-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/mattermost.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MeituDesign-Dual-Theme.png": {
+    "blob": "a737a3b4b6ef3d97a0efa3dab9307e7682e1f28c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MeituDesign-Dual-Theme.png",
+    "source": "https://apps.apple.com/cn/app/id875654777",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MeituanDelivery-previous-frame.png": {
+    "blob": "605a413af583fca58d47f743ac5023cc67db416e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/MeituanDelivery-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/MeituanTakeaway.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
   },
   "IconSet/Qure-Color-Apps/Icons/Messenger-Dual-Theme.png": {
     "blob": "217791afb64f0d4fca5c4e59c8bc6a389493af04",
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Messenger-Dual-Theme.png",
-    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/messenger.svg"
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/messenger.svg",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Messenger-store-white-tile.png": {
+    "blob": "6c871d5acb9d4cf5367e06cfd4ea5037f75b3c51",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Messenger-store-white-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/messenger.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MicrosoftExcel-Dual-Theme.png": {
+    "blob": "14ff191089e361897cc1c25f6bb13911cf13da67",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftExcel-Dual-Theme.png",
+    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MicrosoftOnenote-Dual-Theme.png": {
+    "blob": "5bc00f7fb0240c887a7b6a57831762a70ee4a0fc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/MicrosoftOnenote-Dual-Theme.png",
+    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MihomoParty-Transparent.png": {
+    "blob": "5ea94106685a00d0faecbe0356b88af74cb3768c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/MihomoParty-Transparent.png",
+    "source": "https://raw.githubusercontent.com/mihomo-party-org/clash-party/052b111868ddfa2cab3d56b8041a1a5e6291d12e/build/icon.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Mistral.png": {
+    "blob": "b6359f49507abe0434cc4e3a8395de3332d97482",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Mistral.png",
+    "source": "https://thesvg.org/icons/mistral/color.svg",
+    "source_manifest_commit": "e2c0f658030a71f51cdb4c8fbf24e6929d779a38"
+  },
+  "IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid-Transparent.png": {
+    "blob": "4d418745288773952fd27f536ba84c68c09a60cb",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/NekoBoxAndroid-Transparent.png",
+    "source": "https://raw.githubusercontent.com/MatsuriDayo/NekoBoxForAndroid/5768494d8ae3c74a057bb6d46c0f8dc071b0d821/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/NetEaseMusic-tile.png": {
+    "blob": "e133d48e17e1601951135489f0d9ead132269bb4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/NetEaseMusic-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/neteasecloudmusic.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Netflix-original.png": {
+    "blob": "735608822e065ce6403f827d8869deffe22a514b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Netflix-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/netflix.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Netflix-previous-frame.png": {
+    "blob": "f844572a499fb8ddbd1549cb4c093be036df4b1f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Netflix-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/netflix.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Netflix-tile.png": {
+    "blob": "7ed99e36889bd5beefacdc9d824d211b8611e1f3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Netflix-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/netflix.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/NordVPN-Transparent.png": {
+    "blob": "803859fa73bc5b586a835cad80914fedb8774490",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/NordVPN-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/6d/89/e36d8956-50bc-c72c-acba-8c12bb69db66/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Notion-light.png": {
+    "blob": "04d3ebaf142f82951a4736c990853147f8edb1f2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/notion.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Notion-previous-frame.png": {
+    "blob": "354ab880d6c04a0272d7417fd332e596824cfcef",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Notion-previous-frame.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/notion.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Nutstore-Dual-Theme.png": {
+    "blob": "7dbffb2dc55ab80452c19ff6ca4e9dc8a89eb049",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Nutstore-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/bf/39/a3bf392e-dd82-f88a-ce01-8c90298bf096/AppIconLiquid-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/OneDrive-store-tile.png": {
+    "blob": "3e302643796157ab2971deb33be2971786d0b0b7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/OneDrive-store-tile.png",
+    "source": "https://thesvg.org/icons/microsoft-onedrive/default.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/OpenWebui-Dual-Theme.png": {
+    "blob": "6a6876b1d17794ce90c24a184692fa4ea7e6522a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/OpenWebui-Dual-Theme.png",
+    "source": "https://thesvg.org/icons/openwebui/mono.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/OutlineClient-Transparent.png": {
+    "blob": "e568cff20467f59c2fac3e99c4c8db0f257618f9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OutlineClient-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c7/bf/02c7bf3d-cf69-f27a-3a14-b607c4f56b04/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Overcast-Dual-Theme.png": {
+    "blob": "ea17c4bb35d8f8c9876c8a31f178411b0abcdf11",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Overcast-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/overcast.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ParamountPlus-Dual-Theme.png": {
+    "blob": "6f07b7f08037b7ac0f880f8e0c4ac70f55d1bf68",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ParamountPlus-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/paramount-plus.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Pinterest-store-tile.png": {
+    "blob": "75c811126910e1087856a68c93816ba68339dfcd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Pinterest-store-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/pinterest.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/PlayStation-light.png": {
+    "blob": "f71a99e13d026f9ea958bc143c712f759264fd16",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PlayStation-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/playstation.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Potatso-Transparent.png": {
+    "blob": "ec281fc57338643e916f165eb6e4b48210ab8748",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Potatso-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/2e/d7/ed2ed78c-023b-90af-1743-2491ab8784db/PoAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/PrimeVideo-light.png": {
+    "blob": "601590e643b1239313800310e8984d2480410b2e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/PrimeVideo-light.png",
+    "source": "https://thesvg.org/icons/prime-video/default.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ProtonMail-store-white-tile.png": {
+    "blob": "5f33bba8ddcd96c5b83a48533dd15ce34e296512",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/ProtonMail-store-white-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/protonmail.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Psiphon-Transparent.png": {
+    "blob": "838094ce74b184a26ab0f71f45559caca067911c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Psiphon-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/cc/dc/6bccdc2e-352e-2b07-c78f-de5e3d33cbeb/Psiphon-Apple-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QQ-original.png": {
+    "blob": "5ebc8c926c5610bcddce235e8f01dc70b3b97419",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/QQ-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qq.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QQ-store-tile.png": {
+    "blob": "120c18213ad10039c6a101f93e7bfd37803aa25b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/QQ-store-tile.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qq.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QQ-tile.png": {
+    "blob": "1887fc8701d393a3e474ffba834748ac8ea092bc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/QQ-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/qq.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QQMusic-Dual-Theme.png": {
+    "blob": "93ae74c959d44307d543de069a9bf28836e5d616",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/QQMusic-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/3d/45/2a3d45c5-29ee-eb11-9360-ac7b7839df9d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QuantumultX-Transparent.png": {
+    "blob": "f2cf4e6a9d8859075b93212f2964fe8a1f667fd5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/QuantumultX-Transparent.png",
+    "source": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Quark-store-tile.png": {
+    "blob": "bace1023e7c1461a8b62de15e51cf824ff8b31f3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Quark-store-tile.png",
+    "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/QuarkBrowser.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Quizlet-Dual-Theme.png": {
+    "blob": "d8251687fb892fc14a1da874fc48b2d8ccc25078",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Quizlet-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/quizlet.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Qwen-light.png": {
+    "blob": "98cbfa6fd208a0a21d8bcd5d9c96d67d35a9faaa",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Qwen-light.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/qwen-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/REDnote-light.png": {
+    "blob": "cea981e54651c911de9702378c73a0ae68e3199f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/REDnote-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/xiaohongshu.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/REDnote-original.png": {
+    "blob": "0532aa976510f163f848460964b353c425e5fb4a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/REDnote-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/xiaohongshu.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Reddit-minimal.png": {
+    "blob": "74c56f7034e15e555eb8ba502c6cc3ca58c3d3d6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Reddit-minimal.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/reddit.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Shadowrocket-Transparent.png": {
+    "blob": "d6883aa157b4600c8bf81d330403c1c92a20abc9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Shadowrocket-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/02/4f4c0272-2fe6-777f-be0e-f4fe43c30ce4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Shortcut-Dual-Theme.png": {
+    "blob": "6b7d7637d7b4d025dbddf62b664efd016b61d0d4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Shortcut-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/shortcut.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Signal-Dual-Theme.png": {
+    "blob": "736e3db8451e02377491032ad22815e6b37606fb",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Signal-Dual-Theme.png",
+    "source": "https://signal.org/brand/",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/SingBox-Transparent.png": {
+    "blob": "258a6d03c50df357f46ca0fc1f12d7f0ecb052f8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/SingBox-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/e2/18/4ee21841-6be3-d054-9fc8-f9963d09780b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/SiriAI-Glass.png": {
+    "blob": "45b6d14d1a82ca5e5ea1733a12f060addc61b70c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/40dd1900779d05253a6bf3dcbff645004068007b/IconSet/Qure-Color-Apps/Icons/SiriAI-Glass.png",
+    "source": "https://support.apple.com/en-us/105020",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Slack-light.png": {
+    "blob": "6a0edf1fb00618e5a153b89a65acdd8b6c4c1b9b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-light.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Slack-original.png": {
+    "blob": "9598064ed844842d28056aac760e59b293f182ad",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Slack-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Slack-store-tile.png": {
+    "blob": "b155f68303ecf6d325a817c3a617e5dcb75d69ab",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Slack-store-tile.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/slack.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Snapchat-minimal.png": {
+    "blob": "b359eab558d6f56010a13efb38eac097f1890b3a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Snapchat-minimal.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/snapchat.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Snapchat-tile.png": {
+    "blob": "c3936b280847bd8562b1a2722295e640b14ed74e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Snapchat-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/snapchat.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Spotify-light.png": {
+    "blob": "546b874465c75c8f5d6edb0f860a49c355424550",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/spotify.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/SpringAirlines-Dual-Theme.png": {
+    "blob": "fff55b9823782e0452e6e5fae3ef64f7acd0ce9b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/SpringAirlines-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/41/b7/7f41b7a9-eedb-dacd-c00c-b8c2207bdb2a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Steam-tile.png": {
+    "blob": "ea3e7b8558c1b5dd0a9374871edd7c8ee01d6749",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Steam-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/steam.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Strava-Dual-Theme.png": {
+    "blob": "e47e763c360278fd9987a22a3fa6b782269f80a0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Strava-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/strava.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Substack-Dual-Theme.png": {
+    "blob": "939d31c011548e590f5e6cc5356023897f191359",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Substack-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/substack.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surfshark-Transparent.png": {
+    "blob": "af713042b31fa7b7d64242272dfbb125abc4319e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Surfshark-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/2a/53/4d2a53e6-e638-52a3-d8e3-2c40bcbdb9aa/iOS_AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Arctic-Transparent.png": {
+    "blob": "2467369ea2ce5c8f385354f4bd67b29f4950f65f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Arctic-Transparent.png",
+    "source": "https://www.nssurge.com/surge-ios-6/index.html",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Dark-Transparent.png": {
+    "blob": "e174175ce3693c14c0fb315d112444c3344ec367",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Dark-Transparent.png",
+    "source": "https://www.nssurge.com/surge-ios-6/index.html",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Inky-Transparent.png": {
+    "blob": "d4eb0723bdaaa2177644a07bd6bb308e735369bd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Inky-Transparent.png",
+    "source": "https://www.nssurge.com/surge-ios-6/index.html",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Pulse-Transparent.png": {
+    "blob": "d713dfcd90f37dab3c89e1b274847de6f998100a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Pulse-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Surge-Sapphire-Transparent.png": {
+    "blob": "a6e34490fe5cc20702489eb17b077c1818c505e4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire-Transparent.png",
+    "source": "https://www.nssurge.com/surge-ios-6/index.html",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Swarm-Dual-Theme.png": {
+    "blob": "c5dc27836533b78e7132cae6c3e55abaddb71463",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Swarm-Dual-Theme.png",
+    "source": "https://thesvg.org/icons/swarm/default.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Tailscale-Transparent.png": {
+    "blob": "07ce8bd7f674858822f58afdd61e23eaa856da17",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Tailscale-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/eb/48/21eb480a-1232-57a7-3f4e-b7548e5911c0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Telegram-light.png": {
+    "blob": "8d2e140b7f3a0e5e9c51195ac636e68a6b9e7a50",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Telegram-original.png": {
+    "blob": "cc66cf42acd5719e44e9bdd309855b05f735cd20",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Telegram-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Telegram-store-tile.png": {
+    "blob": "603bd2e4a98358bf1237d6d545810fdee076aa3b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Telegram-store-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/telegram.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/TestFlight-light.png": {
+    "blob": "7730d99e77d4b9102e596e77f6770a2b693a71dc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TestFlight-light.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/testflight.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/TestFlight-original.png": {
+    "blob": "07fcedbc409e271e2e4bab7076c76f634bf599a6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TestFlight-original.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/testflight.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Things-Dual-Theme.png": {
+    "blob": "def0d46b3b068047b5fd4b08b476f46293ee799f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Things-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/things.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/TikTok-tile.png": {
+    "blob": "c75fae07ef2b628cac1361ae8d9d203a7774eb30",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/TikTok-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/VIVOMall-Dual-Theme.png": {
+    "blob": "dc1dfcd8cd2403e5099c2be48a1b59c6dfcaa2ba",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/VIVOMall-Dual-Theme.png",
+    "source": "https://apps.apple.com/cn/app/id1558604056",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Vector/AppShare.svg": {
+    "blob": "744a37eea8409d90eb08f5a32a177396751a13e0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/AppShare.svg",
+    "source": "https://www.sharess.app/favicon.svg",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Vector/BaiduNetdisk.svg": {
+    "blob": "bc3a90dd9db1dbccba4c62cfe0db0c2621f4c1a1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/BaiduNetdisk.svg",
+    "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/BaiduNetDisk.png",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Vector/GoogleScholar-qure-Scholar.svg": {
+    "blob": "07b2a5e233a12e013a1a5d6597ef0812a9a05a8e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/GoogleScholar-qure-Scholar.svg",
+    "source": "https://scholar.google.com/favicon.ico",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Vector/HuaweiAppGallery.svg": {
+    "blob": "450860f0233bbfe8bcfb7c42e9d2109ba60b2b0f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/HuaweiAppGallery.svg",
+    "source": "https://consumer.huawei.com/content/dam/huawei-partner-site/en/homepage/resources/whitepapers-gamefest-ebook/gamefest_ebook.pdf#page=1",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Vector/Microsoft.svg": {
+    "blob": "0c8d79368fc5e5c4f4eca36a0be05ba27e9f9e87",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/Microsoft.svg",
+    "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Vector/ObsStudio.svg": {
+    "blob": "400dad34451be32a186fc47963247530cb16a395",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/Vector/ObsStudio.svg",
+    "source": "https://raw.githubusercontent.com/obsproject/obs-studio/master/frontend/cmake/linux/icons/obs-logo-scalable.svg",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Viber-Dual-Theme.png": {
+    "blob": "6d0811d4d6851e9765ed9e4861dc8bd66873dc59",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Viber-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/viber.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/VivaldiBadge-Dual-Theme.png": {
+    "blob": "5bb687929944ac4e8156ecdc37a3d1cf69f56b98",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/VivaldiBadge-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/vivaldi.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WeChat-light.png": {
+    "blob": "d29e98651ae6ff06250986dc3dfc89ddb026dd5f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WeChat-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/wechat.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WeChatIME-Dual-Theme.png": {
+    "blob": "459321aac937d5dee64592699f9f914302afa8df",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/WeChatIME-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/7f/12/987f1238-f27b-d8b7-bca3-871ac8f0b5e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Webflow-Dual-Theme.png": {
+    "blob": "b397af5c3f2b67c5c1e5397665c9d2e756423c98",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Webflow-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/webflow.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Weibo-light.png": {
+    "blob": "221890480d01fc24aa94ade2c7754f5f5ad02f79",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-light.png",
+    "source": "https://apps.apple.com/cn/app/id350962117",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Weibo-original.png": {
+    "blob": "8aedcffbe6739ca3610cbff8b9dd67dcf93835e0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Weibo-original.png",
+    "source": "https://apps.apple.com/cn/app/id350962117",
+    "source_manifest_commit": "fe296d9afe1fb79c8cee307669a25b4f0027f621"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WhatsApp-light.png": {
+    "blob": "93f67826c7ea9b60511e43720c468b3a89fa2d62",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/WhatsApp-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/whatsapp.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WhatsApp-minimal.png": {
+    "blob": "78a83f62d9ab517bed8eb8d77c834b257c431b68",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/WhatsApp-minimal.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/whatsapp.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Windscribe-Transparent.png": {
+    "blob": "40fb7b7da60f2d4203f29e0f7b451251df11bd11",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Windscribe-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/ac/d7/30acd72c-1729-5486-10b1-e9f133d8a1cc/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WireGuard-Transparent.png": {
+    "blob": "30b6bc06ec007eee2d7ec2c000dd6815168c77d7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/WireGuard-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/dd/92/18dd9277-aed3-f744-453f-0a9cb9c66f0e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/XiaomiFitness-Dual-Theme.png": {
+    "blob": "f3f8149eff43949e285d3ea953ad1326de69c33b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/XiaomiFitness-Dual-Theme.png",
+    "source": "https://apps.apple.com/cn/app/id1493500777",
+    "source_manifest_commit": "5a034128e827e3a046fa9d0a4805cc1acb2dace3"
+  },
+  "IconSet/Qure-Color-Apps/Icons/YouTube-light.png": {
+    "blob": "1d4b7324243302dfc015f60ee1ca87443869ac07",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-light.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtube.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/YouTube-original.png": {
+    "blob": "a3002475609b764251f1ed4469eadadb64b21a59",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/YouTube-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtube.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/YouTube-store-tile.png": {
+    "blob": "365d7f19b8c478bfb22a4b476929c60e414957d4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTube-store-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtube.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/YouTubeMusic-store-tile.png": {
+    "blob": "cf642a8774c7212ad1c8958b35ecfdd4a195a1ac",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/YouTubeMusic-store-tile.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/youtubemusic.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Youku-store-tile.png": {
+    "blob": "0bed54620298efad097db204dd17e8a9b4016ef3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Youku-store-tile.png",
+    "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/YoukuVideo.png",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Yuanbao-original.png": {
+    "blob": "a7b168f78180bc324c451559d71f64819085f23b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Yuanbao-original.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/yuanbao-color.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Yuanbao-tile.png": {
+    "blob": "ac7eeebae292d79218d1a6a68cbdc4a9636a7b80",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Yuanbao-tile.png",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/yuanbao.svg",
+    "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ZeroTier-Transparent.png": {
+    "blob": "a37ad4f4f4d28c99c7b0262433ec23181df55dfa",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ZeroTier-Transparent.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/89/62/8c896223-0adf-3733-79c3-8903de0268ce/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/1024x1024bb.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Zhihu-original.png": {
+    "blob": "faf30f3d7092ac5b8f8258c57e09ade7874f4104",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Zhihu-original.png",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/zhihu.svg",
+    "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Zulip-Dual-Theme.png": {
+    "blob": "948acf056b450edf0c48c32cd6ed7deb6eac9e14",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Zulip-Dual-Theme.png",
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/zulip.svg",
+    "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/v2rayNG-Transparent.png": {
+    "blob": "961478a1d4e005cd4f191d1b9c8d684aa163750c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/v2rayNG-Transparent.png",
+    "source": "https://raw.githubusercontent.com/2dust/v2rayNG/37f3b51615675294e1f7e76a0f2a2fd53f9a53fb/fastlane/metadata/android/en-US/images/icon.png",
+    "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
   }
 }

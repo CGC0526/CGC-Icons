@@ -24,3 +24,7 @@
 - [Dashboard Icons](https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/LICENSE)、[Lobe Icons](https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/LICENSE)、[Tabler](https://raw.githubusercontent.com/tabler/tabler-icons/61253b1946364dd4bb187b423eb43ff5b52ed8fd/LICENSE)、[Devicon](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/LICENSE)的集合许可不自动覆盖第三方品牌权利。
 - [theSVG 条款](https://github.com/glincker/thesvg/blob/main/LEGAL.md)区分其自有 UI 图标和品牌图标，不把品牌目录统一视作 MIT。
 - 精确历史图源记录保存在 [archived-source-evidence.json](../../archived-source-evidence.json)。记录跟随文件字节，不凭相同图标名来套用来源。
+
+### 历史存档复核
+
+结合旧版来源清单和固定提交，给 213 个存档文件补到与现有文件字节一致的历史出处。这些条目只标「仅确认来源」，不推定再分发授权。另有 23 个未列入导入索引的存档仍缺此类证据，涵盖矢量母版、图册预览和少数单图；不因此删减文件。另有 28 个兼容副本与各自固定的上游版本逐字节核对一致，仍按第三方来源处理。
