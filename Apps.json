@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1781 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1782 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -72,7 +72,7 @@
     },
     {
       "name": "信息 Messages",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-messages.png"
     },
     {
       "name": "Apple 健康",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Apple Watch",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-watch.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-watch.png"
     },
     {
       "name": "快捷指令 Shortcuts",
@@ -103,8 +103,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Siri-qure-Siri-classic.png"
     },
     {
+      "name": "Apple 智能 · 白底",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/AppleIntelligence-White.png"
+    },
+    {
       "name": "Apple 钱包",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-wallet.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-wallet.png"
     },
     {
       "name": "Apple Pay",
@@ -112,7 +116,7 @@
     },
     {
       "name": "Apple 地图",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-maps.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-maps.png"
     },
     {
       "name": "Apple Music",
@@ -128,7 +132,7 @@
     },
     {
       "name": "查找 Find My",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-find-my.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-find-my.png"
     },
     {
       "name": "查找 Find My · 透明",
@@ -140,7 +144,7 @@
     },
     {
       "name": "Apple 天气",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-weather.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-weather.png"
     },
     {
       "name": "Apple 日历",
@@ -160,7 +164,7 @@
     },
     {
       "name": "FaceTime",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-face-time.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-face-time.png"
     },
     {
       "name": "Apple Mail",
@@ -172,7 +176,7 @@
     },
     {
       "name": "Apple 密码",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-passwords.png"
     },
     {
       "name": "Apple 密码 · 透明",
@@ -184,7 +188,7 @@
     },
     {
       "name": "联系人 Contacts",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-contacts.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-contacts.png"
     },
     {
       "name": "Apple 时钟",
@@ -192,7 +196,7 @@
     },
     {
       "name": "Apple 计算器",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-calculator.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-calculator.png"
     },
     {
       "name": "访达 Finder",
@@ -200,7 +204,7 @@
     },
     {
       "name": "Apple Podcasts",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-podcasts.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-podcasts.png"
     },
     {
       "name": "Apple TV",
@@ -220,7 +224,7 @@
     },
     {
       "name": "Apple 健身",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-qure-apple-fitness.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-fitness-qure-apple-fitness.png"
     },
     {
       "name": "Apple 健身 · Qure 渐变圆环",
@@ -260,7 +264,7 @@
     },
     {
       "name": "Apple Books",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-books.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-books.png"
     },
     {
       "name": "Apple 支持",
@@ -272,7 +276,7 @@
     },
     {
       "name": "家庭 Home",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-home.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-home.png"
     },
     {
       "name": "iPhone 镜像",
@@ -444,7 +448,7 @@
     },
     {
       "name": "Apple Music for Artists",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-music-for-artists.png"
     },
     {
       "name": "Beats Pill⁺",
@@ -464,7 +468,7 @@
     },
     {
       "name": "Logic Pro",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-logic-pro.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-logic-pro.png"
     },
     {
       "name": "Logic Remote",
@@ -484,7 +488,7 @@
     },
     {
       "name": "Pixelmator Pro",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-pixelmator-pro.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-pixelmator-pro.png"
     },
     {
       "name": "Pixelmator Classic",
@@ -492,7 +496,7 @@
     },
     {
       "name": "Photomator",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-photomator.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-photomator.png"
     },
     {
       "name": "Swift Playground",
@@ -544,7 +548,7 @@
     },
     {
       "name": "Reality Composer",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-reality-composer.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/app-apple-reality-composer.png"
     },
     {
       "name": "Apple Immersive Video Utility",

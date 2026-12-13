@@ -1039,11 +1039,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:信息 Messages": {
-      "fingerprint": "e86dcabb4f65b55941d2b55d57715a97d4a3c4e54852e026c865eed1f2fe8a0e",
+      "fingerprint": "276fcab11b59ec198916ec313168488aae28aeb1f674e4c33bdabde2d8578588",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleMessages.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple 健康": {
       "fingerprint": "95c7145a6620b7ffe73055819fc8d5f173dffbc4d31052fe45e844091cc0bba8",
@@ -1053,11 +1053,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple Watch": {
-      "fingerprint": "a3ff6a3faf1939c4685aa43b753ae047e379f52fb5ecccb6aabd26200c431406",
+      "fingerprint": "c3b87d743b6a2f110b9fd162a1515bd4fcfe0378be9f720df6842f6bc2639f09",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWatch.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-watch.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:快捷指令 Shortcuts": {
       "fingerprint": "c10a167a76003a86d98f9f5270aed867eeb58e04f76b41fab7693d6ea193a8e4",
@@ -1081,18 +1081,18 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple 钱包": {
-      "fingerprint": "2442e593f89ea11fd7a02a05f9e9ed86edb05579e1fde03d78c1c715379c9914",
+      "fingerprint": "c023944972a5cb85e06456d1d97a627b08cfae2d7668054df43a8c101f2d3439",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWallet.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-wallet.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple 地图": {
-      "fingerprint": "4dcdfb8acbc9163079ca159cf22c25f396737cd95a74755d284f771378ae114c",
+      "fingerprint": "0667cb829d3f88785809fdb60b70fb6e1a23f599bda54167ab65c1049f19f085",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleMaps.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-maps.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple Music": {
       "fingerprint": "9896c6086da6d777bb2e35b37bdc74214012baf0ed5d1017b8077ba5db6f41d1",
@@ -1109,18 +1109,18 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:查找 Find My": {
-      "fingerprint": "022fe4977f8514281eb41e13acea4c78ab822a489d64f5e37b3989def9dd329e",
+      "fingerprint": "14196f2e104dd7d626e1a97ff6c2ca584f65c1ae49644149d41751f2ef08c3f4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFindMy.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-find-my.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple 天气": {
-      "fingerprint": "ce76afa9dd289e3a43bb71442b1e8555d23b2965978fbea6db34e9d79e84a3bc",
+      "fingerprint": "149ee2f654c005565e52b4d25dd0676b605ef02bad5d9837c25792054433df79",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleWeather.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-weather.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple 日历": {
       "fingerprint": "d6497751a4268c4812513a9b5f2170bc1b9b3c0f37f22f8636a8f56906268816",
@@ -1144,11 +1144,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:FaceTime": {
-      "fingerprint": "fc2b668ca0e2a603ae3afdf33346f40e5f3f1a6bd4f0591f5ae2a16cf94dde67",
+      "fingerprint": "7ab626a32568a9235b64108020fd1ba30ba5e1f861445a86348efb54d21797cc",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleFaceTime.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-face-time.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple Mail": {
       "fingerprint": "10547365023adb9de10494065ec3f2a0a7393e90d2783dba9f8808bd2b4f1972",
@@ -1165,18 +1165,18 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple 密码": {
-      "fingerprint": "6bad299beb9a9d8ebb3e7274af98ff017779bd2e5d64b485a6ada19529a5c5a2",
+      "fingerprint": "e4a98e96c2a5b89d96298145b1898a7b080b9d5a4eb5245ff9695edf9622350a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePasswords.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:联系人 Contacts": {
-      "fingerprint": "caca0890b7f96f5cbfd710aaebd390c21feedb017252b78c1dfea2a097f0e44c",
+      "fingerprint": "70ce1bbc74347b458975d373e82a39766014e10e206792dd5bd9cc0bc3de0cc1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleContacts.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-contacts.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple 时钟": {
       "fingerprint": "ce7f338b13af9b19247d6642c546f96c59607a79486f4403e58f23f4f41e7369",
@@ -1186,11 +1186,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple 计算器": {
-      "fingerprint": "e81810f3cf9c05f2e36eb9df8941237a4cb087f874e22e77edeec65f26680aef",
+      "fingerprint": "d046969d48f1681db60f5c5d900ebf5a79a117dc9a524c494ccc5c82501a9015",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleCalculator.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-calculator.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:访达 Finder": {
       "fingerprint": "951125dec0ba3c619e5bb3db8c5fb59b59a088b31c78b9fd20ca4312cf515005",
@@ -1200,11 +1200,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple Podcasts": {
-      "fingerprint": "fc508e319ca7df2f2ad4c265d407c9f6fdffb29102b005e64eb1f5aae1dcb86a",
+      "fingerprint": "cf18fb32be6cbf5df847aaedba5c55ea0823e72e40ddb25d2d1f4a86c27adf2e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePodcasts.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-podcasts.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple TV": {
       "fingerprint": "f13a635b6ea8cc8780a980b8f385b418cad30438abb7a03dddc9a6c21bc4c813",
@@ -1221,11 +1221,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple 健身": {
-      "fingerprint": "9b5ac5473b4650e990ffcb4417a48e81ec5e02cddf3b5417f8ea73d1b2089c06",
+      "fingerprint": "23c50b13946ecc456454be8bde6c18ab32e049915d5449f247b34ca62b9e3a24",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleFitness-qure-Apple-Fitness.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-qure-apple-fitness.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple CarPlay": {
       "fingerprint": "38675f43eb46c8cf0762840b49a1b73288e327bbef181e83341cc02c2552e504",
@@ -1242,11 +1242,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple Books": {
-      "fingerprint": "91379e25525ccb2ca9dbd7d985e7024dba544288e0c6a84a18dc8a983e957ac5",
+      "fingerprint": "7efdfe2976fb1863b031ef5bce7269e3c46a394398c67638b65b40fef235c177",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleBooks.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-books.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple 支持": {
       "fingerprint": "1c7451b482e21a03afbcc514f05d0181689d7dd6033763bb0cd5136ca8440dd4",
@@ -1263,11 +1263,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:家庭 Home": {
-      "fingerprint": "1f6dae3b4506bb6a5b73abe3be2094455754825d6fe65896445d4420447bffc2",
+      "fingerprint": "2abc3e404abccbddb046c0610e76d90b89e3a2908746529a1c87a0f3a715ec31",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleHome.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-home.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:iPhone 镜像": {
       "fingerprint": "6346968aeee5a07225aa3edff94580071bef85b6885264fcff1184230a92c7dc",
@@ -1522,11 +1522,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple Music for Artists": {
-      "fingerprint": "c1aeeaa7f75d4166203cd385cd288c23f48deda8fe9d91256980ced47b395825",
+      "fingerprint": "0b88b407661e7806b05d441b95d3b01efadcf7f59c9358ec3cf25d80fe9486ab",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Beats Pill⁺": {
       "fingerprint": "68cf161c4ff1f3e4f94b501c5700b14c8689536c0749ce6cc56e5e5459051a87",
@@ -1550,11 +1550,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Logic Pro": {
-      "fingerprint": "13ccb4e0d0b32db863baf103a7f5bdc84a8646e6ca3b6fef650e1291d89b1a62",
+      "fingerprint": "408e36f234318cb681e5252636ef9f91d4b7a5922235fb9b6b2a9417921f065f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/AppleLogicPro.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-logic-pro.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Logic Remote": {
       "fingerprint": "bac32c2cad1b4ab2154a459b1b4d4000734898b9aff1f2054d0dc6da6b519e00",
@@ -1585,11 +1585,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Pixelmator Pro": {
-      "fingerprint": "7eb9e0548e57327ef2f2e8915d2a0619d5c2349f983b9855754a1f9278895f43",
+      "fingerprint": "e659e0fdcdc1e623fe8fa3e440a36130f2431373e07d4fe7815559e96bbd3159",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/ApplePixelmatorPro.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-pixelmator-pro.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Pixelmator Classic": {
       "fingerprint": "6dd2a495cafa0c329ccc144a63ecbfb4125bb27c0b0685612f13c788ab81e77e",
@@ -1599,11 +1599,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Photomator": {
-      "fingerprint": "c34e939849228b05766e27835d0c94f1f8d77f67c86e8f182d12e148decf8c47",
+      "fingerprint": "1c7bf779f4ca25baec85fa2e489539f177c62d89bdabdf6ca6426a81451872b0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/ApplePhotomator.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-photomator.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Swift Playground": {
       "fingerprint": "554e98837b550d701e587879db68e9c384fbb706d888a97a5e0f8127f294db0b",
@@ -1683,11 +1683,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Reality Composer": {
-      "fingerprint": "ed1a9364131af17cc7f93c4c1f524f28def9f9fd6fc1b8ac6070cbd847765c64",
+      "fingerprint": "9a375f93745677dab2fd4951438418b0aaaf83fee9b6eff7456e4f6006526c0e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleRealityComposer.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-reality-composer.png",
+      "reviewed_on": "2026-12-14",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
     },
     "app:Apple Immersive Video Utility": {
       "fingerprint": "ee0920e9be74cf539e19f37c904e8280681df585ed2d80691c4edce1c14b4b0a",
@@ -7197,6 +7197,13 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Nexitally.png",
       "reviewed_on": "2026-12-14",
       "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。"
+    },
+    "app:Apple 智能 · 白底": {
+      "fingerprint": "f75bb89751602a4e18604e2a5c3f1065057e06421ac8542202e26bed5542d491",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2dd3a3f8e5abe39fea93993b0cbf74ea0030e314/IconSet/Qure-Color-Apps/Reference/AppleIntelligence-White.png",
+      "reviewed_on": "2026-12-14",
+      "note": "用户提供的同版 Apple 智能截图。仅裁出底板并等比导出，保留原版主体配比。"
     }
   },
   "removals": {
