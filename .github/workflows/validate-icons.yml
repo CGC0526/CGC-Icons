@@ -83,13 +83,16 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           python3 -m venv "$RUNNER_TEMP/icon-preview-venv"
-          "$RUNNER_TEMP/icon-preview-venv/bin/python" -m pip install --only-binary=:all: --no-deps Pillow==13.0.0
+          "$RUNNER_TEMP/icon-preview-venv/bin/python" -m pip install --only-binary=:all: --no-deps Pillow==13.0.0 numpy==2.3.5
       - name: Test stable visual and provenance checks
         if: github.event_name == 'pull_request'
         run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_stable_quality.py"'
       - name: Test continuous App corner geometry
         if: github.event_name == 'pull_request'
         run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_continuous_corners.py"'
+      - name: Test optical motif fit preserves the tile
+        if: github.event_name == 'pull_request'
+        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_fit_app_motif.py"'
       - name: Generate before/after preview for changed stable icons
         id: stable-preview
         if: github.event_name == 'pull_request'
