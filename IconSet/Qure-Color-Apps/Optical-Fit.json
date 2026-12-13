@@ -1,0 +1,210 @@
+{
+  "app-goat": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-goat.png",
+    "motif": [
+      0.33333,
+      0.45833,
+      0.66667,
+      0.54167
+    ],
+    "scale": 1.1,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-npr": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-npr.png",
+    "motif": [
+      0.125,
+      0.375,
+      0.875,
+      0.625
+    ],
+    "scale": 1.035,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-ivpn": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-ivpn.png",
+    "motif": [
+      0.14583,
+      0.375,
+      0.86458,
+      0.625
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-clash-meta-android": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-clash-meta-android.png",
+    "motif": [
+      0.20833,
+      0.21875,
+      0.79167,
+      0.63542
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 5,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。略移重心，保持原有倾向。"
+  },
+  "app-karing": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-karing.png",
+    "motif": [
+      0.13542,
+      0.35417,
+      0.86458,
+      0.64583
+    ],
+    "scale": 1.05,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-zoom": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-zoom.png",
+    "motif": [
+      0.14583,
+      0.41667,
+      0.85417,
+      0.58333
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-agoda": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-agoda.png",
+    "motif": [
+      0.13542,
+      0.3125,
+      0.86458,
+      0.6875
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-open-webui": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-open-webui.png",
+    "motif": [
+      0.23958,
+      0.3125,
+      0.72917,
+      0.6875
+    ],
+    "scale": 1.065,
+    "dx": 4,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。略移重心，保持原有倾向。"
+  },
+  "app-flickr": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-flickr.png",
+    "motif": [
+      0.14583,
+      0.34375,
+      0.85417,
+      0.65625
+    ],
+    "scale": 1.045,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-x-peng": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-x-peng.png",
+    "motif": [
+      0.14583,
+      0.32292,
+      0.85417,
+      0.69792
+    ],
+    "scale": 1.04,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-rumble": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-rumble.png",
+    "motif": [
+      0.22917,
+      0.20833,
+      0.78125,
+      0.79167
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-castbox": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-castbox.png",
+    "motif": [
+      0.1875,
+      0.30208,
+      0.8125,
+      0.69792
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-citymapper": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-citymapper.png",
+    "motif": [
+      0.16667,
+      0.33333,
+      0.83333,
+      0.64583
+    ],
+    "scale": 1.055,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-wall-street-journal": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-wall-street-journal.png",
+    "motif": [
+      0.15625,
+      0.3125,
+      0.82292,
+      0.6875
+    ],
+    "scale": 1.05,
+    "dx": 0,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+  },
+  "app-quantumult-x-qure-quantumult-x": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-quantumult-x-qure-quantumult-x.png",
+    "motif": [
+      0.19792,
+      0.1875,
+      0.80208,
+      0.71875
+    ],
+    "scale": 1.025,
+    "dx": 0,
+    "dy": 5,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。略移重心，保持原有倾向。"
+  },
+  "app-habitica": {
+    "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-habitica.png",
+    "motif": [
+      0.15625,
+      0.23958,
+      0.73958,
+      0.76042
+    ],
+    "scale": 1.035,
+    "dx": 5,
+    "dy": 0,
+    "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。略移重心，保持原有倾向。"
+  }
+}
