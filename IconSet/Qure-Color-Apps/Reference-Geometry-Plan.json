@@ -1,0 +1,197 @@
+{
+  "screenshot": true,
+  "edits": {
+    "app-apple-news-dual-theme": {
+      "mode": "old-reference",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/apps/app-apple-news-dual-theme.png",
+      "old": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
+      "note": "回到与同款 Apple 原图主体尺寸对应的已核对固定版；保留原来的透明边和细节，不再按视觉重量另行放大。"
+    },
+    "app-apple-find-my-dual-theme": {
+      "mode": "pair-align",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-apple-find-my-dual-theme.png",
+      "note": "从已核对的原比例透明固定版恢复，并对齐同批 Apple 官图的雷达位置和比例；只去底，不再按视觉重量放大。",
+      "input": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
+      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
+      "transform": [
+        1.0207,
+        -2.01,
+        -4.53
+      ],
+      "matched_plate_id": "app-apple-find-my"
+    },
+    "app-apple-journal-dual-theme": {
+      "mode": "old-reference",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme-LibraryFit.png",
+      "old": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png",
+      "note": "回到与同款 Apple 原图主体尺寸对应的已核对固定版；保留原来的透明边和细节，不再按视觉重量另行放大。"
+    },
+    "app-apple-files-dual-theme": {
+      "mode": "pair-align",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFiles-Dual-Theme.png",
+      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-files.png",
+      "transform": [
+        1.0394,
+        -5.0771,
+        -3.4611
+      ],
+      "note": "以对应 Apple 底板主图为参考复位同款透明版，保留镂空与原色；不按视觉估算补大小。"
+    },
+    "app-apple-passwords-dual-theme": {
+      "mode": "pair-align",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePasswords-Dual-Theme.png",
+      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
+      "transform": [
+        1.0768,
+        -2.5342,
+        -0.0679
+      ],
+      "note": "以对应 Apple 底板主图为参考复位同款透明版，保留镂空与原色；不按视觉估算补大小。",
+      "matched_plate_id": "app-apple-passwords"
+    },
+    "app-safari-dual-theme": {
+      "mode": "pair-align",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Safari-Dual-Theme.png",
+      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-safari.png",
+      "transform": [
+        0.9935,
+        -3.761,
+        -3.6717
+      ],
+      "note": "以对应 Apple 底板主图为参考复位同款透明版，保留镂空与原色；不按视觉估算补大小。"
+    },
+    "app-apple-messages": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/8d/32/fc8d32a0-86a7-83d8-7045-57b4b3e71a0b/messagesCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "6150bd7198554b0ed112111f6e58a4fbdff80cc62da1e594046891aa3d032300",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-watch": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-watch.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/82/36/a0823696-693e-f0e4-bbd9-f57a46d1776c/watch.companionCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "3c1bfee62db736adcc51616f8a3ca4b77cfd1934931257e902eb4924766125d9",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-wallet": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-wallet.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/62/70/d5627022-54a9-0a77-03f0-bcdd4e86c8ac/walletCalistoga-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "54db9a281cbaa31461059cc7396d32f5c74f8ec77171715acd8aa8d6901f30ea",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-maps": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-maps.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/53/2e/98532ed4-879d-02f7-5021-84082f28593e/mapsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "face36add47e4bab46ee5d71e1ace3f1bb4deda73a48656ed2b44dfade1c3e94",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-find-my": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-find-my.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "sha256": "eb87ab89499cec2c85462b845dbe042862d91bb5fd51a3403d7f1a14f84df726",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-weather": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-weather.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/d6/cf/66d6cf2c-91a7-6c10-8bd6-54b2dc7b558e/weatherCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "28cf42f5f74b59b05877e6f023c7b6d1061965ca19be0601941c254593583881",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-face-time": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-face-time.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/05/6a/b1056a9b-6401-b268-31db-89e724d65054/facetimeCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "9022e537833f168afb0ff249e9feacd31771c409787d24e46ef2c9129b9a13fb",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-passwords": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/0b/aa/260baa30-47e3-7c3e-220f-9a3efff5728b/passwordsCalistoga-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "sha256": "f59ee398f4505cdb5ebc1733aa4b0edc2098e318b39b21d57c546d14dae086c7",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-contacts": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-contacts.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/00/f5/db00f5fc-c446-f84c-29b9-1a46bb028ca6/contactsCalistoga-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "sha256": "762aafd0739c1be13a1febacc2cb2b03f6d4a1329b590927e4404e949c7af2cd",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-calculator": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-calculator.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "sha256": "ba4e3cbd8c1ef641ac930f56a34959dc7ca0db09712c9a19f519c30c9ab261f1",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-podcasts": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-podcasts.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0a/f3/e80af3fc-6a6b-35c6-1931-272745ed02e7/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "d1034f59e369574a120082eaa2483d53e0b535b28ae25e9a143142dcf2f26656",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-fitness-qure-apple-fitness": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-qure-apple-fitness.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/48/75/5b487566-14e4-804f-609b-1a57e7d69c78/fitnessCalistoga-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "sha256": "1c1f25d80963aba94570e39a23bb34acd8a31330f5a323cdc9ce62a2f6e60f27",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-books": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-books.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/33/db/5833dbdb-b7fd-4638-f028-dec268a4ab8b/booksCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "sha256": "4c0b12d9036890105998a011aa8d8dbeafbe0a00034b9d3c0010b284c4b1e808",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-home": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-home.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/9a/a1/959aa187-4f53-49d8-b416-2c09f4500ec1/homeCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "sha256": "855a68d3be4b52e443a3331acdedd3dacd753941eba08b29284c50504510a473",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-music-for-artists": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/14/94/7e14947d-d1c8-f110-8dc5-9814ecc13000/AppIcon-0-1x_U007ephone-0-1-0-85-220-0.png/512x512bb.jpg",
+      "sha256": "56d143df612b23f5deec60e54acdf4b7f029b41300b2f16469d5f700db1675ab",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-logic-pro": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-logic-pro.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/45/be/e745be65-c76f-32b9-34c4-ab4216234ac3/AppIcon-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "sha256": "421f07b21bb2cad34f05f38b911bf0c29b6b1a001f182feee366c747412cbec1",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-pixelmator-pro": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-pixelmator-pro.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/70/80/0f7080d6-595f-99a0-cac6-33e026ccab0f/PixelmatorPro-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/1024x1024bb.png",
+      "sha256": "e5caee3bb97fb3ecd98d06d0f7f8c31f51fd0d91336dd15d147543edb297cf39",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-photomator": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-photomator.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/f1/e0/d6f1e04a-c39a-cacb-e84e-c6838878f65c/AppIcon-0-0-1x_U007epad-0-0-0-11-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "sha256": "aca9bbc98df238260209debb66ce07faf40ae2c7c98b6ce5f26c978e2862a01e",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    },
+    "app-apple-reality-composer": {
+      "mode": "official-canvas",
+      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-reality-composer.png",
+      "official": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ec/d6/d6/ecd6d609-3c53-043f-9e41-e9435020de80/AppIcon-1x_U007emarketing-0-0-0-7-0-0-P3-85-220-0.png/512x512bb.jpg",
+      "sha256": "a56ff344b8c873a22a8fd17375eaa35a77b71b7f1f0d4762d0219b26961f996b",
+      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+    }
+  }
+}

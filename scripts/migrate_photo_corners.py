@@ -12,6 +12,7 @@ from urllib.parse import quote
 
 import numpy as np
 from PIL import Image, ImageDraw
+from reference_geometry import apple_original_geometry
 from apple_photo_corner import PROFILE, STENCIL_PROFILE, CANONICAL_BOX, mask, patches
 from restore_app_icon import APP, EVIDENCE, BASE, HASH, asset_path, git_blob, slug
 
@@ -169,6 +170,9 @@ def render(output, preview=None):
             if getattr(original, "n_frames", 1) != 1 or original.width != row["size"] or original.width != original.height:
                 raise ValueError(f"invalid original image: {ident}")
             original = original.convert("RGBA")
+        if apple_original_geometry(row) or row.get("parallel_frame_reference"):
+            audit["reference-locked"] += 1
+            continue
         k, box = classify(row, np.asarray(original)[:, :, 3])
         stencil = False
         if ident in config:

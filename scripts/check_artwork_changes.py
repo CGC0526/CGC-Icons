@@ -173,6 +173,8 @@ def main():
         new_rows=json.loads(git(root,"show",f"{a.head_ref}:{APP}"))["icons"]
         catalog_policy=json.loads(git(root,"show",f"{a.head_ref}:catalog-policy.json"))
         check_transition(old_rows,new_rows,catalog_policy)
+        from reference_geometry import require_reference_geometry
+        require_reference_geometry(new_rows)
     except ValueError as exc:
         raise SystemExit(f"ICON ID: {exc}") from None
     from restore_app_icon import SNAPSHOTS, verify_snapshot_transition
