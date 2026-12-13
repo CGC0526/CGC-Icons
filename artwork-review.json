@@ -807,6 +807,83 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png",
       "reviewed_on": "2026-12-14",
       "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
+    },
+    "app:Surge · Pulse": {
+      "fingerprint": "84662dceac2fbcae0b6a37f0bd7961e86593bb47c0eb983977a7f519b8373cbd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Surge.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Sapphire": {
+      "fingerprint": "5558e03ae46c02098c8b689c1b0c548318d106410c0788b7c8392b947e485d47",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Sapphire.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Inky": {
+      "fingerprint": "0726f813f42862b5f949a1fe3440e3a2b8d3740a400b6e774c9626438bdd846b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Inky.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Arctic": {
+      "fingerprint": "6ede7b6f6052bd2261624d1d11b7c3c553314df963cc83f0605ecafe622873a7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Arctic.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Surge 5": {
+      "fingerprint": "450cc9e5bceb4a1194151f4b9321d1d1e80b2d89a14a16cc4a3797ce6dfec807",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge5.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Surge 5 · 透明": {
+      "fingerprint": "e8550b81938355e744773c8a8f284a1479e0aa169787fe7a6eef0f40c4147646",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Surge5-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Dark": {
+      "fingerprint": "d6a0e0193211cc86b3182a852b3251de246b0ce3a07c6a478af6e44523a66cb5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Dark.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Surge 3": {
+      "fingerprint": "511a998415f8b4285a341aa5b2ef4f80d7e770887b0ab58b866ef38a5cf9eef0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Surge3.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Surge 3 · 透明": {
+      "fingerprint": "a30b26b156b21e6e8675c4f3359f8703bc0a7fc79bc9c8fabc2ddef1cc1ecae4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Surge3-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Classic": {
+      "fingerprint": "725d85298d6484cf43f712da045ca0051fda56021ddc019cab65b4f37808b7ba",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/d1c32fa978b96ea1dab4dec5d04d74c6b2c92704/IconSet/Qure-Color-Apps/Icons/Surge-Classic.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
+    },
+    "app:Surge · Classic · 透明": {
+      "fingerprint": "a0b3b9756d5478d7afdcd8b6c0df6db56d7a33c71865610a6c674b3493206460",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6b38b94e2ad871901864543790a357549a853599/IconSet/Qure-Color-Apps/Icons/Surge-Classic-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "以既有版本固定 PNG 为精修底稿；保留该款色彩与五条波形，历史图与链接不替换。"
     }
   },
   "removals": {
