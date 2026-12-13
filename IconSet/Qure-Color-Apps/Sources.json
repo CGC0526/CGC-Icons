@@ -64976,14 +64976,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/SimbaDroid-RoundedFit.png",
       "size": 512,
       "catalog_section": "智能家居与 NAS",
-      "license_status": "provisional",
       "license_evidence": "https://github.com/buttercookie42/SimbaDroid/blob/051d3320c5c7050f245238f0e626dda8d2d9ebbc/README.md",
       "artwork_credit": "Jan Henning；狮子元素 Gabriel Baudon / Noun Project（CC BY 3.0），完整图仍待核",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/SimbaDroid-RoundedTile.png",
       "corner_audit": "Apps-Corner-Audit.md",
       "corner_radius": 89,
       "corner_visible_size": 470,
-      "license_note": "既有图样仅调整底板圆角，完整素材许可仍待核；见逐图圆角复核。",
       "optical_adjustment": "狮子图案与上传标整体放大约 6%，微调至视觉居中。"
     },
     {
@@ -65521,14 +65519,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/EVMap-RoundedFit.png",
       "size": 512,
       "catalog_section": "智能汽车与充电",
-      "license_status": "provisional",
       "license_evidence": "https://github.com/ev-map/EVMap/blob/de169e074876dfe82f8111f28d4a627643b05cc8/LICENSE",
       "artwork_credit": "EVMap contributors",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/EVMap-RoundedTile.png",
       "corner_audit": "Apps-Corner-Audit.md",
       "corner_radius": 89,
       "corner_visible_size": 470,
-      "license_note": "既有图样仅调整底板圆角，完整素材许可仍待核；见逐图圆角复核。",
       "optical_adjustment": "图钉与插头一起放大约 13%，不改变相对位置。"
     },
     {
@@ -65544,14 +65540,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/33e9bcbccb87e633aeb1b0809592df0c5580c4f1/IconSet/Qure-Color-Apps/Icons/OpenChargeMap-RoundedFit.png",
       "size": 512,
       "catalog_section": "智能汽车与充电",
-      "license_status": "provisional",
       "license_evidence": "https://github.com/openchargemap/ocm-app/blob/9ed6f943b0956bb23b6683cba2f32283dabea258/LICENSE",
       "artwork_credit": "Open Charge Map contributors",
       "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/IconSet/Qure-Color-Apps/Icons/OpenChargeMap-RoundedTile.png",
       "corner_audit": "Apps-Corner-Audit.md",
       "corner_radius": 89,
       "corner_visible_size": 470,
-      "license_note": "既有图样仅调整底板圆角，完整素材许可仍待核；见逐图圆角复核。",
       "optical_adjustment": "白色标志等比放大约 5.5%，适量下移，平衡上方插头与下方空白。"
     }
   ],

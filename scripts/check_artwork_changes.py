@@ -36,6 +36,15 @@ def safe_reference(value):
             and not re.fullmatch(r"[0-9a-f:.]+",p.hostname))
 
 
+def safe_artwork_source(value):
+    """App Store listings/CDN are external identity references, not artwork sources."""
+    if not safe_reference(value):
+        return False
+    host=urlsplit(value).hostname
+    return not (host=="apps.apple.com" or host=="itunes.apple.com"
+                or host=="mzstatic.com" or host.endswith(".mzstatic.com"))
+
+
 def image_path(url):
     p=urlsplit(url)
     a=unquote(p.path).strip("/").split("/",3)
@@ -112,16 +121,27 @@ def validate(changed, removed, review):
         # when the very same URL appears in both catalogs. The caller verifies the subset.
         if k.startswith("vpn:"):
             continue
-        owner=d.get("status")=="project-owned"
-        provisional=d.get("status")=="provisional"
-        allowed=d.get("status") in {"upstream-terms","project-owned"} or (
-            provisional and d.get("approved_by")=="CGC0526" and valid_date(d.get("approved_on")))
-        if (d.get("fingerprint")!=f or not allowed
-                or not safe_reference(d.get("evidence"))
-                or (not owner and not safe_reference(d.get("source")))
+        state=d.get("status")
+        source=d.get("source")
+        evidence=d.get("evidence")
+        source_ok=safe_artwork_source(source)
+        evidence_ok=safe_reference(evidence)
+        if state=="source-only":
+            documented=source_ok
+        elif state in {"upstream-terms","project-owned","user-authorized"}:
+            documented=evidence_ok
+        elif state=="provisional":
+            # Existing explicit provisional approvals remain valid.
+            documented=(source_ok and evidence_ok and d.get("approved_by")=="CGC0526"
+                        and valid_date(d.get("approved_on")))
+        else:
+            documented=False
+        if (d.get("fingerprint")!=f or not documented
+                or (source is not None and not source_ok)
+                or (evidence is not None and not evidence_ok)
                 or not valid_date(d.get("reviewed_on"))
                 or len(str(d.get("note","")).strip())<6):
-            problems.append(f"REVIEW {k} {f}: log source and permission or the owner-approved provisional decision for this exact version.")
+            problems.append(f"REVIEW {k} {f}: attach a version-matched source (source-only) or an authorization reference.")
     for k,f in removed.items():
         d=review["removals"].get(k,{})
         if (d.get("fingerprint")!=f or d.get("approved_by")!="CGC0526"

@@ -33,6 +33,26 @@ class ArtworkChanges(unittest.TestCase):
         self.assertFalse(validate(change,{},self.policy))
         self.assertTrue(validate({"app:A":"changed-again"}, {}, self.policy))
 
+    def test_source_only_needs_no_permission_link(self):
+        entry={"fingerprint":"new","status":"source-only","source":"https://example.org/asset",
+               "reviewed_on":"2026-12-14","note":"Publisher source; use rights are unverified."}
+        self.policy["reviews"]["app:A"]=entry
+        self.assertFalse(validate({"app:A":"new"},{},self.policy))
+        self.assertTrue(validate({"app:A":"newer"},{},self.policy))
+        for invalid in ("https://apps.apple.com/us/app/logo/id123", "https://cdn.mzstatic.com/icon.png", "https://itunes.apple.com/lookup"):
+            entry["source"]=invalid
+            self.assertTrue(validate({"app:A":"new"},{},self.policy))
+        entry.pop("source")
+        self.assertTrue(validate({"app:A":"new"},{},self.policy))
+
+    def test_authorization_reference_without_public_asset_source(self):
+        self.policy["reviews"]["app:A"]={
+            "fingerprint":"new","status":"user-authorized","evidence":"https://example.org/auth",
+            "reviewed_on":"2026-12-14","note":"Owner supplied and authorized this edition."}
+        self.assertFalse(validate({"app:A":"new"},{},self.policy))
+        self.policy["reviews"]["app:A"].pop("evidence")
+        self.assertTrue(validate({"app:A":"new"},{},self.policy))
+
     def test_owner_only_for_removal_or_delisting(self):
         old={"app:A":{"fingerprint":"old"},"vpn:A":{"fingerprint":"vpn"}}
         new={"app:A":{"fingerprint":"old"}}
