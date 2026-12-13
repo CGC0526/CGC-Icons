@@ -5,7 +5,7 @@
 - 新增、改名、调整位置、改来源或更新图片，先改 `IconSet/Qure-Color-Apps/Sources.json` 的 `icons`。同一应用的变体相邻，分类连续，不手改导入索引。
 - `Flags.json` 保持独立。VPN 是应用 VPN 分类的精选视图，补充排序偏好 `vpn_preferred_ids` 与例外写在 `catalog-policy.json`。新增 VPN 条目会按应用分类顺序补入；已经不存在的排序偏好会告警。
 - 发布应用更新时，在 `catalog-policy.json` 更新 `apps_updated_on`；别名用 `search_aliases_by_id`，不重复建立图标。用 `python3 scripts/catalog_identity.py --assign` 仅为新款分配永久 `icon_id`；移动分类、改展示名或换 PNG 时，必须保留原款 ID。不借用旧 ID 指代另一个 App。
-- 生成器同步客户端索引、应用分类范围、首页数量；图册只读独立的轻量快照，完整出处在查看详细图源时再读。GitHub Pages 如需启用，发布源选 `main` 的 `/docs`。
+- 生成器同步客户端索引、应用分类范围、首页数量；图册只读独立的轻量快照，完整出处在查看详细图源时再读。在线图册读取 `main` 的轻量目录；站点界面本身单独部署，不要把 GitHub Pages 当作当前入口。
 
 ```sh
 python3 scripts/generate_catalog.py
@@ -24,6 +24,17 @@ PR 检查生成物必须一致。也可手动运行 `python3 scripts/validate_ca
 - 本地也可执行 `python3 scripts/check_artwork_changes.py --base-ref <完整旧提交号> --network`。新图 Pin 必须先在发布分支的可达素材提交上可公开读取；随后再合并使用它的新目录。检验失败不跳过。
 - 图册的「固定目录快照」对应已验证的 Git 完整提交号，不替代日常导入地址。新增稳定发布点可用 `python3 scripts/restore_app_icon.py snapshot --from-commit <完整提交号> --label '简短名称' --apply` 验证并登记三份目录；默认省略 `--apply` 只预览，不写批次记录。
 - 普通应用单图回退使用 `python3 scripts/restore_app_icon.py restore <icon_id> --from-commit <完整历史提交号>`。默认只预览，核对旧 PNG 及出处再加 `--apply`；没有永久 ID 的老提交还需传 `--legacy-name '完全相同的旧名称'`，歧义时停止。此命令只修改对应行及版本证据，不覆盖图片，不改 Stable 或配置。应用后重新运行目录、图册及出处生成器，再走 PR。先选择正确的同款变体，不拿同名产品或另一平台冒充上一版。
+
+## 同款图标：只更新图册，还是一起更新 Stable？
+
+先按永久 `icon_id` 查 `catalog-policy.json` 的 `stable_links_by_id`。未登记的条目只更新图册，不按同名推定匹配。已登记的同款，如明确要让 Surge 跟随，就把图册和 Stable 指向**同一个经复核的固定 PNG**，并按各自流程补齐版本出处、生成目录，放在同一个 PR。Stable 原地址和已有固定链接都不改。
+
+```bash
+python3 scripts/release_impact.py --base-ref <主分支完整提交号> \
+  --icon-id app-nacy-policy --expect both
+```
+
+改完并提交到本地分支后再预演，命令只读两个提交，不写文件。只更新图册用 `--expect catalog-only`；只动 Stable 用 `--expect stable-only`。两边都改却指向不同固定版，不算同步通过。PR 日志会把实际影响分开显示；预演和 CI 都不会自动替换。合并进 main 后，独立 Actions 任务比对三个导入入口、图册目录与快照、Stable 清单，变更的 Stable 同时检查新直链、新固定图和上一版固定图。短暂缓存会重试，检查失败不自动回退；手机端是否仍显示旧缓存需另查。
 
 ## 更新或回退一枚稳定图标
 

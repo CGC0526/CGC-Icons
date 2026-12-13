@@ -1,0 +1,36 @@
+name: Post-merge online icon smoke
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  live-raw:
+    name: Verify live public icon links
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Apps.json
+            /VPN.json
+            /Flags.json
+            /docs/catalog.json
+            /docs/catalog-snapshots.json
+            /Stable/
+            /scripts/
+            /tests/test_online_smoke.py
+      - name: Test online smoke policy
+        run: python3 -m unittest discover -s tests -p 'test_online_smoke.py'
+      - name: Compare live public files against this push
+        env:
+          BASE_REF: ${{ github.event.before }}
+        run: |
+          set -o pipefail
+          python3 scripts/check_online_smoke.py --base-ref "$BASE_REF" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
