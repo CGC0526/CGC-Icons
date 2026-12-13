@@ -52,6 +52,6 @@ python3 scripts/release_stable.py rollback nacy --from-commit '<旧版清单的�
 
 **既有图标即使待核，仍保留图像、已有目录条目和链接。** 证据缺口只登记，不自动删减、移出索引或停用链接，不阻断无关改动。确需删减，由仓库所有者明确批准后再记录及执行。
 
-新增或替换图像走 PR，在 `artwork-review.json` 的 `reviews` 记录与目标文件版本对应的 `fingerprint`、`status`、`reviewed_on` 和 `note`，并附上**准确来源或授权依据，至少一项**。只有来源时用 `source-only` + `source`，标为「仅确认来源」，无需填写授权链接；有明确依据时用 `upstream-terms`、`project-owned` 或 `user-authorized` + `evidence`。历史 `provisional` 可保留。App Store 页面仅用于核对，不能当作实际素材来源；不上传明确限制本用途的图，不记录私人截图链接、凭据或内部材料。自动检查不推定取得许可。
+新增或替换图像走 PR，在 `artwork-review.json` 的 `reviews` 记录与目标文件版本对应的 `fingerprint`、`status`、`reviewed_on` 和 `note`，并附上**准确来源或授权依据，至少一项**。只有来源时用 `source-only` + `source`，标为「仅确认来源」，无需填写授权链接；有明确依据时用 `upstream-terms`、`project-owned` 或 `user-authorized` + `evidence`。历史 `provisional` 可保留。取自 App Store 或 TestFlight 的图片须在具体版本记录公开分发范围；不上传明确限制本用途的图，不记录私人截图链接、凭据或内部材料。自动检查不推定取得许可。
 
 经过所有者明确批准的删减，才在 `removals` 记录相应 `fingerprint`、`approved_by`（CGC0526）、`approved_on` 和 `reason`。检查不会代为删除任何文件。
