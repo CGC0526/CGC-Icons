@@ -10,7 +10,7 @@ import subprocess
 import numpy as np
 from PIL import Image, ImageFilter
 from apple_photo_corner import PROFILE
-from reference_geometry import apple_original_geometry
+from reference_geometry import original_geometry
 from restore_app_icon import APP, BASE, EVIDENCE, HASH, asset_path, git_blob, slug
 
 TARGET = "IconSet/Qure-Color-Apps/Optical"
@@ -93,7 +93,7 @@ def render(plan):
         if ident not in picks:
             continue
         p=picks.pop(ident)
-        if apple_original_geometry(row) or row.get("parallel_frame_reference"):
+        if original_geometry(row) or row.get("parallel_frame_reference"):
             raise ValueError(f"reference-locked geometry: {ident}")
         if row.get("layout_profile")!=PROFILE or row["url"]!=p["from"]:
             raise ValueError(f"current source is not the exact reviewed tile: {ident}")

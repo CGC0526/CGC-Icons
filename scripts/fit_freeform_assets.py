@@ -9,7 +9,7 @@ import subprocess
 from zoneinfo import ZoneInfo
 
 from PIL import Image
-from reference_geometry import apple_original_geometry
+from reference_geometry import original_geometry
 from restore_app_icon import APP, BASE, EVIDENCE, HASH, asset_path, git_blob, slug
 
 STABLE = "Stable/Index.json"
@@ -46,7 +46,7 @@ def select(db, key, item):
     typ,ident=key.split(":",1)
     row=db[typ][ident]
     if typ=="apps":
-        if (apple_original_geometry(row) or row.get("parallel_frame_reference") or row.get("corner_box") or row.get("layout_profile") or row["catalog_section"]=="地区与地图策略图标"
+        if (original_geometry(row) or row.get("parallel_frame_reference") or row.get("corner_box") or row.get("layout_profile") or row["catalog_section"]=="地区与地图策略图标"
             or any(x in row["name"] for x in ("旗帜","旗幟","国旗","國旗"))):
             raise ValueError(f"protected edges, or regional assets excluded: {key}")
         pin=row["url"]

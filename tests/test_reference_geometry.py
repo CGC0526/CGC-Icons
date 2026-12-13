@@ -26,3 +26,26 @@ class ReferenceGeometryChecks(unittest.TestCase):
              "motif_fit":{"scale":1.05}}
         self.assertFalse(apple_original_geometry(row))
         require_reference_geometry([row])
+
+    def test_google_microsoft_and_github_plates_keep_native_registration(self):
+        for fields in (
+            {"catalog_section": "Google"},
+            {"brand_family": "Microsoft", "style": "built-in-appearance"},
+            {"store_reference": {"developer": "Google LLC"}},
+            {"store_reference": {"developer": "Microsoft Corporation"}},
+        ):
+            row = {"name": "Same-version plate", "motif_fit": {"scale": 1.04}, **fields}
+            with self.assertRaisesRegex(ValueError, "reference scale"):
+                require_reference_geometry([row])
+            require_reference_geometry([dict(row, style="transparent-dual")])
+
+    def test_unframed_exception_is_bound_to_the_reviewed_immutable_image(self):
+        raw = "https://raw.githubusercontent.com/CGC0526/CGC-Icons/"
+        reviewed = raw + "a"*40 + "/Icons/Standalone.png"
+        row = {"name": "Standalone mark", "brand_family": "Microsoft",
+               "motif_fit": {"scale": 1.03}, "url": reviewed, "unframed_reference_image": reviewed}
+        require_reference_geometry([row])
+        for changed in (dict(row, url=reviewed.replace("a"*40, "b"*40)),
+                        dict(row, corner_box=[24,24,488,488])):
+            with self.assertRaisesRegex(ValueError, "reference scale"):
+                require_reference_geometry([changed])
