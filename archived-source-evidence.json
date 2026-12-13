@@ -7834,5 +7834,113 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-doximity.png",
     "source": "https://apps.apple.com/us/app/id393642611",
     "note": "主体自适应前的同款连续圆角。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/youtube.png": {
+    "blob": "4c7417e1f7d4b0dc53d37af1fe5ce47ea9fb6603",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/stable/youtube.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "和同排影音策略比，宽的红色底形太贴近两侧；只等比略收，播放三角保留。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/telegram-x.png": {
+    "blob": "e77fc95d0c8bb95be28eeba5e2b4c1bc5c6d0b8f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/stable/telegram-x.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "纸飞机宽翼的视觉重心明显偏右；只向左少量移并微向下，保留上扬方向。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/stable/wechat.png": {
+    "blob": "301aa23cbc9055b05bcb52c3d906c94729a9224d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/stable/wechat.png",
+    "source": "https://github.com/Koolson/Qure",
+    "note": "和 Telegram、Discord 双底并排核对，气泡对比强且旧图左右很紧，整体略收。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png": {
+    "blob": "d7cdbaf18960256716bc294d2eddd99dc96ff2ca",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png": {
+    "blob": "4db9179fcd5d028e780bf09b930be8eaf2e63051",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleFindHub-Dual-Theme.png",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.adm&hl=en_US",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png": {
+    "blob": "96deb1c0a61ac418308f905f9ab56a2c796001f4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/MicrosoftWord-Dual-Theme.png",
+    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY26_Microsoft_365_trademark_guidelines.pdf#page=6",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/OneDrive.png": {
+    "blob": "068eb3c2f10eec831d54ba4dd5f460b7df24f0ea",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/OneDrive.png",
+    "source": "https://thesvg.org/icons/microsoft-onedrive/default.svg",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme-LibraryFit.png": {
+    "blob": "adafd564499e2829e5677898573b6c96a63e9ced",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/MicrosoftAzure-Dual-Theme-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png": {
+    "blob": "5951f2b46179133497fa11e46ac7f6edb295cbc6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/WeCom-Dual-Theme.png",
+    "source": "https://apps.apple.com/cn/app/id1087897068",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme-LibraryFit.png": {
+    "blob": "dadbfa6918867a2633e3e427470e76176f11c1e7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/BaiduCloud-Dual-Theme-LibraryFit.png",
+    "source": "https://apps.apple.com/cn/app/id1242720931",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Stash-Transparent-LibraryFit.png": {
+    "blob": "93297e4d8f58bb3b23b37afbc320bf5db6891be8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Stash-Transparent-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/IVPN-Transparent-LibraryFit.png": {
+    "blob": "2dcf7cdbe00e2315a42c526786aa9a85bf097a04",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/IVPN-Transparent-LibraryFit.png",
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/97/e0/4f97e0e8-6c49-b5a4-65f8-0abfaaee9873/AppIcon-0-0-1x_U007emarketing-0-8-0-512MB-85-220.png/1024x1024bb.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png": {
+    "blob": "edb77f8ff46b12a615cef831be5f1bb6874ae863",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
+    "source": "https://apps.apple.com/cn/app/id583700738",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Orz3Mini-SSlinks.png": {
+    "blob": "157da6d7ab5d9bc186ac53cef4279bf903021401",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-SSlinks.png",
+    "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/SSlinks.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QureColor-Catnet.png": {
+    "blob": "999ae70e8a097dddab3458c9474bab0c83feedb2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Catnet.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Catnet.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QureColor-Cellular.png": {
+    "blob": "75e0c0f0170af2e6a0cecd6f5fd9de41b6769479",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Cellular.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Cellular.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QureColor-Lab.png": {
+    "blob": "97d72ce3e13042849b7e0bf92ed3621291a2aa4d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Lab.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Lab.png",
+    "note": "视觉比例微调前的同款固定图。"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Orz3Mini-Nexitally.png": {
+    "blob": "02de60f035fecff6643db184cf552635f3adcb89",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-Nexitally.png",
+    "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/Nex.png",
+    "note": "视觉比例微调前的同款固定图。"
   }
 }
