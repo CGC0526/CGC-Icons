@@ -10,12 +10,12 @@
       "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
     },
     "app:filex": {
-      "fingerprint": "383b6415fffb53d9a01ce4f239a1f48ceb5bcdf38a4a37ad4ce589dc28519168",
+      "fingerprint": "a43485e0be2f8542d8c6c5716437c61eea2e9c3bdfe2d091c3803fbe2eca0153",
       "status": "upstream-terms",
       "source": "https://raw.githubusercontent.com/BRF-Tech/filex/f7f7f4641e75d13ea55a5cc92c462eb774228752/desktop/build/icons/512x512.png",
       "evidence": "https://github.com/BRF-Tech/filex/blob/f7f7f4641e75d13ea55a5cc92c462eb774228752/README.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。"
+      "note": "文件夹图案等比放大约 16%，轻微上移。 沿用既有图源与许可，不因精修扩展授权。"
     },
     "app:Weasis": {
       "fingerprint": "15c3075f43f5f031284ab56c3b4125ffffd1b7724e7dff840a723b1532e35de1",
@@ -50,12 +50,12 @@
       "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
     },
     "app:SimbaDroid": {
-      "fingerprint": "edcfb25f7a3f0c53d67713d97a1262e99553608fa20d09932df1a4c384ec3b6b",
+      "fingerprint": "e0f92a4ebc8c7082ef15c41f448afad2ff8408d0fae6565ff23c40ec3eac18c4",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/buttercookie42/SimbaDroid/051d3320c5c7050f245238f0e626dda8d2d9ebbc/fastlane/metadata/android/en-US/images/icon.png",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "note": "狮子图案与上传标整体放大约 6%，微调至视觉居中。 沿用既有图源与许可，不因精修扩展授权。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
@@ -90,22 +90,22 @@
       "approved_on": "2026-12-14"
     },
     "app:EVMap": {
-      "fingerprint": "af61fca3ee76547c40d9303531e6720c46a43b32a4444c54732f148019392604",
+      "fingerprint": "80aa86e912ec04134798ae01caf232e9b0cb7c01b9e67fbd2160a59982f9ad9f",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/ev-map/EVMap/de169e074876dfe82f8111f28d4a627643b05cc8/_img/ic_launcher-playstore.png",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "note": "图钉与插头一起放大约 13%，不改变相对位置。 沿用既有图源与许可，不因精修扩展授权。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
     "app:Open Charge Map": {
-      "fingerprint": "39a31d6f1d64e5665cfa234d611a0411f15878a036888c90d3431262b972e9ee",
+      "fingerprint": "5b8e65ebe51192bbce1a9a29a9c9754c91aa190c4f7d607b28785b349aea4c35",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/openchargemap/ocm-app/9ed6f943b0956bb23b6683cba2f32283dabea258/resources/ios/Assets/AppIcon.appiconset/AppIcon-marketing-1024x1024.png",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "note": "白色标志等比放大约 5.5%，适量下移，平衡上方插头与下方空白。 沿用既有图源与许可，不因精修扩展授权。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
@@ -192,14 +192,14 @@
       "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
     },
     "app:Muse from Meta": {
-      "fingerprint": "d6a95ddca366aaeeeb04662271337dab82ce3956b705b68f377e5db34c3f8bb9",
+      "fingerprint": "afd647a4ce22dad8b73940de6db5d27b98f59343364dd053bcae0e935ff98a4d",
       "status": "provisional",
       "source": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "reviewed_on": "2026-12-14",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14",
-      "note": "用户明确确认其提供的图片有授权，并要求本项目精修后公开入库；不宣称第三方获得额外许可。品牌页只核对身份。"
+      "note": "以用户授权截图中的单个图标为准，保留蓝色手写 M 的真实笔触、位置及原明暗；清掉拍摄背景，等比适配。 沿用既有图源与许可，不因精修扩展授权。"
     },
     "app:TikTok Pro – Events": {
       "fingerprint": "527510be59b79e679f355e54317f59152bc89ae949adba743b0e190d10c755f3",
@@ -292,22 +292,22 @@
       "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
     },
     "app:Groq": {
-      "fingerprint": "0b85e9672a9ec4da934a3fdc779a75fbde90a044f8d756e0b2f62c7e228e72a6",
+      "fingerprint": "c9e40c13b47d8a16b58f4a0a8a647942bc2e7b373cd19f49a2798d8fb4e9260d",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Groq.png",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "note": "白色闪电等比放大约 4%，保持中央留白。 沿用既有图源与许可，不因精修扩展授权。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
     "app:Thunderbird": {
-      "fingerprint": "9ca4a094e5bf0d43cec8b2732652521874f2954e403d4fcd7f06310c2def93e6",
+      "fingerprint": "2dcd279cc8cc4cffacdcbbbcb80c34205aef1971eb417976716a961f19823b00",
       "status": "provisional",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/Thunderbird.png",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/e458b0c7a5662ccdb25d3a3436dbb2dd0ab4e68a/Apps-Corner-Audit.md",
       "reviewed_on": "2026-12-14",
-      "note": "仅调整原已收录版本的方形底板轮廓；保留品牌、颜色与既有上游许可。见逐图圆角复核。",
+      "note": "蓝色鸟形和信封整体缩小约 6%，放宽圆角内的安全间距。 沿用既有图源与许可，不因精修扩展授权。",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14"
     },
@@ -322,14 +322,14 @@
       "approved_on": "2026-12-14"
     },
     "app:Grok Bot": {
-      "fingerprint": "514aa5d2dc17bbb6acf72749ff1c5dbbb1582e43911559a85496b1c59a632d84",
+      "fingerprint": "d5e8d16e90066fff1ffee0efba36519c732ecaf62e283680cc62957977332422",
       "status": "provisional",
       "source": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "reviewed_on": "2026-12-14",
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14",
-      "note": "用户明确确认其提供的图片有授权，并要求本项目精修后公开入库；不宣称第三方获得额外许可。品牌页只核对身份。"
+      "note": "按照用户授权截图保留白弧和两处不对称的椭圆细节，移除拍摄顶边杂色；等比适配，不再重画主体。 沿用既有图源与许可，不因精修扩展授权。"
     }
   },
   "removals": {
