@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="512" height="512">
+ <defs><linearGradient id="tile" x2=".79" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#457F97"/><stop offset="1" stop-color="#285165"/></linearGradient><linearGradient id="line" x2=".2" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#FDFEFF"/><stop offset="1" stop-color="#BAEEFE"/></linearGradient><radialGradient id="light" cx=".29" cy=".12" r=".94"><stop stop-color="#FFFFFF" stop-opacity=".17"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs>
+ <rect x="7" y="7" width="130" height="130" rx="29" fill="url(#tile)"/><rect x="7" y="7" width="130" height="130" rx="29" fill="url(#light)"/><rect x="8" y="8" width="128" height="128" rx="28" fill="none" stroke="#fff" stroke-opacity=".19" stroke-width="1.3"/>
+ <g transform="translate(8 8)" fill="none" stroke="url(#line)" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"><path d="M28 81l7-21c1-4 5-7 9-7h40c4 0 7 3 9 7l8 21M25 80h78a4 4 0 0 1 4 4v17h-86V84a4 4 0 0 1 4-4Zm11 12h8m39 0h8m-61 10v7m67-7v7M48 42a22 22 0 0 1 32 0m-44-10a40 40 0 0 1 56 0"/></g>
+ </svg>
