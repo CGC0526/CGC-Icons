@@ -17,3 +17,10 @@
 新增或替换图标时，在来源清单中登记准确出处和版本。对于截图、重建或原创图，写明必要线索，不上载私人原图，不凭名称猜许可。提升某条素材的状态时，附上游文件、固定提交、许可原文和适用范围。保持原有发布历史不变。
 
 新增的图像先加入 Git 暂存区，再运行 `python3 scripts/build_rights_register.py`。生成的 CSV 和来源清单应一起提交，勿手改表格；CI 只校验它与来源、索引及图像清单是否一致，不判定著作权。
+
+### 几类已核对的上游条款线索
+
+- [Simple Icons 声明](https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md)不保证所有品牌图都适用 CC0。[GIMP 官方标志条款](https://www.gimp.org/about/linking.html)仍需对照具体版本、署名及相同方式共享等要求；豆瓣素材须看[其公开权利说明](https://www.douban.com/about/legal#info_data)。
+- [Dashboard Icons](https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/LICENSE)、[Lobe Icons](https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/LICENSE)、[Tabler](https://raw.githubusercontent.com/tabler/tabler-icons/61253b1946364dd4bb187b423eb43ff5b52ed8fd/LICENSE)、[Devicon](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/LICENSE)的集合许可不自动覆盖第三方品牌权利。
+- [theSVG 条款](https://github.com/glincker/thesvg/blob/main/LEGAL.md)区分其自有 UI 图标和品牌图标，不把品牌目录统一视作 MIT。
+- 精确历史图源记录保存在 [archived-source-evidence.json](../../archived-source-evidence.json)。记录跟随文件字节，不凭相同图标名来套用来源。

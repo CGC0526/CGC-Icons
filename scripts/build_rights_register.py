@@ -3,6 +3,7 @@
 import argparse
 import csv
 import io
+import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -29,15 +30,21 @@ def read(path):
 
 def inventory():
     if (ROOT / ".git").exists():
-        cmd = ["git", "ls-files", "-z", "--", "IconSet", "Stable", "Orz3-Clarity-Preview.jpg"]
-        paths = subprocess.check_output(cmd, cwd=ROOT).decode().split("\0")
+        cmd = ["git", "ls-files", "-s", "-z", "--", "IconSet", "Stable", "Orz3-Clarity-Preview.jpg"]
+        rows = [row.split("\t", 1) for row in subprocess.check_output(cmd, cwd=ROOT).decode().split("\0") if row]
+        paths = {p: meta.split()[1] for meta,p in rows}
     else:
-        paths = [p.relative_to(ROOT).as_posix()
-                 for folder in ("IconSet", "Stable") for p in (ROOT / folder).rglob("*") if p.is_file()]
+        candidates = [p for folder in ("IconSet", "Stable") for p in (ROOT / folder).rglob("*") if p.is_file()]
         if (ROOT / "Orz3-Clarity-Preview.jpg").is_file():
-            paths.append("Orz3-Clarity-Preview.jpg")
-    return {p for p in paths if PurePosixPath(p).suffix.lower()
+            candidates.append(ROOT / "Orz3-Clarity-Preview.jpg")
+        paths = {p.relative_to(ROOT).as_posix(): None for p in candidates}
+    return {p: sha for p,sha in paths.items() if PurePosixPath(p).suffix.lower()
             in {".png", ".svg", ".webp", ".ico", ".jpg", ".jpeg", ".gif", ".icns", ".avif"}}
+
+
+def file_blob(path):
+    data=(ROOT / path).read_bytes()
+    return hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
 
 
 def image_path(url):
@@ -134,8 +141,15 @@ def create():
         st,u,n=public_evidence(x.get("source"))
         archive.append((PurePosixPath(x["file"]).name,f"{COMPAT}/{x['file']}",st,u,"兼容存档；"+n))
     known={x[1] for x in app_rows+flag_rows+stable_rows+archive}
-    for p in sorted(inventory()-known):
-        archive.append((PurePosixPath(p).name,p,PENDING,"","未列入当前导入、稳定或兼容清单；不凭路径猜出处"))
+    files=inventory()
+    exact=read("archived-source-evidence.json")
+    for p in sorted(files.keys()-known):
+        proof=exact.get(p)
+        if proof and image_path(proof["pinned_image"])==p and (files[p] or file_blob(p))==proof["blob"]:
+            st,u,n=public_evidence(proof["source"])
+            archive.append((PurePosixPath(p).name,p,st,u,"历史固定版本与现有存档字节一致；"+n))
+        else:
+            archive.append((PurePosixPath(p).name,p,PENDING,"","未列入当前导入、稳定或兼容清单；不凭路径猜出处"))
     result = {f"apps-{i//250+1:02}.csv": render(app_rows[i:i+250]) for i in range(0,len(app_rows),250)}
     result.update({"flags.csv":render(flag_rows), "stable.csv":render(stable_rows), "archive.csv":render(archive)})
     return result
