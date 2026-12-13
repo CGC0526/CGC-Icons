@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1711 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1713 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -2649,6 +2649,14 @@
     {
       "name": "Grok · 原底",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Grok-previous-frame.png"
+    },
+    {
+      "name": "Grok Bot",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b5588b6dd27175da61f80faa1b429acaf2254b03/IconSet/Qure-Color-Apps/Icons/GrokBot-CGC.png"
+    },
+    {
+      "name": "Muse from Meta",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b5588b6dd27175da61f80faa1b429acaf2254b03/IconSet/Qure-Color-Apps/Icons/MuseFromMeta-CGC.png"
     },
     {
       "name": "腾讯元宝",
