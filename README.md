@@ -54,8 +54,6 @@
 
 **图标出处：** [应用图标](IconSet/Qure-Color-Apps/Sources.json) · [地区旗帜](IconSet/Qure-Color-Area-Extended/README.md) · [稳定链接图标](Stable/Provenance.json)
 
-**批次记录：** [五类扩展](FIVE-CATEGORY-SOURCES.md) · [中美榜单](CN-US-TOP25-SOURCES.md) · [圆角调整](Apps-Corner-Audit.md) · [Muse 与 Grok Bot](MUSE-GROK-BOT-SOURCES.md)
-
 ## 免责声明
 
 - **项目性质与品牌归属。** CGC-Icons 是独立维护的图标整理项目，不是相关应用、企业或机构的官方项目，也不代表其赞助、合作或背书。品牌名称、标识和素材的相关权利仍归各自权利人；「官方原版」仅指已核对图源和样式。
