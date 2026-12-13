@@ -134,12 +134,14 @@
       "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
     },
     "app:国家网络身份认证": {
-      "fingerprint": "af4194d521a6ebd7075add700ff3db269c10d4937401c5d1acf1be19ee41c9f9",
-      "status": "project-owned",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/NationalNetworkIdentity.svg",
-      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/CN-US-TOP25-SOURCES.md",
+      "fingerprint": "d20c2a3f40a535346b6472e919a3b757bdf6cc5d16d58ff68d2f364112997212",
+      "status": "provisional",
+      "source": "https://cdnrefresh.ctdidcii.cn/w1/WHClient_H5/img/Logo.png",
+      "evidence": "https://www.cac.gov.cn/2025-05/23/c_1749711107832483.htm",
       "reviewed_on": "2026-12-14",
-      "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
+      "note": "公安部安装页原始「数字身份」PNG；与当前 iOS 图标对照，文字与外观一致。 仅为目录识别；原图已核，公开再分发与商用权限待核。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
     },
     "app:多闪": {
       "fingerprint": "9ed022a00accd4a56a44365b4e0ab66d39eda3899fccbcac0ae56c8be654efb9",
@@ -238,12 +240,14 @@
       "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
     },
     "app:Trump Accounts": {
-      "fingerprint": "867b0c9ea36ea206cf167b0b2e9c36e6415db13bec64383b494767228abb784a",
-      "status": "project-owned",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/docs/artwork/cn-us-top25/TrumpAccounts.svg",
-      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/ccc7a4902c5f805b45228a474a1075e7cb9d5af7/CN-US-TOP25-SOURCES.md",
+      "fingerprint": "9ad17c9da83ac15e49b7c2db8c1803fd10cf8c3ede393063110fbbd3d368d084",
+      "status": "provisional",
+      "source": "https://trumpaccounts.gov/apple-icon.png",
+      "evidence": "https://trumpaccounts.gov/privacy-policy",
       "reviewed_on": "2026-12-14",
-      "note": "仅指本次从空白绘制、自有仓库管理的功能图；保留 SVG，未复制标志或官方图像，不宣称持有品牌权利，也不赋予新许可。"
+      "note": "美国财政部项目官网的 Apple 图标；与当前 iOS 图标对照，金色阶梯与星形及画布外观一致。 仅为目录识别；原图已核，公开再分发与商用权限待核。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
     },
     "app:Shop（Shopify）": {
       "fingerprint": "b064806a7d39bdf26b9ac47f8e14150d6d0c3d7e29757bfd5732d8688457d8d1",
