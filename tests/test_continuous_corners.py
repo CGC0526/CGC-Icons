@@ -6,7 +6,7 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from PIL import Image, ImageChops, ImageDraw
 from apple_photo_corner import PROFILE, STENCIL_PROFILE, CANONICAL_BOX, mask
-from stable_visual_review import verify_app_layout
+from stable_visual_review import verify_app_layout, verify_new_app_layout
 
 
 class TestContinuousCorners(unittest.TestCase):
@@ -41,3 +41,16 @@ class TestContinuousCorners(unittest.TestCase):
         alpha.putpixel((24,24),255)
         with self.assertRaisesRegex(ValueError,"wrong"):
             validate(STENCIL_PROFILE)
+
+
+    def test_new_marked_tile_cannot_reuse_legacy_bounds(self):
+        row = {"icon_id": "app-a", "name": "A", "layout_profile": PROFILE, "size": 512,
+               "corner_box": [16, 16, 496, 496]}
+        with self.assertRaisesRegex(ValueError, "canonical 464px"):
+            verify_new_app_layout([row], [])
+        verify_new_app_layout([row], [row])
+        row["corner_box"] = list(CANONICAL_BOX)
+        verify_new_app_layout([row], [])
+        row["layout_profile"] = "CGC-Round-464-R104"
+        with self.assertRaisesRegex(ValueError, "canonical 464px"):
+            verify_new_app_layout([row], [])

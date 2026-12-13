@@ -73,6 +73,18 @@ def verify_app_layout(rows, load_png):
     return checked
 
 
+def verify_new_app_layout(rows, previous):
+    """A new marked plate must use the new canonical canvas and visible bounds."""
+    known = {row.get("icon_id") for row in previous}
+    for row in rows:
+        layout = row.get("layout_profile")
+        if not layout or row.get("icon_id") in known:
+            continue
+        if (layout not in (PROFILE, STENCIL_PROFILE) or row.get("size") != 512
+                or row.get("corner_box", list(CANONICAL_BOX)) != list(CANONICAL_BOX)):
+            raise ValueError(f'{row["name"]}: new square tiles require the canonical 464px continuous outline')
+
+
 def decode(data):
     with Image.open(BytesIO(data), formats=("PNG",)) as src:
         if getattr(src, "n_frames", 1) != 1 or max(src.size) > 2048:
@@ -244,7 +256,9 @@ def main():
     try:
         if args.base_ref:
             head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-            checked = verify_app_layout(read(APP)["icons"], lambda path: from_git(head, path))
+            rows = read(APP)["icons"]
+            verify_new_app_layout(rows, json.loads(from_git(args.base_ref, APP))["icons"])
+            checked = verify_app_layout(rows, lambda path: from_git(head, path))
             print(f"App layout profiles: {checked} rounded tile outline(s) verified.")
         index = icon_index(read(INDEX))
         old = icon_index(json.loads(from_git(args.base_ref, INDEX))) if args.base_ref else {}
