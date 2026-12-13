@@ -305,12 +305,12 @@
       "approved_on": "2026-12-14"
     },
     "app:Grok Bot": {
-      "fingerprint": "115d4639ca184b96d1667c7865ca17df88831d296536e273f972c3f7f96cdacd",
+      "fingerprint": "f3e29d48e6a47d446ffee20941de454a2b88fb7d4fb554b5fd4b6bf4a542fd6c",
       "status": "user-authorized",
       "source": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "reviewed_on": "2026-12-14",
-      "note": "按照用户授权截图保留白弧和两处不对称的椭圆细节，移除拍摄顶边杂色；等比适配，不再重画主体。 沿用既有图源与许可，不因精修扩展授权。"
+      "note": "用户提供的同款独立大图已按其授权精修并刊载；不重画标志，不把 App Store 核对页作为素材来源，不扩展原授权范围。"
     }
   },
   "removals": {
