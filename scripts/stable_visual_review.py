@@ -14,6 +14,7 @@ import sys
 from PIL import Image, ImageChops, ImageDraw, ImageStat
 
 from check_artwork_changes import APP, image_path
+from apple_photo_corner import PROFILE, STENCIL_PROFILE, CANONICAL_BOX, mask as continuous_mask, patches
 
 from stable_provenance import INDEX, from_git, icon_index, read
 
@@ -41,18 +42,47 @@ def verify_app_layout(rows, load_png):
     expected = round_profile_alpha()
     checked = 0
     for row in rows:
-        if row.get("layout_profile") != ROUND_PROFILE:
+        profile = row.get("layout_profile")
+        if profile not in (ROUND_PROFILE, PROFILE, STENCIL_PROFILE):
             continue
         path = image_path(row["url"])
         if not path:
             raise ValueError(f'{row["name"]}: rounded profile needs a local, pinned PNG')
         with Image.open(BytesIO(load_png(path)), formats=("PNG",)) as image:
-            if (image.mode != "RGBA" or image.size != (512, 512)
-                    or getattr(image, "n_frames", 1) != 1
-                    or image.getchannel("A").tobytes() != expected):
-                raise ValueError(f'{row["name"]}: expected the canonical 464px R104 tile outline')
+            if image.mode != "RGBA" or getattr(image, "n_frames", 1) != 1:
+                raise ValueError(f'{row["name"]}: expected a static RGBA square')
+            if profile == ROUND_PROFILE:
+                correct = image.size == (512, 512) and image.getchannel("A").tobytes() == expected
+            else:
+                box = row.get("corner_box", list(CANONICAL_BOX))
+                if (not isinstance(box, list) or len(box) != 4 or any(type(n) is not int for n in box)
+                        or image.size[0] != image.size[1] or image.width != row.get("size")):
+                    raise ValueError(f'{row["name"]}: invalid continuous corner canvas or plate bounds')
+                rendered = continuous_mask(image.size, box)
+                alpha = image.getchannel("A")
+                if profile == STENCIL_PROFILE:
+                    correct = all(
+                        ImageChops.subtract(alpha.crop(b), rendered.crop(b)).getbbox() is None
+                        for b in patches(box)
+                    )
+                else:
+                    correct = alpha.tobytes() == rendered.tobytes()
+            if not correct:
+                raise ValueError(f'{row["name"]}: wrong canonical {profile} tile outline')
         checked += 1
     return checked
+
+
+def verify_new_app_layout(rows, previous):
+    """A new marked plate must use the new canonical canvas and visible bounds."""
+    known = {row.get("icon_id") for row in previous}
+    for row in rows:
+        layout = row.get("layout_profile")
+        if not layout or row.get("icon_id") in known:
+            continue
+        if (layout not in (PROFILE, STENCIL_PROFILE) or row.get("size") != 512
+                or row.get("corner_box", list(CANONICAL_BOX)) != list(CANONICAL_BOX)):
+            raise ValueError(f'{row["name"]}: new square tiles require the canonical 464px continuous outline')
 
 
 def decode(data):
@@ -226,7 +256,9 @@ def main():
     try:
         if args.base_ref:
             head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-            checked = verify_app_layout(read(APP)["icons"], lambda path: from_git(head, path))
+            rows = read(APP)["icons"]
+            verify_new_app_layout(rows, json.loads(from_git(args.base_ref, APP))["icons"])
+            checked = verify_app_layout(rows, lambda path: from_git(head, path))
             print(f"App layout profiles: {checked} rounded tile outline(s) verified.")
         index = icon_index(read(INDEX))
         old = icon_index(json.loads(from_git(args.base_ref, INDEX))) if args.base_ref else {}
