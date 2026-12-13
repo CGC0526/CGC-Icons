@@ -51,7 +51,7 @@ def select(db, key, item):
             raise ValueError(f"protected edges, or regional assets excluded: {key}")
         pin=row["url"]
     else:
-        if ident == "siri-ai" or ident.startswith("apple-"):
+        if ident.startswith("apple-") and "透明" not in row["name"]:
             raise ValueError("Apple strategy artwork retains its original proportions")
         if ident.startswith("flag-"):
             raise ValueError("published flags are excluded from this fit")

@@ -1,10 +1,19 @@
 """Policy for artwork whose original alignment takes priority over house styling."""
 
 
-def apple_original_geometry(row):
+def apple_owner(row):
     owner = str((row.get("store_reference") or {}).get("developer", "")).casefold().rstrip(". ")
     return (row.get("catalog_section") == "Apple" or row.get("brand_family") == "Apple"
             or owner in {"apple", "apple inc", "apple inc."})
+
+
+def transparent_variant(row):
+    return ("transparent" in str(row.get("style","")).casefold()
+            or row.get("variant") == "透明" or "· 透明" in str(row.get("name","")))
+
+
+def apple_original_geometry(row):
+    return apple_owner(row) and not transparent_variant(row)
 
 
 def require_reference_geometry(rows):

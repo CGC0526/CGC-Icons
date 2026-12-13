@@ -1,65 +1,6 @@
 {
   "screenshot": true,
   "edits": {
-    "app-apple-news-dual-theme": {
-      "mode": "old-reference",
-      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/apps/app-apple-news-dual-theme.png",
-      "old": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9afdb352c6bfd69a033321db6d2a44232dcac4e2/IconSet/Qure-Color-Apps/Icons/AppleNews-Dual-Theme.png",
-      "note": "回到与同款 Apple 原图主体尺寸对应的已核对固定版；保留原来的透明边和细节，不再按视觉重量另行放大。"
-    },
-    "app-apple-find-my-dual-theme": {
-      "mode": "pair-align",
-      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-apple-find-my-dual-theme.png",
-      "note": "从已核对的原比例透明固定版恢复，并对齐同批 Apple 官图的雷达位置和比例；只去底，不再按视觉重量放大。",
-      "input": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
-      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFindMy-Dual-Theme.png",
-      "transform": [
-        1.0207,
-        -2.01,
-        -4.53
-      ],
-      "matched_plate_id": "app-apple-find-my"
-    },
-    "app-apple-journal-dual-theme": {
-      "mode": "old-reference",
-      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme-LibraryFit.png",
-      "old": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/AppleJournal-Dual-Theme.png",
-      "note": "回到与同款 Apple 原图主体尺寸对应的已核对固定版；保留原来的透明边和细节，不再按视觉重量另行放大。"
-    },
-    "app-apple-files-dual-theme": {
-      "mode": "pair-align",
-      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/AppleFiles-Dual-Theme.png",
-      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-files.png",
-      "transform": [
-        1.0394,
-        -5.0771,
-        -3.4611
-      ],
-      "note": "以对应 Apple 底板主图为参考复位同款透明版，保留镂空与原色；不按视觉估算补大小。"
-    },
-    "app-apple-passwords-dual-theme": {
-      "mode": "pair-align",
-      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/ApplePasswords-Dual-Theme.png",
-      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-passwords.png",
-      "transform": [
-        1.0768,
-        -2.5342,
-        -0.0679
-      ],
-      "note": "以对应 Apple 底板主图为参考复位同款透明版，保留镂空与原色；不按视觉估算补大小。",
-      "matched_plate_id": "app-apple-passwords"
-    },
-    "app-safari-dual-theme": {
-      "mode": "pair-align",
-      "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Safari-Dual-Theme.png",
-      "anchor": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-safari.png",
-      "transform": [
-        0.9935,
-        -3.761,
-        -3.6717
-      ],
-      "note": "以对应 Apple 底板主图为参考复位同款透明版，保留镂空与原色；不按视觉估算补大小。"
-    },
     "app-apple-messages": {
       "mode": "official-canvas",
       "current": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-messages.png",

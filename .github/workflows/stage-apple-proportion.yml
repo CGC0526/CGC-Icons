@@ -41,9 +41,9 @@ jobs:
           dir=IconSet/Qure-Color-Apps/Reference
           git config --local user.name 'github-actions[bot]'
           git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          "$py" scripts/stage_reference_geometry.py render
-          git add -- "$dir/"
-          git commit -m 'Stage optical-fit PNG assets'
+          # Exact, locally verified Apple source outputs are already in this commit.
+          # The CDN may serve geographically different image encodings, so do not
+          # re-fetch or re-encode any Apple artwork here.
           asset="$(git rev-parse HEAD)"
           test -z "$(git status --porcelain)"
           "$py" scripts/stage_reference_geometry.py activate --asset-commit "$asset"
