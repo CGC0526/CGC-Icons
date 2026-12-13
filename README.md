@@ -33,6 +33,10 @@
 
 </details>
 
+## 许可
+
+自有维护代码采用 [MIT 许可](licenses/MIT-CODE.txt)。图标、旗帜、商标和图集数据不在代码许可范围内，详见[授权范围](授权范围.md)。
+
 ## 引用仓库与致谢
 
 感谢 [Qure](https://github.com/Koolson/Qure)、[Orz-3 mini](https://github.com/Orz-3/mini)、[flag-icons](https://github.com/lipis/flag-icons) 及下列项目和原作者。
