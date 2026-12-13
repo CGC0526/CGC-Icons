@@ -42,6 +42,9 @@ jobs:
             /artwork-review.json
             /archived-source-evidence.json
             /IconSet/Qure-Color-Apps/Sources.json
+            /IconSet/Qure-Color-Apps/Continuous/
+            /IconSet/Qure-Color-Apps/Optical/
+            /IconSet/Qure-Color-Apps/Adaptive/
             /scripts/
             /Stable/
       - name: Validate catalog structure, aliases and local PNG integrity
@@ -93,6 +96,9 @@ jobs:
       - name: Test optical motif fit preserves the tile
         if: github.event_name == 'pull_request'
         run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_fit_app_motif.py"'
+      - name: Test freeform fit and protect flags
+        if: github.event_name == 'pull_request'
+        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_freeform_fit.py"'
       - name: Generate before/after preview for changed stable icons
         id: stable-preview
         if: github.event_name == 'pull_request'
