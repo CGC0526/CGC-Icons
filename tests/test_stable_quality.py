@@ -31,6 +31,16 @@ def record(sha="a"*40, previous=None, kind="official", reference="https://exampl
 
 
 class VisualTest(unittest.TestCase):
+    def test_rounded_app_profile_checks_exact_alpha_but_not_motif_colors(self):
+        image = Image.new("RGBA", (512, 512), "#2875CC")
+        image.putalpha(Image.frombytes("L", (512, 512), visual.round_profile_alpha()))
+        row = {"name": "Profile", "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/"
+               + "a" * 40 + "/IconSet/Profile.png", "layout_profile": visual.ROUND_PROFILE}
+        self.assertEqual(visual.verify_app_layout([row, {"name": "Legacy"}], lambda path: png(image)), 1)
+        image.putpixel((0, 0), (255, 255, 255, 12))
+        with self.assertRaisesRegex(ValueError, "canonical"):
+            visual.verify_app_layout([row], lambda path: png(image))
+
     def test_shrink_move_cutout(self):
         note = visual.warnings(icon(), icon((30,27,124,105)))
         self.assertTrue(any("缩小" in x for x in note))

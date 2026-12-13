@@ -11,13 +11,48 @@ from pathlib import Path
 import subprocess
 import sys
 
-from PIL import Image, ImageChops, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageStat
+
+from check_artwork_changes import APP, image_path
 
 from stable_provenance import INDEX, from_git, icon_index, read
 
 SIZES = (24, 32, 104)
 BACKGROUNDS = ("#FFFFFF", "#1C1C1E")
 Image.MAX_IMAGE_PIXELS = 4_194_304
+
+
+ROUND_PROFILE = "CGC-Round-464-R104"
+
+
+def round_profile_alpha():
+    """Canonical opaque tile on a transparent 512px canvas; keep the motif separate."""
+    n, s = 464, 4
+    hi = Image.new("L", (n * s, n * s))
+    ImageDraw.Draw(hi).rounded_rectangle((0, 0, n * s - 1, n * s - 1), radius=104 * s, fill=255)
+    tile = hi.resize((n, n), Image.Resampling.LANCZOS)
+    tile = tile.point(lambda value: 0 if value <= 3 else 255 if value >= 252 else value)
+    canvas = Image.new("L", (512, 512))
+    canvas.paste(tile, (24, 24))
+    return canvas.tobytes()
+
+
+def verify_app_layout(rows, load_png):
+    expected = round_profile_alpha()
+    checked = 0
+    for row in rows:
+        if row.get("layout_profile") != ROUND_PROFILE:
+            continue
+        path = image_path(row["url"])
+        if not path:
+            raise ValueError(f'{row["name"]}: rounded profile needs a local, pinned PNG')
+        with Image.open(BytesIO(load_png(path)), formats=("PNG",)) as image:
+            if (image.mode != "RGBA" or image.size != (512, 512)
+                    or getattr(image, "n_frames", 1) != 1
+                    or image.getchannel("A").tobytes() != expected):
+                raise ValueError(f'{row["name"]}: expected the canonical 464px R104 tile outline')
+        checked += 1
+    return checked
 
 
 def decode(data):
@@ -189,6 +224,10 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("stable-visual-review.html"))
     args = parser.parse_args()
     try:
+        if args.base_ref:
+            head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+            checked = verify_app_layout(read(APP)["icons"], lambda path: from_git(head, path))
+            print(f"App layout profiles: {checked} rounded tile outline(s) verified.")
         index = icon_index(read(INDEX))
         old = icon_index(json.loads(from_git(args.base_ref, INDEX))) if args.base_ref else {}
         html, num, flagged = report(index, old, args.base_ref, args.baseline)

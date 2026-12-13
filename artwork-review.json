@@ -330,6 +330,441 @@
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/b5588b6dd27175da61f80faa1b429acaf2254b03/MUSE-GROK-BOT-SOURCES.md",
       "reviewed_on": "2026-12-14",
       "note": "用户提供的同款独立大图已按其授权精修并刊载；不重画标志，不把 App Store 核对页作为素材来源，不扩展原授权范围。"
+    },
+    "app:电子税务局": {
+      "fingerprint": "713cc46282a23bf50cf27a9fd373352c495837dc5c15b9e54103927fa89bd4a3",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E7%94%B5%E5%AD%90%E7%A8%8E%E5%8A%A1%E5%B1%80/id6468941332",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:交通银行": {
+      "fingerprint": "d85d5895278b05e13aefd3108b05e055fb0724e6ae7bf2ce5de38ff17bc8c8d1",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E4%BA%A4%E9%80%9A%E9%93%B6%E8%A1%8C/id337876534",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:京东金融": {
+      "fingerprint": "8863bd003b204b663896224a8c39837af1582f23147e162bb1c92041f4e437e8",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E4%BA%AC%E4%B8%9C%E9%87%91%E8%9E%8D-%E9%BB%84%E9%87%91%E5%9F%BA%E9%87%91%E7%90%86%E8%B4%A2%E5%80%9F%E8%B4%B7%E4%BF%9D%E9%99%A9%E4%B8%80%E7%AB%99%E5%BC%8F%E5%B9%B3%E5%8F%B0/id895682747",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:掌上生活": {
+      "fingerprint": "f4e24d8b5734148907433ef2c1f89e1e414e0d9cd9359ac88c8ab8d1d5b38a2d",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E6%8E%8C%E4%B8%8A%E7%94%9F%E6%B4%BB-%E6%8B%9B%E5%95%86%E9%93%B6%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%8D%A1/id398453262",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:平安口袋银行": {
+      "fingerprint": "8aae63c50e852986a65d4787ef13744ffbdc6f811f2281de85c0eb022129498b",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%B9%B3%E5%AE%89%E5%8F%A3%E8%A2%8B%E9%93%B6%E8%A1%8C-%E6%9B%B4%E6%87%82%E6%82%A8%E7%9A%84%E6%99%BA%E8%83%BD%E9%93%B6%E8%A1%8C/id1085016815",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:麦当劳": {
+      "fingerprint": "db9e6d97945455a657b07dbf84c45291bfbdd2a7f6fd0adcaaf04f1b942cb414",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E9%BA%A6%E5%BD%93%E5%8A%B3mcdonalds-%E5%88%B0%E5%BA%97%E5%8F%96%E9%A4%90-%E9%BA%A6%E5%92%96%E5%95%A1-%E9%BA%A6%E4%B9%90%E9%80%81/id1054598922",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:肯德基": {
+      "fingerprint": "221b491cfd031ebc8de45b8abe6b63e95c9060d91ff6f8145f4bc68df542ef3e",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E8%82%AF%E5%BE%B7%E5%9F%BAkfc-%E5%AE%98%E6%96%B9%E7%89%88/id587238847",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:瑞幸咖啡": {
+      "fingerprint": "aefccfdb07ecc68748983bacf704940966e8aa3b559f261808f8d043eb5dd452",
+      "status": "source-only",
+      "source": "https://s2.luckincoffeecdn.com/luckyweb/public/assets/82fc225c29de0a222f9dcc6844ecd2d1.png",
+      "reviewed_on": "2026-12-14",
+      "note": "已对照发行方官网发布的常态标志，并固定用于精修的文件摘要。"
+    },
+    "app:星巴克中国": {
+      "fingerprint": "ebe14ff3dc57dbfd6d5fd3e11dfee692a70160420b9d0b222f1bf9da0e37efd2",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E6%98%9F%E5%B7%B4%E5%85%8B%E4%B8%AD%E5%9B%BD/id499819758",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:叮咚买菜": {
+      "fingerprint": "6398cc5ca61a825a06800763900bf9275ef676108802b76ebdf32337e1c6c1a9",
+      "status": "source-only",
+      "source": "https://ir.100.me/logo.png",
+      "reviewed_on": "2026-12-14",
+      "note": "已对照发行方官网发布的常态标志，并固定用于精修的文件摘要。"
+    },
+    "app:朴朴超市": {
+      "fingerprint": "be62d0e35e4f2c164fb8d2c0323ab300230f9925453178af90d57a9e841b2e54",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E6%9C%B4%E6%9C%B4%E8%B6%85%E5%B8%82-30%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%81/id1144025167",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:小象超市": {
+      "fingerprint": "51cab77ec599b6ed3eafcda06051f6c5690536aa748f26ca3d3f065a124c8003",
+      "status": "source-only",
+      "source": "https://p0.meituan.net/mallimages/160fe9f62385db39d43de77ede5a2319491.png",
+      "reviewed_on": "2026-12-14",
+      "note": "已对照发行方官网发布的常态标志，并固定用于精修的文件摘要。"
+    },
+    "app:神州租车": {
+      "fingerprint": "1dae78f8c90142729e6f93814c248f7dd43f57c6653f2c05a2c5eb66eb779d52",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E7%A5%9E%E5%B7%9E%E7%A7%9F%E8%BD%A6-%E5%85%A8%E7%9B%B4%E8%90%A5-%E5%AE%89%E5%BF%83%E7%A7%9F/id454685734",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:一嗨租车": {
+      "fingerprint": "e72916015bec3c64ee6c1be088ade364f2cc3cfbb5dc934a56429ee64d42041a",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E4%B8%80%E5%97%A8%E7%A7%9F%E8%BD%A6-%E5%85%A8%E5%9B%BD%E5%BC%82%E5%9C%B0%E8%BF%98%E8%BD%A6/id430814532",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:花小猪打车": {
+      "fingerprint": "91a9c592dd46dc41e923d3ee7969b65e2ac7157cf39a46aafcdce73a9e996b02",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E8%8A%B1%E5%B0%8F%E7%8C%AA%E6%89%93%E8%BD%A6-%E6%89%93%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%83%BD%E4%BE%BF%E5%AE%9C/id1496121983",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:嘀嗒出行": {
+      "fingerprint": "9693b6fdeae07a468e12c4fdbda325849b8520457449ade712eb9135cb08b7dd",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%98%80%E5%97%92%E5%87%BA%E8%A1%8C-%E9%A1%BA%E9%A3%8E%E8%BD%A6%E6%89%93%E8%BD%A6%E6%8B%BC%E8%BD%A6/id921478733",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:58同城": {
+      "fingerprint": "344e7bd3154f1c6413dfdabd328e688228b80b769b3856d2869000d19dff0033",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/58%E5%90%8C%E5%9F%8E-%E6%8B%9B%E8%81%98%E6%B1%82%E8%81%8C%E6%89%BE%E5%B7%A5%E4%BD%9C%E5%AE%B6%E6%94%BF%E7%A7%9F%E6%88%BF%E4%BA%8C%E6%89%8B%E6%88%BF%E4%BA%8C%E6%89%8B%E8%BD%A6/id480079300",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:安居客": {
+      "fingerprint": "64d54fd0d1728b0755d726c18a2e9806ded6e50b4e5e414ff94458ab33743db9",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%AE%89%E5%B1%85%E5%AE%A2-%E4%B9%B0%E5%8D%96%E4%BA%8C%E6%89%8B%E6%88%BF%E6%96%B0%E6%88%BF%E7%A7%9F%E6%88%BF%E6%88%BF%E4%BB%B7%E8%A3%85%E4%BF%AE/id415606289",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:平安好车主": {
+      "fingerprint": "32e62bc294590ab6424550916e540950c4e031c239431d097af4b5a66818eaef",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%B9%B3%E5%AE%89%E5%A5%BD%E8%BD%A6%E4%B8%BB-%E5%A5%94%E8%B5%B4%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB/id796339836",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:好大夫在线": {
+      "fingerprint": "02d2741b6010e1fa11269483e9bfb69d7ed3bd29dff71c923488487b3e280e14",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%A5%BD%E5%A4%A7%E5%A4%AB%E5%9C%A8%E7%BA%BF/id919502358",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:医教管理": {
+      "fingerprint": "c5b57a570e9c5afb31c680b98304a4b3a7ec9ca0d9bdf0a2e2f8bb01869896c7",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%8C%BB%E6%95%99%E7%AE%A1%E7%90%86/id1457521423",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:鱼跃安耐糖": {
+      "fingerprint": "2741da2706ffe0f7fa0d0b16b571b2b515ab6b75ad270298c40f52f85979b2f5",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E9%B1%BC%E8%B7%83%E5%AE%89%E8%80%90%E7%B3%96/id1570370714",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:扫描全能王": {
+      "fingerprint": "5790af600e8e5f2a7bd382b721c5938d605bf72a99f337ca36b151a80389e42c",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B-%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA-pdf%E5%9B%BE%E7%89%87%E8%BD%AC%E6%96%87%E5%AD%97/id388627783",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:倒数日": {
+      "fingerprint": "30420744af050e7699b69f176cbc643f21043928d1468ea1990c9e5ef6adfb96",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%80%92%E6%95%B0%E6%97%A5-days-matter/id406170251",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:夸克网盘": {
+      "fingerprint": "a0f2b4162d22ae172a64069a867ab39a21ba804799129276e60d631992b255c6",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98-live%E5%9B%BE%E6%97%A0%E6%8D%9F-%E6%9E%81%E9%80%9F%E6%97%A0%E5%B9%BF/id6755949705",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Capital One Mobile": {
+      "fingerprint": "c4c14e79908fa5e61f716700c8c9a24d5e14539a65acb3ebc3b8a915b32806f7",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/capital-one-mobile/id407558537",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Citi Mobile": {
+      "fingerprint": "03c33dfa714df0b37e025b228f63b0085788639fa1eb50cedfc9240039734ab3",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/citi-mobile/id301724680",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Wells Fargo Mobile": {
+      "fingerprint": "cf55e9f5d9e9edc91e27b37848a2c885003f96c7b49629382c2624339a4a819a",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/wells-fargo-mobile/id311548709",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Walmart": {
+      "fingerprint": "a04129a2a416d33c0b102adf82201f0bfb307e805b155d819502d368a50b3485",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Depop": {
+      "fingerprint": "9c11938f25bd6b1b91522cea3516c0baaee16ad0e6c0db72f2e0bbfd9e83c8dd",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/depop-buy-sell-clothes/id518684914",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Fly Delta": {
+      "fingerprint": "8e6660fe088ffd2309bbdfe5ada907c5bf29c4b4f87736ef1e7b7477463804f1",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/fly-delta/id388491656",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:United Airlines": {
+      "fingerprint": "ea458276dcc331f4dd4a8c10471b70b769b8e1a64ba6c7ea8ccc603df9d92d3b",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/united-airlines/id449945214",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Southwest Airlines": {
+      "fingerprint": "6f8fec07238f9e4288cf9d9224f56ce581b093c1357ca1b7185b728d336959b3",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/southwest-airlines-travel-app/id344542975",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Hilton Honors": {
+      "fingerprint": "0062a8468eb6591b3e03f605a996398620c391c465e0db112169820c4c746aed",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/hilton-honors-book-hotels/id635150066",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Marriott Bonvoy": {
+      "fingerprint": "bc987750f0a98f87ff1cbe98a61f84520c89254a8d9696a0e121027f27f7b9ef",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/marriott-bonvoy-book-hotels/id455004730",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Waymo": {
+      "fingerprint": "580c90d125e849a61d9af804e7fad66deb9ef91a4c062931e563d43a2b68ce6e",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/waymo/id1343524838",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:CVS Health": {
+      "fingerprint": "83e1d47a92b36dbee228f326e0930f2acb82774930d3799f7015c18e4d9f3cb8",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/cvs-health/id395545555",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Walgreens": {
+      "fingerprint": "40792b26467bc807b185eb1fe8615a850e6ab2fa47f3f484ac5f8d11b55b22bf",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/walgreens/id335364882",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:UnitedHealthcare": {
+      "fingerprint": "fca9728db104c9518a306a6c90f927e5bec4b58bb2f58ede69fdc876eb008115",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/unitedhealthcare/id1348316600",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Teladoc Health": {
+      "fingerprint": "3fe558e391f13bb86758b92b8f1775d0c30ddabe62910692b28575b1f605f59b",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/teladoc-health/id656872607",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Garmin Connect": {
+      "fingerprint": "276571f6624f2efdbcd5c1b0c7ebb113bec1e2a1577ff33f4a92ac3e12705201",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/garmin-connect/id583446403",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:My Verizon": {
+      "fingerprint": "bad838f614d1eeff1312da1fef82e638977f21da2aed74957c4d2616d8812fe6",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/my-verizon/id416023011",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:T-Life": {
+      "fingerprint": "fb75f1ab3b17fca25a516a131f55673ce74e59072cb6fce219a764ae5609b890",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/t-life/id1111876388",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Starlink": {
+      "fingerprint": "2da2dd9a0834874398f26be1ec5b5035eee194dbeff96e69c567a6910490ffac",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/starlink/id1537177988",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Govee Home": {
+      "fingerprint": "9942c91f69add84199413d2b5c2d1b0bb0bb6867e6e353812e5fa5c93522e9fc",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/govee-home/id1395696823",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Ring – Always Home": {
+      "fingerprint": "26d5774c014003e6d3d32c78179fd1cf467db2ede01fe94ec5eb0a6cbe29f3bf",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/ring-always-home/id926252661",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:The New York Times": {
+      "fingerprint": "622bd5278abbfd3007ea61614db949f32d91f3f852ecb7424a0d5c5d20f2371c",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/nytimes-us-and-world-news/id284862083",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:The Wall Street Journal": {
+      "fingerprint": "a2115c0f60b650fc8e8ff2c784f24d9151f2f2d700032e42181102c2895926a2",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/wsj-global-news-markets/id364387007",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:AT&T": {
+      "fingerprint": "4fa2a4b3ffba9ed27fb9e261765403ffeb1113a306df419293a4b572f811ffb7",
+      "status": "user-authorized",
+      "source": "https://apps.apple.com/us/app/at-t/id309172177",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/rights/README.md",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-14",
+      "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
     }
   },
   "removals": {
