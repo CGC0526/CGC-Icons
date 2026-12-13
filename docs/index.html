@@ -56,7 +56,7 @@
 'use strict';
 const REPO='https://raw.githubusercontent.com/CGC0526/CGC-Icons/';
 const ROOT=REPO+'main/';
-const FILES={apps:'Apps.json',vpn:'VPN.json',flags:'Flags.json',meta:'IconSet/Qure-Color-Apps/Sources.json',stable:'Stable/Index.json',policy:'catalog-policy.json',compact:'docs/catalog.json'};
+const FILES={apps:'Apps.json',vpn:'VPN.json',flags:'Flags.json',meta:'IconSet/Qure-Color-Apps/Sources.json',flagmeta:'docs/rights/flag-sources.json',stable:'Stable/Index.json',policy:'catalog-policy.json',compact:'docs/catalog.json'};
 const TITLES={apps:'应用与策略',vpn:'VPN',flags:'旗帜'};
 const ALIASES=[['NACY','奶昔','Nexitally'],['ZZSJ','掌中世界'],['CS2','反恐精英','反恐精英2','Counter-Strike 2'],['GTA5','GTA V','侠盗猎车手5'],['Steam','蒸汽平台'],['United States','美国','USA'],['United Kingdom','英国'],['Japan','日本'],['Hong Kong','香港']];
 const KEYWORDS={
@@ -220,11 +220,12 @@ async function copy(link){
  catch {prompt('长按或选中下面的链接，再复制：',link);}
 }
 function copyButton(label,link,isPrimary){const b=el('button',isPrimary?'primary':'',label);b.type='button';b.onclick=()=>copy(link);return b;}
-let detailedSources;
-function getDetailedSources(){
- if(!detailedSources)detailedSources=data('meta').then(m=>metaLook(asArray(m)||[]))
-   .catch(e=>{detailedSources=undefined;throw e;});
- return detailedSources;
+const detailedSources={};
+function getDetailedSources(library){
+ const name=library==='flags'?'flagmeta':'meta';
+ if(!detailedSources[name])detailedSources[name]=data(name).then(m=>metaLook(asArray(m)||[]))
+   .catch(e=>{delete detailedSources[name];throw e;});
+ return detailedSources[name];
 }
 function showSources(r,amount){
  const p=el('p');p.setAttribute('role','status');
@@ -232,12 +233,12 @@ function showSources(r,amount){
  b.onclick=async()=>{
   b.disabled=true;p.textContent='正在读取图源…';p.hidden=false;
   try{
-   const points=await getDetailedSources();
+   const points=await getDetailedSources(r.library);
    const m=points.url.get(r.url)||points.name.get(r.name);
    p.textContent='';
    if(!m){p.textContent='这枚图标暂无独立来源记录。';return;}
-   const items=[['图源',m.source_page||m.source],['品牌参考',m.brand_source],['核验依据',m.currency_review?.evidence]];
-   const info=[sourceLabel(m),m.treatment||m.method].filter(Boolean);
+   const items=[['图源',m.source_page||m.source],['品牌参考',m.brand_source]];
+   const info=[sourceLabel(m),m.artwork_credit].filter(Boolean);
    if(info.length)p.append(info.join(' · '));
    const seen=new Set();
    for(const [label,src] of items){
@@ -246,7 +247,7 @@ function showSources(r,amount){
     seen.add(url);
     const l=el('a','',label);l.href=url;l.target='_blank';l.rel='noopener noreferrer';p.append(' ',l);
    }
-   if(!p.textContent)p.textContent='这枚图标暂无可显示的来源详情。';
+   if(!p.textContent)p.textContent='这枚图标暂无公开的独立来源链接。';
   }catch{p.textContent='暂时无法读取来源。可以点此按钮重试。';b.disabled=false;}
  };
  p.hidden=true;amount.append(b);return p;
@@ -262,7 +263,7 @@ function detail(g,trigger){
   buttons.append(copyButton('复制固定链接',r.url,true));
   const stable=stableFor(r);if(stable&&stable!==r.url)buttons.append(copyButton('复制跟随新版链接',stable));
   const view=el('a','','查看原尺寸');view.href=r.url;view.target='_blank';view.rel='noopener noreferrer';buttons.append(view);
-  const details=r.library==='flags'?null:showSources(r,buttons);
+  const details=showSources(r,buttons);
   body.append(buttons);if(details)body.append(details);item.append(sw,body);d.append(item);
  }
  if(typeof dialog.showModal==='function'){dialog.showModal();dialog.onclose=()=>trigger.focus();}
