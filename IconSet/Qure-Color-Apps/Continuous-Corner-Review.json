@@ -22,5 +22,13 @@
   "app-meituan-original": {
     "action": "stencil",
     "reason": "独立人工确认是方形底板；保留内部镂空，仅调整四角。"
+  },
+  "app-hello-bike": {
+    "action": "stencil",
+    "reason": "检测到底板内部自带半透明细节，锁定其内层 Alpha，只改外侧圆角。"
+  },
+  "app-anythingllm": {
+    "action": "stencil",
+    "reason": "检测到底板内部自带半透明细节，锁定其内层 Alpha，只改外侧圆角。"
   }
 }

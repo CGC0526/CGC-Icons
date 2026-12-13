@@ -61,7 +61,10 @@ def verify_app_layout(rows, load_png):
                 rendered = continuous_mask(image.size, box)
                 alpha = image.getchannel("A")
                 if profile == STENCIL_PROFILE:
-                    correct = all(alpha.crop(b).tobytes() == rendered.crop(b).tobytes() for b in patches(box))
+                    correct = all(
+                        ImageChops.subtract(alpha.crop(b), rendered.crop(b)).getbbox() is None
+                        for b in patches(box)
+                    )
                 else:
                     correct = alpha.tobytes() == rendered.tobytes()
             if not correct:

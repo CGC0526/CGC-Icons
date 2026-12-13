@@ -82,16 +82,39 @@ def classify(row, a):
     return "rounded", box
 
 
+def exterior_of_convex_plate(a):
+    """Protect negative-space artwork, including holes open to a straight edge."""
+    ys, xs = np.where(a >= 128)
+    xmin, xmax = np.full(a.shape[0], a.shape[1]), np.full(a.shape[0], -1)
+    np.minimum.at(xmin, ys, xs)
+    np.maximum.at(xmax, ys, xs)
+    points = sorted({(int(x), int(y)) for y in np.where(xmax >= 0)[0] for x in (xmin[y], xmax[y])})
+    def chain(points):
+        out = []
+        for x,y in points:
+            while len(out) >= 2:
+                ux,uy = out[-2]
+                vx,vy = out[-1]
+                if (vx-ux)*(y-uy) > (vy-uy)*(x-ux):
+                    break
+                out.pop()
+            out.append((x,y))
+        return out[:-1]
+    solid = Image.new("1", (a.shape[1],a.shape[0]))
+    ImageDraw.Draw(solid).polygon(chain(points)+chain(reversed(points)), fill=1)
+    return ~np.asarray(solid)
+
+
 def apply_mask(rgba, box, stencil=False):
     arr = np.array(rgba)
     original = arr[:, :, 3].copy()
     expected = np.asarray(mask(rgba.size, box))
     if stencil:
-        target = original.copy()
         allowed = np.zeros(original.shape, dtype=bool)
         for x, y, xx, yy in patches(box):
-            target[y:yy,x:xx] = expected[y:yy,x:xx]
             allowed[y:yy,x:xx] = True
+        exterior = exterior_of_convex_plate(original)
+        target = np.where(allowed & exterior, expected, np.where(allowed, np.minimum(original, expected), original))
     else:
         target = expected
     if np.array_equal(original, target):
@@ -100,7 +123,7 @@ def apply_mask(rgba, box, stencil=False):
     # plate perimeter with the closest fully opaque pixel in its row or column.
     need = (target > 0) & (original < 250)
     if stencil:
-        need &= allowed
+        need &= target > original
     if need.any():
         opaque = original >= 250
         y, x = np.where(need)
@@ -113,7 +136,11 @@ def apply_mask(rgba, box, stencil=False):
         best = dist.argmin(axis=1)
         max_fill = max(12, round(min(box[2]-box[0], box[3]-box[1]) * .05))
         if np.any(np.take_along_axis(dist, best[:, None], axis=1) > max_fill):
-            raise ValueError("replacement would expose too much unverified background")
+            bad = np.take_along_axis(dist, best[:, None], axis=1)[:, 0] > max_fill
+            if not stencil:
+                raise ValueError("replacement would expose too much unverified background")
+            target[y[bad],x[bad]] = original[y[bad],x[bad]]
+            y,x,lx,rx,ty,by,best = [v[~bad] for v in (y,x,lx,rx,ty,by,best)]
         src_y = np.choose(best, (y, y, ty, by))
         src_x = np.choose(best, (lx, rx, x, x))
         arr[y, x, :3] = arr[src_y, src_x, :3]

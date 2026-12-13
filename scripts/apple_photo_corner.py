@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 PROFILE = "CGC-Continuous-Corner-v1"
 STENCIL_PROFILE = "CGC-Continuous-Corner-Stencil-v1"
 CANONICAL_BOX = (24, 24, 488, 488)
-# Fitted to the provided Photos plate, not a system API or Apple's official mask.
+# Fitted to the final white ChatGPT reference plate, not a system API or Apple's official mask.
 # Upper left curve: (0,L), (0,H), (0,0), (H,0), (L,0).
 L, H = .3306, .2176
 
