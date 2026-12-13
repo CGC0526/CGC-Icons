@@ -1,5 +1,114 @@
 {
   "schema_version": 1,
-  "reviews": {},
+  "reviews": {
+    "app:File Browser": {
+      "fingerprint": "5deeddbef91600be65169e01c0786ffcbb58caa00c9c672ae2538e21452bcafa",
+      "status": "upstream-terms",
+      "source": "https://raw.githubusercontent.com/filebrowser/logo/7165c2c4d2281f4d733896752f41ef8bb1b864b2/icon_raw.svg",
+      "evidence": "https://github.com/filebrowser/logo/tree/7165c2c4d2281f4d733896752f41ef8bb1b864b2",
+      "reviewed_on": "2026-12-14",
+      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+    },
+    "app:filex": {
+      "fingerprint": "b8ae99074cb7686b5d2f003aec2ca2890393a086f73970c6d8d2e6fbe0168f3c",
+      "status": "upstream-terms",
+      "source": "https://raw.githubusercontent.com/BRF-Tech/filex/f7f7f4641e75d13ea55a5cc92c462eb774228752/desktop/build/icons/512x512.png",
+      "evidence": "https://github.com/BRF-Tech/filex/blob/f7f7f4641e75d13ea55a5cc92c462eb774228752/README.md",
+      "reviewed_on": "2026-12-14",
+      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+    },
+    "app:Weasis": {
+      "fingerprint": "15c3075f43f5f031284ab56c3b4125ffffd1b7724e7dff840a723b1532e35de1",
+      "status": "upstream-terms",
+      "source": "https://raw.githubusercontent.com/nroduit/Weasis/20a30b4a9a84d854222bef14ec7582c15e954fd7/weasis-distributions/resources/svg/logo/Weasis.svg",
+      "evidence": "https://github.com/nroduit/Weasis/blob/20a30b4a9a84d854222bef14ec7582c15e954fd7/3rd-party-licenses.md",
+      "reviewed_on": "2026-12-14",
+      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+    },
+    "app:R Project": {
+      "fingerprint": "98b63d77f7360edb8b5b1e2b252f188d5b0682df91f9fc824396c4d9b7a26b14",
+      "status": "upstream-terms",
+      "source": "https://www.r-project.org/logo/Rlogo.svg",
+      "evidence": "https://www.r-project.org/logo/",
+      "reviewed_on": "2026-12-14",
+      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+    },
+    "app:Galaxy Project": {
+      "fingerprint": "2a2584ff508d81ce4d64b3d24902131dd2c3499b2a3157f925dc515fd86b8a1f",
+      "status": "upstream-terms",
+      "source": "https://artifact.galaxyproject.org/images/galaxy-logos/galaxy_project_logo_square.png",
+      "evidence": "https://artifact.galaxyproject.org/images/galaxy-logos/",
+      "reviewed_on": "2026-12-14",
+      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+    },
+    "app:copyparty": {
+      "fingerprint": "e14a244dcbe86b4090961c71e79646f397e61e250176965a2ea948684deed640",
+      "status": "upstream-terms",
+      "source": "https://raw.githubusercontent.com/9001/copyparty/95157d02c9b8977b33409b658470ab27d6ea1ed1/docs/logo.svg",
+      "evidence": "https://github.com/9001/copyparty/blob/95157d02c9b8977b33409b658470ab27d6ea1ed1/LICENSE",
+      "reviewed_on": "2026-12-14",
+      "note": "已核对本文件适用的素材条款，保留上游署名、条款和处理说明。"
+    },
+    "app:SimbaDroid": {
+      "fingerprint": "157b3c7d7b5c6bc3fece391e39dad5c5fef4d67b3f58466f36d9e82ab4fc3ab1",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/buttercookie42/SimbaDroid/051d3320c5c7050f245238f0e626dda8d2d9ebbc/fastlane/metadata/android/en-US/images/icon.png",
+      "evidence": "https://github.com/buttercookie42/SimbaDroid/blob/051d3320c5c7050f245238f0e626dda8d2d9ebbc/README.md",
+      "reviewed_on": "2026-12-14",
+      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:Wireshark": {
+      "fingerprint": "a39ccb3161546a460b777427bb64ac65abb234b7b305a0282957814cd49db175",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/wireshark/wireshark/c26995a9f4a2df22aabf2cebacfbd5bb927eb064/resources/icons/wsicon256.png",
+      "evidence": "https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcBinary.html",
+      "reviewed_on": "2026-12-14",
+      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:Bruno API Client": {
+      "fingerprint": "f105202c270c59ae8278609d3fe3717475d132cd61d6f77ef9a1fc2746a8dab9",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/usebruno/bruno/35ab398e3b1fb1ea9cd276b2e2f16ee2734fa85e/packages/bruno-electron/resources/icons/png/512x512.png",
+      "evidence": "https://github.com/usebruno/bruno/blob/35ab398e3b1fb1ea9cd276b2e2f16ee2734fa85e/license.md",
+      "reviewed_on": "2026-12-14",
+      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:DevToys": {
+      "fingerprint": "39513afd15ba6d397153227863b17eb796e0c9fc65337c95fd84a8208ed9b022",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
+      "evidence": "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/LICENSE.md",
+      "reviewed_on": "2026-12-14",
+      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:EVMap": {
+      "fingerprint": "b3ff4caf10ba4fb8096d64c0e5279e5e9ecc9bb5a23ab04ce1a53dadc4a14d0b",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/ev-map/EVMap/de169e074876dfe82f8111f28d4a627643b05cc8/_img/ic_launcher-playstore.png",
+      "evidence": "https://github.com/ev-map/EVMap/blob/de169e074876dfe82f8111f28d4a627643b05cc8/LICENSE",
+      "reviewed_on": "2026-12-14",
+      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    },
+    "app:Open Charge Map": {
+      "fingerprint": "9452051c13a01edfb261a64d8d75af67dd13efd51adeda20b2b9f28255f93a08",
+      "status": "provisional",
+      "source": "https://raw.githubusercontent.com/openchargemap/ocm-app/9ed6f943b0956bb23b6683cba2f32283dabea258/resources/ios/Assets/AppIcon.appiconset/AppIcon-marketing-1024x1024.png",
+      "evidence": "https://github.com/openchargemap/ocm-app/blob/9ed6f943b0956bb23b6683cba2f32283dabea258/LICENSE",
+      "reviewed_on": "2026-12-14",
+      "note": "项目官方图像已对应；完整图案的再分发许可仍待核实，本批获所有者允许先行登记。",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14"
+    }
+  },
   "removals": {}
 }

@@ -296,9 +296,9 @@
       "start": 399,
       "end": 485,
       "icons": 87,
+      "apps": 79,
       "first": "类别 · AI",
-      "last": "线路 · IPLC · Qure",
-      "apps": 79
+      "last": "线路 · IPLC · Qure"
     },
     {
       "section": "地区与地图策略图标",
@@ -375,16 +375,16 @@
     {
       "section": "开发、网络与安全",
       "start": 925,
-      "end": 941,
-      "icons": 17,
-      "apps": 15,
+      "end": 940,
+      "icons": 16,
+      "apps": 14,
       "first": "Speedtest by Ookla",
       "last": "PostBox · 工具标"
     },
     {
       "section": "云服务与网盘",
-      "start": 942,
-      "end": 960,
+      "start": 941,
+      "end": 959,
       "icons": 19,
       "apps": 15,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 961,
-      "end": 1044,
+      "start": 960,
+      "end": 1043,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1045,
-      "end": 1111,
+      "start": 1044,
+      "end": 1110,
       "icons": 67,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1112,
-      "end": 1252,
+      "start": 1111,
+      "end": 1251,
       "icons": 141,
       "apps": 80,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1253,
-      "end": 1307,
+      "start": 1252,
+      "end": 1306,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1308,
-      "end": 1362,
+      "start": 1307,
+      "end": 1361,
       "icons": 55,
       "apps": 47,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1363,
-      "end": 1385,
+      "start": 1362,
+      "end": 1384,
       "icons": 23,
       "apps": 22,
       "first": "今日头条",
@@ -446,17 +446,17 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1386,
-      "end": 1436,
-      "icons": 51,
-      "apps": 47,
+      "start": 1385,
+      "end": 1434,
+      "icons": 50,
+      "apps": 46,
       "first": "微信读书",
       "last": "Readwise Reader"
     },
     {
       "section": "购物与零售",
-      "start": 1437,
-      "end": 1484,
+      "start": 1435,
+      "end": 1482,
       "icons": 48,
       "apps": 37,
       "first": "淘宝 Taobao",
@@ -464,17 +464,17 @@
     },
     {
       "section": "生活服务",
-      "start": 1485,
-      "end": 1544,
-      "icons": 60,
-      "apps": 55,
+      "start": 1483,
+      "end": 1533,
+      "icons": 51,
+      "apps": 46,
       "first": "美团 Meituan",
       "last": "Yelp"
     },
     {
       "section": "交通与地图",
-      "start": 1545,
-      "end": 1568,
+      "start": 1534,
+      "end": 1557,
       "icons": 24,
       "apps": 22,
       "first": "高德地图 Amap",
@@ -482,8 +482,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1569,
-      "end": 1599,
+      "start": 1558,
+      "end": 1588,
       "icons": 31,
       "apps": 30,
       "first": "携程旅行",
@@ -491,17 +491,17 @@
     },
     {
       "section": "运动与健康",
-      "start": 1600,
-      "end": 1639,
-      "icons": 40,
-      "apps": 39,
+      "start": 1589,
+      "end": 1624,
+      "icons": 36,
+      "apps": 35,
       "first": "Keep 运动",
       "last": "Zwift"
     },
     {
       "section": "天气",
-      "start": 1640,
-      "end": 1648,
+      "start": 1625,
+      "end": 1633,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,8 +509,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1649,
-      "end": 1690,
+      "start": 1634,
+      "end": 1675,
       "icons": 42,
       "apps": 37,
       "first": "支付宝 Alipay",
@@ -518,12 +518,57 @@
     },
     {
       "section": "数字资产",
-      "start": 1691,
-      "end": 1698,
+      "start": 1676,
+      "end": 1683,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
       "last": "数字资产 · 橙圆 · Qure"
+    },
+    {
+      "section": "智能家居与 NAS",
+      "start": 1684,
+      "end": 1689,
+      "icons": 6,
+      "apps": 6,
+      "first": "米家 Mi Home",
+      "last": "SimbaDroid"
+    },
+    {
+      "section": "医学与科研",
+      "start": 1690,
+      "end": 1695,
+      "icons": 6,
+      "apps": 6,
+      "first": "丁香医生",
+      "last": "Galaxy Project"
+    },
+    {
+      "section": "开发运维与网络诊断",
+      "start": 1696,
+      "end": 1699,
+      "icons": 4,
+      "apps": 4,
+      "first": "GitLab",
+      "last": "DevToys"
+    },
+    {
+      "section": "政务与公共服务",
+      "start": 1700,
+      "end": 1704,
+      "icons": 5,
+      "apps": 5,
+      "first": "学信网",
+      "last": "国家医保服务平台"
+    },
+    {
+      "section": "智能汽车与充电",
+      "start": 1705,
+      "end": 1710,
+      "icons": 6,
+      "apps": 6,
+      "first": "比亚迪汽车",
+      "last": "Open Charge Map"
     }
   ],
   "icons": [
@@ -22691,10 +22736,10 @@
       "catalog_section": "网络服务商图标",
       "size_review": {
         "visible_bounds_px": [
-        28,
-        28,
-        484,
-        484
+          28,
+          28,
+          484,
+          484
         ],
         "preview_px": [
           32,
@@ -22774,10 +22819,10 @@
       "catalog_section": "网络服务商图标",
       "size_review": {
         "visible_bounds_px": [
-        28,
-        28,
-        484,
-        484
+          28,
+          28,
+          484,
+          484
         ],
         "preview_px": [
           32,
@@ -39086,35 +39131,6 @@
         "note": "官网 U 形云与横线结构对比确认，色相和空隙保持。",
         "source_type": "发布者官网图档",
         "date": "2026-12-08"
-      },
-      "catalog_section": "开发、网络与安全"
-    },
-    {
-      "app": "GitLab",
-      "name": "GitLab",
-      "group": "办公工具",
-      "region": "海外",
-      "style": "primary",
-      "source": "https://about.gitlab.com/press/press-kit/",
-      "method": "official-brand-artwork-adapted",
-      "brand_source": "https://about.gitlab.com/press/press-kit/",
-      "brand_guidelines": "https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/",
-      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/GitLab.png",
-      "size": 512,
-      "publisher_reference": {
-        "url": "https://about.gitlab.com/images/ico/favicon-192x192.png",
-        "page": "https://about.gitlab.com/press/press-kit/"
-      },
-      "source_size_px": [
-        192,
-        192
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-replaced",
-        "evidence": "https://about.gitlab.com/press/press-kit/",
-        "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
       },
       "catalog_section": "开发、网络与安全"
     },
@@ -56540,31 +56556,6 @@
       "catalog_section": "阅读与学习"
     },
     {
-      "app": "CHSI",
-      "name": "学信网",
-      "group": "教育阅读",
-      "region": "国内",
-      "source": "https://apps.apple.com/cn/app/id1488854568",
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id1488854568",
-        "name": "学信网",
-        "store": "cn",
-        "id": 1488854568,
-        "version": null,
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/d2/7c/d7d27c74-f6a9-affb-8e77-fc495ba51a8b/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512Icon.ApSiOS01-100.webp",
-        "developer": "中国高等教育学生信息网(学信网)",
-        "bundle": "cn.com.chsi.chsiapp",
-        "chart_rank": 1,
-        "chart_category": "6017"
-      },
-      "method": "official-apple-store-artwork",
-      "size": 512,
-      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/CHSI.png",
-      "style": "primary",
-      "catalog_section": "阅读与学习"
-    },
-    {
       "app": "Yuketang",
       "name": "雨课堂",
       "group": "办公工具",
@@ -59041,82 +59032,6 @@
       "catalog_section": "生活服务"
     },
     {
-      "app": "Traffic12123",
-      "name": "交管12123",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1039727169",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Traffic12123.png",
-      "size": 512,
-      "store_reference": {
-        "name": "交管12123",
-        "page": "https://apps.apple.com/cn/app/id1039727169",
-        "developer": "公安部交通管理科学研究所",
-        "bundle": "com.tmri.12123",
-        "id": 1039727169,
-        "version": "3.6.0",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/71/6b/92716b80-e396-8da4-d254-890c4147c551/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        824,
-        876
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%BA%A4%E7%AE%A112123/id1039727169?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务"
-    },
-    {
-      "app": "NationalTax",
-      "name": "个人所得税",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1436002627",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/NationalTax.png",
-      "size": 512,
-      "store_reference": {
-        "name": "个人所得税",
-        "page": "https://apps.apple.com/cn/app/id1436002627",
-        "developer": "State Administration of Taxation",
-        "bundle": "cn.gov.tax.its",
-        "id": 1436002627,
-        "version": "2.3.7",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/15/0b/54150bd8-7ae2-083e-14c1-1e791f066ef8/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        805,
-        876
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E/id1436002627?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务"
-    },
-    {
       "app": "StateGrid",
       "name": "网上国网",
       "group": "购物出行",
@@ -59152,69 +59067,6 @@
         "evidence": "https://apps.apple.com/cn/app/%E7%BD%91%E4%B8%8A%E5%9B%BD%E7%BD%91/id1438998315?uo=4",
         "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
       },
-      "catalog_section": "生活服务"
-    },
-    {
-      "app": "MiHome",
-      "name": "米家 Mi Home",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id957323480",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/MiHome.png",
-      "size": 512,
-      "store_reference": {
-        "name": "米家",
-        "page": "https://apps.apple.com/cn/app/id957323480",
-        "developer": "Beijing Xiaomi Co., Ltd",
-        "bundle": "com.xiaomi.mihome",
-        "id": 957323480,
-        "version": "11.10.201",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/86/a6/fb86a64b-a375-b630-b067-6b145e14b0fb/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        780,
-        876
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E7%B1%B3%E5%AE%B6/id957323480?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务"
-    },
-    {
-      "app": "Wanshitong",
-      "name": "皖事通",
-      "group": "生活服务",
-      "region": "国内",
-      "source": "https://apps.apple.com/cn/app/id1302204874",
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id1302204874",
-        "name": "皖事通",
-        "store": "cn",
-        "id": 1302204874,
-        "version": null,
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/96/72/c69672cc-e974-cefd-022d-d71d3caf6f9b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512Icon.ApSiOS01-100.webp",
-        "developer": "Anhui Big Data Center",
-        "bundle": "com.iflytek.ahzwfu.gov",
-        "chart_rank": 43,
-        "chart_category": "2006007"
-      },
-      "method": "official-apple-store-artwork",
-      "size": 512,
-      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Wanshitong.png",
-      "style": "primary",
       "catalog_section": "生活服务"
     },
     {
@@ -59430,44 +59282,6 @@
       "catalog_section": "生活服务"
     },
     {
-      "app": "HuaweiSmartLife",
-      "name": "华为智慧生活",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1266194141",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/HuaweiSmartLife.png",
-      "size": 512,
-      "store_reference": {
-        "name": "华为智慧生活",
-        "page": "https://apps.apple.com/cn/app/id1266194141",
-        "developer": "Huawei Software Technologies Co., Ltd.",
-        "bundle": "com.huawei.smarthome-ios",
-        "id": 1266194141,
-        "version": "17.0.5.320",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/bd/43/13bd43ea-d23f-5e18-518f-d7ee9d6941d4/AppIcon-0-1x_U007ephone-0-11-0-sRGB-0-85-220-0.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        826,
-        876
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E5%8D%8E%E4%B8%BA%E6%99%BA%E6%85%A7%E7%94%9F%E6%B4%BB/id1266194141?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务"
-    },
-    {
       "app": "TaoPiaoPiao",
       "name": "淘票票",
       "group": "购物生活",
@@ -59671,44 +59485,6 @@
       "catalog_section": "生活服务"
     },
     {
-      "app": "BYD",
-      "name": "比亚迪汽车",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id493482713",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BYD.png",
-      "size": 512,
-      "store_reference": {
-        "name": "比亚迪",
-        "page": "https://apps.apple.com/cn/app/id493482713",
-        "developer": "BYD Auto Industry Company Limited",
-        "bundle": "com.byd.BYDi",
-        "id": 493482713,
-        "version": "9.18.0",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/86/15/c9861585-ef63-2cf4-16b4-08f1a08f3514/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        808,
-        876
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E6%AF%94%E4%BA%9A%E8%BF%AA/id493482713?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务"
-    },
-    {
       "app": "DepponExpress",
       "name": "德邦快递",
       "group": "购物出行",
@@ -59792,44 +59568,6 @@
       "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Jingtong.png",
       "style": "primary",
-      "catalog_section": "生活服务"
-    },
-    {
-      "app": "LiAuto",
-      "name": "理想汽车",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1370245656",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/LiAuto.png",
-      "size": 512,
-      "store_reference": {
-        "name": "理想汽车-为家庭打造的智能电动车",
-        "page": "https://apps.apple.com/cn/app/id1370245656",
-        "developer": "Beijing Chelixing Information Technology Co., Ltd.",
-        "bundle": "com.chehejia.oc.m01",
-        "id": 1370245656,
-        "version": "8.28.4",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/cb/bc/7ccbbcfa-c515-21c6-5a7f-4c6ec301f377/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        785,
-        180
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6-%E4%B8%BA%E5%AE%B6%E5%BA%AD%E6%89%93%E9%80%A0%E7%9A%84%E6%99%BA%E8%83%BD%E7%94%B5%E5%8A%A8%E8%BD%A6/id1370245656?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
       "catalog_section": "生活服务"
     },
     {
@@ -59958,44 +59696,6 @@
       "catalog_section": "生活服务"
     },
     {
-      "app": "NIO",
-      "name": "蔚来 NIO",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1116095987",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/NIO.png",
-      "size": 512,
-      "store_reference": {
-        "name": "蔚来",
-        "page": "https://apps.apple.com/cn/app/id1116095987",
-        "developer": "NIO Co., Ltd",
-        "bundle": "com.do1.WeiLaiApp",
-        "id": 1116095987,
-        "version": "6.11.0",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ae/64/07ae64f0-77b7-9ef9-9116-69c52d0daeca/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        614,
-        876
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E8%94%9A%E6%9D%A5/id1116095987?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务"
-    },
-    {
       "app": "XiaoDu",
       "name": "小度",
       "group": "生活服务",
@@ -60043,44 +59743,6 @@
       "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/XiaoAiSpeaker.png",
       "style": "primary",
-      "catalog_section": "生活服务"
-    },
-    {
-      "app": "XPeng",
-      "name": "小鹏汽车",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id1331318404",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/XPeng.png",
-      "size": 512,
-      "store_reference": {
-        "name": "小鹏汽车",
-        "page": "https://apps.apple.com/cn/app/id1331318404",
-        "developer": "Guangzhou Xiaopeng Motors Technology Co., Ltd.",
-        "bundle": "com.xiaopeng.XiaoPengQiChe",
-        "id": 1331318404,
-        "version": "5.25.0",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/0e/7a/7f0e7ae8-7312-9fb9-a925-061142279179/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        800,
-        116
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E5%B0%8F%E9%B9%8F%E6%B1%BD%E8%BD%A6/id1331318404?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
       "catalog_section": "生活服务"
     },
     {
@@ -62285,71 +61947,6 @@
       "catalog_section": "运动与健康"
     },
     {
-      "app": "NationalHealthInsurance",
-      "name": "国家医保服务平台",
-      "group": "生活服务",
-      "region": "国内",
-      "source": "https://apps.apple.com/cn/app/id1490383593",
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id1490383593",
-        "name": "国家医保服务平台",
-        "store": "cn",
-        "id": 1490383593,
-        "version": null,
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/22/49/a7224973-00a8-6f8c-5222-ba678a51646a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512Icon.ApSiOS01-75.webp",
-        "developer": "National Healthcare Security Administration",
-        "bundle": "cn.hsa.app",
-        "chart_rank": 2,
-        "chart_category": "6020"
-      },
-      "method": "official-apple-store-artwork",
-      "size": 512,
-      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/NationalHealthInsurance.png",
-      "style": "primary",
-      "catalog_section": "运动与健康"
-    },
-    {
-      "app": "DingXiangDoctor",
-      "name": "丁香医生",
-      "group": "生活健康",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id911261462",
-      "method": "store-artwork-adapted",
-      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。浅深底共用同一透明 PNG，保留真实镂空或内部标记。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DingXiangDoctor.png",
-      "size": 512,
-      "store_reference": {
-        "name": "丁香医生 - 三甲医生在线问",
-        "page": "https://apps.apple.com/cn/app/id911261462",
-        "developer": "杭州丁香健康管理有限公司",
-        "bundle": "cn.dxy.aspirinpro",
-        "id": 911261462,
-        "version": "11.73.0",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/d9/91/32d99146-dc4c-d1a5-9a35-d7e15f48f95f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "view_32px": [
-        145,
-        164
-      ],
-      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.7793,
-        "new_visible_span": 0.9492
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%B8%81%E9%A6%99%E5%8C%BB%E7%94%9F-%E4%B8%89%E7%94%B2%E5%8C%BB%E7%94%9F%E5%9C%A8%E7%BA%BF%E9%97%AE/id911261462?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "运动与健康"
-    },
-    {
       "app": "JDHealth",
       "name": "京东健康",
       "group": "生活健康",
@@ -62533,52 +62130,6 @@
       "size": 512,
       "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Zepp.png",
-      "style": "primary",
-      "catalog_section": "运动与健康"
-    },
-    {
-      "app": "UpToDate",
-      "name": "UpToDate",
-      "group": "医疗健康",
-      "region": "海外",
-      "source": "https://apps.apple.com/us/app/id334265345",
-      "store_reference": {
-        "name": "UpToDate",
-        "developer": "UpToDate, Inc.",
-        "bundle": "com.uptodate.uptodate",
-        "id": 334265345,
-        "version": "4.6.0",
-        "page": "https://apps.apple.com/us/app/id334265345",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/e7/2f/06e72fce-5b44-f2a7-d94b-400fa9944ce9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-        "store": "us"
-      },
-      "method": "official-app-store-artwork",
-      "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/UpToDate.png",
-      "style": "primary",
-      "catalog_section": "运动与健康"
-    },
-    {
-      "app": "Medscape",
-      "name": "Medscape",
-      "group": "医疗健康",
-      "region": "海外",
-      "source": "https://apps.apple.com/us/app/id321367289",
-      "store_reference": {
-        "name": "Medscape",
-        "developer": "WebMD",
-        "bundle": "com.medscape.mobile",
-        "id": 321367289,
-        "version": "13.11",
-        "page": "https://apps.apple.com/us/app/id321367289",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c5/67/24c567db-f456-a7c2-d272-5d3330355836/AppIcon-LiquidGlass-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-        "store": "us"
-      },
-      "method": "official-app-store-artwork",
-      "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Medscape.png",
       "style": "primary",
       "catalog_section": "运动与健康"
     },
@@ -65206,6 +64757,704 @@
           "#FFFFFF"
         ]
       }
+    },
+    {
+      "app": "MiHome",
+      "name": "米家 Mi Home",
+      "group": "智能家居与 NAS",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id957323480",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/MiHome.png",
+      "size": 512,
+      "store_reference": {
+        "name": "米家",
+        "page": "https://apps.apple.com/cn/app/id957323480",
+        "developer": "Beijing Xiaomi Co., Ltd",
+        "bundle": "com.xiaomi.mihome",
+        "id": 957323480,
+        "version": "11.10.201",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/86/a6/fb86a64b-a375-b630-b067-6b145e14b0fb/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        780,
+        876
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E7%B1%B3%E5%AE%B6/id957323480?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "智能家居与 NAS"
+    },
+    {
+      "app": "HuaweiSmartLife",
+      "name": "华为智慧生活",
+      "group": "智能家居与 NAS",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id1266194141",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/HuaweiSmartLife.png",
+      "size": 512,
+      "store_reference": {
+        "name": "华为智慧生活",
+        "page": "https://apps.apple.com/cn/app/id1266194141",
+        "developer": "Huawei Software Technologies Co., Ltd.",
+        "bundle": "com.huawei.smarthome-ios",
+        "id": 1266194141,
+        "version": "17.0.5.320",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/bd/43/13bd43ea-d23f-5e18-518f-d7ee9d6941d4/AppIcon-0-1x_U007ephone-0-11-0-sRGB-0-85-220-0.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        826,
+        876
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E5%8D%8E%E4%B8%BA%E6%99%BA%E6%85%A7%E7%94%9F%E6%B4%BB/id1266194141?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "智能家居与 NAS"
+    },
+    {
+      "app": "FileBrowser",
+      "name": "File Browser",
+      "group": "智能家居与 NAS",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/filebrowser/logo/7165c2c4d2281f4d733896752f41ef8bb1b864b2/icon_raw.svg",
+      "brand_source": "https://raw.githubusercontent.com/filebrowser/logo/7165c2c4d2281f4d733896752f41ef8bb1b864b2/icon_raw.svg",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/FileBrowser.png",
+      "size": 512,
+      "catalog_section": "智能家居与 NAS",
+      "license_status": "verified",
+      "license_evidence": "https://github.com/filebrowser/logo/tree/7165c2c4d2281f4d733896752f41ef8bb1b864b2#license",
+      "artwork_credit": "File Browser logo contributors（Henrique Dias / hacdias 等）"
+    },
+    {
+      "app": "Filex",
+      "name": "filex",
+      "group": "智能家居与 NAS",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/BRF-Tech/filex/f7f7f4641e75d13ea55a5cc92c462eb774228752/desktop/build/icons/512x512.png",
+      "brand_source": "https://raw.githubusercontent.com/BRF-Tech/filex/f7f7f4641e75d13ea55a5cc92c462eb774228752/desktop/build/icons/512x512.png",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Filex.png",
+      "size": 512,
+      "catalog_section": "智能家居与 NAS",
+      "license_status": "verified",
+      "license_evidence": "https://github.com/BRF-Tech/filex/blob/f7f7f4641e75d13ea55a5cc92c462eb774228752/README.md#license",
+      "artwork_credit": "BRF-Tech / filex contributors"
+    },
+    {
+      "app": "Copyparty",
+      "name": "copyparty",
+      "group": "智能家居与 NAS",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/9001/copyparty/95157d02c9b8977b33409b658470ab27d6ea1ed1/docs/logo.svg",
+      "brand_source": "https://raw.githubusercontent.com/9001/copyparty/95157d02c9b8977b33409b658470ab27d6ea1ed1/docs/logo.svg",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Copyparty.png",
+      "size": 512,
+      "catalog_section": "智能家居与 NAS",
+      "license_status": "verified",
+      "license_evidence": "https://github.com/9001/copyparty/blob/95157d02c9b8977b33409b658470ab27d6ea1ed1/LICENSE",
+      "artwork_credit": "© 2019 ed / 9001"
+    },
+    {
+      "app": "SimbaDroid",
+      "name": "SimbaDroid",
+      "group": "智能家居与 NAS",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/buttercookie42/SimbaDroid/051d3320c5c7050f245238f0e626dda8d2d9ebbc/fastlane/metadata/android/en-US/images/icon.png",
+      "brand_source": "https://f-droid.org/packages/de.buttercookie.simbadroid/",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/SimbaDroid.png",
+      "size": 512,
+      "catalog_section": "智能家居与 NAS",
+      "license_status": "provisional",
+      "license_evidence": "https://github.com/buttercookie42/SimbaDroid/blob/051d3320c5c7050f245238f0e626dda8d2d9ebbc/README.md",
+      "artwork_credit": "Jan Henning；狮子元素 Gabriel Baudon / Noun Project（CC BY 3.0），完整图仍待核"
+    },
+    {
+      "app": "DingXiangDoctor",
+      "name": "丁香医生",
+      "group": "医学与科研",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id911261462",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。浅深底共用同一透明 PNG，保留真实镂空或内部标记。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DingXiangDoctor.png",
+      "size": 512,
+      "store_reference": {
+        "name": "丁香医生 - 三甲医生在线问",
+        "page": "https://apps.apple.com/cn/app/id911261462",
+        "developer": "杭州丁香健康管理有限公司",
+        "bundle": "cn.dxy.aspirinpro",
+        "id": 911261462,
+        "version": "11.73.0",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/d9/91/32d99146-dc4c-d1a5-9a35-d7e15f48f95f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "view_32px": [
+        145,
+        164
+      ],
+      "surge_size_review": "调整品牌图形留白和中心，不拉伸或改变原有图形颜色。",
+      "size_review": {
+        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
+        "reference": "同轮廓 Qure 样本",
+        "old_visible_span": 0.7793,
+        "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%B8%81%E9%A6%99%E5%8C%BB%E7%94%9F-%E4%B8%89%E7%94%B2%E5%8C%BB%E7%94%9F%E5%9C%A8%E7%BA%BF%E9%97%AE/id911261462?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "医学与科研"
+    },
+    {
+      "app": "UpToDate",
+      "name": "UpToDate",
+      "group": "医学与科研",
+      "region": "海外",
+      "source": "https://apps.apple.com/us/app/id334265345",
+      "store_reference": {
+        "name": "UpToDate",
+        "developer": "UpToDate, Inc.",
+        "bundle": "com.uptodate.uptodate",
+        "id": 334265345,
+        "version": "4.6.0",
+        "page": "https://apps.apple.com/us/app/id334265345",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/e7/2f/06e72fce-5b44-f2a7-d94b-400fa9944ce9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "store": "us"
+      },
+      "method": "official-app-store-artwork",
+      "size": 512,
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/UpToDate.png",
+      "style": "primary",
+      "catalog_section": "医学与科研"
+    },
+    {
+      "app": "Medscape",
+      "name": "Medscape",
+      "group": "医学与科研",
+      "region": "海外",
+      "source": "https://apps.apple.com/us/app/id321367289",
+      "store_reference": {
+        "name": "Medscape",
+        "developer": "WebMD",
+        "bundle": "com.medscape.mobile",
+        "id": 321367289,
+        "version": "13.11",
+        "page": "https://apps.apple.com/us/app/id321367289",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c5/67/24c567db-f456-a7c2-d272-5d3330355836/AppIcon-LiquidGlass-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "store": "us"
+      },
+      "method": "official-app-store-artwork",
+      "size": 512,
+      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Medscape.png",
+      "style": "primary",
+      "catalog_section": "医学与科研"
+    },
+    {
+      "app": "Weasis",
+      "name": "Weasis",
+      "group": "医学与科研",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/nroduit/Weasis/20a30b4a9a84d854222bef14ec7582c15e954fd7/weasis-distributions/resources/svg/logo/Weasis.svg",
+      "brand_source": "https://raw.githubusercontent.com/nroduit/Weasis/20a30b4a9a84d854222bef14ec7582c15e954fd7/weasis-distributions/resources/svg/logo/Weasis.svg",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Weasis.png",
+      "size": 512,
+      "catalog_section": "医学与科研",
+      "license_status": "verified",
+      "license_evidence": "https://github.com/nroduit/Weasis/blob/20a30b4a9a84d854222bef14ec7582c15e954fd7/3rd-party-licenses.md#icons-and-resources",
+      "artwork_credit": "Weasis Team and other contributors"
+    },
+    {
+      "app": "RProject",
+      "name": "R Project",
+      "group": "医学与科研",
+      "region": "海外",
+      "style": "original",
+      "source": "https://www.r-project.org/logo/Rlogo.svg",
+      "brand_source": "https://www.r-project.org/logo/Rlogo.svg",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/RProject.png",
+      "size": 512,
+      "catalog_section": "医学与科研",
+      "license_status": "verified",
+      "license_evidence": "https://www.r-project.org/logo/",
+      "artwork_credit": "© 2016 The R Foundation"
+    },
+    {
+      "app": "GalaxyProject",
+      "name": "Galaxy Project",
+      "group": "医学与科研",
+      "region": "海外",
+      "style": "original",
+      "source": "https://artifact.galaxyproject.org/images/galaxy-logos/galaxy_project_logo_square.png",
+      "brand_source": "https://galaxyproject.org/admin/license/",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/GalaxyProject.png",
+      "size": 512,
+      "catalog_section": "医学与科研",
+      "license_status": "verified",
+      "license_evidence": "https://artifact.galaxyproject.org/images/galaxy-logos/",
+      "artwork_credit": "Petr Kadlec / Galaxy Project"
+    },
+    {
+      "app": "GitLab",
+      "name": "GitLab",
+      "group": "开发运维与网络诊断",
+      "region": "海外",
+      "style": "primary",
+      "source": "https://about.gitlab.com/press/press-kit/",
+      "method": "official-brand-artwork-adapted",
+      "brand_source": "https://about.gitlab.com/press/press-kit/",
+      "brand_guidelines": "https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/",
+      "treatment": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/GitLab.png",
+      "size": 512,
+      "publisher_reference": {
+        "url": "https://about.gitlab.com/images/ico/favicon-192x192.png",
+        "page": "https://about.gitlab.com/press/press-kit/"
+      },
+      "source_size_px": [
+        192,
+        192
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-replaced",
+        "evidence": "https://about.gitlab.com/press/press-kit/",
+        "note": "采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。"
+      },
+      "catalog_section": "开发运维与网络诊断"
+    },
+    {
+      "app": "Wireshark",
+      "name": "Wireshark",
+      "group": "开发运维与网络诊断",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/wireshark/wireshark/c26995a9f4a2df22aabf2cebacfbd5bb927eb064/resources/icons/wsicon256.png",
+      "brand_source": "https://www.wireshark.org/",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Wireshark.png",
+      "size": 512,
+      "catalog_section": "开发运维与网络诊断",
+      "license_status": "provisional",
+      "license_evidence": "https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcBinary.html",
+      "artwork_credit": "Wireshark Foundation"
+    },
+    {
+      "app": "Bruno",
+      "name": "Bruno API Client",
+      "group": "开发运维与网络诊断",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/usebruno/bruno/35ab398e3b1fb1ea9cd276b2e2f16ee2734fa85e/packages/bruno-electron/resources/icons/png/512x512.png",
+      "brand_source": "https://www.usebruno.com/",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/Bruno.png",
+      "size": 512,
+      "catalog_section": "开发运维与网络诊断",
+      "license_status": "provisional",
+      "license_evidence": "https://github.com/usebruno/bruno/blob/35ab398e3b1fb1ea9cd276b2e2f16ee2734fa85e/license.md",
+      "artwork_credit": "Bruno contributors"
+    },
+    {
+      "app": "DevToys",
+      "name": "DevToys",
+      "group": "开发运维与网络诊断",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
+      "brand_source": "https://devtoys.app/",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/DevToys.png",
+      "size": 512,
+      "catalog_section": "开发运维与网络诊断",
+      "license_status": "provisional",
+      "license_evidence": "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/LICENSE.md",
+      "artwork_credit": "DevToys contributors"
+    },
+    {
+      "app": "CHSI",
+      "name": "学信网",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "source": "https://apps.apple.com/cn/app/id1488854568",
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1488854568",
+        "name": "学信网",
+        "store": "cn",
+        "id": 1488854568,
+        "version": null,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/d2/7c/d7d27c74-f6a9-affb-8e77-fc495ba51a8b/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512Icon.ApSiOS01-100.webp",
+        "developer": "中国高等教育学生信息网(学信网)",
+        "bundle": "cn.com.chsi.chsiapp",
+        "chart_rank": 1,
+        "chart_category": "6017"
+      },
+      "method": "official-apple-store-artwork",
+      "size": 512,
+      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/CHSI.png",
+      "style": "primary",
+      "catalog_section": "政务与公共服务"
+    },
+    {
+      "app": "Traffic12123",
+      "name": "交管12123",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id1039727169",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Traffic12123.png",
+      "size": 512,
+      "store_reference": {
+        "name": "交管12123",
+        "page": "https://apps.apple.com/cn/app/id1039727169",
+        "developer": "公安部交通管理科学研究所",
+        "bundle": "com.tmri.12123",
+        "id": 1039727169,
+        "version": "3.6.0",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/71/6b/92716b80-e396-8da4-d254-890c4147c551/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        824,
+        876
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%BA%A4%E7%AE%A112123/id1039727169?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "政务与公共服务"
+    },
+    {
+      "app": "NationalTax",
+      "name": "个人所得税",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id1436002627",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/NationalTax.png",
+      "size": 512,
+      "store_reference": {
+        "name": "个人所得税",
+        "page": "https://apps.apple.com/cn/app/id1436002627",
+        "developer": "State Administration of Taxation",
+        "bundle": "cn.gov.tax.its",
+        "id": 1436002627,
+        "version": "2.3.7",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/15/0b/54150bd8-7ae2-083e-14c1-1e791f066ef8/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        805,
+        876
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E/id1436002627?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "政务与公共服务"
+    },
+    {
+      "app": "Wanshitong",
+      "name": "皖事通",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "source": "https://apps.apple.com/cn/app/id1302204874",
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1302204874",
+        "name": "皖事通",
+        "store": "cn",
+        "id": 1302204874,
+        "version": null,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/96/72/c69672cc-e974-cefd-022d-d71d3caf6f9b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512Icon.ApSiOS01-100.webp",
+        "developer": "Anhui Big Data Center",
+        "bundle": "com.iflytek.ahzwfu.gov",
+        "chart_rank": 43,
+        "chart_category": "2006007"
+      },
+      "method": "official-apple-store-artwork",
+      "size": 512,
+      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Wanshitong.png",
+      "style": "primary",
+      "catalog_section": "政务与公共服务"
+    },
+    {
+      "app": "NationalHealthInsurance",
+      "name": "国家医保服务平台",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "source": "https://apps.apple.com/cn/app/id1490383593",
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id1490383593",
+        "name": "国家医保服务平台",
+        "store": "cn",
+        "id": 1490383593,
+        "version": null,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/22/49/a7224973-00a8-6f8c-5222-ba678a51646a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/512x512Icon.ApSiOS01-75.webp",
+        "developer": "National Healthcare Security Administration",
+        "bundle": "cn.hsa.app",
+        "chart_rank": 2,
+        "chart_category": "6020"
+      },
+      "method": "official-apple-store-artwork",
+      "size": 512,
+      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/NationalHealthInsurance.png",
+      "style": "primary",
+      "catalog_section": "政务与公共服务"
+    },
+    {
+      "app": "BYD",
+      "name": "比亚迪汽车",
+      "group": "智能汽车与充电",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id493482713",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/BYD.png",
+      "size": 512,
+      "store_reference": {
+        "name": "比亚迪",
+        "page": "https://apps.apple.com/cn/app/id493482713",
+        "developer": "BYD Auto Industry Company Limited",
+        "bundle": "com.byd.BYDi",
+        "id": 493482713,
+        "version": "9.18.0",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/86/15/c9861585-ef63-2cf4-16b4-08f1a08f3514/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        808,
+        876
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E6%AF%94%E4%BA%9A%E8%BF%AA/id493482713?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "智能汽车与充电"
+    },
+    {
+      "app": "LiAuto",
+      "name": "理想汽车",
+      "group": "智能汽车与充电",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id1370245656",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/LiAuto.png",
+      "size": 512,
+      "store_reference": {
+        "name": "理想汽车-为家庭打造的智能电动车",
+        "page": "https://apps.apple.com/cn/app/id1370245656",
+        "developer": "Beijing Chelixing Information Technology Co., Ltd.",
+        "bundle": "com.chehejia.oc.m01",
+        "id": 1370245656,
+        "version": "8.28.4",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/cb/bc/7ccbbcfa-c515-21c6-5a7f-4c6ec301f377/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        785,
+        180
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6-%E4%B8%BA%E5%AE%B6%E5%BA%AD%E6%89%93%E9%80%A0%E7%9A%84%E6%99%BA%E8%83%BD%E7%94%B5%E5%8A%A8%E8%BD%A6/id1370245656?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "智能汽车与充电"
+    },
+    {
+      "app": "NIO",
+      "name": "蔚来 NIO",
+      "group": "智能汽车与充电",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id1116095987",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/NIO.png",
+      "size": 512,
+      "store_reference": {
+        "name": "蔚来",
+        "page": "https://apps.apple.com/cn/app/id1116095987",
+        "developer": "NIO Co., Ltd",
+        "bundle": "com.do1.WeiLaiApp",
+        "id": 1116095987,
+        "version": "6.11.0",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ae/64/07ae64f0-77b7-9ef9-9116-69c52d0daeca/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        614,
+        876
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E8%94%9A%E6%9D%A5/id1116095987?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "智能汽车与充电"
+    },
+    {
+      "app": "XPeng",
+      "name": "小鹏汽车",
+      "group": "智能汽车与充电",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id1331318404",
+      "method": "store-artwork-adapted",
+      "treatment": "以已核实的商店原图或品牌方发布的图案替掉通用线稿。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/XPeng.png",
+      "size": 512,
+      "store_reference": {
+        "name": "小鹏汽车",
+        "page": "https://apps.apple.com/cn/app/id1331318404",
+        "developer": "Guangzhou Xiaopeng Motors Technology Co., Ltd.",
+        "bundle": "com.xiaopeng.XiaoPengQiChe",
+        "id": 1331318404,
+        "version": "5.25.0",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/0e/7a/7f0e7ae8-7312-9fb9-a925-061142279179/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        800,
+        116
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E5%B0%8F%E9%B9%8F%E6%B1%BD%E8%BD%A6/id1331318404?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "智能汽车与充电"
+    },
+    {
+      "app": "EVMap",
+      "name": "EVMap",
+      "group": "智能汽车与充电",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/ev-map/EVMap/de169e074876dfe82f8111f28d4a627643b05cc8/_img/ic_launcher-playstore.png",
+      "brand_source": "https://github.com/ev-map/EVMap",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/EVMap.png",
+      "size": 512,
+      "catalog_section": "智能汽车与充电",
+      "license_status": "provisional",
+      "license_evidence": "https://github.com/ev-map/EVMap/blob/de169e074876dfe82f8111f28d4a627643b05cc8/LICENSE",
+      "artwork_credit": "EVMap contributors"
+    },
+    {
+      "app": "OpenChargeMap",
+      "name": "Open Charge Map",
+      "group": "智能汽车与充电",
+      "region": "海外",
+      "style": "original",
+      "source": "https://raw.githubusercontent.com/openchargemap/ocm-app/9ed6f943b0956bb23b6683cba2f32283dabea258/resources/ios/Assets/AppIcon.appiconset/AppIcon-marketing-1024x1024.png",
+      "brand_source": "https://openchargemap.org/",
+      "method": "published-upstream-artwork-proportional-render",
+      "treatment": "只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fa1581df7b00f4dc540b517d9a577207e3dfa60e/IconSet/Qure-Color-Apps/Icons/OpenChargeMap.png",
+      "size": 512,
+      "catalog_section": "智能汽车与充电",
+      "license_status": "provisional",
+      "license_evidence": "https://github.com/openchargemap/ocm-app/blob/9ed6f943b0956bb23b6683cba2f32283dabea258/LICENSE",
+      "artwork_credit": "Open Charge Map contributors"
     }
   ],
   "vpn_expansion": {

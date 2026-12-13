@@ -96,6 +96,10 @@ def create():
         if not str(x.get("source") or "").strip():
             raise ValueError(f"Record a source or an explicit reason in Sources.json: {x['name']}")
         st, u, n = public_evidence(x.get("source"), x.get("method"))
+        if x.get("license_status") == "provisional":
+            st, n = PENDING, "先行收录；已核对应用身份，完整素材许可未确认；见五类扩展图源说明"
+        elif x.get("license_status") == "verified" and x.get("license_evidence"):
+            st, n = FLAG_REUSE, f"本批明确的上游素材条款，适用条件见图源说明：{x['license_evidence']}"
         app_rows.append((x["name"], image_path(x["url"]), st, u, n + ("；也在 VPN 索引" if key(x) in vpn else "")))
     cov = read(f"{FLAG_DIR}/coverage.json")
     pin = cov["source_revision"]

@@ -23,6 +23,16 @@ class ArtworkChanges(unittest.TestCase):
         self.policy["reviews"]["app:A"]["status"]="pending"
         self.assertTrue(validate(change,{},self.policy))
 
+    def test_provisional_requires_batch_approval(self):
+        change={"app:A":"new"}
+        d={"fingerprint":"new","status":"provisional","source":"https://example.org/asset",
+           "evidence":"https://example.org/project","reviewed_on":"2026-12-14","note":"Per-asset rights remain unchecked."}
+        self.policy["reviews"]["app:A"]=d
+        self.assertTrue(validate(change,{},self.policy))
+        d.update(approved_by="CGC0526",approved_on="2026-12-14")
+        self.assertFalse(validate(change,{},self.policy))
+        self.assertTrue(validate({"app:A":"changed-again"}, {}, self.policy))
+
     def test_owner_only_for_removal_or_delisting(self):
         old={"app:A":{"fingerprint":"old"},"vpn:A":{"fingerprint":"vpn"}}
         new={"app:A":{"fingerprint":"old"}}
