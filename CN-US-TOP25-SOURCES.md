@@ -1,53 +1,30 @@
-# 中美 App Store 免费榜补录
+# 中美应用图标出处
 
-## 范围与图样
+[统一出处格式](docs/rights/README.md#统一标记)。下表使用「来源类型 → 出处 → 对应版本 → 处理说明」。
 
-基准是北京时间 2026-12-14 核对时的中国区及美国区 iPhone 免费榜各前 25 名。不是滚动覆盖承诺，也不包括日本区。中国区 9 款、美国区 13 款各新增一枚，此页保留原批次与应用身份记录；这批自绘版已不在应用导入列表及图册中。发行方原图两款继续收录，过去已发出的自绘直链保留作兼容。
-App Store 仅用于核对身份和视觉；替换图来自发行方自有网站，不取自 Apple 的检索接口或商店图像。待核不构成授权。项目不代表相关企业或机关，不授予商标权利。图样不纳入自有代码 MIT。
+维护者确认该清单的 App Store 素材可按本库风格精修并公开分发。实际素材及成图各自对应具体版本；不包含一般性转授权，不把任何第三方图标纳入代码 MIT。
 
-原榜单：[中国区](https://apps.apple.com/cn/iphone/charts/36?chart=top-free) · [美国区](https://apps.apple.com/us/iphone/charts/36?chart=top-free)。
-
-## 中国区
-
-| 榜位 | 应用与身份来源 | 目前状态 |
-| ---: | --- | --- |
-| 1 | [抖音商城](https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072) · [发行方资料](https://www.douyin.com/draft/douyin_agreement/douyin_agreement_user.html?id=6773906068725565448) | 自绘版已下架，未收录官方版 |
-| 2 | [红果漫剧](https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7-%E7%83%AD%E9%97%A8%E7%B2%BE%E5%BD%A9%E6%BC%AB%E5%89%A7/id6745890963) · [发行方资料](https://reading.snssdk.com/wap-xianning/dr-privacy-v3.html) | 自绘版已下架，未收录官方版 |
-| 3 | [红果短剧](https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032) · [发行方资料](https://reading.snssdk.com/wap-hongguo/dr-privacy-v3.html) | 自绘版已下架，未收录官方版 |
-| 5 | [国家网络身份认证](https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E7%BD%91%E7%BB%9C%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81/id1588080869) · [发行方资料](https://cdnrefresh.ctdidicii.cn/w1/WHClient_H5/Install/InstallGuide.html) | 发行方原图保留；自绘版已下架 |
-| 6 | [多闪](https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536) · [发行方资料](https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/NowCN/9a409919-c476-4522-be9b-f09241e236e4.html) | 自绘版已下架，未收录官方版 |
-| 13 | [抖省省](https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766) · [发行方资料](https://www.douyin.com/draft/douyin_agreement/douyin_agreement_user.html?id=6773906068725565448) | 自绘版已下架，未收录官方版 |
-| 15 | [WorkBuddy](https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913) · [发行方资料](https://cloud.tencent.com/act/pro/workbuddy) | 自绘版已下架，未收录官方版 |
-| 19 | [微店](https://apps.apple.com/cn/app/%E5%BE%AE%E5%BA%97/id860384719) | 自绘版已下架，未收录官方版 |
-| 25 | [阿里巴巴 1688](https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-1688-%E8%B4%A7%E6%BA%90%E6%89%B9%E5%8F%91%E9%87%87%E8%B4%AD%E8%BF%9B%E8%B4%A7%E5%B8%82%E5%9C%BA/id507097717) · [发行方资料](https://terms.alicdn.com/legal-agreement/terms/suit_bu1_b2b/suit_bu1_b2b201801191631_21393.html) | 自绘版已下架，未收录官方版 |
-
-## 美国区
-
-| 榜位 | 应用与身份来源 | 目前状态 |
-| ---: | --- | --- |
-| 1 | [frenzy – friends only](https://apps.apple.com/us/app/frenzy-friends-only/id6753807741) · [发行方资料](https://frenzyapp.com/terms) | 自绘版已下架，未收录官方版 |
-| 2 | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601) · [发行方资料](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) | 自绘版已下架，未收录官方版 |
-| 3 | [TikTok Pro – Events](https://apps.apple.com/us/app/tiktok-pro-events/id6741796873) · [发行方资料](https://developers.tiktok.com/docs/en/getting-started-design-guidelines) | 自绘版已下架，未收录官方版 |
-| 5 | [Vinted](https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380) · [发行方资料](https://company.vinted.com/media) | 自绘版已下架，未收录官方版 |
-| 6 | [PineDrama](https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922) · [发行方资料](https://support.tiktok.com/en/using-tiktok/exploring-videos/pinedrama) | 自绘版已下架，未收录官方版 |
-| 7 | [Netflix Game Controller](https://apps.apple.com/us/app/netflix-game-controller/id6447582581) · [发行方资料](https://help.netflix.com/en/node/602905750076006) | 自绘版已下架，未收录官方版 |
-| 8 | [Claude Duet](https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000) · [发行方资料](https://claude.com/resources/articles/claude-duet) | 自绘版已下架，未收录官方版 |
-| 10 | [Trump Accounts](https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919) · [发行方资料](https://trumpaccounts.gov/) | 发行方原图保留；自绘版已下架 |
-| 11 | [Shop（Shopify）](https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316) · [发行方资料](https://shop.app/brand-assets) | 自绘版已下架，未收录官方版 |
-| 15 | [Tesla Robotaxi](https://apps.apple.com/us/app/tesla-robotaxi/id6744257048) · [发行方资料](https://www.tesla.com/robotaxi) | 自绘版已下架，未收录官方版 |
-| 20 | [Kalshi](https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844) · [发行方资料](https://kalshi.com/brandkit) | 自绘版已下架，未收录官方版 |
-| 22 | [Whatnot](https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261) · [发行方资料](https://legal.whatnot.com/) | 自绘版已下架，未收录官方版 |
-| 25 | [Temu](https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558) · [发行方资料](https://www.temu.com/terms-of-use.html) | 自绘版已下架，未收录官方版 |
-
-## 官版替换｜2026-12-14
-
-| 应用 | 发行方原始 PNG | 核对及许可状态 |
-| --- | --- | --- |
-| 国家网络身份认证 | [发行方文件](https://cdnrefresh.ctdidcii.cn/w1/WHClient_H5/img/Logo.png) | 166 × 166；公安部安装页原始「数字身份」PNG；与当前 iOS 图标对照，文字与外观一致。 许可待核。 |
-| Trump Accounts | [发行方文件](https://trumpaccounts.gov/apple-icon.png) | 180 × 180；美国财政部项目官网的 Apple 图标；与当前 iOS 图标对照，金色阶梯与星形及画布外观一致。 许可待核。 |
-
-### 尚未替换的 20 款
-
-- **中国区（8 款）**：抖音商城、红果漫剧、红果短剧、多闪、抖省省、WorkBuddy、微店、1688。红果短剧官网的同外观图只有 40 px，母公司 200 px 图带有额外宣传字样；未拿宣传图冒充原版。WorkBuddy 官方站点提供圆形标记，与当前 iOS 方底外观不同，且未找到适用的素材例外。其余是没有核到可用原图，或有明确品牌使用限制。
-- **美国区（12 款）**：frenzy、Muse from Meta、TikTok Pro – Events、Vinted、PineDrama、Netflix Game Controller、Claude Duet、Shop、Tesla Robotaxi、Kalshi、Whatnot、Temu。Shop 品牌包的平底版本与当前 iOS 星空外观不一致，且不把品牌包下载视为转载许可。其他商店图、平台图、限制用途的品牌包或无法核对到同版的文件不直接替换。
-- 这 20 款的自绘版已按要求从导入列表和仓库图册下架；未用未验证的官方图替代。历史文件及已发旧直链保留，不影响此前直接引用它们的配置。
+| 应用 | 来源类型 | 出处 | 对应版本 | 处理说明 |
+| --- | --- | --- | --- | --- |
+| 抖音商城 | App Store | [商品页](https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/7b/c7/da7bc7d5-44f8-baaf-0e0b-f2f2e71c941b/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 da7bc7d5 | 保留购物袋吉祥物与主配色，去除双 12 字样，统一圆角留白。 |
+| 红果漫剧 | App Store | [商品页](https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7-%E7%83%AD%E9%97%A8%E7%B2%BE%E5%BD%A9%E6%BC%AB%E5%89%A7/id6745890963) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/c4/cc/e5c4cc03-113f-c359-f660-19fd40780fa0/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 e5c4cc03 | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| 红果短剧 | App Store | [商品页](https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/85/77/ec857720-a3fa-7456-ee04-c05a8727a2a3/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 ec857720 | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| 多闪 | App Store | [商品页](https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/83/0b/65830bef-ecec-a466-bb15-b9d51f32b2c2/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 65830bef | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| 抖省省 | App Store | [商品页](https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/6a/6a/976a6aa6-2c4a-327f-c067-4e007ee8a3a0/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 976a6aa6 | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| WorkBuddy | App Store | [商品页](https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/48/ee/5c48eed0-95e0-7388-346f-4f01ee6d2c8b/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 5c48eed0 | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| 微店 | App Store | [商品页](https://apps.apple.com/cn/app/%E5%BE%AE%E5%BA%97/id860384719) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/67/d4/e367d4ce-7973-fb1a-3ecf-7869292d8bbe/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 e367d4ce | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| 阿里巴巴 1688 | App Store | [商品页](https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-1688-%E8%B4%A7%E6%BA%90%E6%89%B9%E5%8F%91%E9%87%87%E8%B4%AD%E8%BF%9B%E8%B4%A7%E5%B8%82%E5%9C%BA/id507097717) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/82/b1/fc82b197-cbc2-8158-5dc5-2fcf7422d8f5/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 中国区正式版 · 2026-12-14 · 素材 fc82b197 | 保留 1688 字标和原图主形，去除商人节活动带，视觉居中。 |
+| frenzy – friends only | App Store | [商品页](https://apps.apple.com/us/app/frenzy-friends-only/id6753807741) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/42/76/c042769e-2fab-64e9-89a5-f2bb1c051cd0/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 c042769e | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Muse from Meta | 用户提供 | [图源说明](MUSE-GROK-BOT-SOURCES.md) | 独立大图精修，当前导入固定版 | 已有同款，不重复添加或替换。 |
+| TikTok Pro – Events | App Store | [商品页](https://apps.apple.com/us/app/tiktok-pro-events/id6741796873) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/54/a5/e054a50d-5bd1-8d91-776c-016af1490c80/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 e054a50d | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Vinted | App Store | [商品页](https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/1f/0c/d21f0cf3-3a36-fda1-d52f-3003b43b6ff3/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 d21f0cf3 | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| PineDrama | App Store | [商品页](https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/c3/80/17c3809e-8803-e4ca-0862-0fba794badaa/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 17c3809e | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Netflix Game Controller | App Store | [商品页](https://apps.apple.com/us/app/netflix-game-controller/id6447582581) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/43/fa/0843fa3a-ffec-3934-7ddb-22733a23b56c/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 0843fa3a | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Claude Duet | App Store | [商品页](https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/4b/df/584bdf20-78cd-dd97-d321-5b9f43fa5f33/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 584bdf20 | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Shop（Shopify） | App Store | [商品页](https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/56/3d/02563d3e-9903-c8b0-7f0d-f08bca3c69db/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 02563d3e | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Tesla Robotaxi | App Store | [商品页](https://apps.apple.com/us/app/tesla-robotaxi/id6744257048) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/71/7e/2e717e5e-f3ea-3cab-6a35-51a13643e132/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 2e717e5e | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Kalshi | App Store | [商品页](https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/cc/4c/abcc4ccf-931b-924e-d179-c31ce8c9a158/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 abcc4ccf | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Whatnot | App Store | [商品页](https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/20/69/5b2069ce-5dd9-c569-0e2e-541e3789265e/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 5b2069ce | 保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次。 |
+| Temu | App Store | [商品页](https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558) · [固定素材](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/48/17/50481703-bdd9-d7fb-2edf-328e38920c4b/Placeholder.mill/400x400Icon.ApSiOS01-75.webp) | 美国区正式版 · 2026-12-14 · 素材 50481703 | 保留 Temu 字标和四个产品图案，去除礼带活动装饰，适配橙底圆角。 |
+| 国家网络身份认证 | 发行方素材 | [公安部安装页](https://cdnrefresh.ctdidcii.cn/w1/WHClient_H5/Install/InstallGuide.html) | 发行方原始图 | 保留，不替换。 |
+| Trump Accounts | 发行方素材 | [美国财政部项目站](https://trumpaccounts.gov/) | 发行方原始图 | 保留，不替换。 |

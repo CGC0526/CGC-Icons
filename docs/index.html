@@ -56,7 +56,7 @@
 'use strict';
 const REPO='https://raw.githubusercontent.com/CGC0526/CGC-Icons/';
 const ROOT=REPO+'main/';
-const FILES={apps:'Apps.json',vpn:'VPN.json',flags:'Flags.json',meta:'IconSet/Qure-Color-Apps/Sources.json',flagmeta:'docs/rights/flag-sources.json',stable:'Stable/Index.json',policy:'catalog-policy.json',compact:'docs/catalog.json'};
+const FILES={apps:'Apps.json',vpn:'VPN.json',flags:'Flags.json',meta:'docs/rights/app-sources.json',flagmeta:'docs/rights/flag-sources.json',stable:'Stable/Index.json',policy:'catalog-policy.json',compact:'docs/catalog.json'};
 const TITLES={apps:'应用与策略',vpn:'VPN',flags:'旗帜'};
 const ALIASES=[['NACY','奶昔','Nexitally'],['ZZSJ','掌中世界'],['CS2','反恐精英','反恐精英2','Counter-Strike 2'],['GTA5','GTA V','侠盗猎车手5'],['Steam','蒸汽平台'],['United States','美国','USA'],['United Kingdom','英国'],['Japan','日本'],['Hong Kong','香港']];
 const KEYWORDS={
@@ -228,7 +228,7 @@ function getDetailedSources(library){
  return detailedSources[name];
 }
 function showSources(r,amount){
- const p=el('p');p.setAttribute('role','status');
+ const p=el('div','source-details');p.setAttribute('role','status');
  const b=el('button','','查看详细图源');b.type='button';
  b.onclick=async()=>{
   b.disabled=true;p.textContent='正在读取图源…';p.hidden=false;
@@ -237,17 +237,20 @@ function showSources(r,amount){
    const m=points.url.get(r.url)||points.name.get(r.name);
    p.textContent='';
    if(!m){p.textContent='这枚图标暂无独立来源记录。';return;}
-   const items=[['图源',m.source_page||m.source],['品牌参考',m.brand_source]];
-   const info=[sourceLabel(m),m.artwork_credit].filter(Boolean);
-   if(info.length)p.append(info.join(' · '));
-   const seen=new Set();
-   for(const [label,src] of items){
-    const url=typeof src==='string'&&/^https:\/\//i.test(src)?publicURL(src):'';
-    if(!url||seen.has(url))continue;
-    seen.add(url);
-    const l=el('a','',label);l.href=url;l.target='_blank';l.rel='noopener noreferrer';p.append(' ',l);
+   function field(label,value,useLink=false){
+    const d=el('div');d.append(el('strong','',label+'：'));
+    if(useLink && typeof value==='string' && /^https:\/\//i.test(value)){
+      const url=publicURL(value);
+      if(url){const a=el('a','','打开出处');a.href=url;a.target='_blank';a.rel='noopener noreferrer';d.append(a);}
+      else d.append('—');
+    }else d.append(value||'—');
+    p.append(d);
    }
-   if(!p.textContent)p.textContent='这枚图标暂无公开的独立来源链接。';
+   field('来源类型',m.source_type);
+   field('出处',m.source,true);
+   field('对应版本',m.version);
+   field('处理说明',m.treatment);
+   if(m.artwork_credit)field('署名',m.artwork_credit);
   }catch{p.textContent='暂时无法读取来源。可以点此按钮重试。';b.disabled=false;}
  };
  p.hidden=true;amount.append(b);return p;

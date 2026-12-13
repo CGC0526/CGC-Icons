@@ -15,7 +15,7 @@ OUT = ROOT / "docs/rights"
 FLAG_DIR = "IconSet/Qure-Color-Area-Extended"
 APP_DIR = "IconSet/Qure-Color-Apps"
 COMPAT = "IconSet/Original-Compatibility"
-FIELDS = ("图标名称", "文件路径", "出处或来源", "署名与来源说明")
+FIELDS = ("图标名称", "文件路径", "来源类型", "出处", "对应版本", "处理说明", "署名")
 SPRING_BLOB = "f78235737c63cb0f10b5ee02bec5aa2593b0b887"
 SPRING_BASE = "https://github.com/shindgew/WHATSINStash/blob/20b815965050fa5f3c1f0ebabe92965915391fd6/icon/applespringloaded.png"
 SPRING_ARTIFACT = "https://github.com/CGC0526/CGC-Icons/commit/3f0360adc95eb522ee180b05c6adaef6282a8023"
@@ -56,6 +56,8 @@ def public_source(source, method=""):
     if not isinstance(source, str) or not source.strip():
         return "暂无独立来源记录", ""
     normalized = source.strip()
+    if normalized in {"暂无独立来源记录", "出处清单中的文字线索"}:
+        return normalized, ""
     loc = urlsplit(normalized)
     if loc.scheme == "https" and loc.hostname and not loc.username and not loc.password:
         url = loc._replace(query="", fragment="").geturl()
@@ -65,10 +67,51 @@ def public_source(source, method=""):
         return url, ""
     if "截图" in normalized:
         return "用户提供的参考图或截图", ""
-    if normalized.lower().startswith("independent") or method == "original-vector" or "自绘" in normalized:
+    if normalized.lower().startswith("independent") or method == "original-vector" or "自绘" in normalized or normalized.startswith("本库独立制作"):
         return "本库独立制作或重绘", ""
     # Do not leak raw notes or invent a link when the archive only has a nonpublic textual clue.
     return "出处清单中的文字线索", ""
+
+
+def provenance(row, source=None, treatment=None, credit=None):
+    """One display format; classify the actual asset source, never the comparison page."""
+    raw = row.get("source") if source is None else source
+    url, hint = public_source(raw, row.get("method", ""))
+    host = urlsplit(url).hostname if url.startswith("https://") else ""
+    host = host or ""
+    as_text = str(raw or "")
+    collection = row.get("source_collection")
+    method = str(row.get("method") or "")
+    if host == "testflight.apple.com" or row.get("source_kind") == "testflight":
+        kind = "TestFlight"
+    elif host in {"apps.apple.com", "itunes.apple.com", "mzstatic.com"} or host.endswith(".mzstatic.com"):
+        kind = "App Store"
+    elif collection or hint == "第三方图集" or any(t in url.lower() for t in ("/flag-icons/", "/simple-icons/", "/dashboard-icons/")):
+        kind = "第三方图标库"
+    elif "截图" in as_text or "用户提供" in as_text or "user-authorized" in method:
+        kind = "用户提供"
+    elif url == "本库独立制作或重绘":
+        kind = "本库制作"
+    elif url.startswith("https://"):
+        kind = "发行方素材" if row.get("brand_source") or "publisher" in method else "公开图源"
+    else:
+        kind = "历史线索"
+    asset = public_source(row.get("source_asset"))[0] if row.get("source_asset") else ""
+    if not asset.startswith("https://"):
+        asset = ""
+    version = str(row.get("source_version") or "").strip()
+    if not version:
+        m = re.search(r"/([0-9a-f]{40})(?:/|$)", url)
+        if m:
+            version = "固定提交 " + m.group(1)[:12]
+    note = str(treatment if treatment is not None else row.get("treatment") or "").strip()
+    by = str(credit if credit is not None else row.get("artwork_credit") or "").strip().replace("，完整图仍待核", "")
+    return {"source_type": kind, "source": url, "version": version,
+            "treatment": note, "artwork_credit": by, "asset": asset}
+
+
+def public_row(name, path, r):
+    return (name, path, r["source_type"], r["source"], r["version"], r["treatment"], r["artwork_credit"])
 
 
 def render(rows):
@@ -91,13 +134,13 @@ def create():
         raise ValueError("App source rows must match Apps.json; VPN must remain a subset")
     app_rows, flag_rows, stable_rows, archive = [], [], [], []
     vpn = set(map(key, published_vpn))
+    app_sources = []
     for x in apps:
         if not str(x.get("source") or "").strip():
             raise ValueError(f"Record a source or an explicit reason in Sources.json: {x['name']}")
-        u, n = public_source(x.get("source"), x.get("method"))
-        credit = str(x.get("artwork_credit") or "").replace("，完整图仍待核", "")
-        notes = [n, credit, "也在 VPN 索引" if key(x) in vpn else ""]
-        app_rows.append((x["name"], image_path(x["url"]), u, "；".join(filter(None, notes))))
+        r=provenance(x)
+        app_rows.append(public_row(x["name"],image_path(x["url"]),r))
+        app_sources.append({"name":x["name"],"url":x["url"],**r})
     cov = read(f"{FLAG_DIR}/coverage.json")
     pin = cov["source_revision"]
     assert re.fullmatch(r"[0-9a-f]{40}",pin), "Flag upstream must be pinned"
@@ -123,14 +166,15 @@ def create():
             u,n=f"https://github.com/lipis/flag-icons/blob/{pin}/{path}", "底图：flag-icons；原署名与许可文本保留"
         else:
             u,n="https://github.com/Koolson/Qure/blob/master/Other/QureColor-Area.json", f"参考 Qure {qure[code]} 重绘"
-        flag_rows.append((x["name"],image_path(x["url"]),u,n))
-        flag_sources.append({"name": x["name"], "url": x["url"], "source": u, "artwork_credit": n})
+        a=provenance({"source":u,"source_collection":"flag-icons" if code in mit else "Qure"},treatment=n)
+        flag_rows.append(public_row(x["name"],image_path(x["url"]),a))
+        flag_sources.append({"name":x["name"],"url":x["url"],**a})
     stable = read("Stable/Index.json")["icons"]
-    provenance = read("Stable/Provenance.json")["icons"]
-    if set(provenance) != {x["id"] for x in stable}:
+    stable_log = read("Stable/Provenance.json")["icons"]
+    if set(stable_log) != {x["id"] for x in stable}:
         raise ValueError("Index and stable provenance diverged")
     for x in stable:
-        record=provenance[x["id"]][-1]
+        record=stable_log[x["id"]][-1]
         if record["artifact_sha"]!=x["sha"]:
             raise ValueError(f"Current stable image not recorded: {x['id']}")
         u,n=public_source(record.get("reference"))
@@ -140,10 +184,10 @@ def create():
             u,n="用户提供的参考图或截图","由本库重建"
         elif record["kind"]=="repository-original" and not u.startswith("https://"):
             u,n="本库独立制作",""
-        stable_rows.append((x["name"],x["path"],u,n))
+        stable_rows.append(public_row(x["name"],x["path"],provenance({"source":u},treatment=n)))
     for x in read(f"{COMPAT}/Sources.json")["icons"]:
         u,n=public_source(x.get("source"))
-        archive.append((PurePosixPath(x["file"]).name,f"{COMPAT}/{x['file']}",u,"兼容存档" + ("；"+n if n else "")))
+        archive.append(public_row(PurePosixPath(x["file"]).name,f"{COMPAT}/{x['file']}",provenance({"source":u},treatment="兼容存档" + ("；"+n if n else ""))))
     known={x[1] for x in app_rows+flag_rows+stable_rows+archive}
     files=inventory()
     exact=read("archived-source-evidence.json")
@@ -151,12 +195,13 @@ def create():
         proof=exact.get(p)
         if proof and image_path(proof["pinned_image"])==p and (files[p] or file_blob(p))==proof["blob"]:
             u,n=public_source(proof["source"])
-            archive.append((PurePosixPath(p).name,p,u,"历史固定版本与现有存档字节一致" + ("；"+n if n else "")))
+            archive.append(public_row(PurePosixPath(p).name,p,provenance({"source":u},treatment="历史固定版本与现有存档字节一致" + ("；"+n if n else ""))))
         else:
-            archive.append((PurePosixPath(p).name,p,"暂无独立来源记录","历史存档"))
+            archive.append(public_row(PurePosixPath(p).name,p,provenance({},treatment="历史存档")))
     result = {f"apps-{i//250+1:02}.csv": render(app_rows[i:i+250]) for i in range(0,len(app_rows),250)}
     result.update({"flags.csv":render(flag_rows), "stable.csv":render(stable_rows), "archive.csv":render(archive)})
     result["flag-sources.json"] = json.dumps({"icons": flag_sources}, ensure_ascii=False, separators=(",", ":")) + "\n"
+    result["app-sources.json"] = json.dumps({"icons": app_sources}, ensure_ascii=False, separators=(",", ":")) + "\n"
     return result
 
 

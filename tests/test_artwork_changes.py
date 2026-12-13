@@ -53,6 +53,17 @@ class ArtworkChanges(unittest.TestCase):
         self.policy["reviews"]["app:A"].pop("evidence")
         self.assertTrue(validate({"app:A":"new"},{},self.policy))
 
+    def test_apple_artwork_requires_version_and_affirmed_public_scope(self):
+        row={"fingerprint":"f", "status":"user-authorized", "source":"https://apps.apple.com/us/app/id123",
+             "evidence":"https://example.org/scope", "reviewed_on":"2026-12-14", "note":"Recorded publication scope."}
+        self.policy["reviews"]["app:A"]=row
+        self.assertTrue(validate({"app:A":"f"}, {}, self.policy))
+        row["scope"]="public-redistribution"
+        self.assertFalse(validate({"app:A":"f"}, {}, self.policy))
+        self.assertTrue(validate({"app:A":"other"}, {}, self.policy))
+        row["evidence"]="https://testflight.apple.com/join/example"
+        self.assertTrue(validate({"app:A":"f"}, {}, self.policy))
+
     def test_owner_only_for_removal_or_delisting(self):
         old={"app:A":{"fingerprint":"old"},"vpn:A":{"fingerprint":"vpn"}}
         new={"app:A":{"fingerprint":"old"}}

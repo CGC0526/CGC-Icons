@@ -36,13 +36,17 @@ def safe_reference(value):
             and not re.fullmatch(r"[0-9a-f:.]+",p.hostname))
 
 
-def safe_artwork_source(value):
-    """App Store listings/CDN are external identity references, not artwork sources."""
+def apple_artwork_reference(value):
     if not safe_reference(value):
         return False
     host=urlsplit(value).hostname
-    return not (host=="apps.apple.com" or host=="itunes.apple.com"
-                or host=="mzstatic.com" or host.endswith(".mzstatic.com"))
+    return (host in {"apps.apple.com","itunes.apple.com","testflight.apple.com","mzstatic.com"}
+            or host.endswith(".mzstatic.com"))
+
+
+def safe_artwork_source(value, apple_authorized=False):
+    """Accept Apple artwork only with an explicit, version-bound publication record."""
+    return safe_reference(value) and (apple_authorized or not apple_artwork_reference(value))
 
 
 def image_path(url):
@@ -124,8 +128,10 @@ def validate(changed, removed, review):
         state=d.get("status")
         source=d.get("source")
         evidence=d.get("evidence")
-        source_ok=safe_artwork_source(source)
         evidence_ok=safe_reference(evidence)
+        apple_authorized=(state=="user-authorized" and d.get("scope")=="public-redistribution"
+                          and evidence_ok and not apple_artwork_reference(evidence))
+        source_ok=safe_artwork_source(source,apple_authorized)
         if state=="source-only":
             documented=source_ok
         elif state in {"upstream-terms","project-owned","user-authorized"}:
