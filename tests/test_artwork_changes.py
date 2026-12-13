@@ -1,0 +1,53 @@
+import sys
+from pathlib import Path
+import unittest
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+from check_artwork_changes import changes, slug, validate
+
+
+class ArtworkChanges(unittest.TestCase):
+    def setUp(self):
+        self.policy={"reviews":{},"removals":{}}
+
+    def test_unchanged_catalog_does_not_need_new_evidence(self):
+        self.assertEqual(validate(*changes({"app:A":{"fingerprint":"abc"}},{"app:A":{"fingerprint":"abc"}},{},{}),self.policy),[])
+
+    def test_new_or_changed_asset_needs_version_bound_evidence(self):
+        change={"app:A":"new"}
+        self.assertTrue(validate(change,{},self.policy))
+        self.policy["reviews"]["app:A"]={"fingerprint":"previous","status":"upstream-terms","source":"https://example.org/source","evidence":"https://example.org/license","reviewed_on":"2026-12-14","note":"Retain original MIT attribution."}
+        self.assertTrue(validate(change,{},self.policy))
+        self.policy["reviews"]["app:A"]["fingerprint"]="new"
+        self.assertFalse(validate(change,{},self.policy))
+        self.policy["reviews"]["app:A"]["status"]="pending"
+        self.assertTrue(validate(change,{},self.policy))
+
+    def test_owner_only_for_removal_or_delisting(self):
+        old={"app:A":{"fingerprint":"old"},"vpn:A":{"fingerprint":"vpn"}}
+        new={"app:A":{"fingerprint":"old"}}
+        diff=changes(old,new,{"IconSet/Flags/old.png":"blob"},{})
+        self.assertEqual(diff[1],{"vpn:A":"vpn","file:IconSet/Flags/old.png":slug("blob")})
+        self.assertEqual(len(validate(*diff,self.policy)),2)
+        for key,fp in diff[1].items():
+            self.policy["removals"][key]={"fingerprint":fp,"approved_by":"CGC0526","approved_on":"2026-12-14","reason":"Owner asked explicitly to remove this entry."}
+        self.assertFalse(validate(*diff,self.policy))
+
+    def test_link_change_is_detected(self):
+        old={"stable:flag":{"fingerprint":"a","link":"old"}}
+        new={"stable:flag":{"fingerprint":"b","link":"new"}}
+        self.assertEqual(changes(old,new,{},{}),({"stable:flag":"b"},{"stable:flag":"a"}))
+
+    def test_unsafe_evidence_rejected(self):
+        for url in ("http://example.org/test","https://x.internal/doc","https://x.test/doc?token=secret","https://user:pass@x.test/doc"):
+            self.policy["reviews"]["app:A"]={"fingerprint":"f","status":"project-owned","evidence":url,"reviewed_on":"2026-12-14","note":"Retain copyright notice."}
+            self.assertTrue(validate({"app:A":"f"},{},self.policy))
+
+    def test_metadata_only_or_archive_reclassification_no_asset_change(self):
+        old={"app:A":{"fingerprint":"old","path":"IconSet/a.png"}}
+        new={"archive:IconSet/a.png":{"fingerprint":"archive","path":"IconSet/a.png"}}
+        self.assertEqual(changes(old,new,{"IconSet/a.png":"sha"},{"IconSet/a.png":"sha"}),({},{"app:A":"old"}))
+
+
+if __name__=="__main__":
+    unittest.main()

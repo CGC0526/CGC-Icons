@@ -39,6 +39,8 @@ jobs:
             /VPN.json
             /Flags.json
             /catalog-policy.json
+            /artwork-review.json
+            /archived-source-evidence.json
             /IconSet/Qure-Color-Apps/Sources.json
             /scripts/
             /Stable/
@@ -46,6 +48,13 @@ jobs:
         run: python3 scripts/validate_catalog.py
       - name: Ensure README overview reflects published catalog counts
         run: python3 scripts/refresh_overview.py --check
+      - name: Guard additions, replacements and removals of artwork
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/check_artwork_changes.py --base-ref "$BASE_REF"
+      - name: Test artwork change policy
+        run: python3 -m unittest discover -s tests -p 'test_artwork_changes.py'
       - name: Check artwork source and rights register
         run: python3 scripts/build_rights_register.py --check
       - name: Check canonical catalog projections

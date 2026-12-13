@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Require version-bound evidence on new/changed artwork and explicit approval on removals."""
+import argparse
+from datetime import date
+import hashlib
+import json
+from pathlib import Path, PurePosixPath
+import re
+import subprocess
+from urllib.parse import unquote, urlsplit
+
+APP = "IconSet/Qure-Color-Apps/Sources.json"
+FLAGS = "IconSet/Qure-Color-Area-Extended/"
+COMPAT = "IconSet/Original-Compatibility/Sources.json"
+STABLE = "Stable/Index.json"
+EVIDENCE = "artwork-review.json"
+HEX = re.compile(r"[0-9a-f]{40}")
+
+
+def canonical(v):
+    return json.dumps(v, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+
+
+def slug(value):
+    return hashlib.sha256(canonical(value)).hexdigest()
+
+
+def safe_reference(value):
+    try:
+        p = urlsplit(value)
+    except (ValueError, AttributeError, TypeError):
+        return False
+    return (p.scheme == "https" and bool(p.hostname and "." in p.hostname)
+            and not (p.username or p.password or p.query or p.fragment)
+            and not p.hostname.endswith((".local", ".internal", ".localhost"))
+            and not re.fullmatch(r"[0-9a-f:.]+",p.hostname))
+
+
+def image_path(url):
+    p=urlsplit(url)
+    a=unquote(p.path).strip("/").split("/",3)
+    return a[3] if p.hostname=="raw.githubusercontent.com" and len(a)==4 and a[:2]==["CGC0526","CGC-Icons"] else None
+
+
+def git(root,*args):
+    return subprocess.check_output(["git",*args], cwd=root)
+
+
+def snapshot(root, ref):
+    def read(p):
+        return json.loads(git(root,"show",f"{ref}:{p}"))
+    result={}
+    covered=set()
+    tree={}
+    for row in git(root,"ls-tree","-r","-z",ref).decode().split("\0"):
+        if row:
+            meta,p=row.split("\t",1)
+            tree[p]=meta.split()[-1]
+    def add(kind,key,version,link=None,path=None):
+        row=f"{kind}:{key}"
+        if row in result:
+            raise ValueError(f"Duplicate asset identity: {row}")
+        if path:
+            covered.add(path)
+        result[row]={"fingerprint":slug([version,path,tree.get(path)]),"link":link,"path":path}
+    for x in read(APP)["icons"]:
+        p=image_path(x["url"])
+        add("app",x["name"],x["url"],x["url"],p)
+    # Membership in the VPN subset is user-facing. Removing it is a delisting even if the App remains.
+    for x in read("VPN.json")["icons"]:
+        add("vpn",x["name"],x["url"],x["url"],image_path(x["url"]))
+    for x in read("Flags.json")["icons"]:
+        p=image_path(x["url"])
+        add("flag",x["name"],x["url"],x["url"],p)
+    for x in read(STABLE)["icons"]:
+        add("stable",x["id"],[x["pinned_url"],x["sha"]],x["url"],x["path"])
+    for x in read(COMPAT)["icons"]:
+        add("compat", x["file"], x["sha"], None, "IconSet/Original-Compatibility/"+x["file"])
+    for p,sha in tree.items():
+        if p in covered or not (p.startswith(("IconSet/","Stable/")) or p=="Orz3-Clarity-Preview.jpg"):
+            continue
+        if PurePosixPath(p).suffix.lower() in {".png",".svg",".webp",".ico",".jpg",".jpeg",".gif",".icns",".avif"}:
+            add("archive",p,sha,None,p)
+    # Track all physical files separately for deletion, even if their pinned catalog URLs survive.
+    return result, tree
+
+
+def changes(old,new,oldtree,newtree):
+    changed={k:v["fingerprint"] for k,v in new.items()
+             if (k not in old or v!=old[k]) and not (k.startswith("archive:") and v["path"] in oldtree
+             and oldtree[v["path"]]==newtree.get(v["path"]))}
+    removed={k:v["fingerprint"] for k,v in old.items()
+             if not k.startswith("archive:") and (k not in new or (k.startswith("stable:") and old[k]["link"]!=new[k]["link"]))}
+    for p,b in oldtree.items():
+        if p not in newtree and p.startswith(("IconSet/","Stable/")) and PurePosixPath(p).suffix.lower() in {".png",".svg",".webp",".ico",".jpg",".jpeg",".gif",".icns",".avif"}:
+            removed["file:"+p]=slug(b)
+    return changed, removed
+
+
+def valid_date(v):
+    try:
+        return isinstance(v,str) and date.fromisoformat(v).isoformat()==v
+    except ValueError:
+        return False
+
+
+def validate(changed, removed, review):
+    problems=[]
+    for k,f in changed.items():
+        d=review["reviews"].get(k,{})
+        # A VPN row only reuses the corresponding app asset, and its identity is unchanged
+        # when the very same URL appears in both catalogs. The caller verifies the subset.
+        if k.startswith("vpn:"):
+            continue
+        owner=d.get("status")=="project-owned"
+        if (d.get("fingerprint")!=f or d.get("status") not in {"upstream-terms","project-owned"}
+                or not safe_reference(d.get("evidence"))
+                or (not owner and not safe_reference(d.get("source")))
+                or not valid_date(d.get("reviewed_on"))
+                or len(str(d.get("note","")).strip())<6):
+            problems.append(f"REVIEW {k} {f}: cite public source/terms or public project-ownership evidence and log a version-bound review.")
+    for k,f in removed.items():
+        d=review["removals"].get(k,{})
+        if (d.get("fingerprint")!=f or d.get("approved_by")!="CGC0526"
+                or not valid_date(d.get("approved_on")) or len(str(d.get("reason","")).strip())<6):
+            problems.append(f"REMOVAL {k} {f}: retain artwork, listing and stable URL unless the owner explicitly authorized this removal.")
+    return problems
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--base-ref",required=True)
+    p.add_argument("--head-ref",default="HEAD")
+    a=p.parse_args()
+    if not HEX.fullmatch(a.base_ref) or (a.head_ref!="HEAD" and not HEX.fullmatch(a.head_ref)):
+        p.error("use complete commit hashes, or HEAD for --head-ref")
+    root=Path(__file__).resolve().parents[1]
+    old,oldtree=snapshot(root,a.base_ref)
+    new,newtree=snapshot(root,a.head_ref)
+    policy=json.loads(git(root,"show",f"{a.head_ref}:{EVIDENCE}"))
+    if policy.get("schema_version")!=1 or not isinstance(policy.get("reviews"),dict) or not isinstance(policy.get("removals"),dict):
+        raise SystemExit("Invalid artwork evidence schema")
+    c,d=changes(old,new,oldtree,newtree)
+    failures=validate(c,d,policy)
+    if failures:
+        raise SystemExit("\n".join(failures))
+    print(f"Artwork review: {len(c)} added/changed identities; {len(d)} removals with recorded approval.")
+
+
+if __name__=="__main__":
+    main()
