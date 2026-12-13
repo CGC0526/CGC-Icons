@@ -1,0 +1,26 @@
+name: 图标或导入问题
+description: 报告图标显示、尺寸、缓存或导入问题
+body:
+  - type: markdown
+    attributes:
+      value: 只填公开链接。不要上传配置、订阅令牌或带账号信息的截图。
+  - type: input
+    id: client
+    attributes:
+      label: 客户端和准确版本
+      placeholder: Surge / Loon 及版本号
+    validations:
+      required: true
+  - type: input
+    id: public-url
+    attributes:
+      label: 图标名和公开索引或图片 URL
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 复现步骤、预期结果和实际现象
+      description: 可选附上已遮盖私人信息的截图。
+    validations:
+      required: true

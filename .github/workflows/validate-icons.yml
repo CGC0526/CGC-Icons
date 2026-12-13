@@ -29,6 +29,11 @@ jobs:
             /README.md
             /Apps-Categories.md
             /docs/catalog.json
+            /docs/rights/
+            /IconSet/Original-Compatibility/Sources.json
+            /IconSet/Qure-Color-Area-Extended/coverage.json
+            /IconSet/Qure-Color-Area-Extended/refined-originals.json
+            /IconSet/Qure-Color-Area-Extended/LICENSE-flag-icons
             /tests/
             /Apps.json
             /VPN.json
@@ -41,6 +46,8 @@ jobs:
         run: python3 scripts/validate_catalog.py
       - name: Ensure README overview reflects published catalog counts
         run: python3 scripts/refresh_overview.py --check
+      - name: Check artwork source and rights register
+        run: python3 scripts/build_rights_register.py --check
       - name: Check canonical catalog projections
         run: python3 scripts/generate_catalog.py --check
       - name: Test stable image release and local rollback
@@ -103,5 +110,13 @@ jobs:
             /IconSet/Qure-Color-Apps/Sources.json
             /scripts/
             /Stable/
+      - name: Verify the four live public indexes
+        run: |
+          set -eu
+          for path in Apps.json VPN.json Flags.json Stable/Index.json; do
+            echo "Checking public index: $path"
+            curl --fail --silent --show-error --max-time 30 --retry 2 "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/$path" -o "$RUNNER_TEMP/active-icon-index.json"
+            cmp "$path" "$RUNNER_TEMP/active-icon-index.json"
+          done
       - name: Check published URLs, PNGs, dimensions and stable/pinned equality
         run: python3 scripts/validate_catalog.py --network

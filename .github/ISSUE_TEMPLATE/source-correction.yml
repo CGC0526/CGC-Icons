@@ -1,0 +1,19 @@
+name: 图源或授权订正
+description: 补充公开出处、适用许可或权利说明
+body:
+  - type: markdown
+    attributes:
+      value: 只提供公开证据。请勿把私人身份或材料贴到公开 Issue。
+  - type: input
+    id: repo-asset
+    attributes:
+      label: 本仓库图标名和公开文件链接
+    validations:
+      required: true
+  - type: textarea
+    id: upstream
+    attributes:
+      label: 具体出处与建议调整
+      description: 请给出上游素材、固定版本、许可证或权利声明，并解释适用范围。
+    validations:
+      required: true
