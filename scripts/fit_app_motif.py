@@ -8,7 +8,7 @@ from pathlib import Path
 import subprocess
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 from apple_photo_corner import PROFILE
 from reference_geometry import apple_original_geometry
 from restore_app_icon import APP, BASE, EVIDENCE, HASH, asset_path, git_blob, slug
@@ -61,11 +61,17 @@ def adjust(image, box, motif, scale, dx, dy):
         s=np.minimum(np.clip((c-a)/(l-a),0,1),np.clip((b-c)/(b-u),0,1))
         return s*s*(3-2*s)
     weight = np.multiply.outer(feather(image.height,iy,jy,ay,by),feather(image.width,ix,jx,ax,bx))
-    weight[base!=255]=0
+    transform=(1/scale,0,px-tx/scale,0,1/scale,py-ty/scale)
+    opaque=original_alpha.point(lambda q:255 if q==255 else 0)
+    destination=opaque.filter(ImageFilter.MinFilter(11))
+    # Cubic sampling of RGB near the source's transparent corner can otherwise
+    # pick up hidden black RGB even though we restore the output alpha afterward.
+    source_support=opaque.filter(ImageFilter.MinFilter(7)).transform(
+        image.size, Image.Transform.AFFINE, transform, Image.Resampling.NEAREST,fillcolor=0)
+    weight[(np.asarray(destination)!=255)|(np.asarray(source_support)!=255)]=0
     matte = Image.fromarray(np.rint(weight*255).astype(np.uint8))
     rgb = image.convert("RGB")
-    moved = rgb.transform(image.size, Image.Transform.AFFINE,
-                          (1/scale,0,px-tx/scale,0,1/scale,py-ty/scale), Image.Resampling.BICUBIC)
+    moved = rgb.transform(image.size, Image.Transform.AFFINE, transform, Image.Resampling.BICUBIC)
     out = Image.composite(moved,rgb,matte).convert("RGBA")
     out.putalpha(original_alpha)
     if out.tobytes()==image.tobytes():

@@ -75,8 +75,9 @@ def exact_png(raw):
     return a
 
 
-def target_name(ident):
-    return f"{REFERENCE}/{ident}.png"
+def target_name(ident, mode=None):
+    suffix="-FrameAligned" if mode=="frame-alpha" else ""
+    return f"{REFERENCE}/{ident}{suffix}.png"
 
 
 def render(plan):
@@ -111,6 +112,12 @@ def render(plan):
                 raise ValueError("unexpected pair registration")
             derivative=source.transform((512,512),Image.Transform.AFFINE,
                 (s,0,256*(1-s)+dx,0,s,256*(1-s)+dy),Image.Resampling.BICUBIC,fillcolor=(0,0,0,0))
+        elif kind=="frame-alpha":
+            # Original paired perimeter while keeping the already registered RGB
+            # (Apple source pixels extend across the complete current plate).
+            original=exact_png(fixed(change["old"]))
+            derivative=source.copy()
+            derivative.putalpha(original.getchannel("A"))
         elif kind=="official-canvas":
             orig=verified_stock(change["official"],change["sha256"])
             if orig.width!=orig.height:
@@ -125,7 +132,7 @@ def render(plan):
             derivative.putalpha(source.getchannel("A"))
         else:
             raise ValueError("unknown geometry edit")
-        new=Path(target_name(ident))
+        new=Path(target_name(ident,kind))
         if new.exists(): raise ValueError("existing reference asset cannot be replaced")
         derivative.save(new,"PNG",compress_level=6)
         print(f"preserve native registration: {ident}")
@@ -159,7 +166,7 @@ def activate(p,commit):
                 path=target_name(ident)
                 row["url"]=BASE+commit+"/"+path
         else:
-            path=target_name(ident)
+            path=target_name(ident,v["mode"])
             row["url"]=BASE+commit+"/"+path
         row.pop("motif_fit",None)
         row["reference_geometry"]={"reference_image":previous,"previous_image":old,
@@ -169,7 +176,7 @@ def activate(p,commit):
             row["reference_geometry"]["matched_plate"]=BASE+commit+"/"+target_name(v["matched_plate_id"])
         if "input" in v:
             row["reference_geometry"]["input_image"]=v["input"]
-        if v["mode"]=="old-frame":
+        if v["mode"] in {"old-frame","frame-alpha"}:
             for k in ("layout_profile","corner_box","corner_previous_image"):
                 row.pop(k,None)
             row["parallel_frame_reference"]=previous

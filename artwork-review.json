@@ -1522,11 +1522,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple Music for Artists": {
-      "fingerprint": "0b88b407661e7806b05d441b95d3b01efadcf7f59c9358ec3cf25d80fe9486ab",
+      "fingerprint": "4fbcb9feeaef72b9d860188d0f9d65412921257167038c9ef5ae97855a77ceaf",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-music-for-artists.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png",
       "reviewed_on": "2026-12-14",
-      "note": "按对应版本 Apple 原素材整张等比映射到底板，去掉此前约 2% 的统一裁切差；底板外留白不变，主体不另行调整。"
+      "note": "采用和黑色内框成套的原外轮廓，同时保留已经核准的 Apple 官方整图比例，不另移或缩放音符。"
     },
     "app:Beats Pill⁺": {
       "fingerprint": "68cf161c4ff1f3e4f94b501c5700b14c8689536c0749ce6cc56e5e5459051a87",
@@ -1620,11 +1620,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:App Store Connect": {
-      "fingerprint": "30964eac1506ac756578b0858a2435fa4681f7ef166a271afce378e51e011237",
+      "fingerprint": "fec422a518e1ac01e1a4686273cc0e543f5dbc4cf64a079ae3f5bbe0f440285b",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "恢复原版蓝色内描边和旧外角的配套轮廓，原标志的大小、位置不变。"
     },
     "app:Apple Configurator": {
       "fingerprint": "b48ecacbdfbdc3a07263dd71d942da843ea3e80a939ab5356bcb7d6970bc1a06",
@@ -1634,11 +1634,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Transporter": {
-      "fingerprint": "589108f7b17ee9e69d8aac30026b40477c545a9a899ec39cd2649a1507adfb1b",
+      "fingerprint": "4e026e687ab5a105e4d65cab06dca8b643a148e1e6ccd9dd0f8c0203d7f4e9b0",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleTransporter.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "恢复原版蓝色内描边和旧外角的配套轮廓，原标志的大小、位置不变。"
     },
     "app:Apple Remote Desktop": {
       "fingerprint": "7918c21632bd42a0c1a9aa8e712e15fd43ea7642d9984d49dfca64ee0e49745b",
@@ -2012,11 +2012,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Gemini CLI": {
-      "fingerprint": "4a6f0cfa746ce256803cab5eb62897eefddf13f0f4d0a5b2f011b6b8d6b35c9c",
+      "fingerprint": "6f4023f2d548bff34d6753475b08724fbd08e049d61b5c241a461dd0bf244a14",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/df514129a7042e6d38661ce4781f28595017b1f4/IconSet/Qure-Color-Apps/Icons/Geminicli.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Google Voice": {
       "fingerprint": "f46350dbbca946c6d36cb8b88fd28384587ffcf5bde18faf0b96ba077a143fa2",
@@ -2201,11 +2201,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:GitHub · 早起者": {
-      "fingerprint": "fe1234df02121c88b04e6a61b50bab80104d5295fb3f271db200bf6f726892fb",
+      "fingerprint": "922659a197b3cf99339b6ea21ab2216df1f965c9311eb2d16fb64d57e01514d9",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-EarlyBird.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "对照原版内框或缝线后，恢复和内框成套的原外沿；不改变线条、内框和标志的原本形状。"
     },
     "app:GitHub · 超空间": {
       "fingerprint": "a5ea96ed3442fe94ab7db8c71192d6dd0ebf31ef190f97557aca6faec854624a",
@@ -2215,11 +2215,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:GitHub · 全息": {
-      "fingerprint": "2836b0ad5c7459a9905b8674adb58c4f38a753160fe2d3849892520feb232cb7",
+      "fingerprint": "02a4d5d3d6c03b53c28f7167d5a23b769ad29328248629e5ad365e7a5b57f5d3",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Holographic.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "对照原版内框或缝线后，恢复和内框成套的原外沿；不改变线条、内框和标志的原本形状。"
     },
     "app:GitHub · 深红色": {
       "fingerprint": "25303a3ac6e87c4c47ed043db6ac87696377f696e9a16333f3cd1d831f882242",
@@ -2229,18 +2229,18 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:GitHub · 查找": {
-      "fingerprint": "f7411aa5fbd3807a9610610d1d71186c4e56052286c4965d32454fa3e89dde5b",
+      "fingerprint": "968971344254cf0310cd1865db700533bb7c8a1b5e38e3180a1b806e8ca77491",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Tan.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "对照原版内框或缝线后，恢复和内框成套的原外沿；不改变线条、内框和标志的原本形状。"
     },
     "app:GitHub · 替换": {
-      "fingerprint": "8c6f0ae7c2dce1aad920f40352e9fc4ab446486a8a9c6a003538aad699abb2e7",
+      "fingerprint": "6a69cd01dee366c021d2bfed41c255bceb261d016303405bc4607d61f078f07a",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c227fd32e837ef0a182d528ee181d6a02aa3c931/IconSet/Qure-Color-Apps/Icons/GitHub-Mobile-Graphite.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "对照原版内框或缝线后，恢复和内框成套的原外沿；不改变线条、内框和标志的原本形状。"
     },
     "app:GitHub · 太阳能波": {
       "fingerprint": "f1fcf372f022c4f39b228766a94ca756a0fd2bb21330d3e4f6809e9a78b0bc41",
@@ -2733,11 +2733,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Mistral Vibe": {
-      "fingerprint": "3292481a23d4e97e6cec3c59a9459800d170876bf4fb6701d9ed020a76daa240",
+      "fingerprint": "e6c601cc56092e73059dfd9e5fd4dbe4c9f84d9091f44f7a433ba0d633fa8cab",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2b5ccde5c39d832c85da9aa60e06bad66810ecca/IconSet/Qure-Color-Apps/Icons/MistralVibe.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Napster": {
       "fingerprint": "8cb528cf2fcb48bc2cc4102ff6f63857dc651edb54590b10faf92c72893099c1",
@@ -3041,11 +3041,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Soul": {
-      "fingerprint": "b876a441d49820b9d56424749bc7e176e19dc873977a8a43a629585dc6751d45",
+      "fingerprint": "7503092d2f1f2c757a3fb376f2e589f6b75977c1a3dc923451dadb89c6bc49f0",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Soul.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:探探": {
       "fingerprint": "9b485ac03b4ebf431d082c009709281c6a45d24dddbcc05f07813f801be28f86",
@@ -3216,11 +3216,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Webex": {
-      "fingerprint": "eae0642dc66d30a924a0c44268226982f2defac70e02aa35fa24a4f6747a4c5c",
+      "fingerprint": "81e056600b68a9ead24e730dd145c586efb454992a3ad27a9d9e70ee42659cc2",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Webex.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:VooV Meeting": {
       "fingerprint": "362b78908ef7303818287ff4d4abba621b97ae6f7f54bcb92e7a218da39bd2a3",
@@ -3342,11 +3342,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Things": {
-      "fingerprint": "e9d0e806dbfcf72cab8679b5731f6244e4e78c1fd86efec80226af3ee5986937",
+      "fingerprint": "768904526d3981c03fc1d2b25264290e00ceb2cf8a64169afd6e77bbdd6a1924",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Things.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Airtable": {
       "fingerprint": "d31987faeede6ebfbd1a0fb16a2e3bc5cf47c634298b766ccf7b039d1edb6527",
@@ -3363,11 +3363,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Calendly": {
-      "fingerprint": "f3430ddb2c70f24149bc2a67fa1ae60fb3a5925d557871c06d5d9734e5f342c0",
+      "fingerprint": "ed58ec9a295d8db02185bd20c20083e447895be2b178423147a5c4c20538058a",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-calendly.png",
-      "reviewed_on": "2026-12-13",
-      "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "撤回导致边缘暗痕的主体缩放；保留已验收的连续圆角和原图案。"
     },
     "app:Joplin": {
       "fingerprint": "5ad46c6de7347683f56bc149b55d5206e6ee5620b4f50fc72a315d67e4547d35",
@@ -3384,11 +3384,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:OmniFocus": {
-      "fingerprint": "309c6d2d9da1ad915dff6991de040056cb2abbfb04ad4270ab95d5001c6daecf",
+      "fingerprint": "aa49138b566aaad0b12c672498c88181d53020cc3e816fc3da0d2599d1774fbe",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/OmniFocus.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Zapier": {
       "fingerprint": "9a1b62380b6a3a664bfdfebc80352be86f37925b4766ae455db554c7e2354a90",
@@ -3426,11 +3426,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Drafts": {
-      "fingerprint": "5428fca13889966b559e2dbf229a4813b91e3424a9a553976b4aa32a6c67ca52",
+      "fingerprint": "1ce9d1da63b78ff1326bd368a940394f7948237a0463de48b3009c6fc7396cef",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Drafts.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Everhour": {
       "fingerprint": "c7ef322078ebe3ea772cd18d0067cac74d5efd333ebec384159b636155656787",
@@ -3867,11 +3867,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:AmneziaVPN": {
-      "fingerprint": "683c5d38982758976b58580d21767ef711fa0121e46fdcfe0c70098dd4c82f35",
+      "fingerprint": "5e4170753a1f7a863a6c1f04bc3b5718f95a1370867f2f2c1a0e0cbef8ba70fb",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/AmneziaVPN.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Check Point Capsule Connect": {
       "fingerprint": "8ba5f8e68ed9c3fadbd456eee50e8c4d9aa9d506a4cc86497ceca8a67a7a33d5",
@@ -3895,11 +3895,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Happ": {
-      "fingerprint": "8a2b032d4820380864d4988a3404a07ea441a074ce5f4025a9c8746723c49059",
+      "fingerprint": "3c62c764d9291893b9f6591c428993be844d258f4ab93197b43d0916474e4b12",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Happ.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Hotspot Shield": {
       "fingerprint": "23563e462f82d98a52a4fbcc35ef5209726bb2b2412aef745f814b925d746d1c",
@@ -3944,11 +3944,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Potatso": {
-      "fingerprint": "5b64dced3f44e4f29bb8706601233f85769bf9a79031a0d20104d9324eedf43a",
+      "fingerprint": "4f24ebcacea744aaa1c54dc055f7e427c05071498aaa30c21018f5e7b954c59f",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Potatso.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Psiphon": {
       "fingerprint": "a01f07138a3d89bd08af60f7fad37c919712dabcbe84ae9c0501f6523eec0dec",
@@ -4308,11 +4308,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Netflix · 原底": {
-      "fingerprint": "2d628f61e0ee3f5b1a038c3cbfc84aeeb35376a3c860b63b008bbf561282035f",
+      "fingerprint": "e88a8d275458424455d83e2fa98ab4decb177a945f527693a16d91c531ea7eac",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/Netflix-store-tile.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Disney+": {
       "fingerprint": "af01a525afcd555dec2169c663ab6bcec65cff5c39df6c204156dfc3fa5f4f9f",
@@ -4497,11 +4497,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:BBC iPlayer": {
-      "fingerprint": "a2832b314ea21b93e55fc52726befdf874940f951c45f2316befb886ceac3a08",
+      "fingerprint": "c63e3eae24b6f1b1c619678fda05104ce40e0486bdabce5ca18c019f9ba0725a",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/BBCiPlayer-qure-BBC-iPlayer.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:BBC iPlayer · 白粉字标": {
       "fingerprint": "bbca016b4232c15c6b95541bc000c599b86293760129845073b46cf102d7b87a",
@@ -4616,11 +4616,11 @@
       "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
     },
     "app:Sling TV": {
-      "fingerprint": "99fac8ec2587bbd2145646f7ca806c2a06ebc1aa1c031f9037c27d8267f7863b",
+      "fingerprint": "87ba1aa2efd9e6b99c6a27f3d0959f33124bb9f7cb3e4008ad83a8a5597dc654",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/02a3f2d8a8d1800551bdfaf98db0388d16a65d5b/IconSet/Qure-Color-Apps/Icons/SlingTV-qure-Sling-TV.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:SOOP": {
       "fingerprint": "8b75662f8ad295f9748f2fa7083d07673c3dbeb1301fbbcace2821ad58e41c07",
@@ -4658,11 +4658,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Spotify · 原底": {
-      "fingerprint": "56ef9087ea82fe2b72039cb9c978c943f3bc3eb36711d470664e2390230c72bb",
+      "fingerprint": "34ac1b2c1725394fffdb46c414632209549bebbf4e4a4ab99060730031526f56",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Spotify-store-tile.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
     },
     "app:Spotify · 渐变底": {
       "fingerprint": "ffb695406f0f8c1d5c3bed703e3e124ef5895eb06bd8bc9f4fad1a7521b7e6cd",
@@ -4959,11 +4959,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Roblox": {
-      "fingerprint": "596c1004d618b290a6d2b5924a48ebf9e2675fda8f05f928e037d71d375756d6",
+      "fingerprint": "936cce17c752d89bfe8e9e08f30c460c4e0a9aabd353a3452a9090f9de60c27f",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-roblox.png",
-      "reviewed_on": "2026-12-13",
-      "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
+      "reviewed_on": "2026-12-14",
+      "note": "撤回导致边缘暗痕的主体缩放；保留已验收的连续圆角和原图案。"
     },
     "app:三角洲行动": {
       "fingerprint": "a3826fb0093fb4baf27a975f6f503458ebe5dd6e51e1189f280a1a45caf2c6c9",
