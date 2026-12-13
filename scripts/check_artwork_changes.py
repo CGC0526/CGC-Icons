@@ -113,12 +113,15 @@ def validate(changed, removed, review):
         if k.startswith("vpn:"):
             continue
         owner=d.get("status")=="project-owned"
-        if (d.get("fingerprint")!=f or d.get("status") not in {"upstream-terms","project-owned"}
+        provisional=d.get("status")=="provisional"
+        allowed=d.get("status") in {"upstream-terms","project-owned"} or (
+            provisional and d.get("approved_by")=="CGC0526" and valid_date(d.get("approved_on")))
+        if (d.get("fingerprint")!=f or not allowed
                 or not safe_reference(d.get("evidence"))
                 or (not owner and not safe_reference(d.get("source")))
                 or not valid_date(d.get("reviewed_on"))
                 or len(str(d.get("note","")).strip())<6):
-            problems.append(f"REVIEW {k} {f}: cite public source/terms or public project-ownership evidence and log a version-bound review.")
+            problems.append(f"REVIEW {k} {f}: log source and permission or the owner-approved provisional decision for this exact version.")
     for k,f in removed.items():
         d=review["removals"].get(k,{})
         if (d.get("fingerprint")!=f or d.get("approved_by")!="CGC0526"

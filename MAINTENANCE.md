@@ -52,6 +52,6 @@ python3 scripts/release_stable.py rollback nacy --from-commit '<旧版清单的�
 
 **既有图标即使待核，仍保留图像、已有目录条目和链接。** 证据缺口只登记，不自动删减、移出索引或停用链接，不阻断无关改动。确需删减，由仓库所有者明确批准后再记录及执行。
 
-新增或替换图像走 PR，先查该版本的来源与实际使用权限，再在 `artwork-review.json` 的 `reviews` 注册：键为检查给出的类型和标识，值包含 `fingerprint`、`status`（`upstream-terms` 或 `project-owned`）、`evidence`、`source`（自有作品可省略）、`reviewed_on`（YYYY-MM-DD）与 `note`。不写私人截图、凭据或内部材料；无可核实依据的新图不入库。自动检查仅验证记录与文件版本是否对应，不代替人工确认许可范围。
+新增或替换图像走 PR，先查该版本的来源与实际使用权限，再在 `artwork-review.json` 的 `reviews` 注册：键为检查给出的类型和标识，值包含 `fingerprint`、`status`（`upstream-terms` 或 `project-owned`）、`evidence`、`source`（自有作品可省略）、`reviewed_on`（YYYY-MM-DD）与 `note`。不写私人截图、凭据或内部材料；默认不收录缺乏可核实依据的新图。仓库所有者明确同意某一批先行收录时，可为具体文件写入 `provisional`，保留已有公开图源线索、核验缺口、`approved_by`（CGC0526）与 `approved_on`；不得把待核视为已获授权，不纳入明确禁止此用途的素材。自动检查仅验证记录与文件版本是否对应，不代替人工确认许可范围。
 
 经过所有者明确批准的删减，才在 `removals` 记录相应 `fingerprint`、`approved_by`（CGC0526）、`approved_on` 和 `reason`。检查不会代为删除任何文件。

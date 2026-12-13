@@ -52,9 +52,38 @@
       "B站",
       "Bilibili",
       "哔哩哔哩"
+    ],
+    "filex": [
+      "FileX NAS"
+    ],
+    "Weasis": [
+      "Weasis DICOM"
+    ],
+    "R Project": [
+      "R语言",
+      "R Statistics"
+    ],
+    "Galaxy Project": [
+      "Galaxy 生物信息分析"
+    ],
+    "SimbaDroid": [
+      "Android SMB 服务器"
+    ],
+    "Wireshark": [
+      "Wireshark 抓包"
+    ],
+    "DevToys": [
+      "Dev Toys"
+    ],
+    "EVMap": [
+      "EV Map"
+    ],
+    "Open Charge Map": [
+      "OCM",
+      "OpenChargeMap"
     ]
   },
-  "apps_updated_on": "2026-12-08",
+  "apps_updated_on": "2026-12-14",
   "vpn_preferred_order": [
     "Quantumult X",
     "Surge · Pulse",
