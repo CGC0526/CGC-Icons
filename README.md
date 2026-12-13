@@ -29,7 +29,7 @@
 
 - 想保持图标外观不变，用带提交号的单图链接；想随精修更新，用稳定单图链接。
 - VPN 专库是应用库的精选子集，不重复计入图标总数。
-- [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md)
+- [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md) · [使用示例](docs/PUBLIC-EXAMPLES.md)
 
 </details>
 
@@ -50,4 +50,4 @@
 
 </details>
 
-[逐图出处](IconSet/Qure-Color-Apps/Sources.json) · [旗帜出处](IconSet/Qure-Color-Area-Extended/README.md) · [稳定图标出处](Stable/Provenance.json) · [素材与授权说明](ATTRIBUTION.md)。署名不代表获准再分发，也不代表原项目背书；各素材与商标仍归相应权利人。
+[逐图出处](IconSet/Qure-Color-Apps/Sources.json) · [旗帜出处](IconSet/Qure-Color-Area-Extended/README.md) · [稳定图标出处](Stable/Provenance.json) · [素材与授权说明](ATTRIBUTION.md) · [逐图授权状态](docs/rights/README.md)。署名不代表获准再分发，也不代表原项目背书；各素材与商标仍归相应权利人。

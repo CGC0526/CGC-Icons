@@ -1,0 +1,19 @@
+name: 公开使用案例
+description: 自愿分享可以公开、可以复现的使用场景
+body:
+  - type: markdown
+    attributes:
+      value: Issue 是公开的。不要贴配置、节点、订阅链接、密钥或账户信息。案例不作为安装量统计。
+  - type: input
+    id: client
+    attributes:
+      label: 客户端与版本
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 使用场景、公开索引或图标与实际结果
+      description: 例如用了哪份公开索引、有没有看到目标图标、如何复现。
+    validations:
+      required: true
