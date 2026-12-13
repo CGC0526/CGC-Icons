@@ -3,8 +3,8 @@
 ## 一份主清单，生成客户端索引
 
 - 新增、改名、调整位置、改来源或更新图片，先改 `IconSet/Qure-Color-Apps/Sources.json` 的 `icons`。同一应用的变体相邻，分类连续，不手改导入索引。
-- `Flags.json` 保持独立。VPN 是应用 VPN 分类的精选视图，补充历史排序偏好与例外写在 `catalog-policy.json`。新增 VPN 条目会按应用分类顺序补入。已不存在的排序偏好会告警，不会生成虚假条目。
-- 发布应用更新时，在 `catalog-policy.json` 更新 `apps_updated_on`；别名只改 `search_aliases`，不重复建立图标。
+- `Flags.json` 保持独立。VPN 是应用 VPN 分类的精选视图，补充排序偏好 `vpn_preferred_ids` 与例外写在 `catalog-policy.json`。新增 VPN 条目会按应用分类顺序补入；已经不存在的排序偏好会告警。
+- 发布应用更新时，在 `catalog-policy.json` 更新 `apps_updated_on`；别名用 `search_aliases_by_id`，不重复建立图标。用 `python3 scripts/catalog_identity.py --assign` 仅为新款分配永久 `icon_id`；移动分类、改展示名或换 PNG 时，必须保留原款 ID。不借用旧 ID 指代另一个 App。
 - 生成器同步客户端索引、应用分类范围、首页数量；图册只读独立的轻量快照，完整出处在查看详细图源时再读。GitHub Pages 如需启用，发布源选 `main` 的 `/docs`。
 
 ```sh
@@ -16,6 +16,14 @@ python3 scripts/build_gallery.py --check
 ```
 
 PR 检查生成物必须一致。也可手动运行 `python3 scripts/validate_catalog.py --network`，核对全部公开链接和尺寸。新图还应人工比对 32 px 和约 104 px 深浅底预览，检查裁切、原色和可辨识度。
+
+## 链接类型、发布验链和回退
+
+- 固定导入入口仍是根目录 `Apps.json`、`VPN.json`、`Flags.json`，客户端 JSON 结构不变。带完整 Git 提交号的 PNG 是锁定外观的固定单图。只有 `Stable/Index.json` 里登记过的稳定路径才会跟随维护更新。图库绑定 `stable_links_by_id`，固定版和 Stable 来源版本不同时会明确显示并列对照，不按标题猜测。
+- PR 只对新增或换过的固定 PNG 先联网检查：是静态 PNG、尺寸与发布图一致、文件摘要与发布树一致。重定向、错误内容、404 拦截；临时超时和限流有限次重试，仍无法验证就等网络恢复，不删除、下架或替换现有链接。全库定期巡查仍沿用原计划。
+- 本地也可执行 `python3 scripts/check_artwork_changes.py --base-ref <完整旧提交号> --network`。新图 Pin 必须先在发布分支的可达素材提交上可公开读取；随后再合并使用它的新目录。检验失败不跳过。
+- 图册的「固定目录快照」对应已验证的 Git 完整提交号，不替代日常导入地址。新增稳定发布点可用 `python3 scripts/restore_app_icon.py snapshot --from-commit <完整提交号> --label '简短名称' --apply` 验证并登记三份目录；默认省略 `--apply` 只预览，不写批次记录。
+- 普通应用单图回退使用 `python3 scripts/restore_app_icon.py restore <icon_id> --from-commit <完整历史提交号>`。默认只预览，核对旧 PNG 及出处再加 `--apply`；没有永久 ID 的老提交还需传 `--legacy-name '完全相同的旧名称'`，歧义时停止。此命令只修改对应行及版本证据，不覆盖图片，不改 Stable 或配置。应用后重新运行目录、图册及出处生成器，再走 PR。先选择正确的同款变体，不拿同名产品或另一平台冒充上一版。
 
 ## 更新或回退一枚稳定图标
 
@@ -52,6 +60,6 @@ python3 scripts/release_stable.py rollback nacy --from-commit '<旧版清单的�
 
 **既有图标即使待核，仍保留图像、已有目录条目和链接。** 证据缺口只登记，不自动删减、移出索引或停用链接，不阻断无关改动。确需删减，由仓库所有者明确批准后再记录及执行。
 
-新增或替换图像走 PR，在 `artwork-review.json` 的 `reviews` 记录与目标文件版本对应的 `fingerprint`、`status`、`reviewed_on` 和 `note`，并附上**准确来源或授权依据，至少一项**。只有来源时用 `source-only` + `source`，标为「仅确认来源」，无需填写授权链接；有明确依据时用 `upstream-terms`、`project-owned` 或 `user-authorized` + `evidence`。历史 `provisional` 可保留。取自 App Store 或 TestFlight 的图片须在具体版本记录公开分发范围；不上传明确限制本用途的图，不记录私人截图链接、凭据或内部材料。自动检查不推定取得许可。
+新增或替换图像走 PR，在 `artwork-review.json` 的 `reviews` 记录与目标文件版本对应的 `fingerprint`、`status`、`reviewed_on` 和 `note`，并附上**准确来源或授权依据，至少一项**。只有来源时在机器记录使用 `source-only` + `source`，无需填写授权链接，公开出处表不加许可状态标签；有明确依据时用 `upstream-terms`、`project-owned` 或 `user-authorized` + `evidence`。历史 `provisional` 可保留。取自 App Store 或 TestFlight 的图片须在具体版本记录公开分发范围；不上传明确限制本用途的图，不记录私人截图链接、凭据或内部材料。自动检查不推定取得许可。
 
 经过所有者明确批准的删减，才在 `removals` 记录相应 `fingerprint`、`approved_by`（CGC0526）、`approved_on` 和 `reason`。检查不会代为删除任何文件。

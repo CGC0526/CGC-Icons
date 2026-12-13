@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "id": "catalog-5d7d72da6926",
+      "label": "2026-12-14 · 全库复核版",
+      "ref": "5d7d72da69266551064dc653343cd322c0878fc7",
+      "apps": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5d7d72da69266551064dc653343cd322c0878fc7/Apps.json",
+      "vpn": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5d7d72da69266551064dc653343cd322c0878fc7/VPN.json",
+      "flags": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5d7d72da69266551064dc653343cd322c0878fc7/Flags.json"
+    },
+    {
+      "id": "catalog-607cea85fb62",
+      "label": "2026-12-14 · 统一底板基线",
+      "ref": "607cea85fb62b707a7d713f3f7c539635bf116d4",
+      "apps": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/607cea85fb62b707a7d713f3f7c539635bf116d4/Apps.json",
+      "vpn": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/607cea85fb62b707a7d713f3f7c539635bf116d4/VPN.json",
+      "flags": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/607cea85fb62b707a7d713f3f7c539635bf116d4/Flags.json"
+    }
+  ]
+}

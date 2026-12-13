@@ -13,6 +13,8 @@ from urllib import error, parse, request
 import json
 import zlib
 
+from catalog_identity import verify_policy
+
 SOURCES = "IconSet/Qure-Color-Apps/Sources.json"
 INDEXES = ("Apps.json", "VPN.json", "Flags.json")
 REPO = "/CGC0526/CGC-Icons/"
@@ -259,10 +261,12 @@ class Check:
         if not self.require(isinstance(exclusions, list), "catalog-policy.json: vpn_category_exclusions must be a list"):
             return
         allowed = set()
+        eligible_ids = {r.get("icon_id"): r["name"] for r in rows if r.get("catalog_section") == "VPN 与网络代理"}
         for e in exclusions:
-            if self.require(isinstance(e, dict) and isinstance(e.get("name"), str) and isinstance(e.get("reason"), str) and bool(e["reason"].strip()), "VPN exclusions must have a name and a reason"):
-                self.require(e["name"] not in allowed, f"Duplicate VPN exception {e['name']}")
-                allowed.add(e["name"])
+            if self.require(isinstance(e, dict) and e.get("icon_id") in eligible_ids and isinstance(e.get("reason"), str) and bool(e["reason"].strip()), "VPN exclusions must have a name and a reason"):
+                name = eligible_ids[e["icon_id"]]
+                self.require(name not in allowed, f"Duplicate VPN exception {name}")
+                allowed.add(name)
         diff = {name for name, _ in vcat - vpn}
         self.require(allowed == diff, f"VPN exception list mismatch: undeclared {sorted(diff - allowed)}, stale {sorted(allowed - diff)}")
 
@@ -375,6 +379,8 @@ def main(argv=None):
             raise ValueError("catalog-policy.json must contain an object")
         indexes = check.read_indexes()
         rows = check.match_sources(indexes)
+        verify_policy(rows, policy, json_from(check.root, "Flags.json")["icons"],
+                      json_from(check.root, STABLE)["icons"])
         check.validate_vpn(indexes, rows, policy)
         count = check.validate_stable(policy)
         fetched = check.network(cfg.workers, cfg.timeout, max(0, cfg.limit), cfg.strict_sizes) if cfg.network and not check.errors else 0

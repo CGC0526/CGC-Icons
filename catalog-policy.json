@@ -2,376 +2,401 @@
   "minimum_stable_icons": 64,
   "vpn_category_exclusions": [
     {
-      "name": "Quantumult X · 经典款",
-      "reason": "历史外观仅保留在完整应用库，不在 VPN 专库重复列出；该软件的其他款仍可在 VPN 专库选择。"
+      "reason": "历史外观仅保留在完整应用库，不在 VPN 专库重复列出；该软件的其他款仍可在 VPN 专库选择。",
+      "icon_id": "app-quantumult-x-qure-quantumult-x-1b2f71ada8"
     }
   ],
-  "search_aliases": {
-    "NACY": [
+  "search_aliases": {},
+  "apps_updated_on": "2026-12-14",
+  "identity_version": 1,
+  "search_aliases_by_id": {
+    "app-nacy-policy": [
       "奶昔",
       "Nexitally",
       "NaiXi"
     ],
-    "ZZSJ": [
+    "app-zzsj-policy": [
       "掌中世界"
     ],
-    "反恐精英 2 Counter-Strike 2（CS2）": [
+    "app-game-counter-strike2": [
       "反恐精英",
       "CS2",
       "Counter-Strike"
     ],
-    "Cloudflare WARP（1.1.1.1）": [
+    "app-cloudflare-warp": [
       "Cloudflare",
       "WARP",
       "1.1.1.1"
     ],
-    "无畏契约 VALORANT": [
+    "app-game-valorant-pc": [
       "无畏契约",
       "VALORANT",
       "瓦"
     ],
-    "绝地求生 PUBG: BATTLEGROUNDS": [
+    "app-game-pubg-battlegrounds": [
       "绝地求生",
       "PUBG",
       "吃鸡"
     ],
-    "堡垒之夜 Fortnite": [
+    "app-game-fortnite": [
       "堡垒之夜",
       "Fortnite"
     ],
-    "体能训练 Workout": [
+    "app-apple-watch-workout": [
       "Apple Watch",
       "Workout",
       "体能训练"
     ],
-    "微信 WeChat": [
+    "app-we-chat": [
       "Wechat",
       "微信"
     ],
-    "哔哩哔哩 Bilibili": [
+    "app-bilibili": [
       "B站",
       "Bilibili",
       "哔哩哔哩"
     ],
-    "filex": [
+    "app-filex-rounded-fit": [
       "FileX NAS"
     ],
-    "Weasis": [
+    "app-weasis": [
       "Weasis DICOM"
     ],
-    "R Project": [
+    "app-r-project": [
       "R语言",
       "R Statistics"
     ],
-    "Galaxy Project": [
+    "app-galaxy-project": [
       "Galaxy 生物信息分析"
     ],
-    "SimbaDroid": [
+    "app-simba-droid-rounded-fit": [
       "Android SMB 服务器"
     ],
-    "Wireshark": [
+    "app-wireshark": [
       "Wireshark 抓包"
     ],
-    "DevToys": [
+    "app-dev-toys": [
       "Dev Toys"
     ],
-    "EVMap": [
+    "app-ev-map-rounded-fit": [
       "EV Map"
     ],
-    "Open Charge Map": [
+    "app-open-charge-map-rounded-fit": [
       "OCM",
       "OpenChargeMap"
     ],
-    "国家网络身份认证": [
+    "app-national-network-identity-official": [
       "网络身份认证",
       "国家网络身份认证公共服务"
     ],
-    "Grok Bot": [
+    "app-grok-bot": [
       "GrokBot",
       "xAI Grok Bot"
     ],
-    "Muse from Meta": [
+    "app-muse-from-meta": [
       "Muse",
       "Meta Muse",
       "Muse AI"
     ],
-    "抖音商城": [
+    "app-douyin-mall": [
       "Douyin Mall",
       "抖音电商"
     ],
-    "红果漫剧": [
+    "app-hongguo-manju": [
       "红果免费漫剧",
       "Hongguo Manju"
     ],
-    "红果短剧": [
+    "app-hongguo-short-dramas": [
       "红果免费短剧",
       "Hongguo"
     ],
-    "多闪": [
+    "app-duoshan": [
       "Duoshan"
     ],
-    "抖省省": [
+    "app-doushengsheng": [
       "Doushengsheng"
     ],
-    "微店": [
+    "app-weidian": [
       "Weidian"
     ],
-    "阿里巴巴 1688": [
+    "app-alibaba1688": [
       "1688",
       "阿里巴巴(1688)"
     ],
-    "frenzy – friends only": [
+    "app-frenzy-friends": [
       "Frenzy",
       "frenzy - friends only"
     ],
-    "TikTok Pro – Events": [
+    "app-tik-tok-pro-events": [
       "TikTok Pro",
       "TikTok Pro - Events"
     ],
-    "Netflix Game Controller": [
+    "app-netflix-game-controller": [
       "Netflix 手柄",
       "Netflix 游戏手柄"
     ],
-    "Claude Duet": [
+    "app-claude-duet": [
       "Claude Duet by Anthropic"
     ],
-    "Shop（Shopify）": [
+    "app-shop-by-shopify": [
       "Shop",
       "Shop app",
       "Shop by Shopify"
     ],
-    "电子税务局": [
+    "app-china-e-tax": [
       "全国统一电子税务局"
     ],
-    "交通银行": [
+    "app-bank-of-communications": [
       "交行",
       "Bank of Communications",
       "BOCOM"
     ],
-    "京东金融": [
+    "app-jd-finance": [
       "JD Finance"
     ],
-    "掌上生活": [
+    "app-cmb-life": [
       "招行信用卡",
       "CMB Life"
     ],
-    "平安口袋银行": [
+    "app-ping-an-pocket-bank": [
       "平安银行",
       "Ping An Bank"
     ],
-    "麦当劳": [
+    "app-mc-donalds-cn": [
       "McDonald’s China",
       "金拱门"
     ],
-    "肯德基": [
+    "app-kfccn": [
       "KFC 中国",
       "KFC China"
     ],
-    "瑞幸咖啡": [
+    "app-luckin-coffee": [
       "瑞幸",
       "Luckin Coffee"
     ],
-    "星巴克中国": [
+    "app-starbucks-cn": [
       "星巴克",
       "Starbucks China"
     ],
-    "叮咚买菜": [
+    "app-dingdong-maicai": [
       "Dingdong Maicai"
     ],
-    "小象超市": [
+    "app-xiaoxiang-market": [
       "美团买菜"
     ],
-    "神州租车": [
+    "app-car-inc": [
       "CAR Inc"
     ],
-    "一嗨租车": [
+    "app-e-hi-car": [
       "一嗨",
       "eHi"
     ],
-    "花小猪打车": [
+    "app-huaxiaozhu": [
       "花小猪"
     ],
-    "平安好车主": [
+    "app-ping-an-auto-owner": [
       "平安车险"
     ],
-    "好大夫在线": [
+    "app-haodf": [
       "好大夫"
     ],
-    "鱼跃安耐糖": [
+    "app-anytime-yuwell": [
       "安耐糖",
       "鱼跃 CGM"
     ],
-    "扫描全能王": [
+    "app-cam-scanner": [
       "CamScanner"
     ],
-    "倒数日": [
+    "app-days-matter": [
       "Days Matter",
       "DaysMatter"
     ],
-    "夸克网盘": [
+    "app-quark-cloud-drive": [
       "Quark Drive",
       "Quark Cloud Drive"
     ],
-    "Capital One Mobile": [
+    "app-capital-one-mobile": [
       "Capital One"
     ],
-    "Citi Mobile": [
+    "app-citi-mobile": [
       "花旗银行",
       "Citi",
       "Citibank"
     ],
-    "Wells Fargo Mobile": [
+    "app-wells-fargo-mobile": [
       "富国银行",
       "Wells Fargo"
     ],
-    "Walmart": [
+    "app-walmart-us": [
       "沃尔玛",
       "Walmart US"
     ],
-    "Fly Delta": [
+    "app-fly-delta": [
       "达美航空",
       "Delta Air Lines"
     ],
-    "United Airlines": [
+    "app-united-airlines": [
       "美联航",
       "美国联合航空"
     ],
-    "Southwest Airlines": [
+    "app-southwest-airlines": [
       "美国西南航空",
       "Southwest"
     ],
-    "Hilton Honors": [
+    "app-hilton-honors": [
       "希尔顿",
       "Hilton"
     ],
-    "Marriott Bonvoy": [
+    "app-marriott-bonvoy": [
       "万豪旅享家",
       "万豪"
     ],
-    "CVS Health": [
+    "app-cvs-health": [
       "CVS Pharmacy"
     ],
-    "UnitedHealthcare": [
+    "app-united-healthcare": [
       "UHC",
       "联合健康"
     ],
-    "Garmin Connect": [
+    "app-garmin-connect": [
       "佳明",
       "Garmin"
     ],
-    "My Verizon": [
+    "app-my-verizon": [
       "Verizon"
     ],
-    "T-Life": [
+    "app-t-life": [
       "T-Mobile",
       "T Life"
     ],
-    "Starlink": [
+    "app-starlink": [
       "星链"
     ],
-    "Ring – Always Home": [
+    "app-ring-always-home": [
       "Ring",
       "Ring Always Home"
     ],
-    "The New York Times": [
+    "app-new-york-times": [
       "纽约时报",
       "NYTimes",
       "NYT"
     ],
-    "The Wall Street Journal": [
+    "app-wall-street-journal": [
       "华尔街日报",
       "WSJ",
       "Wall Street Journal"
     ],
-    "AT&T": [
+    "app-my-att": [
       "myAT&T",
       "ATT"
     ]
   },
-  "apps_updated_on": "2026-12-14",
-  "vpn_preferred_order": [
-    "Quantumult X",
-    "Surge · Pulse",
-    "Surge · Sapphire",
-    "Surge · Inky",
-    "Surge · Arctic",
-    "Surge · Surge 5",
-    "Surge · Surge 5 · 透明",
-    "Surge · Dark",
-    "Surge · Surge 3",
-    "Surge · Surge 3 · 透明",
-    "Surge · Classic",
-    "Surge · Classic · 透明",
-    "Loon",
-    "Loon · 透明",
-    "Stash",
-    "Stash · 透明",
-    "Shadowrocket",
-    "Potatso",
-    "sing-box",
-    "Hiddify",
-    "Hiddify · 透明",
-    "Psiphon",
-    "Karing",
-    "Clash Verge Rev",
-    "FlClash",
-    "Clash Mi",
-    "Clash Nyanpasu",
-    "v2rayN",
-    "v2rayNG",
-    "NekoBox for Android",
-    "Clash Meta for Android",
-    "Clash Meta for Android · 透明",
-    "GUI.for.Clash",
-    "Mihomo Party",
-    "Shadowsocks for Android",
-    "Shadowsocks for Windows",
-    "Husi",
-    "Husi · 透明",
-    "ClashX Meta",
-    "ShadowsocksX-NG",
-    "Happ",
-    "WireGuard",
-    "OpenVPN Connect",
-    "OpenVPN Connect · 透明",
-    "Tailscale",
-    "ZeroTier One",
-    "Cloudflare WARP（1.1.1.1）",
-    "AmneziaVPN",
-    "Outline Client",
-    "Tunnelblick",
-    "strongSwan VPN Client",
-    "strongSwan VPN Client · 透明",
-    "AirVPN Eddie",
-    "OpenVPN for Android",
-    "OpenVPN for Android · 透明",
-    "Proton VPN",
-    "Proton VPN · 透明",
-    "Mullvad VPN",
-    "Mullvad VPN · 透明",
-    "NordVPN",
-    "ExpressVPN",
-    "Surfshark",
-    "Windscribe",
-    "TunnelBear",
-    "IVPN",
-    "IVPN · 透明",
-    "CyberGhost VPN",
-    "Private Internet Access",
-    "Private Internet Access · 透明",
-    "IPVanish",
-    "AdGuard VPN",
-    "Hotspot Shield",
-    "Hotspot Shield · 透明",
-    "VPN Unlimited",
-    "VPN Unlimited · 透明",
-    "Cloudflare One Agent",
-    "Cisco Secure Client（AnyConnect）",
-    "FortiClient VPN",
-    "GlobalProtect",
-    "GlobalProtect · 透明",
-    "Zscaler Client Connector",
-    "Check Point Capsule Connect",
-    "Check Point Capsule Connect · 透明"
-  ]
+  "vpn_preferred_ids": [
+    "app-quantumult-x-qure-quantumult-x",
+    "app-surge",
+    "app-surge-sapphire",
+    "app-surge-inky",
+    "app-surge-arctic",
+    "app-surge-surge5",
+    "app-surge-surge5-transparent",
+    "app-surge-dark",
+    "app-surge-surge3",
+    "app-surge-surge3-transparent",
+    "app-surge-classic",
+    "app-surge-classic-transparent",
+    "app-loon",
+    "app-loon-transparent",
+    "app-stash",
+    "app-stash-transparent",
+    "app-shadowrocket",
+    "app-potatso",
+    "app-sing-box",
+    "app-hiddify",
+    "app-hiddify-transparent",
+    "app-psiphon",
+    "app-karing",
+    "app-clash-verge-rev",
+    "app-fl-clash",
+    "app-clash-mi",
+    "app-clash-nyanpasu",
+    "app-v2ray-n",
+    "app-v2ray-ng",
+    "app-neko-box-android",
+    "app-clash-meta-android",
+    "app-clash-meta-android-transparent",
+    "app-gui-for-clash",
+    "app-mihomo-party",
+    "app-shadowsocks-android",
+    "app-shadowsocks-windows",
+    "app-husi",
+    "app-husi-transparent",
+    "app-clash-x-meta",
+    "app-shadowsocks-xng",
+    "app-happ",
+    "app-wire-guard",
+    "app-open-vpn-connect",
+    "app-open-vpn-connect-transparent",
+    "app-tailscale",
+    "app-zero-tier",
+    "app-cloudflare-warp",
+    "app-amnezia-vpn",
+    "app-outline-client",
+    "app-tunnelblick",
+    "app-strong-swan-vpn",
+    "app-strong-swan-vpn-transparent",
+    "app-air-vpn-eddie",
+    "app-open-vpn-for-android",
+    "app-open-vpn-for-android-transparent",
+    "app-proton-vpn",
+    "app-proton-vpn-transparent",
+    "app-mullvad-vpn",
+    "app-mullvad-vpn-transparent",
+    "app-nord-vpn",
+    "app-express-vpn",
+    "app-surfshark",
+    "app-windscribe",
+    "app-tunnel-bear",
+    "app-ivpn",
+    "app-ivpn-transparent",
+    "app-cyber-ghost-vpn",
+    "app-private-internet-access",
+    "app-private-internet-access-transparent",
+    "app-ip-vanish",
+    "app-ad-guard-vpn",
+    "app-hotspot-shield",
+    "app-hotspot-shield-transparent",
+    "app-vpn-unlimited",
+    "app-vpn-unlimited-transparent",
+    "app-cloudflare-one-agent",
+    "app-cisco-secure-client",
+    "app-forti-client-vpn",
+    "app-global-protect",
+    "app-global-protect-transparent",
+    "app-zscaler-client-connector",
+    "app-check-point-capsule-connect",
+    "app-check-point-capsule-connect-transparent"
+  ],
+  "stable_links_by_id": {
+    "app-ai-cn": "ai-cn",
+    "app-apple-account": "apple-account",
+    "app-cloud": "cloud",
+    "app-conference": "conference",
+    "app-crypto": "crypto",
+    "app-developer": "dev",
+    "app-disney-plus-qure-disney": "disney-plus",
+    "app-email": "email",
+    "app-emby-qure-emby": "emby",
+    "app-games": "games",
+    "app-google": "google",
+    "app-local-games": "local-games",
+    "app-local-media": "local-media",
+    "app-nacy-policy": "nacy",
+    "app-payment": "payment",
+    "app-productivity": "productivity",
+    "app-siri-ai-transparent": "siri-ai",
+    "app-social": "social",
+    "app-us-media": "us-media",
+    "app-wi-fi-calling": "wifi-calling",
+    "app-zzsj-policy": "zzsj"
+  }
 }
