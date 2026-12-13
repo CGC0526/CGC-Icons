@@ -8,9 +8,9 @@
       "name": "自动选择",
       "path": "Stable/Icons/route-auto.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/route-auto.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Auto.png",
-      "source_type": "compatibility-original",
-      "sha": "ff2f0ac9310145c382496b947bf779fc0ec82a09"
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/route-auto.png",
+      "source_type": "repository-pinned",
+      "sha": "6f91694527cb981aab4b07c0a263f3db5d4d8492"
     },
     {
       "id": "route-proxy",
@@ -35,18 +35,18 @@
       "name": "兜底",
       "path": "Stable/Icons/route-final.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/route-final.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Final.png",
-      "source_type": "compatibility-original",
-      "sha": "0ef2529f5200eebe58a6bd61c762366286ef0f2e"
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/route-final.png",
+      "source_type": "repository-pinned",
+      "sha": "5ade8c5fd1b50a7a5a29e620eba7c497a963147f"
     },
     {
       "id": "map-us",
       "name": "美国地图",
       "path": "Stable/Icons/map-us.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/map-us.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/United_States_Map.png",
-      "source_type": "compatibility-original",
-      "sha": "4607efda9b9e31b2e56a6aab3a44aa0edab994ac"
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/map-us.png",
+      "source_type": "repository-pinned",
+      "sha": "13563baf8a4b55c0dc0712858d5af5b7a483d584"
     },
     {
       "id": "nacy",
@@ -117,13 +117,13 @@
       "name": "Microsoft Copilot · Qure 渐变折带",
       "path": "Stable/Icons/copilot.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/copilot.png",
-      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4ddacaa1a73491cda503e5791f20a1a0f0bcfdc1/IconSet/Original-Compatibility/Qure-Color/Copilot.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/59e9c65d0709ab58bf8f67b96e2cfb667c727ed1/IconSet/Qure-Color-Apps/Adaptive/stable/copilot.png",
       "match_names": [
         "Microsoft Copilot",
         "Copilot"
       ],
-      "source_type": "compatibility-original",
-      "sha": "30bc5be6668be981e6b46b1cbf245e7a56848c75"
+      "source_type": "repository-pinned",
+      "sha": "e5f7598377a6108d90927369ab83abee28695f9d"
     },
     {
       "id": "youtube",
