@@ -8,6 +8,6 @@ App Store 仅用于核对应用身份和外观，未下载、剪裁、嵌入或�
 | 应用 | 核对页面 | 可编辑轮廓 | 处理 |
 | --- | --- | --- | --- |
 | Grok Bot | [X Corp. 应用页面](https://apps.apple.com/us/app/grok-bot/id6794501026) | [旧版轮廓](docs/artwork/user-supplied-ai/GrokBot.svg) | 现用图取自维护者后续提供的独立授权大图；黑底、白弧面、双黑眼与细暗边保留，只收整透明外轮廓。 |
-| Muse from Meta | [Meta 应用页面](https://ai.meta.com/muse/download/) | [矢量](docs/artwork/user-supplied-ai/MuseFromMeta.svg) | 来源为同一张获授权图片的左侧。保留白底和蓝色手写 M，不换字形或配色。 |
+| Muse from Meta | [Meta 应用页面](https://ai.meta.com/muse/download/) | [旧版轮廓](docs/artwork/user-supplied-ai/MuseFromMeta.svg) | 现用图取自维护者提供的独立授权大图；保留蓝色手写 M、白底层次、原比例和笔形，只收整透明外轮廓。 |
 
 导出规格：512 × 512 PNG，底板可见宽度 470 px，四角透明，等比例视觉对齐。采用编辑矢量曲线的方式，不将原截图背景混入成品。
