@@ -185,6 +185,12 @@
     "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/cf/18/1acf182c-d4e4-bb87-858b-155e405bf137/SCIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
     "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
   },
+  "IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-Transparent.png": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/6e635124cc72f8c102b7e76d849c384deba28b3f/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "blob": "6243206fefeda32cf4233e333b9f1babcf62da2e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-Transparent.png",
+    "source_manifest_commit": "607cea85fb62b707a7d713f3f7c539635bf116d4"
+  },
   "IconSet/Qure-Color-Apps/Icons/ClashMi-Transparent.png": {
     "blob": "d9ad48efdcd2610c1053ded1a17b360738a6c5f4",
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMi-Transparent.png",
@@ -443,6 +449,12 @@
     "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/github.svg",
     "source_manifest_commit": "eeb4a21d6acb8450ca6ec90f7b06b7fa3429df21"
   },
+  "IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png": {
+    "source": "https://apps.apple.com/us/app/id589698942",
+    "blob": "4a6189c61695d6c5efc9f47c0a344c0a7053be4b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png",
+    "source_manifest_commit": "607cea85fb62b707a7d713f3f7c539635bf116d4"
+  },
   "IconSet/Qure-Color-Apps/Icons/Gmail-light.png": {
     "blob": "51f85333fa42148e0712168f99b457c08e679089",
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Gmail-light.png",
@@ -502,6 +514,12 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/GoogleForms-Dual-Theme.png",
     "source": "https://thesvg.org/icons/google-forms-2026/default.svg",
     "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme.png": {
+    "source": "https://play.google.com/store/apps/details?id=com.google.ar.lens&hl=en_US",
+    "blob": "05b324b28494d3c66113e7fe4d11fddb2463836b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme.png",
+    "source_manifest_commit": "607cea85fb62b707a7d713f3f7c539635bf116d4"
   },
   "IconSet/Qure-Color-Apps/Icons/GoogleMaps-original.png": {
     "blob": "09e6264393ae133e5766ab6cfa3ebb94952239ca",
@@ -586,6 +604,12 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/871ca1081ec545ef81ab72154cfc50544c0f03b3/IconSet/Qure-Color-Apps/Icons/Huazhu-Dual-Theme.png",
     "source": "https://apps.apple.com/cn/app/id556808349",
     "source_manifest_commit": "41089c8bc4c450944777399cecf003702f0d8301"
+  },
+  "IconSet/Qure-Color-Apps/Icons/Husi-Transparent.png": {
+    "source": "https://raw.githubusercontent.com/xchacha20-poly1305/husi/7376d5e6d951ad5e59199084163a01f8f22c71c9/fastlane/metadata/android/en-US/images/icon.png",
+    "blob": "cb1801d30a6b3af5f493e409ae17327dcdb75e65",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Husi-Transparent.png",
+    "source_manifest_commit": "607cea85fb62b707a7d713f3f7c539635bf116d4"
   },
   "IconSet/Qure-Color-Apps/Icons/IPVanish-Transparent.png": {
     "blob": "7e3301ee1275ea6c3ae9db52ccf41da5984c7489",
@@ -790,6 +814,12 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/OneDrive-store-tile.png",
     "source": "https://thesvg.org/icons/microsoft-onedrive/default.svg",
     "source_manifest_commit": "be28e0be52e0884b1387edb6c552a2ca4bd23e50"
+  },
+  "IconSet/Qure-Color-Apps/Icons/OpenVPNForAndroid-Transparent.png": {
+    "source": "https://play-lh.googleusercontent.com/4E1WPA2oIRHlUkkAijlncok7e25I5e8tiSqlbc0k__oU7O7R7Dug9n709glWD49oJCfkcem4aXIpaUHtVg1fgIQ=s512",
+    "blob": "19adf1584f6412dfadb3a421fb61c0be09ae17b7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OpenVPNForAndroid-Transparent.png",
+    "source_manifest_commit": "607cea85fb62b707a7d713f3f7c539635bf116d4"
   },
   "IconSet/Qure-Color-Apps/Icons/OpenWebui-Dual-Theme.png": {
     "blob": "6a6876b1d17794ce90c24a184692fa4ea7e6522a",
@@ -1204,6 +1234,12 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/WireGuard-Transparent.png",
     "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/dd/92/18dd9277-aed3-f744-453f-0a9cb9c66f0e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
     "source_manifest_commit": "374482fe8ca85e392684b0f9f112c1ed5b99c9df"
+  },
+  "IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png": {
+    "source": "https://apps.apple.com/cn/app/id1061534032",
+    "blob": "f4d56de75ae1ab4a7c1e6bb4e143cb3b4e626d4f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png",
+    "source_manifest_commit": "607cea85fb62b707a7d713f3f7c539635bf116d4"
   },
   "IconSet/Qure-Color-Apps/Icons/XiaomiFitness-Dual-Theme.png": {
     "blob": "f3f8149eff43949e285d3ea953ad1326de69c33b",

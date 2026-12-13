@@ -63,7 +63,7 @@ OpenTable,IconSet/Qure-Color-Apps/Icons/OpenTable.png,App Store,https://apps.app
 Alexa,IconSet/Qure-Color-Apps/Icons/Alexa.png,第三方图标库,https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/alexa.svg,固定提交 a3b1928ca23e,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 Foursquare,IconSet/Qure-Color-Apps/Icons/Foursquare.png,公开图源,https://thesvg.org/icons/foursquare/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 Glassdoor,IconSet/Qure-Color-Apps/Icons/Glassdoor.png,App Store,https://apps.apple.com/us/app/id589698942,,基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角。,
-Glassdoor · 透明,IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png,App Store,https://apps.apple.com/us/app/id589698942,,仅清理底板边界和对白色细节的误删，并在需要时微调同色明暗；标志大小与位置按现行主图保持。,
+Glassdoor · 透明,IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme-Optical.png,App Store,https://apps.apple.com/us/app/id589698942,既有透明版 e0d3349f · 2026-12-14 光学精修,等比扩大，并仅提亮原有绿色少许，保留标志轮廓和中间负形。上一版固定链接与底板版保留。,
 Meetup,IconSet/Qure-Color-Apps/Icons/Meetup.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/bd/3d/0cbd3d91-62d9-66ac-58f8-5299059e270e/appIconRedesigned-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg,,采用发布者现行粉色图标，保留新版原生白色底板和阴影。,
 Nextdoor,IconSet/Qure-Color-Apps/Icons/Nextdoor.png,App Store,https://apps.apple.com/us/app/id640360962,,按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角。,
 Swarm,IconSet/Qure-Color-Apps/Icons/Swarm.png,App Store,https://apps.apple.com/us/app/id870161082,,保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化。,

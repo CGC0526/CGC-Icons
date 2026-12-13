@@ -765,6 +765,48 @@
       "scope": "public-redistribution",
       "reviewed_on": "2026-12-14",
       "note": "维护者确认 App Store 对应版本图标可公开分发，并授权统一风格处理；本记录绑定成图。"
+    },
+    "app:Google Lens · 透明": {
+      "fingerprint": "7407c93e900f814bf55e464f0ce22830b853568a25564f7d532e96d1d5b52f81",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/GoogleLens-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
+    },
+    "app:Clash Meta for Android · 透明": {
+      "fingerprint": "29a7a867c393fd03d456afb4711371640e7bdb7dd0d16752ed587be500c6142c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/ClashMetaAndroid-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
+    },
+    "app:OpenVPN for Android · 透明": {
+      "fingerprint": "67463157e9cb9034f2d4e36f296c5ffc65d687a38a790279a48bc618c24f5942",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/OpenVPNForAndroid-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
+    },
+    "app:Husi · 透明": {
+      "fingerprint": "509e1be9fa174eca9b02f88634608f0c8e24da3d2f4af87425cc33f49c14893f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1fc0290024faf898a62ca847072e53eaa24fa58b/IconSet/Qure-Color-Apps/Icons/Husi-Transparent.png",
+      "reviewed_on": "2026-12-14",
+      "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
+    },
+    "app:无他相机 · 透明": {
+      "fingerprint": "83a0b9f8fe572fec99d159a2c82d518ee7c7d457f404250e776185bfe8780489",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/WutaCamera-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
+    },
+    "app:Glassdoor · 透明": {
+      "fingerprint": "a2cc26d4b3b0388f14872c8035ae2f0903cfbd818b21258a7489f3c5c9c5929d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/Glassdoor-Dual-Theme.png",
+      "reviewed_on": "2026-12-14",
+      "note": "从版本固定的既有透明图进行同一品牌标识的尺寸与视觉微调；原始出处和旧文件保留。"
     }
   },
   "removals": {
