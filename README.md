@@ -29,7 +29,7 @@
 
 - 想保持图标外观不变，用带提交号的单图链接；想随精修更新，用稳定单图链接。
 - VPN 专库是应用库的精选子集，不重复计入图标总数。
-- [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md)
+- [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md)
 
 </details>
 
