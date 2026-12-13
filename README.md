@@ -37,6 +37,8 @@
 
 自有维护代码采用 [MIT 许可](licenses/MIT-CODE.txt)。图标、旗帜、商标和图集数据不在代码许可范围内，详见[授权范围](授权范围.md)。
 
+[素材使用说明](ATTRIBUTION.md) · [逐图授权状态](docs/rights/README.md)
+
 ## 引用仓库与致谢
 
 感谢 [Qure](https://github.com/Koolson/Qure)、[Orz-3 mini](https://github.com/Orz-3/mini)、[flag-icons](https://github.com/lipis/flag-icons) 及下列项目和原作者。
@@ -50,7 +52,9 @@
 
 </details>
 
-[逐图出处](IconSet/Qure-Color-Apps/Sources.json) · [旗帜出处](IconSet/Qure-Color-Area-Extended/README.md) · [稳定图标出处](Stable/Provenance.json) · [素材与授权说明](ATTRIBUTION.md) · [逐图授权状态](docs/rights/README.md) · [五类扩展图源](FIVE-CATEGORY-SOURCES.md) · [中美榜单补录](CN-US-TOP25-SOURCES.md) · [应用圆角复核](Apps-Corner-Audit.md) · [Muse 与 Grok Bot 图源](MUSE-GROK-BOT-SOURCES.md)。署名不代表获准再分发，也不代表原项目背书；各素材与商标仍归相应权利人。
+**图标出处：** [应用图标](IconSet/Qure-Color-Apps/Sources.json) · [地区旗帜](IconSet/Qure-Color-Area-Extended/README.md) · [稳定链接图标](Stable/Provenance.json)
+
+**批次记录：** [五类扩展](FIVE-CATEGORY-SOURCES.md) · [中美榜单](CN-US-TOP25-SOURCES.md) · [圆角调整](Apps-Corner-Audit.md) · [Muse 与 Grok Bot](MUSE-GROK-BOT-SOURCES.md)
 
 ## 免责声明
 
