@@ -10176,11 +10176,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Maldives · 地图.png": {
-      "fingerprint": "7c391f8fedafa5d5912a8278d9093af978b30d6ec92c41eaf542dab86a238064",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "1cb86b36f64fa36ca0286ce8032ca7620fb549bb8860c105a1889932fcf1b16d",
+      "status": "upstream-terms",
+      "source": "https://readme.onemap.mv/",
+      "evidence": "https://readme.onemap.mv/pdf/Data%20Usage%20License.pdf",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "左图保留完整南北岛链及其相对位置；右侧是 Haa Alifu、Seenu 两组环礁的放大分图，不共用比例尺，不表示与左图的方位或距离。以官方图层区分陆地、礁盘和潟湖，不加底板，不用于海洋划界或导航。"
     },
     "flag:Mali · 地图.png": {
       "fingerprint": "642a2fd0d1a323c103927f027df9c7d8342e15966b7647bdaf019d7f84375b60",
