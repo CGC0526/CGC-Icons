@@ -1,0 +1,79 @@
+{
+  "LI": {
+    "source": "https://service.geo.llv.li/download/",
+    "source_version": "Hoheitsgrenzen，La_Landesgrenzabschnitt 原始国界线（2021 年导出）；原有线段闭合，不用人工连线补边。",
+    "credit": "Amt für Tiefbau und Geoinformation, Liechtenstein；OGD BY / CC BY",
+    "license": "https://service.geo.llv.li/download/ogd.txt",
+    "note": "按官方国界线保留莱茵河段的细弯、东北侧内凹和南侧真实边缘；北向等比，不作为划界用途。",
+    "references": [
+      "https://www.llv.li/en/national-administration/civil-engineering-and-geoinformation-office/geodata-infrastructure/geodata-portal"
+    ],
+    "source_sha256": "e3e288a050b2ac1d3859b95dd0cdf7ae4b1bd6946603419b578861985df12649",
+    "bounds": [
+      86,
+      30,
+      202,
+      258
+    ],
+    "nodes": 2654,
+    "features": 1
+  },
+  "MC": {
+    "source": "https://civcnct.com/coverage/mc/",
+    "source_version": "CIVCNCT / Carte-monde.org 2026-11-02，基于 OpenStreetMap 地区要素，合并九个城区用于当前陆岸示意。",
+    "credit": "© OpenStreetMap contributors；CIVCNCT / Carte-monde.org",
+    "license": "https://www.openstreetmap.org/copyright",
+    "note": "保留 Fontvieille 港、Larvotto 东北端和已纳入 Larvotto 的 Mareterra 海岸外凸，不含领海。图标为边界示意。",
+    "references": [
+      "https://civcnct.com/assets/coverage-maps/v1/mc-quarters.geojson",
+      "https://journaldemonaco.gouv.mc/fr/Journaux/2025/Journal-8765/Ordonnance-Souveraine-n-11.431-du-8-aout-2025-modifiant-les-dispositions-de-l-Ordonnance-Souveraine-n-4.482-du-13-septembre-2013-portant-delimitation-et-reglement-d-urbanisme-du-secteur-des-quartiers-ordonnances-modifiee"
+    ],
+    "source_sha256": "b854ab38192dca69a9391facf5cc8440e2d1e8ad11ca2450ffb0f7945ad7da2a",
+    "bounds": [
+      50,
+      30,
+      238,
+      258
+    ],
+    "nodes": 629,
+    "features": 2
+  },
+  "VA": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson",
+    "source_version": "geoBoundaries gbOpen VAT-ADM0 2017，原始 Wikimedia Commons 公有领域图形。",
+    "credit": "geoBoundaries / Wikimedia Commons (public domain)",
+    "license": "https://www.geoboundaries.org/simplifiedDownloads.html",
+    "note": "按梵蒂冈城国的实际地理轮廓保留城墙曲线和圣伯多禄广场侧凸，不把城国画成近似矩形；现有圣座条目作为索引名保持。",
+    "references": [
+      "https://www.vaticanstate.va/en/state-and-government/general-informations/geography.html"
+    ],
+    "source_sha256": "b97f90956a9622f4ad40037d4ae5a426ed1c114e3b71883bfa2ba7ca818864ba",
+    "bounds": [
+      31,
+      57,
+      258,
+      231
+    ],
+    "nodes": 154,
+    "features": 1
+  },
+  "SM": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SMR/ADM0/geoBoundaries-SMR-ADM0.geojson",
+    "source_version": "geoBoundaries gbOpen SMR-ADM0 2017, OpenStreetMap / Wambacher；与官方 Confine Stato 边界几何面重合度 99.22%。",
+    "credit": "© OpenStreetMap contributors / Wambacher via geoBoundaries",
+    "license": "https://www.openstreetmap.org/copyright",
+    "note": "保留东北侧凸缘、东南折角和西侧边界起伏，不用简化的近似椭圆。",
+    "references": [
+      "https://mappeonline.pa.sm/arcgis2/rest/services/Basemaps/topografica_wgs84/MapServer/0"
+    ],
+    "source_sha256": "f4f266f1a76c28e8c44b1543dcf95bb10f1d000cda445993489293af3bff4145",
+    "bounds": [
+      50,
+      30,
+      238,
+      258
+    ],
+    "nodes": 930,
+    "features": 1
+  }
+}

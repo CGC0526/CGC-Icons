@@ -12093,7 +12093,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-va.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Microstates/shape-va.png",
       "name": "Holy See · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -12104,16 +12104,11 @@
         "Holy See map"
       ],
       "region_code": "VA",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "VAT"
-      ],
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VA.png",
       "reference_color": "#efcf0d",
-      "silhouette_pixels_32": 154,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；最终色调：白黄旗面选黄色，暖金代替黄绿底。 不改轮廓、字形、尺寸和透明边缘。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按梵蒂冈城国的实际地理轮廓保留城墙曲线和圣伯多禄广场侧凸，不把城国画成近似矩形；现有圣座条目作为索引名保持。",
       "palette_previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-va.png",
       "final_plate_top": "#986808",
       "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VA.png",
@@ -12123,12 +12118,11 @@
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-va.png",
       "optical_fit": {
         "visible_bounds": [
-          80,
-          69,
-          206,
-          218
-        ],
-        "uniform_scale": 1.055
+          31,
+          57,
+          258,
+          231
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-va.png",
       "gradient_stops": [
@@ -12136,7 +12130,18 @@
         "#b47b0a",
         "#7c5407"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "source_version": "geoBoundaries gbOpen VAT-ADM0 2017，原始 Wikimedia Commons 公有领域图形。",
+      "artwork_credit": "geoBoundaries / Wikimedia Commons (public domain)",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-va.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.vaticanstate.va/en/state-and-government/general-informations/geography.html"
+      ],
+      "detail_features": [
+        "不做领海声明",
+        "保留源轮廓"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hn.png",
@@ -13398,7 +13403,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-li.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Microstates/shape-li.png",
       "name": "Liechtenstein · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -13409,28 +13414,22 @@
         "Liechtenstein map"
       ],
       "region_code": "LI",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "LIE"
-      ],
+      "source": "https://service.geo.llv.li/download/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LI.png",
       "reference_color": "#cf111e",
-      "silhouette_pixels_32": 70,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按官方国界线保留莱茵河段的细弯、东北侧内凹和南侧真实边缘；北向等比，不作为划界用途。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-li.png",
       "foreground_top": "#fd414e",
       "foreground_bottom": "#ca111d",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-li.png",
       "optical_fit": {
         "visible_bounds": [
-          93,
-          25,
-          197,
-          252
-        ],
-        "uniform_scale": 1.055
+          86,
+          30,
+          202,
+          258
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-li.png",
       "gradient_stops": [
@@ -13438,7 +13437,18 @@
         "#d92430",
         "#a21b23"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "source_version": "Hoheitsgrenzen，La_Landesgrenzabschnitt 原始国界线（2021 年导出）；原有线段闭合，不用人工连线补边。",
+      "artwork_credit": "Amt für Tiefbau und Geoinformation, Liechtenstein；OGD BY / CC BY",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-li.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.llv.li/en/national-administration/civil-engineering-and-geoinformation-office/geodata-infrastructure/geodata-portal"
+      ],
+      "detail_features": [
+        "不做领海声明",
+        "保留源轮廓"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lt.png",
@@ -14096,7 +14106,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mc.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Microstates/shape-mc.png",
       "name": "Monaco · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -14107,28 +14117,22 @@
         "Monaco map"
       ],
       "region_code": "MC",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "MCO"
-      ],
+      "source": "https://civcnct.com/coverage/mc/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MC.png",
       "reference_color": "#e92936",
-      "silhouette_pixels_32": 157,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留 Fontvieille 港、Larvotto 东北端和已纳入 Larvotto 的 Mareterra 海岸外凸，不含领海。图标为边界示意。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mc.png",
       "foreground_top": "#fe404c",
       "foreground_bottom": "#c4222d",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-mc.png",
       "optical_fit": {
         "visible_bounds": [
-          61,
-          69,
-          229,
-          217
-        ],
-        "uniform_scale": 1.055
+          50,
+          30,
+          238,
+          258
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mc.png",
       "gradient_stops": [
@@ -14136,7 +14140,19 @@
         "#d42e39",
         "#9e222b"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "source_version": "CIVCNCT / Carte-monde.org 2026-11-02，基于 OpenStreetMap 地区要素，合并九个城区用于当前陆岸示意。",
+      "artwork_credit": "© OpenStreetMap contributors；CIVCNCT / Carte-monde.org",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mc.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://civcnct.com/assets/coverage-maps/v1/mc-quarters.geojson",
+        "https://journaldemonaco.gouv.mc/fr/Journaux/2025/Journal-8765/Ordonnance-Souveraine-n-11.431-du-8-aout-2025-modifiant-les-dispositions-de-l-Ordonnance-Souveraine-n-4.482-du-13-septembre-2013-portant-delimitation-et-reglement-d-urbanisme-du-secteur-des-quartiers-ordonnances-modifiee"
+      ],
+      "detail_features": [
+        "不做领海声明",
+        "保留源轮廓"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mn.png",
@@ -16276,7 +16292,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sm.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Microstates/shape-sm.png",
       "name": "San Marino · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16287,28 +16303,22 @@
         "San Marino map"
       ],
       "region_code": "SM",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SMR"
-      ],
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SMR/ADM0/geoBoundaries-SMR-ADM0.geojson",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SM.png",
       "reference_color": "#0970b6",
-      "silhouette_pixels_32": 126,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留东北侧凸缘、东南折角和西侧边界起伏，不用简化的近似椭圆。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sm.png",
       "foreground_top": "#0b8ee8",
       "foreground_bottom": "#0869aa",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-sm.png",
       "optical_fit": {
         "visible_bounds": [
-          73,
-          61,
-          213,
-          226
-        ],
-        "uniform_scale": 1.055
+          50,
+          30,
+          238,
+          258
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sm.png",
       "gradient_stops": [
@@ -16316,7 +16326,18 @@
         "#096eb4",
         "#064976"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "source_version": "geoBoundaries gbOpen SMR-ADM0 2017, OpenStreetMap / Wambacher；与官方 Confine Stato 边界几何面重合度 99.22%。",
+      "artwork_credit": "© OpenStreetMap contributors / Wambacher via geoBoundaries",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sm.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://mappeonline.pa.sm/arcgis2/rest/services/Basemaps/topografica_wgs84/MapServer/0"
+      ],
+      "detail_features": [
+        "不做领海声明",
+        "保留源轮廓"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-st.png",

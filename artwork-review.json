@@ -9915,11 +9915,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Holy See · 地图.png": {
-      "fingerprint": "cfb0b68b61e5c7f9dad65a5307ebecb2fc576e127a9016e4c697a46997d2c120",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "91a8eb6fe7974657e8b227c0c7243233c32fd379a6bde54ff644a5c528851624",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson",
+      "evidence": "https://www.geoboundaries.org/simplifiedDownloads.html",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "按梵蒂冈城国的实际地理轮廓保留城墙曲线和圣伯多禄广场侧凸，不把城国画成近似矩形；现有圣座条目作为索引名保持。"
     },
     "flag:Honduras · 地图.png": {
       "fingerprint": "4e323f4c665831e654bff23acbcf492091b3f1fb54c864351dbf8011573aa532",
@@ -10125,11 +10126,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Liechtenstein · 地图.png": {
-      "fingerprint": "8ec1450153daa926b0863f8f7ae8ded422a42c03f0c0b7b16ce62ff76d69d8ca",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "ad7511fff93df3c8a26df2d9e65d94d9b6ece13a9503cb7986f12e4ae2ab0e81",
+      "status": "upstream-terms",
+      "source": "https://service.geo.llv.li/download/",
+      "evidence": "https://service.geo.llv.li/download/ogd.txt",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "按官方国界线保留莱茵河段的细弯、东北侧内凹和南侧真实边缘；北向等比，不作为划界用途。"
     },
     "flag:Lithuania · 地图.png": {
       "fingerprint": "742b37e4c6de4bc7565da74c1eddc82d9acf9825957d8936df3fe4210ad4c31a",
@@ -10237,11 +10239,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Monaco · 地图.png": {
-      "fingerprint": "027f9caf50cd81849383150f257fb434cdf012f93f2eb043f9c4cf657c2754eb",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "6bacab22832537d73fef25b2173fb9b33a15fd7c904cd9367cecb9ec5e8ae72c",
+      "status": "upstream-terms",
+      "source": "https://civcnct.com/coverage/mc/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留 Fontvieille 港、Larvotto 东北端和已纳入 Larvotto 的 Mareterra 海岸外凸，不含领海。图标为边界示意。"
     },
     "flag:Mongolia · 地图.png": {
       "fingerprint": "808b06feeb630d0c817af262fadf03c56dbd0360a3623e6d359f4a988438d4f2",
@@ -10589,11 +10592,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:San Marino · 地图.png": {
-      "fingerprint": "b0e77d645baf3e55638f5bac0b5e79fe3680467c1bed6fecd45fe65e13bc1499",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "a6f6109002179f592328b8cea96eb8c9b87a49f2d4e03d373328c3faad73cf06",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SMR/ADM0/geoBoundaries-SMR-ADM0.geojson",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留东北侧凸缘、东南折角和西侧边界起伏，不用简化的近似椭圆。"
     },
     "flag:Sao Tome and Principe · 地图.png": {
       "fingerprint": "1952d791b1dfe6cf0c87c3b869d8b1e71cb96bff32f3525d8818e08f3ae356d4",
