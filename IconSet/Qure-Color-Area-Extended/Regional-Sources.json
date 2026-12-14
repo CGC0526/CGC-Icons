@@ -16513,46 +16513,6 @@
       }
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-us.png",
-      "name": "United States · 地图.png",
-      "catalog_section": "地图轮廓",
-      "style": "regional-map-matched",
-      "aliases": [
-        "US",
-        "United States",
-        "美国",
-        "地区代码 · US · Qure",
-        "US 地图",
-        "United States map"
-      ],
-      "region_code": "US",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "USB",
-        "USK",
-        "USH"
-      ],
-      "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/US.png",
-      "reference_color": "#276ea8",
-      "silhouette_pixels_32": 170,
-      "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。阿拉斯加和夏威夷以独立小图保留，非比例尺拼合。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。",
-      "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-us.png",
-      "foreground_top": "#338fda",
-      "foreground_bottom": "#2569a0",
-      "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-us.png",
-      "optical_fit": {
-        "visible_bounds": [
-          47,
-          68,
-          248,
-          232
-        ],
-        "uniform_scale": 1.055
-      }
-    },
-    {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-uy.png",
       "name": "Uruguay · 地图.png",
       "catalog_section": "地图轮廓",

@@ -11335,6 +11335,12 @@
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14",
       "reason": "按要求迁移到地区旗帜库；旧 PNG 和固定链接保留。"
+    },
+    "flag:United States · 地图.png": {
+      "fingerprint": "632d8ba3e21b221f8a08ae8d1d11094bdacfe3ffcbd263ae1e22c20112967da3",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14",
+      "reason": "美国地图在地区库仅保留 Qure 版；其他图不变，旧固定链接保留。"
     }
   }
 }
