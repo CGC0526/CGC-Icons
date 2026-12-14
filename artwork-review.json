@@ -11243,6 +11243,55 @@
       "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States.png",
       "reviewed_on": "2026-12-15",
       "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Czech_Republic.png": {
+      "fingerprint": "ab9b6a700f0647c2dcb4755510e2e7f8220fb3f7d2450c8db0e86b35da9bc322",
+      "status": "source-only",
+      "source": "https://mzv.gov.cz/public/8a/34/d9/13912_14945_vlajka_original.ai",
+      "reviewed_on": "2026-12-15",
+      "note": "外交部原制图文件转 sRGB，平涂中心 #FFFFFF / #BF2E37 / #054EA2；非法律唯一色值。保留左边及中点间的蓝楔，上白下红。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Estonia.png": {
+      "fingerprint": "af6f12c1dc6f4bff4b9fc81182938fd3371a2e8ed468151e8cc0b7f1fe84cae3",
+      "status": "source-only",
+      "source": "https://riigikantselei.ee/sites/default/files/2022-04/Eesti%20lipp_06.04.2022.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "爱沙尼亚总理府数字图 #0072CE / #000000 / #FFFFFF，与布旗标准分开。三条等高横带，旗面高宽 7:11；不渲染指南注释或外框。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Lithuania.png": {
+      "fingerprint": "0ccb57ba2253d779fa41d9a6b01e9021cd24a511467bf3ef0a249575dfea0e7a",
+      "status": "source-only",
+      "source": "https://lrv.lt/uploads/main/documents/files/Naudinga_informacija/Valstybes_ir_vyriausybes_simboliai/LR_veliava_ir_herbas.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "立陶宛政府总理府数字规范 #FDB913 / #006A44 / #C1272D。三条等高横带，旗面高宽 3:5。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Macao.png": {
+      "fingerprint": "ab3442d3d5f194c12748352a547372aecb971a66053a0bf6edf5ea58ce8947fe",
+      "status": "source-only",
+      "source": "https://yearbook.gcs.gov.mo/yearbook_pdf/2026/myb2026ePA01CH09.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "澳门新闻局《澳门年鉴2026》电子矢量图取色 #006047 / #FFEF00 / #FFFFFF，并非唯一法定 RGB。保留五颗星、三瓣莲花、桥、海水；按官方矢量整图输出。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Portugal.png": {
+      "fingerprint": "6410569450c48271314f1fee8efbc3d28f8ecb78f620a477999df235843e693d",
+      "status": "source-only",
+      "source": "https://www.presidencia.pt/media/povd31yj/bandeiranacional.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "葡萄牙总统府 SVG 色板，旗面 #006035 / #ED1C24；数字原件而非唯一法定 RGB。总统府原旗矢量，保留浑天仪与完整盾徽。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Thailand.png": {
+      "fingerprint": "72e79e2da30b466ea0c6fb0c88bedbfddc196f5e6398494c4e28a018bba49a14",
+      "status": "source-only",
+      "source": "https://www.mairiang.go.th/storage/uploads/a_301121_143351.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "总理办公室数字显示指南第8页 #A51931 / #F4F5F8 / #2D2A4A。按 1:1:2:1:1 的五条横带重制。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Ukraine.png": {
+      "fingerprint": "f812f42cea843b3e8b1cfd9ecb6cc54bb0396a8319cc790e24e71bd7db79ff14",
+      "status": "source-only",
+      "source": "https://uinp.gov.ua/informaciyni-materialy/rekomendaciyi-ukrayinskogo-instytutu-nacionalnoyi-pamyati-shchodo-vykorystannya-derzhavnogo-prapora-ukrayiny",
+      "reviewed_on": "2026-12-15",
+      "note": "乌克兰国家记忆研究所数字使用指南 #005BBB / #FFD500。蓝上黄下等宽，旗面高宽 2:3。 保持旗面比例与库内透明圆角，不加渐变。"
     }
   },
   "removals": {
