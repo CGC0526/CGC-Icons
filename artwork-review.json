@@ -9290,11 +9290,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Bahamas · 地图.png": {
-      "fingerprint": "87548cd49596028d2cc601b62d0af974248dc781d134593ce73512ab23b60cb0",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "67c5738d482b7295ebb132d58c7f704e410dde44a745a3b6458deeaf97efaae7",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "以官方岛屿分布图核对主体范围。保留大巴哈马、阿巴科、安德罗斯、新普罗维登斯及大伊纳瓜等代表岛屿。各分图保留局部相对位置，不使用共同尺度。"
     },
     "flag:Bahrain · 地图.png": {
       "fingerprint": "288d8aaae50f563250e636f9167de78f930eca3d0240ed441319318d88f454e6",
@@ -9411,11 +9412,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:British Indian Ocean Territory · 地图.png": {
-      "fingerprint": "a1a947ac500cdb3e54274476e6d72c4c0facff6118203f692d076d59d0b8434e",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "21b01256fd6ffb5046382331fe5b3e9f73bd5cf920489751d44139c023e2a504",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留迪戈加西亚、佩罗斯巴纽斯、萨洛蒙的代表陆地和礁盘。分图不代表实际距离或共同比例尺，不表达管辖权主张。"
     },
     "flag:Brunei Darussalam · 地图.png": {
       "fingerprint": "7562c9f54d1a5fba76ed0ecf5dc2211011639ade47e8a95aac82e9ce6a4c07aa",
@@ -9562,11 +9564,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Cook Islands · 地图.png": {
-      "fingerprint": "035b071b90502f844b597c112b69fef4ca80725e05aef644869b02f25a837bc7",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "121eafa8b4c6a8b3776a72b0c988281569e75736af4b7d041b97fa635c471978",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "突出拉罗汤加、艾图塔基、彭林、曼加伊阿四个代表轮廓。彭林图标用较低不透明度表示围合潟湖的浅礁；分图不表示实际距离和共同尺度。"
     },
     "flag:Costa Rica · 地图.png": {
       "fingerprint": "242968087a3530c68715334ac1b13c5a36b740b0d5bffa344c71a922a5aec3f5",
@@ -9740,11 +9743,12 @@
       "note": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。"
     },
     "flag:Federated States of Micronesia · 地图.png": {
-      "fingerprint": "ba1238a8eb0aa1a420f186566eb4d545d1a71b1b99a153fd457f0e637355abdc",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "cd0864463bd6159cfdd98177061aecd7c1e8765d4d154decdeab9dae5eb49f73",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "分别呈现雅浦主岛、楚克泻湖中的代表陆地、波纳佩和科斯雷，保留实际岛岸与水面。四州分图非共同尺度或实际间距，不代表每个偏远环礁。"
     },
     "flag:Fiji · 地图.png": {
       "fingerprint": "30b71f6dd0a9f190e6a4c3b506a52d0c02877520e465c3560fe1415e52a0fa91",
@@ -10048,11 +10052,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Kazakhstan · 地图.png": {
-      "fingerprint": "1dc0e828939d93520916e378bf069b628ef46a71e1a66881a0e1844da4e3eb52",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "a08619d542bbde8e24c846f7ca82f869facc07271a1560b27688676b4ab13aaa",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KAZ/ADM0/geoBoundaries-KAZ-ADM0.geojson",
+      "evidence": "https://www.geoboundaries.org/index.html",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "对照联合国示意图和地图水体图层，调整里海东岸、北咸海与巴尔喀什湖的陆水分隔。属数据时点的可辨认地貌，而非实时水位或行政界。"
     },
     "flag:Kenya · 地图.png": {
       "fingerprint": "3267298e85986e871a1eb1a8bf02dead9db5d39afc6331c25ffaf38652b64f70",
@@ -10062,11 +10067,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Kiribati · 地图.png": {
-      "fingerprint": "18135bbc175bf0e88ef5b5dec31fb93e6fa7450b0896e78480cc22c46c0d7b8d",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "e0f63c98d866f8444d8d8f0634eda7fddbb7102ec0514bfe2cb11782d48042d4",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "用塔拉瓦、坎顿和基里蒂马蒂代表三大岛群。保留实际陆地与透空水面，不把坎顿潟湖涂满，不表示实际间距和共同比例尺。"
     },
     "flag:Korea · 地图.png": {
       "fingerprint": "2b42c0f18911915c9abddcc5ac9742c7cd8fbc86989bba680f3b748c9e1c3697",
@@ -10161,11 +10167,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Macao · 地图.png": {
-      "fingerprint": "db8a585e95bd03f6f6c3d649437b644f12b49d6597b0302b19cf65ef32c60a8e",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "fb19d3d0a25668da18b3a19da992f408c7f43d91caa42db3e829db89bd26135a",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "取澳门范围内最新可获得的 OSM 岸边陆地，与官方 2025 岸线图核对。保留澳门半岛、氹仔—路氹—路环、新城及澳门口岸相关陆地，不把澳门水域、珠海或整座横琴画成澳门。"
     },
     "flag:Madagascar · 地图.png": {
       "fingerprint": "a9f86fbeb52220248b0d1843bf8737c36ef9f55e5f371a3f65309868c7e212c3",
@@ -10175,11 +10182,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Malawi · 地图.png": {
-      "fingerprint": "44ef1a1b5d0786bcd3e207e240d40042df9d415f40eab9156d6c7e1c0064289d",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "957809588ce9cf2f50b64d589f79a72d1016cce8e6308533f23eb54c5c4177a2",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MWI/ADM0/geoBoundaries-MWI-ADM0.geojson",
+      "evidence": "https://www.geoboundaries.org/index.html",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "按公开地理轮廓保留真实马拉维湖岸线，并保留利科马和奇祖穆卢岛的陆面；水面不画为国土色，不表示跨湖法律界线。"
     },
     "flag:Malaysia · 地图.png": {
       "fingerprint": "b9deeee65018b7a5c0fc5ab5db83acc6ef0df2fb51444126028e14db8c1e0c95",
@@ -10436,11 +10444,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Palau · 地图.png": {
-      "fingerprint": "83cf01f519f2e622ce1c54b8308559a18b26f12540f87b137980fae2ca5f57f8",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "e8956dd3d1c259f5f3413e7450f5ffc0c38c2b02d6b471022914dad0f123fdc2",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留巴别尔道布、科罗尔附近岛屿与南部岩岛、贝里琉及安加尔的代表岸线；小水道保留透明。分图不共比例或实际间距。"
     },
     "flag:Panama · 地图.png": {
       "fingerprint": "431244b21c402ea3292eac388af3e2ad93dbec1b49dea179068b39dca1facbdd",
@@ -10478,11 +10487,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Pitcairn · 地图.png": {
-      "fingerprint": "fde889814b2445639ee256d3e1cab9e49f478328a046ddaace75114441fb43dd",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "ad456689c68db99819af7c6f41efb0117768d30f9dd3cf97b224394f0c10d65e",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留皮特凯恩、亨德森陆地，奥埃诺保留实际露出岛屿而不把浅潟湖涂满；迪西用实际礁缘表现潟湖，以透明度区分陆地与浅礁；分图不代表实际距离或共同尺度。"
     },
     "flag:Poland · 地图.png": {
       "fingerprint": "bc5bdcf3c8ac25dfa37084bce0bba0f8dc08af2d02fa7f93fb88d44c1af9d98f",
@@ -10660,11 +10670,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Seychelles · 地图.png": {
-      "fingerprint": "78d719c5647540024d2f5464876b213f437e47eb90547bdb8b8036b06d866fdc",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "321d20d17cd7dc43ecaf3ee3ba717566adc43e1a823d942db1eaae7165c23663",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留马埃、普拉兰、拉迪格等内岛，并用独立分图表现阿尔达布拉岛礁陆地、潮道和潟湖；分图非共同尺度，不代表全部外岛。"
     },
     "flag:Sierra Leone · 地图.png": {
       "fingerprint": "cf942e24813701988f9bb251189bc4e93a48348da9e2bfb2f7fc79a0fe26aa4a",
@@ -10682,11 +10693,12 @@
       "note": "从 Coastal_Outlines 图层保留新加坡本岛、德光岛、裕廊岛、乌敏岛及其他可见离岛。有意排除邻国柔佛海岸和连接道路面，不把图源的取景矩形当疆域。透明等比绘制。"
     },
     "flag:Sint Maarten · 地图.png": {
-      "fingerprint": "c73c26a1dbe7e10acb4517baa616e4a5df953797a562e1e4fa07733aa4f5a007",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "b159fa21d4ef5df3e20ef0946cbd1da1fe2fa664b0b7ef1444ca4b5aa8ced872",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "用实体海岸线呈现荷属圣马丁南部、西姆森湾及附近陆地。只裁入荷属一侧，不把同岛北部或领海画作荷属陆地。"
     },
     "flag:Slovakia · 地图.png": {
       "fingerprint": "8b6d06b2c1a595fe78752df1fe2cc41b210048fd5161a8f0b227f20a67a21a54",
@@ -10913,11 +10925,12 @@
       "note": "纳入九个岛／环礁。保留真正礁环、潟湖、入海缺口及陆地岛礁；仅对分图按辨识度等比放大，间距及分图比例不能用于地理读数。未将领海基线用作岸线。"
     },
     "flag:Uganda · 地图.png": {
-      "fingerprint": "6662aafbeda3ea1393ac6c688705e6f28f58bfbc68a4199378aa36136434083a",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "b24fcaabc3362bfccfe18dd7f38e5a7ae815833eef4eb0c1203ef31ab6d7008f",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UGA/ADM0/geoBoundaries-UGA-ADM0.geojson",
+      "evidence": "https://www.geoboundaries.org/index.html",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "采用公开国土范围和实际湖岸，维多利亚湖、基奥加湖、艾伯特湖、爱德华湖及乔治湖水面留透明，保留可辨认的岛屿与湖湾。仅表示物理陆面，不解释跨湖边界。"
     },
     "flag:Ukraine · 地图.png": {
       "fingerprint": "7ae8a48e34a12918d158592a0e6b6929f4f7e6584b4f386398a6df3b8557fba6",
