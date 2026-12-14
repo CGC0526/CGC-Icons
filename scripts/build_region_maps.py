@@ -134,7 +134,7 @@ def render_mask(polys,key,extents,filter_remote=True):
         mask=ImageChops.lighter(mask,by_poly)
     return mask, len(kept)!=len(world)
 
-def map_image(ds,code,feat,color):
+def geography_mask(code,feat):
     if code=="US":
         masks=[]
         placement={"USB":(45,69,245,184),"USK":(49,185,112,222),"USH":(127,196,181,220)}
@@ -185,6 +185,12 @@ def map_image(ds,code,feat,color):
         moved.paste(cropped.resize(sz,RES),((W*S-sz[0])//2,(W*S-sz[1])//2));mask=moved
     occupied=measure(mask,32)
     if occupied<8 or measure(mask,24)<4:return None
+    return mask,partial,occupied,panel
+
+def map_image(ds,code,feat,color):
+    result=geography_mask(code,feat)
+    if result is None:return None
+    mask,partial,occupied,panel=result
     def mix(c,target,x):return tuple(round(p*(1-x)+target*x) for p in c)
     top=mix(color,255,.13)
     while white_contrast(top)<4.55:top=mix(top,0,.035)
