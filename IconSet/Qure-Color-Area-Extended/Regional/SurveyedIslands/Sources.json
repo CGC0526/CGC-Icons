@@ -1,0 +1,636 @@
+{
+  "TC": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "使用 OpenStreetMap 实体海岸线，与特克斯和凯科斯政府的 2020 陆地范围对照。区分凯科斯与大特克、盐礁岛，以两个等比分图保留湾口和岛间水道。未复制需要相同方式共享的官方数据。",
+    "map_insets": true,
+    "references": [
+      "https://dataportal.gov.tc/dataset/shoreline-tci",
+      "https://gov.tc/decr/images/docs/Protected_Areas_of_TCI.pdf"
+    ],
+    "source_geometry": {
+      "component_count": [
+        75,
+        10
+      ],
+      "fids_used_sha256": "3c7550de54bb549c4f17cafdb1ffa16ab9bc3a7a2d2bcf2e6b46af38fd6ab6e6",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              -72.55,
+              21.13,
+              -71.34,
+              22.04
+            ]
+          ],
+          [
+            17,
+            57,
+            271,
+            223
+          ],
+          -72,
+          1e-06
+        ],
+        [
+          [
+            [
+              -71.34,
+              21.1,
+              -71.04,
+              21.58
+            ]
+          ],
+          [
+            182,
+            131,
+            258,
+            264
+          ],
+          -71,
+          1e-06
+        ]
+      ]
+    },
+    "bounds": [
+      43,
+      57,
+      252,
+      264
+    ]
+  },
+  "MP": {
+    "source": "https://products.coastalscience.noaa.gov/collections/benthic/e99us_pac/data_cnmi.aspx",
+    "license": "https://www.fisheries.noaa.gov/inport/item/39476",
+    "source_version": "NOAA NCCOS IKONOS 2001–2002 land contours and US Census 2025 cartographic land, ZIP SHA-256 rota c45acc603e30eff246e61d56d5756920b19373f2d00358bb20b563a6269fd427, saipan 6a716b1b11505d5009ee504bb2ee286aa32a5c20a604ac2340bca91a42652de5, tinian dac7f927bf3bfcab51f141e3f418ee9f3645a5b94eb2068ed678adc45fac2a3a, census aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+    "credit": "NOAA National Centers for Coastal Ocean Science, NOAA NCCOS vector shorelines; U.S. Census Bureau 2025 1:500,000 cartographic boundary files (Aguijan and Northern Islands).",
+    "map_insets": true,
+    "references": [
+      "https://www.fisheries.noaa.gov/inport/item/39473",
+      "https://www.fisheries.noaa.gov/inport/item/39476",
+      "https://www.fisheries.noaa.gov/inport/item/39587",
+      "https://www.census.gov/programs-surveys/geography/about/glossary.html"
+    ],
+    "note": "保留塞班、天宁、阿吉甘、罗塔及 Census 可辨认的北部岛链；北部按原有组内相对位置分图。分图不表示实际距离或共同尺度。",
+    "source_geometry": {
+      "northern_island_source_components": [
+        7,
+        5
+      ]
+    },
+    "bounds": [
+      27,
+      18,
+      245,
+      262
+    ]
+  },
+  "PF": {
+    "source": "https://www.arcgis.com/home/item.html?id=e15a0ebdc2be45fb92d7ab1543a25f1b",
+    "source_version": "TeFenua Terre/Récif layer, data requests 2026-12-14, object ID SHA-256 898dd32467beabd2a7a7978719fa4a1ab4f1da9973ae8f99783c8872933ae7fa",
+    "license": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+    "credit": "Polynésie française, Direction du Système d’Information / TeFenua. Délimitations des récifs des îles et atolls de Polynésie française. Licence Ouverte Etalab 2.0.",
+    "map_insets": true,
+    "references": [
+      "https://www.service-public.pf/daf/cellule-topo_nosservices/",
+      "https://www.arcgis.com/home/item.html?id=e15a0ebdc2be45fb92d7ab1543a25f1b"
+    ],
+    "note": "分区保留法属波利尼西亚代表性的岛屿和珊瑚礁。官方图层区分出露陆地与浅礁，沿用透明潟湖并轻色呈现浅礁；不把外海、实测海域边界或全部 118 岛塞进 32 像素。分图不共比例尺。",
+    "source_geometry": {
+      "Society main": [
+        86,
+        3104
+      ],
+      "Society lagoon": [
+        95,
+        113
+      ],
+      "Tuamotu": [
+        245,
+        502
+      ],
+      "Marquesas": [
+        59,
+        0
+      ],
+      "Gambier": [
+        61,
+        654
+      ],
+      "Australs": [
+        10,
+        31
+      ]
+    },
+    "bounds": [
+      15,
+      17,
+      264,
+      273
+    ]
+  },
+  "FJ": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "按跨日期变更线连续经度绘制维提岛、瓦努阿岛、塔韦乌尼、坎达武与劳群岛代表岛屿；罗图马另作分图，不按组间距离。",
+    "map_insets": true,
+    "references": [
+      "https://www.met.gov.fj/documents/28048/Suva_2026.pdf"
+    ],
+    "source_geometry": {
+      "component_count": [
+        134,
+        8,
+        68
+      ],
+      "fids_used_sha256": "15725d7c03a990698b0655c421921004ccaca03b686fcbe4cdf2d0c57c77e8dd",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              176.85,
+              -19.3,
+              180,
+              -15.86
+            ],
+            [
+              -180,
+              -19.3,
+              -179.4,
+              -15.86
+            ]
+          ],
+          [
+            13,
+            63,
+            264,
+            258
+          ],
+          179,
+          1.8e-05
+        ],
+        [
+          [
+            [
+              176.8,
+              -12.75,
+              177.3,
+              -12.35
+            ]
+          ],
+          [
+            22,
+            21,
+            68,
+            56
+          ],
+          177,
+          2e-06
+        ],
+        [
+          [
+            [
+              -179.4,
+              -20.7,
+              -177.8,
+              -16.6
+            ]
+          ],
+          [
+            197,
+            139,
+            272,
+            263
+          ],
+          -178.7,
+          5e-06
+        ]
+      ]
+    },
+    "bounds": [
+      22,
+      31,
+      251,
+      263
+    ]
+  },
+  "VU": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "精化托雷斯、班克斯至阿内蒂乌姆的主岛链，北中南分图不按共同尺度或实际间距。保留海峡与主要可辨认岛群，不描绘海域和有争议的远处岛屿。",
+    "map_insets": true,
+    "references": [
+      "https://www.gov.vu/index.php/about/about-vanuatu",
+      "https://ndmo.gov.vu/resources/downloads/15-maps/23-provincial-maps"
+    ],
+    "source_geometry": {
+      "component_count": [
+        24,
+        63,
+        21
+      ],
+      "fids_used_sha256": "df0a2d7bdb9945de1a48c2c60d165b99e1762e10cbbf011c652430c611e3b0d6",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              165.95,
+              -14.47,
+              168.18,
+              -13.02
+            ]
+          ],
+          [
+            15,
+            28,
+            109,
+            103
+          ],
+          167,
+          6e-06
+        ],
+        [
+          [
+            [
+              166.4,
+              -17.2,
+              168.7,
+              -14.47
+            ]
+          ],
+          [
+            35,
+            40,
+            230,
+            240
+          ],
+          167.7,
+          9e-06
+        ],
+        [
+          [
+            [
+              167.95,
+              -20.51,
+              170.35,
+              -17.2
+            ]
+          ],
+          [
+            150,
+            125,
+            275,
+            271
+          ],
+          169,
+          7e-06
+        ]
+      ]
+    },
+    "bounds": [
+      27,
+      28,
+      261,
+      271
+    ]
+  },
+  "SB": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "保留从肖特兰至马基拉、伦内尔的主要岛群；圣克鲁斯与泰莫图列为分图，不把布干维尔纳入。组间非实距。",
+    "map_insets": true,
+    "references": [
+      "https://solomons.gov.sb/about-solomon-islands/",
+      "https://www.mecdm.gov.sb/resources/maps.html"
+    ],
+    "source_geometry": {
+      "component_count": [
+        202,
+        24
+      ],
+      "fids_used_sha256": "eca921a643899aa86124da023cd8c1e61a0a48f5b3e467e1bcbf18abb4f9cc43",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              155.57,
+              -10.99,
+              162.65,
+              -6.25
+            ]
+          ],
+          [
+            10,
+            40,
+            267,
+            237
+          ],
+          160,
+          5e-05
+        ],
+        [
+          [
+            [
+              165.58,
+              -12.31,
+              168.43,
+              -9.62
+            ]
+          ],
+          [
+            186,
+            190,
+            272,
+            263
+          ],
+          166,
+          1.5e-05
+        ]
+      ]
+    },
+    "bounds": [
+      11,
+      57,
+      267,
+      263
+    ]
+  },
+  "TO": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "分别保留汤加塔布、哈派、瓦瓦乌和最北部代表性岛屿的陆地轮廓；组间不是同一比例尺。火山岛外轮廓是数据时点记录。",
+    "map_insets": true,
+    "references": [
+      "https://www.tongastats.gov.to/"
+    ],
+    "source_geometry": {
+      "component_count": [
+        16,
+        41,
+        59,
+        8
+      ],
+      "fids_used_sha256": "07578a31277748f8b2a7583e875d186b6cef59019b40ea7f5fc891d8dcab32e0",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              -175.47,
+              -21.45,
+              -174.66,
+              -20.85
+            ]
+          ],
+          [
+            17,
+            111,
+            162,
+            230
+          ],
+          -175,
+          2.5e-06
+        ],
+        [
+          [
+            [
+              -174.79,
+              -20.46,
+              -174.1,
+              -19.25
+            ]
+          ],
+          [
+            168,
+            126,
+            267,
+            259
+          ],
+          -174.4,
+          2e-06
+        ],
+        [
+          [
+            [
+              -174.35,
+              -19.25,
+              -173.8,
+              -18.43
+            ]
+          ],
+          [
+            174,
+            18,
+            270,
+            128
+          ],
+          -174,
+          2e-06
+        ],
+        [
+          [
+            [
+              -175.74,
+              -15.69,
+              -175.54,
+              -15.47
+            ],
+            [
+              -174.17,
+              -16.32,
+              -173.65,
+              -15.51
+            ]
+          ],
+          [
+            41,
+            24,
+            114,
+            94
+          ],
+          -174.8,
+          2e-06
+        ]
+      ]
+    },
+    "bounds": [
+      17,
+      18,
+      266,
+      259
+    ]
+  },
+  "MU": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "保留毛里求斯岛及罗德里格斯、阿加莱加、圣布兰登的陆地。分图不按共同尺度或实际距离，亦不代表海域或管辖主张。",
+    "map_insets": true,
+    "references": [
+      "https://govmu.org/EN/infoservices/govadministration/Pages/outerislands.aspx",
+      "https://npcs.govmu.org/Documents/Reports/CBD%20Strategy%20and%20Action%20Plan%20-%20Mauritius.pdf"
+    ],
+    "source_geometry": {
+      "component_count": [
+        26,
+        13,
+        2,
+        33
+      ],
+      "fids_used_sha256": "2f553ec7c1e8123e35c3550840ac6681d260651b797c7bd2ba1e00ef8baf91ed",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              57.25,
+              -20.59,
+              57.86,
+              -19.91
+            ]
+          ],
+          [
+            29,
+            46,
+            185,
+            240
+          ],
+          57.6,
+          1e-06
+        ],
+        [
+          [
+            [
+              63.26,
+              -19.85,
+              63.56,
+              -19.6
+            ]
+          ],
+          [
+            177,
+            143,
+            257,
+            192
+          ],
+          63.4,
+          1e-06
+        ],
+        [
+          [
+            [
+              56.52,
+              -10.6,
+              56.76,
+              -10.25
+            ]
+          ],
+          [
+            194,
+            33,
+            244,
+            109
+          ],
+          56.6,
+          9e-07
+        ],
+        [
+          [
+            [
+              59.32,
+              -16.94,
+              59.98,
+              -16.17
+            ]
+          ],
+          [
+            197,
+            199,
+            255,
+            258
+          ],
+          59.6,
+          6e-07
+        ]
+      ]
+    },
+    "bounds": [
+      30,
+      38,
+      257,
+      256
+    ]
+  },
+  "VG": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "以实际岸线呈现托尔托拉、维尔京戈尔达、约斯特范代克及近岛；阿内加达单作分图。不画入美属维京群岛。",
+    "map_insets": true,
+    "references": [
+      "https://digitallibrary.un.org/record/4045019/files/A_AC.109_2024_4-EN.pdf"
+    ],
+    "source_geometry": {
+      "component_count": [
+        33,
+        1
+      ],
+      "fids_used_sha256": "64b1034cb7a6866c48027a0dfed4c0baf176f0502de66008fafdc922c483994b",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              -64.92,
+              18.26,
+              -64.23,
+              18.59
+            ]
+          ],
+          [
+            16,
+            81,
+            268,
+            254
+          ],
+          -64.6,
+          3e-06
+        ],
+        [
+          [
+            [
+              -64.42,
+              18.68,
+              -64.2,
+              18.8
+            ]
+          ],
+          [
+            141,
+            19,
+            248,
+            86
+          ],
+          -64.3,
+          3e-06
+        ]
+      ]
+    },
+    "bounds": [
+      16,
+      29,
+      268,
+      224
+    ]
+  }
+}
