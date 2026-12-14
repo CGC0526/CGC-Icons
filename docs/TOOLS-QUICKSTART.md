@@ -4,19 +4,18 @@
 
 ## 先跑一次，不改任何图标
 
-需要 Git 和 Python 3.11 或更新版本。请在个人电脑或 CI 中运行；iPhone 上只需用仓库首页的导入入口。
+需要 Git 和 Python 3.12。维护者在电脑或 CI 上运行；iPhone 只用仓库首页的导入入口。
 
 ```sh
 git clone https://github.com/CGC0526/CGC-Icons.git
 cd CGC-Icons
-python3 scripts/validate_catalog.py
-python3 scripts/generate_catalog.py --check
-python3 scripts/refresh_overview.py --check
-python3 scripts/build_gallery.py --check
-python3 -m unittest discover -s tests -p 'test_release_stable.py'
+python3.12 -m venv "$HOME/.venvs/cgc-icons"
+. "$HOME/.venvs/cgc-icons/bin/activate"
+python -m pip install --only-binary=:all: --no-deps -r requirements-release.txt
+python scripts/release_preflight.py local
 ```
 
-这些命令检查公开仓库的格式、主清单与派生文件是否一致，以及稳定图标的试跑、替换和单图回退。测试用的是临时数据，不会改你的 Surge/Loon 配置。远程 PNG 的网络检查是单独项目；本地通过不等于所有远程链接在任意网络下都能访问。
+统一入口与 GitHub Actions 使用同一环境和离线检查。预检校对目录、图册、逐图出处和单图回退等规则，不改图标和 Surge/Loon 配置。实际发布涉及新素材时，先运行 `assets` 检查、再公开能引用的固定素材，之后才更改目录；用 `links` 单独验证公网地址。完整分支和 PR 顺序见[维护流程](../MAINTENANCE.md#一次发布一个-pr)。
 
 ## 复现一次「手改索引被拦截」
 

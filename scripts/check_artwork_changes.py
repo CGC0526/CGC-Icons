@@ -161,8 +161,11 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--base-ref",required=True)
     p.add_argument("--head-ref",default="HEAD")
-    p.add_argument("--network", action="store_true",
-                   help="verify changed pins online (also required in GitHub Actions)")
+    links = p.add_mutually_exclusive_group()
+    links.add_argument("--network", action="store_true",
+                       help="verify changed pins online (default in GitHub Actions)")
+    links.add_argument("--offline", action="store_true",
+                       help="check identity, provenance and removal rules without fetching assets")
     a=p.parse_args()
     if not HEX.fullmatch(a.base_ref) or (a.head_ref!="HEAD" and not HEX.fullmatch(a.head_ref)):
         p.error("use complete commit hashes, or HEAD for --head-ref")
@@ -200,7 +203,7 @@ def main():
     failures=validate(c,d,policy)
     if failures:
         raise SystemExit("\n".join(failures))
-    if a.network or os.environ.get("GITHUB_ACTIONS")=="true":
+    if not a.offline and (a.network or os.environ.get("GITHUB_ACTIONS")=="true"):
         from check_release_links import verify_changed_links
         count, failures=verify_changed_links(root,a.base_ref,a.head_ref)
         if failures:
