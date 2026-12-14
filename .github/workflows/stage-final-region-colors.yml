@@ -1,0 +1,67 @@
+name: Stage final regional palette
+on:
+  push:
+    branches: [catalog/final-region-colors-staging]
+permissions: {}
+jobs:
+  stage:
+    if: github.repository == 'CGC0526/CGC-Icons' && github.actor == 'CGC0526' && github.triggering_actor == 'CGC0526' && github.ref == 'refs/heads/catalog/final-region-colors-staging' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      BASE: 07cd3a6ce7d25817d6b1eb344b5b7361928405e0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Render final palettes without altering outlines
+        id: validate
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor "$BASE" HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          py="$RUNNER_TEMP/regional-final-venv/bin/python"
+          python3 -m venv "$RUNNER_TEMP/regional-final-venv"
+          "$py" -m pip install --only-binary=:all: --no-deps Pillow==13.0.0 numpy==2.3.5
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          "$py" scripts/finalize_regional_colors.py render
+          git add -- IconSet/Qure-Color-Area-Extended/Regional/Final/ IconSet/Qure-Color-Area-Extended/Regional-Colors.json
+          git commit -m 'Render the reviewed regional palette artwork'
+          asset="$(git rev-parse HEAD)"
+          "$py" scripts/finalize_regional_colors.py activate --asset "$asset" --base "$BASE"
+          "$py" scripts/generate_catalog.py
+          "$py" scripts/build_rights_register.py
+          "$py" scripts/build_gallery.py
+          git add -- Flags.json README.md artwork-review.json archived-source-evidence.json IconSet/Qure-Color-Area-Extended/Regional-Sources.json docs/catalog.json docs/rights/
+          git commit -m 'Activate the final color versions in the regional catalog'
+          test -z "$(git status --porcelain)"
+          git diff --exit-code "$BASE" HEAD -- Apps.json VPN.json Stable IconSet/Qure-Color-Area-Extended/Flags
+          GITHUB_ACTIONS=false "$py" scripts/check_artwork_changes.py --base-ref "$BASE"
+          "$py" scripts/validate_catalog.py
+          "$py" scripts/refresh_overview.py --check
+          "$py" scripts/generate_catalog.py --check
+          "$py" scripts/build_rights_register.py --check
+          "$py" scripts/build_gallery.py --check
+          "$py" -m unittest discover -s tests
+          printf 'head=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Advance only the validated staging branch
+        env:
+          STAGING_TOKEN: ${{ github.token }}
+          VERIFIED_HEAD: ${{ steps.validate.outputs.head }}
+        run: |
+          set -euo pipefail
+          url=https://github.com/CGC0526/CGC-Icons.git
+          ref=refs/heads/catalog/final-region-colors-staging
+          test "$(git rev-parse HEAD)" = "$VERIFIED_HEAD"
+          test "$(git ls-remote --exit-code "$url" "$ref" | cut -f1)" = "$GITHUB_SHA"
+          basic="$(printf 'x-access-token:%s' "$STAGING_TOKEN" | base64 -w0)"
+          echo "::add-mask::$basic"
+          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
+            GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $basic" \
+            git push "$url" "$VERIFIED_HEAD:$ref"
