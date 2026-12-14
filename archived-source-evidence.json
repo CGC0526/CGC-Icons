@@ -15622,5 +15622,11 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hm.png",
     "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
     "note": "原尺寸 PNG 与固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-united-states.png": {
+    "blob": "2cc4d0642b7d999390dddbd3aa85504380fbd479",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-united-states.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
+    "note": "Qure 上一版地图及固定链接保留。"
   }
 }

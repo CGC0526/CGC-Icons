@@ -8589,7 +8589,7 @@
       }
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-united-states.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/USLightFit/map-united-states.png",
       "name": "美国地图 · Qure.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map",
@@ -8606,7 +8606,7 @@
       "source_collection": "Qure Color",
       "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-United-5f-States-5f-Map.png",
       "previous_app_id": "app-qure-color-united-5f-states-5f-map",
-      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。；沿用原彩色透明轮廓；仅按可见面积与重心等比适配画布，不添加底板。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；依原 Qure 构图，仅示美国相连本土 48 州，不含阿拉斯加和夏威夷。",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。；沿用原彩色透明轮廓；仅按可见面积与重心等比适配画布，不添加底板。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；依原 Qure 构图，仅示美国相连本土 48 州，不含阿拉斯加和夏威夷。；沿用 Qure 美国相连本土 48 州轮廓，整图等比放大 5%，仅微提 HSL 明度，保留透明边缘、蓝色渐变及原有地理范围。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-united-states.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/map-united-states.png",
       "optical_fit": {
@@ -8617,6 +8617,17 @@
           209
         ],
         "uniform_scale": 1.055
+      },
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-united-states.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          36,
+          77,
+          258,
+          213
+        ],
+        "uniform_scale": 1.05,
+        "hsl_lightness_delta": 0.023
       }
     },
     {
