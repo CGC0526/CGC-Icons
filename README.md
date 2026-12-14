@@ -56,7 +56,7 @@
 
 **图标出处：** [应用图标](IconSet/Qure-Color-Apps/Sources.json) · [地区旗帜](IconSet/Qure-Color-Area-Extended/README.md) · [稳定链接图标](Stable/Provenance.json)
 
-**地理数据署名：** [环礁地图来源](IconSet/Qure-Color-Area-Extended/Regional/QureDetail/ATTRIBUTION.md)。
+**地理数据署名：** [环礁地图来源](IconSet/Qure-Color-Area-Extended/Regional/QureDetail/ATTRIBUTION.md) · [海岸线来源与版本](IconSet/Qure-Color-Area-Extended/Regional/Coastline/ATTRIBUTION.md)。
 
 ## 免责声明
 

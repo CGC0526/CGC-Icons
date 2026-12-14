@@ -9250,11 +9250,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Aruba · 地图.png": {
-      "fingerprint": "5c39949646e7a1bfbfad1238b66caa5aa476798d8d64633e06378d96ff119471",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "fff9f1928454763bbef84a0984e82e1a255deac8dfed09159e1914249adc21c5",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ABW/ADM0/geoBoundaries-ABW-ADM0.geojson",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "补回西端和东南沿岸起伏，保留官方源可辨港湾与近岸小岛。"
     },
     "flag:Ascension Island · 地图.png": {
       "fingerprint": "5dc5fc6255245bfeade631e0e7ae9ef08ceb90a964da566767ecd673ceb69e05",
@@ -9516,11 +9517,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Christmas Island · 地图.png": {
-      "fingerprint": "3bf54f256bbea28236946bd099ab7a1fed1eec5aeb6fe45f0f2d8e930904253a",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "fingerprint": "63435f5b71119f71e82dc516025a215bd98deeb319db003ff77952ea4f219bbb",
+      "status": "upstream-terms",
+      "source": "https://catalogue.data.wa.gov.au/dataset/christmas-island-coastline-2011update",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "以官方 LiDAR 派生海岸线替换旧版粗线。保留东岸凸点、东北岸湾与南部半岛比例；不把测绘潮位差异解释为实际疆界变化。"
     },
     "flag:Clipperton Island · 地图.png": {
       "fingerprint": "ef304204628e2d7315636acf70c23fc1250ea9a33201b867af2d90568d24779d",
@@ -9588,11 +9590,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Curacao · 地图.png": {
-      "fingerprint": "683a158225bc475dfff4b1219a0967e393bf34e2b14a1df7a25b1a5df014adb9",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "f764acff397abcbe7f88d868f2b5b637aada396bef740c5b96f76362eedea30d",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CUW/ADM0/geoBoundaries-CUW-ADM0.geojson",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "突出中段内湾和东南端海湾侵入，保留小库拉索岛；对湾口保留透明孔。"
     },
     "flag:Cyprus · 地图.png": {
       "fingerprint": "3f4a6d75225d57cdead278433fc6b2511ebb1218e09a14f9eedc9aca24e08963",
@@ -9623,11 +9626,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Diego Garcia · 地图.png": {
-      "fingerprint": "639075a58d62586ee625baa8a29f03b78a315a20adfb8ee48ae9db54b54566c3",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "fingerprint": "3e206691e932195907ad87586fd4e2917c1696c0e68c286fefdd96a961337dcf",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/way/23047024/history",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "用实地海岸线还原马蹄形环礁，中央水域保持透明，北端保留自然开口和陆地小岛；不采用旧图近似三角线段。"
     },
     "flag:Djibouti · 地图.png": {
       "fingerprint": "71ba4d219c7e33ec57cca7887070804638caedfda7b7091bf48439e275b06f42",
@@ -9819,11 +9823,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Gibraltar · 地图.png": {
-      "fingerprint": "b7c1f3506b796511a8d7e7102ce4b9e075f8befc333a758088fe45b513b8f890",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "0e395e3ec177eba7d772bd8d25df35c51aba36a21f0f1d31893558e9c1e74897",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GIB/ADM0/geoBoundaries-GIB-ADM0.geojson",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留地峡、海港、半岛南尖；以当地地形图核对主要海岸形态，不表达领海。"
     },
     "flag:Greece · 地图.png": {
       "fingerprint": "805a77375579c72af3381784f8685c5d0d8f22b21d450c63f93ffb26c3b6f800",
@@ -10253,11 +10258,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Montserrat · 地图.png": {
-      "fingerprint": "2e264ffc08cae58ff9b09e91732b1a8b51a1cf6573d4a1c3bd345a49c8ef817e",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "ee4f5566556b0f5961be15bf115078b7290f24bfb8841dbf4409e9c6ac9eb885",
+      "status": "upstream-terms",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MSR/ADM0/geoBoundaries-MSR-ADM0.geojson",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "按海岸辨识特征修正北岸和南端轮廓；不把陆地整块简化成几边形。"
     },
     "flag:Morocco · 地图.png": {
       "fingerprint": "1b78ccfde2d9edf3bd7f970803b171b589996b6328bfc28ba0cb64c3fb04430a",
@@ -10288,11 +10294,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Nauru · 地图.png": {
-      "fingerprint": "c5eb514865ad160b8913e6c64a92193554002b2fe0c0dbab141c1b95b230ba94",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "86ac8d05ab14e9853b4290db314c3cb481e0c77a2263124241c965d0289cc7b6",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/way/28558508/history",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "拼合闭合的真实海岸边界，保留四周不规则外缘，避免八点式多边形。区域环境门户海岸数据编制于 2018 年，用于核对该来源。"
     },
     "flag:Nepal · 地图.png": {
       "fingerprint": "9046ce40c29c7913d8711f3a803e700dfd0d2b938f15cda4fbeafb1ab49ac645",
@@ -10638,11 +10645,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Singapore · 地图.png": {
-      "fingerprint": "c7f7c8e3988a96e8ecd573a7ddbc23233e6042aa04c5a262bb98af6f8ce9e82c",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "3c4a2739a250741f9cac2573fa18a283f9a8dd7a606bb7b5197a3bcd75f137b2",
+      "status": "upstream-terms",
+      "source": "https://data.gov.sg/datasets/d_29f066d67df3eae91df8a42f443863c8/view",
+      "evidence": "https://data.gov.sg/open-data-licence",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "从 Coastal_Outlines 图层保留新加坡本岛、德光岛、裕廊岛、乌敏岛及其他可见离岛。有意排除邻国柔佛海岸和连接道路面，不把图源的取景矩形当疆域。透明等比绘制。"
     },
     "flag:Sint Maarten · 地图.png": {
       "fingerprint": "c73c26a1dbe7e10acb4517baa616e4a5df953797a562e1e4fa07733aa4f5a007",
