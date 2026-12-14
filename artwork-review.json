@@ -9124,11 +9124,11 @@
       "note": "透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。"
     },
     "flag:美国地图 · Qure.png": {
-      "fingerprint": "7cbb3981f66ba2ff4eee047dc83a09aeb8583c20f54948bd9b22f60b95970372",
+      "fingerprint": "08fcef20dbac7e2dfdba2e889f478f9d4abe8fa61caa6bf33709bee345efbf16",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
-      "reviewed_on": "2026-12-14",
-      "note": "透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。"
+      "reviewed_on": "2026-12-15",
+      "note": "沿用 Qure 美国相连本土 48 州轮廓，整图等比放大 5%，仅微提 HSL 明度，保留透明边缘、蓝色渐变及原有地理范围。"
     },
     "flag:欧洲地图 · Qure.png": {
       "fingerprint": "a8001f8c34e37ff92b1bc6640fda8ff9648c129a4747e38da25cf08ea9e1e0e3",
