@@ -9747,11 +9747,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Fiji · 地图.png": {
-      "fingerprint": "e2375cf30ee0252533c82a3089e7128410fbe134c97340522eaa3493fc22a222",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "30b71f6dd0a9f190e6a4c3b506a52d0c02877520e465c3560fe1415e52a0fa91",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "按跨日期变更线连续经度绘制维提岛、瓦努阿岛、塔韦乌尼、坎达武与劳群岛代表岛屿；罗图马另作分图，不按组间距离。"
     },
     "flag:Finland · 地图.png": {
       "fingerprint": "423d3e668918ea7c1850fadc816196a3fc4029220a98de11b51cab73cc46a8f9",
@@ -9776,11 +9777,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:French Polynesia · 地图.png": {
-      "fingerprint": "f59d1d61228692e60344265b814f74bcfe8b239ced85bca52d71bf7c2cc8aa4a",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "fd30b25cf6038ffa0d3a9435f8145707d71ac0529636254afa7c6a9c8903891a",
+      "status": "upstream-terms",
+      "source": "https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Trait_De_Cote/FeatureServer/0",
+      "evidence": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "分区保留法属波利尼西亚代表性的岛屿和珊瑚礁。官方图层区分出露陆地与浅礁，沿用透明潟湖并轻色呈现浅礁；不把外海、实测海域边界或全部 118 岛塞进 32 像素。分图不共比例尺。"
     },
     "flag:French Southern Territories · 地图.png": {
       "fingerprint": "bf784d0c977a1e6e93a5a1d8c64913e6da47403df2c0bfbffe3483113f4a7324",
@@ -10223,11 +10225,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Mauritius · 地图.png": {
-      "fingerprint": "842a7f2a9a6d84ad2e90dec659b242522360e4161c3ce398709dc497aaf27e40",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "0f5f1a2626bca6c2990b0912c6a05579a1aee9b9ceb81d3fcac6dd265c8da15d",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留毛里求斯岛及罗德里格斯、阿加莱加、圣布兰登的陆地。分图不按共同尺度或实际距离，亦不代表海域或管辖主张。"
     },
     "flag:Mayotte · 地图.png": {
       "fingerprint": "a70e1e22a24dcf237efc37fcf0cb7ce5d3becd574a58cbe96c6653a38f29af53",
@@ -10404,11 +10407,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Northern Mariana Islands · 地图.png": {
-      "fingerprint": "0e165b743f7214f19ccbbdb01f9799eb05fdf072cb855808fc4114dc5f8a1be2",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "838e8c768b80372246daf124524ffe7f8b45cc6b336eafcb2cfcada983d2eab0",
+      "status": "upstream-terms",
+      "source": "https://products.coastalscience.noaa.gov/collections/benthic/e99us_pac/data_cnmi.aspx",
+      "evidence": "https://www.fisheries.noaa.gov/inport/item/39476",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留塞班、天宁、阿吉甘、罗塔及 Census 可辨认的北部岛链；北部按原有组内相对位置分图。分图不表示实际距离或共同尺度。"
     },
     "flag:Norway · 地图.png": {
       "fingerprint": "3f8211851ecff0a1f367d291fc9ddb322a281ef4b0872527cb761bc532cbe8b7",
@@ -10699,11 +10703,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Solomon Islands · 地图.png": {
-      "fingerprint": "ad1c3ee098b06cef625f74b56bf7d425b997b89435d4d7b5fc6b4f7592aa4522",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "c0a9b3c35204e1b04fceaa87ce55e14872ad476533f74ba969a1e56cf99e0e1b",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留从肖特兰至马基拉、伦内尔的主要岛群；圣克鲁斯与泰莫图列为分图，不把布干维尔纳入。组间非实距。"
     },
     "flag:Somalia · 地图.png": {
       "fingerprint": "923d1cf0211269b611ff3e6a825a3f6a676a5cea5293b715b834ab82bb49df20",
@@ -10848,11 +10853,12 @@
       "note": "Atafu、Nukunonu、Fakaofo 三座环礁分别按真实形状与正北方向等比排入一枚图标，不表达岛间距离。较大的潟湖留透明。亮蓝表示可见陆地；较浅半透明蓝表示部分有源图依据的浅礁。"
     },
     "flag:Tonga · 地图.png": {
-      "fingerprint": "35bea1f3ede3233110c297f40a882de6a42467b2166ddc43502860b4c374ffb7",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "e6c40def7efe852859819d28c00486e45dde9151806db08c50a0ff94a8485de8",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "分别保留汤加塔布、哈派、瓦瓦乌和最北部代表性岛屿的陆地轮廓；组间不是同一比例尺。火山岛外轮廓是数据时点记录。"
     },
     "flag:Trinidad and Tobago · 地图.png": {
       "fingerprint": "42fd74086dcfbc1213624cb556ee74d302cc7c81704a363152c9d58851d6a87e",
@@ -10891,11 +10897,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Turks and Caicos Islands · 地图.png": {
-      "fingerprint": "3340fa4e3791adf16719a1bab685a568fff3c5e1deaaa885dae457caa881345c",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "dcb760b380f88adc973335f5367a7fe9c250d8b9f2b8531e961e0fe83cde3e3f",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "使用 OpenStreetMap 实体海岸线，与特克斯和凯科斯政府的 2020 陆地范围对照。区分凯科斯与大特克、盐礁岛，以两个等比分图保留湾口和岛间水道。未复制需要相同方式共享的官方数据。"
     },
     "flag:Tuvalu · 地图.png": {
       "fingerprint": "0e1e36dc70717c7a01b31f6ba3b156d4e4e0150358e033b7b0ff8716112cffab",
@@ -10955,11 +10962,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Vanuatu · 地图.png": {
-      "fingerprint": "9ad0c00ca2801e7a862c135abed74d2b4c51f04422b0f9ffddfe1fed898da811",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "0c42fad44936a705741188eab0229dc07b664224fa9746695151ac41d41224c3",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "精化托雷斯、班克斯至阿内蒂乌姆的主岛链，北中南分图不按共同尺度或实际间距。保留海峡与主要可辨认岛群，不描绘海域和有争议的远处岛屿。"
     },
     "flag:Venezuela · 地图.png": {
       "fingerprint": "03aa38d9a985ec37490a6b19e08dc1bb820bc3410e4bc7a6382653feaa8bfb59",
@@ -10976,11 +10984,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Virgin Islands British · 地图.png": {
-      "fingerprint": "a5cf3f2cda383547f8a2cbf8fc45225ca759b768cb3308556f42f5f9a58d7167",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "a43758a90307bc93d6f0f9ab6a296b7971c6fcc9e1ec0c21e4e206a74d14ea1b",
+      "status": "upstream-terms",
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "以实际岸线呈现托尔托拉、维尔京戈尔达、约斯特范代克及近岛；阿内加达单作分图。不画入美属维京群岛。"
     },
     "flag:Virgin Islands U S · 地图.png": {
       "fingerprint": "57a28da12e23cbfd0ca46e3b53ebef0381167c5c8a1f63516b068700f1c60aa1",
