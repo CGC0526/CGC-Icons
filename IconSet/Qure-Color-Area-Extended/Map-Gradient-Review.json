@@ -1,0 +1,3703 @@
+{
+  "version": 1,
+  "reference_maps": [
+    {
+      "name": "世界地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-world.png",
+      "profile": [
+        "#008cbd",
+        "#007cb5",
+        "#0061a6"
+      ]
+    },
+    {
+      "name": "亚洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-asia.png",
+      "profile": [
+        "#e9c500",
+        "#e0b400",
+        "#d39e00"
+      ]
+    },
+    {
+      "name": "中国地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-china.png",
+      "profile": [
+        "#ec2b2b",
+        "#db1d1d",
+        "#cb0f0f"
+      ]
+    },
+    {
+      "name": "美国地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-united-states.png",
+      "profile": [
+        "#1b6eb7",
+        "#1e5aa0",
+        "#204689"
+      ]
+    },
+    {
+      "name": "欧洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-europe.png",
+      "profile": [
+        "#1280f9",
+        "#0d66c7",
+        "#0b58ad"
+      ]
+    },
+    {
+      "name": "非洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-africa.png",
+      "profile": [
+        "#9a98aa",
+        "#898796",
+        "#6e6c76"
+      ]
+    },
+    {
+      "name": "美洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-americas.png",
+      "profile": [
+        "#f43131",
+        "#d71919",
+        "#c70c0c"
+      ]
+    },
+    {
+      "name": "拉丁美洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-latin-america.png",
+      "profile": [
+        "#ee2c2c",
+        "#dd1e1e",
+        "#cc1010"
+      ]
+    },
+    {
+      "name": "大洋洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-oceania.png",
+      "profile": [
+        "#0e9548",
+        "#0b893c",
+        "#077f31"
+      ]
+    }
+  ],
+  "preserved_drawn_variants": [
+    {
+      "name": "Cabo Verde · 地图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cv.png",
+      "reason": "现有渐变和小尺寸对比已合适，保留。"
+    },
+    {
+      "name": "Laos · 地图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-la.png",
+      "reason": "保留用户已确认的老挝深蓝款。"
+    },
+    {
+      "name": "Virgin Islands U S · 地图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vi.png",
+      "reason": "现有渐变和小尺寸对比已合适，保留。"
+    }
+  ],
+  "revised": [
+    {
+      "name": "Afghanistan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-af.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-af.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-af.png",
+      "family": "green",
+      "stops": [
+        "#25a72c",
+        "#1e8724",
+        "#17681c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "33b4805d296a8d9112fde7039fdb7c2ac6c25fd399fbec3a1c0bc41826910558"
+    },
+    {
+      "name": "Aland Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ax.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ax.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ax.png",
+      "family": "blue",
+      "stops": [
+        "#0f87fb",
+        "#0c6ac7",
+        "#0b62b7"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "d8481ce9a3e2df75f5670bbeead03adc18ea19d13a2cdaa21a910183f56ced54"
+    },
+    {
+      "name": "Albania · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-al.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-al.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-al.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#da2424",
+        "#a21b1b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "09ae184c5ad72cfabd3fc1506b84f96fd4e2795bc5e3b64c07703069e6b9b26f"
+    },
+    {
+      "name": "Algeria · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-dz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dz.png",
+      "family": "green",
+      "stops": [
+        "#00a757",
+        "#008746",
+        "#006836"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "072bc3a22da4def8bc13669c36eac008c14574b2667ff8edc780ede677310d19"
+    },
+    {
+      "name": "American Samoa · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-as.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-as.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-as.png",
+      "family": "blue",
+      "stops": [
+        "#697cfc",
+        "#5160cd",
+        "#4a59bd"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "c35a2929f2301b1e165a25086d63db4383cb3a7846e92d2f8637e26ce262bb74"
+    },
+    {
+      "name": "Andorra · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ad.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ad.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ad.png",
+      "family": "blue",
+      "stops": [
+        "#6083fc",
+        "#4363cd",
+        "#2d4188"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "76c8ac97f7eb4ff5c25c86b37e2a823b14a8c22b447bbd7c3e5ce10a2380188e"
+    },
+    {
+      "name": "Angola · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ao.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ao.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ao.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#d52e2e",
+        "#9e2222"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6626edaf34ce5a0294ec8501dea8a747e5a795bebf2b913079ed465bbdb62b3e"
+    },
+    {
+      "name": "Anguilla · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ai.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ai.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ai.png",
+      "family": "blue",
+      "stops": [
+        "#5980f9",
+        "#3961dd",
+        "#3459cc"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "92ac5da670dd1760dbf8dd567cd8f6ace467f6adce372cf26ee812584705b389"
+    },
+    {
+      "name": "Antarctica · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-aq.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-aq.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-aq.png",
+      "family": "blue",
+      "stops": [
+        "#248afe",
+        "#1c6bc3",
+        "#124781"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "d2ef532e341f58a7f7a80e3cb5a84c546c3142e7fa2e73b954f781802b2da868"
+    },
+    {
+      "name": "Antigua and Barbuda · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ag.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ag.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ag.png",
+      "family": "red",
+      "stops": [
+        "#fb4752",
+        "#dc1d29",
+        "#c21924"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "ef558a1eab550eb45593d2fa38c8af88cbbddd1c159fbf8d043870db17cdd39d"
+    },
+    {
+      "name": "Argentina · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ar.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ar.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ar.png",
+      "family": "blue",
+      "stops": [
+        "#2f92d0",
+        "#2470a0",
+        "#184a69"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "c35a178be595a4d7e3c97484d240fb8a7a5a5f6ffab6f08a7dfc68fbd040e708"
+    },
+    {
+      "name": "Armenia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-am.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-am.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-am.png",
+      "family": "amber",
+      "stops": [
+        "#f7891b",
+        "#c96f16",
+        "#8a4c0f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a0c908223039f00a6295132e6c38cde6dc16c5d5aedec63f1443327c44d96500"
+    },
+    {
+      "name": "Aruba · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-aw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-aw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-aw.png",
+      "family": "blue",
+      "stops": [
+        "#1093d8",
+        "#0d71a6",
+        "#084b6e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "37ba1996fecb14630b7af1a89571d638a288ceb9da1a37e872f044d6a94f9c87"
+    },
+    {
+      "name": "Ascension Island · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-ac.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-ac.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-ac.png",
+      "family": "blue",
+      "stops": [
+        "#6f81f9",
+        "#455aea",
+        "#2e3c9a"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fdc184f59765935f1dfbfe8b4c8b757e3443bf5b0e52908b980cd4d86dc4aa9d"
+    },
+    {
+      "name": "Australia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-au.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-au.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-au.png",
+      "family": "blue",
+      "stops": [
+        "#5885fa",
+        "#3a64d1",
+        "#264289"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "260d0bd6ee0c2878da54634ad04b96cea28cfff12d3a598abf47767e7e60cb07"
+    },
+    {
+      "name": "Austria · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-at.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-at.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-at.png",
+      "family": "red",
+      "stops": [
+        "#fd4e60",
+        "#d82739",
+        "#a01d2b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "38bf7e1242f404ca8700cec1339c0cbc544368605c680835aebcc4e116dd5fda"
+    },
+    {
+      "name": "Azerbaijan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-az.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-az.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-az.png",
+      "family": "cyan",
+      "stops": [
+        "#049cc6",
+        "#037898",
+        "#025369"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6e22eccf9a26f1d9da825ceff533e900f8167694c466669fcbb5aa8e1464243e"
+    },
+    {
+      "name": "Bahamas · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bs.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bs.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bs.png",
+      "family": "cyan",
+      "stops": [
+        "#0598c4",
+        "#04789b",
+        "#036b8a"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "f9f115b38a4a4249e5c548a517c5aac74fed83f81c4a49b6a1d23f230caa8eb2"
+    },
+    {
+      "name": "Bahrain · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bh.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bh.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bh.png",
+      "family": "red",
+      "stops": [
+        "#fe434f",
+        "#d42e38",
+        "#bb2831"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "25a4a31cc4bb3c4f8264d8cdbac8865e6bb1c6f5c2b6325f5d7952c7014025f9"
+    },
+    {
+      "name": "Bangladesh · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bd.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bd.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bd.png",
+      "family": "cyan",
+      "stops": [
+        "#00a479",
+        "#007e5d",
+        "#005740"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "4ff01900873ec1134614a1d55fb1a681c7f997cd921d1482fd83bebf0d3d3390"
+    },
+    {
+      "name": "Barbados · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bb.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bb.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bb.png",
+      "family": "blue",
+      "stops": [
+        "#5185ff",
+        "#2760e6",
+        "#1a4098"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6249f7cc0e12c40f9429573053f80ad8d387a8d5cacc26d4c84e314c1701a0a8"
+    },
+    {
+      "name": "Basque Country · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es-pv.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-es-pv.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es-pv.png",
+      "family": "red",
+      "stops": [
+        "#fe503a",
+        "#d23420",
+        "#9c2718"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "da7ce22fc37539ae8a3b0b5e056c166dd89c323d9edf33a64ed71c83f730725e"
+    },
+    {
+      "name": "Belarus · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-by.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-by.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-by.png",
+      "family": "red",
+      "stops": [
+        "#ff4d52",
+        "#d62c30",
+        "#9f2024"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a56de320a4426eba47c087e51e60b75faf60880751909b8eaba10b8634e47b14"
+    },
+    {
+      "name": "Belgium · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-be.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-be.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-be.png",
+      "family": "amber",
+      "stops": [
+        "#da990b",
+        "#b07d09",
+        "#795606"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "10cd2b8f96b6e114846b89d18552710e5235025f19d9404a48700e1bab04d80b"
+    },
+    {
+      "name": "Belize · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bz.png",
+      "family": "blue",
+      "stops": [
+        "#258aff",
+        "#1369cc",
+        "#0d4687"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "2a8031ba959db50372f089b226169623f568f2ab84cbc349898d2d1d8710e7ff"
+    },
+    {
+      "name": "Benin · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bj.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bj.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bj.png",
+      "family": "green",
+      "stops": [
+        "#43a51c",
+        "#368516",
+        "#2a6711"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "ad5c1305c3066dccd6dda1f3b56e1d267c970c31421b3eb4808f43d0c79e6db9"
+    },
+    {
+      "name": "Bermuda · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bm.png",
+      "family": "red",
+      "stops": [
+        "#fe4353",
+        "#d92433",
+        "#bf1f2d"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "94d5e5845743de940ee1e39370e9fc0cbce8cd9dae40364cb8cbb6964a178bc1"
+    },
+    {
+      "name": "Bhutan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bt.png",
+      "family": "amber",
+      "stops": [
+        "#fe841d",
+        "#d16a12",
+        "#8f490c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "77a6ca5cc205a98f6324a0d538089219f764795b2bf44f932666d2a3c40d6e58"
+    },
+    {
+      "name": "Bolivia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bo.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bo.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bo.png",
+      "family": "red",
+      "stops": [
+        "#fd513c",
+        "#d13522",
+        "#9c2719"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "df01cc62bcdc97110f9c49ddbe4a90dea093e36080896b254793d63994e14b2b"
+    },
+    {
+      "name": "Bonaire Sint Eustatius and Saba · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bq.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bq.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bq.png",
+      "family": "red",
+      "stops": [
+        "#ff4249",
+        "#d62c33",
+        "#bc272c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "1ee56530e8824a089dd59071a9cf8da4977ea6753e6cde75bec30c297a3d2016"
+    },
+    {
+      "name": "Bosnia and Herzegovina · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ba.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ba.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ba.png",
+      "family": "blue",
+      "stops": [
+        "#7080f9",
+        "#4f5fd3",
+        "#343f8b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "2093eb042cd01e299fb1189f80e88e2c32ee8e0e1f7e498dc5c097ac36367c02"
+    },
+    {
+      "name": "Botswana · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bw.png",
+      "family": "cyan",
+      "stops": [
+        "#079bcc",
+        "#05779d",
+        "#04526c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "3adc13d0a992d4735aa275beb260bf67950698d89ebb77ee2e16c60ddfdbdf29"
+    },
+    {
+      "name": "Bouvet Island · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bv.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bv.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bv.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d43030",
+        "#9d2424"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "e4b7095b861414f0624eab4d0519d8fa509ad7268aabbccb15b2b75126f044ef"
+    },
+    {
+      "name": "Brazil · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-br.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-br.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-br.png",
+      "family": "green",
+      "stops": [
+        "#11a752",
+        "#0e8642",
+        "#0b6833"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "2c8c5d422cb970275a37751ce353588ca1e30664fdd8f525d0a32ae83cddbe56"
+    },
+    {
+      "name": "British Indian Ocean Territory · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-io.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-io.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-io.png",
+      "family": "blue",
+      "stops": [
+        "#6a7cf8",
+        "#4c5ed9",
+        "#4657c7"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "26835f99e7e4da56e890476aa30b67bb8740120428dd8ff69267b7f95d747fb8"
+    },
+    {
+      "name": "Brunei Darussalam · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bn.png",
+      "family": "amber",
+      "stops": [
+        "#de970b",
+        "#b47b09",
+        "#7c5406"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "c8ba58d92f94e232ca5c351982f45e4017fc8d144d11c2b9eff62d064e70c536"
+    },
+    {
+      "name": "Bulgaria · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bg.png",
+      "family": "cyan",
+      "stops": [
+        "#0fa37e",
+        "#0c7d61",
+        "#085642"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "5496b754980dc794a1c14d64720ba4137f19c32f135ed0d2afe1c1ed89fba5c1"
+    },
+    {
+      "name": "Burkina Faso · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bf.png",
+      "family": "green",
+      "stops": [
+        "#41a51a",
+        "#348515",
+        "#286710"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "cbd283100173efee249225852e7fcd50d3b9ddbaeded71464fc7843bd306ef04"
+    },
+    {
+      "name": "Burundi · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bi.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bi.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bi.png",
+      "family": "red",
+      "stops": [
+        "#fc4f5b",
+        "#d72835",
+        "#a01e27"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "e331fa05551560bd4934640976d9e15b04382a3489e01b1dbcf4cd8b0914be4c"
+    },
+    {
+      "name": "Cambodia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kh.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kh.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kh.png",
+      "family": "blue",
+      "stops": [
+        "#4f87fa",
+        "#3666c9",
+        "#244386"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "d732ee8ed11e681dd7e594148fae2b9ab8d39ed4ef64311adc5184b8dd43d07f"
+    },
+    {
+      "name": "Cameroon · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cm.png",
+      "family": "red",
+      "stops": [
+        "#fe4e51",
+        "#c93e40",
+        "#952e2f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b62e3ba5f261b42717510eae7e2a594431e664015fd447b75db6fd9061d12900"
+    },
+    {
+      "name": "Canada · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ca.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ca.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ca.png",
+      "family": "red",
+      "stops": [
+        "#fc5151",
+        "#dd1b1b",
+        "#a51414"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "cb6ce2984388e9ccc81eaa0ec404ed1f23a14df6415ebc561bbbeb0b7044cde9"
+    },
+    {
+      "name": "Canary Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ic.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ic.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ic.png",
+      "family": "blue",
+      "stops": [
+        "#058be9",
+        "#046eb8",
+        "#0365aa"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "59d76667d61fbddba5e525c813778071ee701e4b930067cc54c3a99039db6ed7"
+    },
+    {
+      "name": "Catalonia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es-ct.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-es-ct.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es-ct.png",
+      "family": "amber",
+      "stops": [
+        "#e1960c",
+        "#b77a0a",
+        "#7e5307"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "8c12ccf328ccb9e81cc3e3f7dfc4d5f0896795353b2cb9dfde59cac2a0428bdc"
+    },
+    {
+      "name": "Cayman Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ky.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ky.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ky.png",
+      "family": "blue",
+      "stops": [
+        "#6b7cf7",
+        "#4a5de0",
+        "#4555ce"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e9dbf8f30204da064eb10a818cc452822bb4e4d575a0bbd3664461bc2302c1d3"
+    },
+    {
+      "name": "Central African Republic · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cf.png",
+      "family": "blue",
+      "stops": [
+        "#378bf6",
+        "#2a6bbd",
+        "#1c467d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "dc82e1dc32dfa4fc6705f21b74b242b0b724a1ec26b3224dfb201d7a2679880a"
+    },
+    {
+      "name": "Chad · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-td.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-td.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-td.png",
+      "family": "blue",
+      "stops": [
+        "#5485ff",
+        "#4066c3",
+        "#2b4381"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "9c8aadcaabf0212c9b6228bc87f185002df1aceca11c89e58637d1303093f893"
+    },
+    {
+      "name": "Chile · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cl.png",
+      "family": "red",
+      "stops": [
+        "#fd4734",
+        "#d62d1c",
+        "#bc2819"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "553efd022dad28c80a38aa900e28042eacb828ee4050a993698a1a8629d42fd6"
+    },
+    {
+      "name": "China · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cn.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#d92525",
+        "#a21b1b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "041bc57405a35201888d3472d9601b74799cd1c8f704ce79da4c0fe54b97ce08"
+    },
+    {
+      "name": "Christmas Island · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cx.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cx.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cx.png",
+      "family": "blue",
+      "stops": [
+        "#5984fd",
+        "#3662da",
+        "#244190"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "978ff1eccd5199dcb79ec5a7edf15bb07b6ac74beea04ac5d3341cfa1fb0f33c"
+    },
+    {
+      "name": "Clipperton Island · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cp.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cp.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cp.png",
+      "family": "red",
+      "stops": [
+        "#fc5057",
+        "#d72931",
+        "#a01f24"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "ef7a17bfec1d3d269565726640a5717f3b6a7f6018965d9cc53dc24b7cac0a9a"
+    },
+    {
+      "name": "Cocos Keeling Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cc.png",
+      "family": "green",
+      "stops": [
+        "#08a509",
+        "#068807",
+        "#067606"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "780671a5c416b1d0d0de0d41b249ab67d364619e6f8bf7d309f1110ce4be778b"
+    },
+    {
+      "name": "Colombia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-co.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-co.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-co.png",
+      "family": "amber",
+      "stops": [
+        "#de9706",
+        "#b47b04",
+        "#7c5403"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "63269f067abd25003d72d73ab75e383d1e5d7a33f856df98c3cc498dac285892"
+    },
+    {
+      "name": "Comoros · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-km.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-km.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-km.png",
+      "family": "green",
+      "stops": [
+        "#19a347",
+        "#15863a",
+        "#127432"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "c062c321920a56fcf3ef68827c4a66ba5da8e6fd81baf654f8b6ac64ae11b07c"
+    },
+    {
+      "name": "Cook Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ck.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ck.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ck.png",
+      "family": "blue",
+      "stops": [
+        "#687bfe",
+        "#4a5dde",
+        "#4456cd"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "a8ecae51934e387f59f26e768d654c19684b19198c1fb53a47a5089e967e141a"
+    },
+    {
+      "name": "Costa Rica · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cr.png",
+      "family": "red",
+      "stops": [
+        "#fc5151",
+        "#d42f2f",
+        "#9e2323"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "f1e67088a28ef52f6c8d39193bf13a7d83bba5d59b1e2a62d69f93ca88404fe8"
+    },
+    {
+      "name": "Cote d Ivoire · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ci.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ci.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ci.png",
+      "family": "green",
+      "stops": [
+        "#11a758",
+        "#0d8647",
+        "#0a6837"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "3f9097abc6e2497fe7b1475243ab30ecc44f686a4e62d08e538cff180f1af53f"
+    },
+    {
+      "name": "Croatia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hr.png",
+      "family": "red",
+      "stops": [
+        "#ff4343",
+        "#d23232",
+        "#b92c2c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "7193e7c6e82ccf7cad15b16802a610c7e0c5087f758d202e59dfa120699bc6ec"
+    },
+    {
+      "name": "Cuba · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cu.png",
+      "family": "blue",
+      "stops": [
+        "#4882fa",
+        "#2963db",
+        "#265cca"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "fb7b830cefabd88146bb732c448abbae6ba1be3bb72a94fcb296cab5fa745d8a"
+    },
+    {
+      "name": "Curacao · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cw.png",
+      "family": "blue",
+      "stops": [
+        "#4981fe",
+        "#205fec",
+        "#1d58d9"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "66702494ae83d7e5421af6eb1c8d2649ac2d744317d30c0a5a54179c03b47e54"
+    },
+    {
+      "name": "Cyprus · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cy.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cy.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cy.png",
+      "family": "amber",
+      "stops": [
+        "#f5833d",
+        "#cb6d33",
+        "#b05e2c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "a68b15a6d1895af53784d23d599dcfee4937389e5e2a80bedce651ae1081c689"
+    },
+    {
+      "name": "Czech Republic · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cz.png",
+      "family": "red",
+      "stops": [
+        "#fe4e52",
+        "#db2226",
+        "#a21a1c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "e4db6ac1d673557376f30f22c991f35433cb9fd03effe0cd89b8fc61392fcb53"
+    },
+    {
+      "name": "Democratic Republic of the Congo · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cd.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cd.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cd.png",
+      "family": "blue",
+      "stops": [
+        "#1f8bfe",
+        "#136ac6",
+        "#0d4683"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0fd8b8ef31f841bd8615234f2cb9525a20dfc0a69350f0b22c2a6c0717a732cb"
+    },
+    {
+      "name": "Denmark · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-dk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dk.png",
+      "family": "red",
+      "stops": [
+        "#ff4155",
+        "#d82739",
+        "#bd2332"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "5edf87552f222fabcc56a56e0a531b19e1959ae7ccb269b9cd34352777b92639"
+    },
+    {
+      "name": "Diego Garcia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-dg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dg.png",
+      "family": "blue",
+      "stops": [
+        "#697bfd",
+        "#4b5ddd",
+        "#4556cb"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e88aed5d0f474cf96d6cf3c22423175a6a31e9e190a29c860c5ccbae14299504"
+    },
+    {
+      "name": "Djibouti · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dj.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-dj.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dj.png",
+      "family": "green",
+      "stops": [
+        "#23a727",
+        "#1c871f",
+        "#166818"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "ba4b50765af30c89e13ab7a8b5dae219e9acc80b8fc87ecf2e7105c3f6200eed"
+    },
+    {
+      "name": "Dominica · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-dm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-dm.png",
+      "family": "green",
+      "stops": [
+        "#19a80c",
+        "#148809",
+        "#0f6907"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "197215f5ef52b16fd1eb8c3c5956b4878df18ba1cd2ed51adc75e2bd3d42b522"
+    },
+    {
+      "name": "Dominican Republic · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-do.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-do.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-do.png",
+      "family": "red",
+      "stops": [
+        "#fc4f5b",
+        "#d72935",
+        "#a01e27"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b6962d229f8960d2c617d2a2eaea1d8b67f8e54415016c4a47afbe9562deaf65"
+    },
+    {
+      "name": "Ecuador · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ec.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ec.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ec.png",
+      "family": "amber",
+      "stops": [
+        "#d99405",
+        "#b47b04",
+        "#9c6a04"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "d2a2c262f17afd07e280a78906b21324502b9daaf8cde22d49df85307374ddca"
+    },
+    {
+      "name": "Egypt · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-eg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-eg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-eg.png",
+      "family": "red",
+      "stops": [
+        "#fc5151",
+        "#d92525",
+        "#a21c1c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a336461edda5a196551376da334da23d6e8566dbaeef090d81915ffb517d0828"
+    },
+    {
+      "name": "El Salvador · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sv.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sv.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sv.png",
+      "family": "blue",
+      "stops": [
+        "#3d88fe",
+        "#2b68c8",
+        "#1d4584"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "9d9b146e2670881c3a7df549e16e72bb803bb9e4701e98384621b8c7f7d9946a"
+    },
+    {
+      "name": "England · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-eng.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gb-eng.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-eng.png",
+      "family": "red",
+      "stops": [
+        "#fd4e57",
+        "#d52c35",
+        "#9e2128"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "5eb4cecf0ae7a3e8b7ff015e8bb089890a4f9f33e3ff253a740f79f563ca13d3"
+    },
+    {
+      "name": "Equatorial Guinea · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gq.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gq.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gq.png",
+      "family": "red",
+      "stops": [
+        "#fe4639",
+        "#d62c20",
+        "#bc271c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "1c34a41164288cc2586708f986e9376f4dae759fb253c1f2139c6f2cbe5ae03e"
+    },
+    {
+      "name": "Eritrea · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-er.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-er.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-er.png",
+      "family": "red",
+      "stops": [
+        "#ff415a",
+        "#d52c42",
+        "#bb263a"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "97482b0686f35e0504abab16d7cd8b8b6be5cdaf24036d542e3ee899231e9d88"
+    },
+    {
+      "name": "Estonia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ee.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ee.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ee.png",
+      "family": "blue",
+      "stops": [
+        "#1a8df3",
+        "#146dba",
+        "#0d487b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "dfaaf2d9daf673bebb180014cffaa3b427c7bd48c099dce54525e94eadae47af"
+    },
+    {
+      "name": "Eswatini · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sz.png",
+      "family": "blue",
+      "stops": [
+        "#4f86fe",
+        "#3264d4",
+        "#21428c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "af1ca85f75d94ec984000c51717d5be0e426a94a95ee841cfb0c6bc3305c4f34"
+    },
+    {
+      "name": "Ethiopia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-et.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-et.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-et.png",
+      "family": "red",
+      "stops": [
+        "#ff4e42",
+        "#d8281d",
+        "#a11e15"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "38a2f129fd0692063d2caebbcd34eb5bf2f849e58324dc07a2c644f342b02e88"
+    },
+    {
+      "name": "Falkland Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fk.png",
+      "family": "blue",
+      "stops": [
+        "#5d84fa",
+        "#3760df",
+        "#244093"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6ad43564f491a270e72b225d4e47c90204050e09ce12c42344d7284fa4b6e05c"
+    },
+    {
+      "name": "Faroe Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fo.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fo.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fo.png",
+      "family": "red",
+      "stops": [
+        "#fc4748",
+        "#d33132",
+        "#b92b2b"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "56cc8ab07abf24c07400df396898b4d5426f8e61c58215ceccb873fb94573d20"
+    },
+    {
+      "name": "Federated States of Micronesia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fm.png",
+      "family": "blue",
+      "stops": [
+        "#4a8ad6",
+        "#3b6ca9",
+        "#36649b"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "423a8c44800bc9fbec03656cc9b2af85644310980d2b5d8549805ea1b55350fa"
+    },
+    {
+      "name": "Fiji · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fj.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fj.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fj.png",
+      "family": "blue",
+      "stops": [
+        "#338dcf",
+        "#286fa4",
+        "#256796"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "43c6c330e15c91d11f1b2ec60ea2215bc2f8f92e2df5127e386f336b30f7a011"
+    },
+    {
+      "name": "Finland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fi.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fi.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fi.png",
+      "family": "cyan",
+      "stops": [
+        "#2299d4",
+        "#1b76a3",
+        "#125170"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "503ece8c85dd79cd2746fab74fd23ac773fcb4a874e237d5149b38d5b73c5ecb"
+    },
+    {
+      "name": "France · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fr.png",
+      "family": "blue",
+      "stops": [
+        "#218bfe",
+        "#156ac6",
+        "#0e4683"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "223e66484d9d9a08df889a3df400960fe6d9ec11eb61fb771c08adcbcf2db5bc"
+    },
+    {
+      "name": "French Guiana · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gf.png",
+      "family": "red",
+      "stops": [
+        "#fd4f56",
+        "#d82830",
+        "#a01e23"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "8bf62b5eb72e5656b6ae2061c08533a0a73b83fd34033a1f82c551ea75f01334"
+    },
+    {
+      "name": "French Polynesia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pf.png",
+      "family": "red",
+      "stops": [
+        "#fd4831",
+        "#d03723",
+        "#b7301f"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "f69f2daca1479ed2aa9242ea63cf4107c2335451a0456af407891f606f820809"
+    },
+    {
+      "name": "French Southern Territories · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tf.png",
+      "family": "blue",
+      "stops": [
+        "#5385fd",
+        "#3664d1",
+        "#23428b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "3de16398bc854a44bf3f323db32b60f5559eb77c09e43da0b65403f1291732e2"
+    },
+    {
+      "name": "Gabon · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ga.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ga.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ga.png",
+      "family": "green",
+      "stops": [
+        "#4ba427",
+        "#3c841f",
+        "#2e6618"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "63b422efa1d5399973ca931daae5ba78c5da9a02aafc4246709b546fbd52f72b"
+    },
+    {
+      "name": "Galicia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es-ga.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-es-ga.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es-ga.png",
+      "family": "cyan",
+      "stops": [
+        "#069bd0",
+        "#0577a0",
+        "#03526e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "481582816f9a348a6e50850ed19a34c59f14d8f5724fabd9527f136646917a0d"
+    },
+    {
+      "name": "Gambia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gm.png",
+      "family": "red",
+      "stops": [
+        "#fe4545",
+        "#d42f2f",
+        "#ba2a2a"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "6c67ed82147362ce1f6048da5c8fe4b4044dc01f4cb99042f74c7c4946e7c30f"
+    },
+    {
+      "name": "Georgia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ge.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ge.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ge.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#d82828",
+        "#a11d1d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "aecb71fdea81625a6f6437738b61f086eb83d986d3acdb5046640ecdeb348fa3"
+    },
+    {
+      "name": "Germany · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-de.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-de.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-de.png",
+      "family": "amber",
+      "stops": [
+        "#dd981e",
+        "#b37b18",
+        "#7b5511"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "be71abbb878a7371ff22e0316b525e3420cc6fec555fa0508260b9bba3f9e4ae"
+    },
+    {
+      "name": "Ghana · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gh.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gh.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gh.png",
+      "family": "green",
+      "stops": [
+        "#02a754",
+        "#028744",
+        "#016834"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "7a342f2ed0a3bb84365905866fbc09f220aa97f540e687e37c0cbd2e0d3f2e91"
+    },
+    {
+      "name": "Gibraltar · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gi.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gi.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gi.png",
+      "family": "red",
+      "stops": [
+        "#fe4e52",
+        "#d62c31",
+        "#9f2124"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "c5755e5c0fde65bbeac6307fa56a9759a75a841a1554da36f477d22d45f20076"
+    },
+    {
+      "name": "Greece · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gr.png",
+      "family": "blue",
+      "stops": [
+        "#1387fb",
+        "#0f6ac7",
+        "#0e62b6"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "6e7eefffc137260fdcbc78a3d13b287ac3c286b2d84163e560d66d3b8a79ff68"
+    },
+    {
+      "name": "Greenland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gl.png",
+      "family": "red",
+      "stops": [
+        "#fc4e65",
+        "#d42c43",
+        "#9e2132"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "cb218d961f2a3614eea738e203d4dd370922cec0e558920f5aceab9a011130f1"
+    },
+    {
+      "name": "Grenada · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gd.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gd.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gd.png",
+      "family": "red",
+      "stops": [
+        "#fd4452",
+        "#d42f3b",
+        "#ba2934"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "060340faa2c931d3e4367bf38ae6d805f42a619649254fd1f84b2b8fe1389cd7"
+    },
+    {
+      "name": "Guadeloupe · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gp.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gp.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gp.png",
+      "family": "red",
+      "stops": [
+        "#fd454c",
+        "#d72a32",
+        "#bd252c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "fc9f3bc5b48e43953783e0a9f26e1495c5ff4f9223dbb5242fc7a30d9ca8dbab"
+    },
+    {
+      "name": "Guam · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gu.png",
+      "family": "blue",
+      "stops": [
+        "#4987fc",
+        "#3467c6",
+        "#224483"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "22a362a6801c03def762f08175f901edfb8e5a05efa594cf1e6b0c4be04291ce"
+    },
+    {
+      "name": "Guatemala · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gt.png",
+      "family": "blue",
+      "stops": [
+        "#198df5",
+        "#136cbd",
+        "#0d487d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "dfd8e6630b52eea069f2214631e6593d122ce4be890d34accf0bd340901012f1"
+    },
+    {
+      "name": "Guernsey · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gg.png",
+      "family": "red",
+      "stops": [
+        "#fe4353",
+        "#d72937",
+        "#bd2430"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "56649b05f8349ad11d088e0ca2454f03350206df28466c23ca05736f7f64bf61"
+    },
+    {
+      "name": "Guinea · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gn.png",
+      "family": "red",
+      "stops": [
+        "#fd4e56",
+        "#c93e45",
+        "#952e33"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "709e4397d65e4d8500bcafa3628af9b38a532eb085f91e69e4854a696c3e0fcb"
+    },
+    {
+      "name": "Guinea Bissau · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gw.png",
+      "family": "green",
+      "stops": [
+        "#0aa751",
+        "#088741",
+        "#066832"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "29abb3b6deb855e2433a03a7ae2071938de07bd9fa382d3e33f8def15ad54b1e"
+    },
+    {
+      "name": "Guyana · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gy.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gy.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gy.png",
+      "family": "green",
+      "stops": [
+        "#38a608",
+        "#2d8607",
+        "#236805"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "408cdd7fb7827be1fa392a71c7782ee4b1456f43dae7d8160c180b1cf7cb481f"
+    },
+    {
+      "name": "Haiti · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ht.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ht.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ht.png",
+      "family": "blue",
+      "stops": [
+        "#5884fe",
+        "#3d64cf",
+        "#284288"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "f612f5cfc2c54044396ff3bc19a973ab60a5795ef4c79d48cc44eb557240fc3f"
+    },
+    {
+      "name": "Heard Island and McDonald Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hm.png",
+      "family": "blue",
+      "stops": [
+        "#6f80fd",
+        "#4b5dde",
+        "#323d93"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "59387134add4dc2dea77975b8d9cf79d2529d20eba415b1fc6571b3f34e6e2f0"
+    },
+    {
+      "name": "Holy See · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-va.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-va.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-va.png",
+      "family": "amber",
+      "stops": [
+        "#de970c",
+        "#b47b0a",
+        "#7c5407"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "510545695ca674b979f59c36fc4fe3aa70608bbd78e7500af71f3fb080234d7e"
+    },
+    {
+      "name": "Honduras · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hn.png",
+      "family": "cyan",
+      "stops": [
+        "#059dbd",
+        "#047992",
+        "#025364"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "abad4462c754d6799e40af9f61a84c74259185d10e9e1b74bd43c840d668f1ad"
+    },
+    {
+      "name": "Hong Kong · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hk.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d92727",
+        "#a11d1d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "29a8e97d1efe6ec7b43597b24f6836c54b4a9d7b31b8380e1caa5647a2e8fca9"
+    },
+    {
+      "name": "Hungary · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-hu.png",
+      "family": "red",
+      "stops": [
+        "#fa5622",
+        "#c6441b",
+        "#933214"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a1908844d4a288ca868444bac197ae6e8174388d24ba91069db623959dcc73a9"
+    },
+    {
+      "name": "Iceland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-is.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-is.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-is.png",
+      "family": "blue",
+      "stops": [
+        "#3f89fb",
+        "#2066d3",
+        "#15448c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "ae89e6d0f1c94cc7d442b55611b9026979a0eca8687cef8853511a313ff17ce2"
+    },
+    {
+      "name": "India · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-in.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-in.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-in.png",
+      "family": "amber",
+      "stops": [
+        "#fd851a",
+        "#d2690b",
+        "#914808"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "053d5038a13f020f6f0ea5da7045a7f2bc40b724c7dfc86c4bc4e316b3fd0b30"
+    },
+    {
+      "name": "Indonesia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-id.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-id.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-id.png",
+      "family": "red",
+      "stops": [
+        "#ff434a",
+        "#d23238",
+        "#b82c31"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "17feedd54152827294d67e42a3e9d33bc5b1afbd3d97f50ea67a6e6cd603ae0f"
+    },
+    {
+      "name": "Iran · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ir.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ir.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ir.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#da2424",
+        "#a21b1b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fc4226ed357e533d77bd27e2e4fd3563c0307c6ad17f72caef114a504004c4a4"
+    },
+    {
+      "name": "Iraq · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-iq.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-iq.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-iq.png",
+      "family": "red",
+      "stops": [
+        "#ff4c57",
+        "#d42f3a",
+        "#9d232b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "11beac4e4a0c42a0732df66dc3b5c40a3bc52e79ce8fa7d9f36a770b91aebe54"
+    },
+    {
+      "name": "Ireland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ie.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ie.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ie.png",
+      "family": "green",
+      "stops": [
+        "#0fa65a",
+        "#0c8649",
+        "#096838"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "e00322f482bdfbf9a0c0b302c6f89c014ac94241a62cf20e3066a04cc43bce62"
+    },
+    {
+      "name": "Isle of Man · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-im.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-im.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-im.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#d72a2a",
+        "#a01f1f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b786aaa55204a801b8704e23b5db18129e266d08a1da9845de368b7490035839"
+    },
+    {
+      "name": "Israel · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-il.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-il.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-il.png",
+      "family": "blue",
+      "stops": [
+        "#4083fd",
+        "#2f66cd",
+        "#2b5fbd"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "faff87cecb0e87f21365b5d0dc7775b77767992dcda5c7b7394416caf5255b92"
+    },
+    {
+      "name": "Italy · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-it.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-it.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-it.png",
+      "family": "green",
+      "stops": [
+        "#0aa354",
+        "#088645",
+        "#07743c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e1e8da873ead4d30bb6b0d6f70af670144d3fa10c8f778f7a2af84addc7d7da6"
+    },
+    {
+      "name": "Jamaica · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-jm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jm.png",
+      "family": "green",
+      "stops": [
+        "#38a464",
+        "#2d8450",
+        "#23663e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "c320c7d1230e78e562faea626a6fc8f6e983d10986ab52059e1ab0fe7b926183"
+    },
+    {
+      "name": "Japan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jp.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-jp.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jp.png",
+      "family": "red",
+      "stops": [
+        "#fe4444",
+        "#d52e2e",
+        "#bb2929"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "3f7f3f842f9fcdedc1903489e13263c0c0598bd4988cc41c26ffaf90fb798b26"
+    },
+    {
+      "name": "Jersey · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-je.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-je.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-je.png",
+      "family": "red",
+      "stops": [
+        "#fc4f5c",
+        "#d2323e",
+        "#9c252e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "20e2b29040d951c03a327bb886d0cb1ce30e923783f1fb2368310d61b4d68760"
+    },
+    {
+      "name": "Jordan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jo.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-jo.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jo.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d72b2b",
+        "#9f2020"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "e15522299e30c951cec17326e794333d75b81342ed0e7911dd0ffe3932172493"
+    },
+    {
+      "name": "Kazakhstan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kz.png",
+      "family": "cyan",
+      "stops": [
+        "#0099dd",
+        "#0075aa",
+        "#005175"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6567dcaa413a4c9ed69aaa0f83c31ae1e9ef15d836554e9ba1d007ced1c8e962"
+    },
+    {
+      "name": "Kenya · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ke.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ke.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ke.png",
+      "family": "red",
+      "stops": [
+        "#fd4f4f",
+        "#d82828",
+        "#a11e1e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "358195ba4cf6ca94ff3dc5af93d339bb1eae74db145bbc47038773610206b007"
+    },
+    {
+      "name": "Kiribati · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ki.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ki.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ki.png",
+      "family": "red",
+      "stops": [
+        "#fe472e",
+        "#d13621",
+        "#b82f1d"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "f61778080dbedad598284bc500b3208db58ed4b002b02bc5dda4adf8cbc2d5e0"
+    },
+    {
+      "name": "Korea · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kr.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d43030",
+        "#9d2424"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a4e8e61a23f2891a23673f39102e451b5331fafcb5f243ff1e7b1c6c09a1f942"
+    },
+    {
+      "name": "Kosovo · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-xk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-xk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-xk.png",
+      "family": "blue",
+      "stops": [
+        "#4b86fe",
+        "#2e65d2",
+        "#1e438b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "f21ddf6a7bea44278ae98d7867c3d018328aabb1892f100eda8fbbe30fda74d0"
+    },
+    {
+      "name": "Kuwait · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kw.png",
+      "family": "red",
+      "stops": [
+        "#ff4c59",
+        "#d62b37",
+        "#9f2029"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0c5627e110c42ed65745b369fb0231ee9ca664455c670138cfb55f09f984121d"
+    },
+    {
+      "name": "Kyrgyzstan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kg.png",
+      "family": "red",
+      "stops": [
+        "#fc5151",
+        "#d72a2a",
+        "#a01f1f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fb46eb0eaacbd782b3792d46a5216319dd8c31de99dfb2bfe5b5ad5b5cc55ead"
+    },
+    {
+      "name": "Latvia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lv.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lv.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lv.png",
+      "family": "red",
+      "stops": [
+        "#ff4d52",
+        "#db2126",
+        "#a3191c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b45713905f1d35fbba0ad5edbd205e8cb841cf0e378e2c616061683095b76633"
+    },
+    {
+      "name": "Lebanon · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lb.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lb.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lb.png",
+      "family": "red",
+      "stops": [
+        "#ff4d51",
+        "#d33034",
+        "#9d2427"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "8fbba6d737215add137f7cde54003653799b9fa6f8e4c73c5b91d036e65facbb"
+    },
+    {
+      "name": "Lesotho · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ls.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ls.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ls.png",
+      "family": "blue",
+      "stops": [
+        "#5a85f9",
+        "#3f65cb",
+        "#2a4286"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "f49d2dc4c85e1525f4e2b08d32a1d54f4df3cddb52f5d2ed97cdfc6e89ce9aca"
+    },
+    {
+      "name": "Liberia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lr.png",
+      "family": "red",
+      "stops": [
+        "#fd4f4f",
+        "#da2424",
+        "#a21b1b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "d93e2b88af758cfde8ec7138ce777a650f559fd9d1ab28f2821776100d76a452"
+    },
+    {
+      "name": "Libya · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ly.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ly.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ly.png",
+      "family": "blue",
+      "stops": [
+        "#747ffa",
+        "#515cdd",
+        "#363d92"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6b8af01def2f379c1966177bbd52e4716441170491d87331f7920b370f4e3e38"
+    },
+    {
+      "name": "Liechtenstein · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-li.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-li.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-li.png",
+      "family": "red",
+      "stops": [
+        "#fc4f5b",
+        "#d92430",
+        "#a21b23"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "5fcbe938791d99c9578c21e16d147d0ddbbed36367349fbafcd63d0b3c454867"
+    },
+    {
+      "name": "Lithuania · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lt.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4f",
+        "#d82728",
+        "#a11d1e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "06bde4d4044e23a8faeb9e8ae71626eeb8c839d34fff7a0e0606375df130f5a9"
+    },
+    {
+      "name": "Luxembourg · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lu.png",
+      "family": "red",
+      "stops": [
+        "#fb5159",
+        "#d1333b",
+        "#9b262c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "47daae332df360a7423744bb5dc72b85f5855ddf8acaedc71f22083a9926a9e5"
+    },
+    {
+      "name": "Macao · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mo.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mo.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mo.png",
+      "family": "cyan",
+      "stops": [
+        "#1fa289",
+        "#177c69",
+        "#105649"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fac9c641cd6c2cea5ad5441bc8a479829fbf38d952fa69f8c86eece094fc3b24"
+    },
+    {
+      "name": "Madagascar · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mg.png",
+      "family": "red",
+      "stops": [
+        "#fe5040",
+        "#d23426",
+        "#9c261c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "09728787d7c71de491b201abda07ad8ab5765e7b8286fe21d2932016ebc9f139"
+    },
+    {
+      "name": "Malawi · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mw.png",
+      "family": "red",
+      "stops": [
+        "#fd5043",
+        "#d52f23",
+        "#9e231a"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0bd7a66b9bc4efa748e8efca79cf251d7d8d704159ba3b39d347f6729f97be1d"
+    },
+    {
+      "name": "Malaysia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-my.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-my.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-my.png",
+      "family": "red",
+      "stops": [
+        "#c77373",
+        "#a25d5d",
+        "#8e5151"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "a2923ed39572ffa53225ad0429dddf27530a4c22da795c4e7586c4274c3b640b"
+    },
+    {
+      "name": "Maldives · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mv.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mv.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mv.png",
+      "family": "red",
+      "stops": [
+        "#ff4158",
+        "#d7273c",
+        "#bd2235"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "36ac524fe5f825431e8e28a9d484ffb0948c85f972cbe30924c280007824cc21"
+    },
+    {
+      "name": "Mali · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ml.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ml.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ml.png",
+      "family": "green",
+      "stops": [
+        "#36a461",
+        "#2c844e",
+        "#22663c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0246d6e1c9db6889b63f37d84d484c3005cf10971ad5cc7db0c432645cd99653"
+    },
+    {
+      "name": "Malta · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mt.png",
+      "family": "red",
+      "stops": [
+        "#fe4d5b",
+        "#d2313d",
+        "#9c242d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "bdcfc4251d20c4fa2bf2e1ef35d5d2c55d65b1f92b0ff296a11190e8740dcd3f"
+    },
+    {
+      "name": "Martinique · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mq.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mq.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mq.png",
+      "family": "green",
+      "stops": [
+        "#14a662",
+        "#10864f",
+        "#0c673d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "ea29be09c93823663ff403b76e7df0abdeb99ac61fa622e4652205e636f0e895"
+    },
+    {
+      "name": "Mauritania · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mr.png",
+      "family": "green",
+      "stops": [
+        "#00a754",
+        "#008744",
+        "#006834"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "581cffc1ae2843c47968aab1ce8cc3af2dd35be74228de2922aacc54361e835d"
+    },
+    {
+      "name": "Mauritius · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mu.png",
+      "family": "blue",
+      "stops": [
+        "#5a7efe",
+        "#3d60dc",
+        "#3959cb"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "04d38ab4915f23cb122d7a44eae2c79963daa6a2cbe3d836cef4bd1e7b5dea21"
+    },
+    {
+      "name": "Mayotte · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-yt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-yt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-yt.png",
+      "family": "red",
+      "stops": [
+        "#fc5057",
+        "#d72931",
+        "#a01f24"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "d46f9be5548de6e35f7f4dd90037cb647a1cf72386b5ec83da5e62632d499a92"
+    },
+    {
+      "name": "Mexico · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mx.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mx.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mx.png",
+      "family": "red",
+      "stops": [
+        "#fc4f5a",
+        "#d72833",
+        "#a01e26"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a546c94f976ccd11317ba70914fae0d39d160f655912b6befc5193192191e081"
+    },
+    {
+      "name": "Moldova · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-md.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-md.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-md.png",
+      "family": "blue",
+      "stops": [
+        "#4788fb",
+        "#2b66cf",
+        "#1d4489"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "00748b153ff32e7fb208883b2faab1d62da5443e96662579b4e452c44bd6e85a"
+    },
+    {
+      "name": "Monaco · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mc.png",
+      "family": "red",
+      "stops": [
+        "#fb505b",
+        "#d42e39",
+        "#9e222b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6a717a335f1e5276180f1bb779c43808de9b79e8ecdc6001cf08e568ba7f2713"
+    },
+    {
+      "name": "Mongolia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mn.png",
+      "family": "red",
+      "stops": [
+        "#ff4c57",
+        "#d0343d",
+        "#9b262d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "1edec4934dd897cec9b704153351a736a5f61422ce8daf11a54a2974ee3ed34a"
+    },
+    {
+      "name": "Montenegro · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-me.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-me.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-me.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#d82728",
+        "#a11d1e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "11029c79db90b4bffc6b8e50752b5ba5fd283302a405d8431b5b685f3af4acdd"
+    },
+    {
+      "name": "Montserrat · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ms.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ms.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ms.png",
+      "family": "blue",
+      "stops": [
+        "#5e84f9",
+        "#345fe4",
+        "#233f97"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fec24dfd977c24f54799bfc7450f0eee5c61607aae5ec3d8c6a5dc17160b3b73"
+    },
+    {
+      "name": "Morocco · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ma.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ma.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ma.png",
+      "family": "red",
+      "stops": [
+        "#ff4344",
+        "#d52d2e",
+        "#bb2828"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e39f81a376f328e8f6c6b2e37396ba7c04efe58a50516d61ddd3d8165941f8f9"
+    },
+    {
+      "name": "Mozambique · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mz.png",
+      "family": "green",
+      "stops": [
+        "#33a461",
+        "#29844d",
+        "#1f663c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "75a906aa0b1ae961750bca145a96dda4828a7b39fb0f5953d16893a661a07288"
+    },
+    {
+      "name": "Myanmar · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mm.png",
+      "family": "red",
+      "stops": [
+        "#fe4d58",
+        "#d52c36",
+        "#9e2128"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "203619da610708614bcc45fd6a8da57f35b344ccbb0aadb94f3f8fb413d9b485"
+    },
+    {
+      "name": "Namibia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-na.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-na.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-na.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d43030",
+        "#9d2424"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "29e4ef3ad58dcb9a03c6f74429cbc58846cf922a4397f1b0dcf69a3a7294905d"
+    },
+    {
+      "name": "Nauru · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nr.png",
+      "family": "blue",
+      "stops": [
+        "#4c87fb",
+        "#2c64d6",
+        "#1d428e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "f634e946ba59820879a93afafc189a0b6e7bd906ec1713816cb9013db74255f6"
+    },
+    {
+      "name": "Nepal · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-np.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-np.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-np.png",
+      "family": "red",
+      "stops": [
+        "#fb5252",
+        "#db2121",
+        "#a31818"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b6278068a5d8ab62cc8c85f2046ee5cfb3ead5c46a4ab93fcaf01d619f3e2566"
+    },
+    {
+      "name": "Netherlands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nl.png",
+      "family": "blue",
+      "stops": [
+        "#4688fb",
+        "#2665d5",
+        "#19438c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "09a0e9d6c57265bafe9cf92ae3e9baa6de0c4a0e6e8cc2935c6b6ed4364106e1"
+    },
+    {
+      "name": "New Caledonia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nc.png",
+      "family": "blue",
+      "stops": [
+        "#128aea",
+        "#0e6db9",
+        "#0d65ab"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "5823a093754ca8c4ef3bfc72f021c84ed055365a8b3eefd14e85dcc3b494f5f2"
+    },
+    {
+      "name": "New Zealand · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nz.png",
+      "family": "blue",
+      "stops": [
+        "#5481f9",
+        "#3c64d0",
+        "#375cbf"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "bf76abd3feb503a64f85abd1cfef593b7e4257d276eab7c1f11d4aa35c9827c8"
+    },
+    {
+      "name": "Nicaragua · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ni.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ni.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ni.png",
+      "family": "blue",
+      "stops": [
+        "#188bfd",
+        "#0e6bc6",
+        "#094783"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "1216ef5eac52bb86c5b9fa69924ed285b1fa5c101b481ea0599725c24bc0e8bc"
+    },
+    {
+      "name": "Niger · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ne.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ne.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ne.png",
+      "family": "amber",
+      "stops": [
+        "#fb861c",
+        "#cc6d16",
+        "#8c4b0f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "1558e1109f545579474348149cec7ff7fa01c89d37466c2b14ef3186f3b1a7b0"
+    },
+    {
+      "name": "Nigeria · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ng.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ng.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ng.png",
+      "family": "green",
+      "stops": [
+        "#0ea571",
+        "#0b855b",
+        "#096747"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "39dfffd89ad88566b7850cc4c79fd58974eb4567e643b1e271351c80fe5e69f7"
+    },
+    {
+      "name": "Niue · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nu.png",
+      "family": "amber",
+      "stops": [
+        "#e09605",
+        "#b67a04",
+        "#7d5403"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "8fa387b85b5d570022e687ece446cef83a998e94880d768376d575e3ecf34000"
+    },
+    {
+      "name": "Norfolk Island · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nf.png",
+      "family": "green",
+      "stops": [
+        "#23a812",
+        "#1c870e",
+        "#16690b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0e98b7d5bbe75998664986f4fc2de9928d47bf8bc011576c8f4cfc1776ed92f4"
+    },
+    {
+      "name": "North Korea · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kp.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kp.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kp.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#d92727",
+        "#a11d1d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "756e0a29afcf1f5b30322b93cf96b6ce40dc2ca3c1283daa9f17924f0e5c0ded"
+    },
+    {
+      "name": "North Macedonia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mk.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#d82828",
+        "#a11e1e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "66b682457ed9a29c90921c1f8bdb5dfb5c944794f048fa3d172d07209434ef92"
+    },
+    {
+      "name": "Northern Ireland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-nir.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gb-nir.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-nir.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#d92727",
+        "#a11d1d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fdc112b3f0715d4c22038ccbe56a4dc238b627f72d7053eb4763cb2a8c93c94b"
+    },
+    {
+      "name": "Northern Mariana Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mp.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mp.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mp.png",
+      "family": "blue",
+      "stops": [
+        "#0788f8",
+        "#056bc4",
+        "#0563b5"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "d0f7e4046382dc9f8c5d86991ede6e477aacb857b338a9c3cce46dcf9ad02db6"
+    },
+    {
+      "name": "Norway · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-no.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-no.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-no.png",
+      "family": "red",
+      "stops": [
+        "#fd4450",
+        "#db202b",
+        "#c11c26"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "8c5d9800eb2e3db3d64c859724f651f4532e5498f46c92a6399f2faa3b28b6b1"
+    },
+    {
+      "name": "Oman · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-om.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-om.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-om.png",
+      "family": "red",
+      "stops": [
+        "#ff4e48",
+        "#d62d27",
+        "#9e221d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "4f564ec1989b4eb5de84f036ed02d0ab5208b112d280cab4f8a52091ac9e2841"
+    },
+    {
+      "name": "Pakistan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pk.png",
+      "family": "green",
+      "stops": [
+        "#07a815",
+        "#068811",
+        "#05690d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "7862ea0a47de30d1829413a6f287a410cb68cfbf7e005173337a5a4c9de1ce26"
+    },
+    {
+      "name": "Palau · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pw.png",
+      "family": "cyan",
+      "stops": [
+        "#1195d1",
+        "#0d76a5",
+        "#0c6992"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "02b20204d1da9705caf1554517994d9b65c030b22b5adabd09892fc5459f6a16"
+    },
+    {
+      "name": "Panama · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pa.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pa.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pa.png",
+      "family": "blue",
+      "stops": [
+        "#6e80fd",
+        "#5060cf",
+        "#353f89"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "311d1df287a59c293770ff6d244e8a15ef37571fb038ffad017c61ba182fc610"
+    },
+    {
+      "name": "Papua New Guinea · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pg.png",
+      "family": "red",
+      "stops": [
+        "#fd4646",
+        "#d43030",
+        "#ba2a2a"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "a91a7edb63cd3caf21a29ee255888b3730b11c32bb31063bc9678f3e54e09735"
+    },
+    {
+      "name": "Paraguay · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-py.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-py.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-py.png",
+      "family": "red",
+      "stops": [
+        "#fd513c",
+        "#d13522",
+        "#9b2819"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "354faf09a9db5762477e867032b92016912260a8a5a70a67143085dc10ceb96b"
+    },
+    {
+      "name": "Peru · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pe.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pe.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pe.png",
+      "family": "red",
+      "stops": [
+        "#fd4e59",
+        "#d52d37",
+        "#9e2129"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "9c6f56d0cc803ba9aa3b7359759be74ce9c3a6c45aca4ea439db8b0cd6d34ed2"
+    },
+    {
+      "name": "Philippines · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ph.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ph.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ph.png",
+      "family": "blue",
+      "stops": [
+        "#258be1",
+        "#1d6eb1",
+        "#1b65a4"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "27a7b8a24428f4bae1ea774a584d93b48ee7c531ed542988398ad71f7927b98c"
+    },
+    {
+      "name": "Pitcairn · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pn.png",
+      "family": "blue",
+      "stops": [
+        "#5480fb",
+        "#3c63d2",
+        "#375cc2"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "b105face3e2dc5c7c14c6e854190a94714bbfa22e26895c7dd920882425369e5"
+    },
+    {
+      "name": "Poland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pl.png",
+      "family": "red",
+      "stops": [
+        "#fc4e65",
+        "#d42c43",
+        "#9e2131"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "3410c151f78d50a9add1146ac29083f540d3f66b2153a68e4863d97aa01f3eb0"
+    },
+    {
+      "name": "Portugal · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pt.png",
+      "family": "red",
+      "stops": [
+        "#fe4444",
+        "#d52e2e",
+        "#bb2828"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "9c71a387082d95fcb6b222f5e5ed19eaada82f62f872e3a930c756972cb2c971"
+    },
+    {
+      "name": "Puerto Rico · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pr.png",
+      "family": "red",
+      "stops": [
+        "#ff4343",
+        "#d23232",
+        "#b92c2c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e3ba775a2a7b45d3d166a42cd6ba510509ac476c7fc76ddce5cba2d3798c559f"
+    },
+    {
+      "name": "Qatar · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-qa.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-qa.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-qa.png",
+      "family": "red",
+      "stops": [
+        "#ff4a66",
+        "#d62944",
+        "#9f1e32"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6f47dc5393d1c8bf351e91c4b2010378a293da5f0b3327821773d9b4be173af5"
+    },
+    {
+      "name": "Republic of the Congo · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cg.png",
+      "family": "green",
+      "stops": [
+        "#38a461",
+        "#2d844e",
+        "#23663c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "c94b06d4f3d0603c5a05564b90fbf8ab10a349e0a37af7a65ad9c367027dd369"
+    },
+    {
+      "name": "Reunion · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-re.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-re.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-re.png",
+      "family": "red",
+      "stops": [
+        "#fe4d55",
+        "#d8272f",
+        "#a11d23"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "7c5b89db98066027fcee05d2c66115ebc11cea756da13dc97aa18a4e336f8fc3"
+    },
+    {
+      "name": "Romania · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ro.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ro.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ro.png",
+      "family": "blue",
+      "stops": [
+        "#3b89fa",
+        "#2d69c1",
+        "#1e467f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "37d632c1a27aaabbba14898a5bcd791670d9a1c88602281467a79549a534c6e5"
+    },
+    {
+      "name": "Russia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ru.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ru.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ru.png",
+      "family": "blue",
+      "stops": [
+        "#5485fe",
+        "#3262db",
+        "#214190"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a76751cc30ed949f174d5dcbc5848463dfa785fe05446d77942607ac900c9019"
+    },
+    {
+      "name": "Rwanda · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-rw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-rw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-rw.png",
+      "family": "cyan",
+      "stops": [
+        "#0799dd",
+        "#0675a9",
+        "#045175"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "433a33b8913b013b3826243907d375d1950d0f46db7b7c5c006a555984f2aea3"
+    },
+    {
+      "name": "Saint Barthelemy · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bl.png",
+      "family": "red",
+      "stops": [
+        "#fd4e56",
+        "#d82730",
+        "#a11d24"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fe658ffb2e1cbd96f582f15a40b69cf132681f839480c9c3fadb01ea9a136a9d"
+    },
+    {
+      "name": "Saint Helena · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-hl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-hl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-hl.png",
+      "family": "blue",
+      "stops": [
+        "#6f80fa",
+        "#495ce3",
+        "#303d96"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "fc8e5de23a3b2d89d86e93c1d77a417a0f4c3ac397944c33e78bbdff7af24e85"
+    },
+    {
+      "name": "Saint Helena Ascension and Tristan da Cunha · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh.png",
+      "family": "red",
+      "stops": [
+        "#fe4c5f",
+        "#d52b3d",
+        "#9f202d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "cfaa342a80be3dfeba22adaa2a8230a9822e2c38e9c68642e2bf9d0986d7738c"
+    },
+    {
+      "name": "Saint Kitts and Nevis · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-kn.png",
+      "family": "red",
+      "stops": [
+        "#fe4545",
+        "#d72a2a",
+        "#bd2525"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "f5681f944d032bf7c8540bbcd3b7432fd0f237b5be680c32f263bc625a0f6af2"
+    },
+    {
+      "name": "Saint Lucia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lc.png",
+      "family": "cyan",
+      "stops": [
+        "#2099d5",
+        "#1975a4",
+        "#115170"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "93f703de395b40a64697b967c09b2e67964c6c9a06117a3ac73fc0136b5fc27c"
+    },
+    {
+      "name": "Saint Martin · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mf.png",
+      "family": "red",
+      "stops": [
+        "#ff4c54",
+        "#d9262e",
+        "#a11c22"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "62794681ff9d3839fd4413023993601eb8e3c4700cd7deaa6794737cf0081389"
+    },
+    {
+      "name": "Saint Pierre and Miquelon · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pm.png",
+      "family": "red",
+      "stops": [
+        "#fe4e55",
+        "#d8272e",
+        "#a11d23"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b570900741fa5d52ac9b44efa6aaa791094549feebf3e5636942a2422990a50a"
+    },
+    {
+      "name": "Saint Vincent and the Grenadines · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vc.png",
+      "family": "green",
+      "stops": [
+        "#3ca059",
+        "#318449",
+        "#2b723f"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "8b6ed54cbcd32f095a03dcc7f09b18589090801b1948d84cfbe76457f85f4c40"
+    },
+    {
+      "name": "Samoa · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ws.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ws.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ws.png",
+      "family": "red",
+      "stops": [
+        "#ff4c57",
+        "#d62a35",
+        "#9f1f28"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "56b75ac3817f4f16048246593fda1057ca6d811386be18558e688c252ea5bb5c"
+    },
+    {
+      "name": "San Marino · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sm.png",
+      "family": "blue",
+      "stops": [
+        "#0c90ea",
+        "#096eb4",
+        "#064976"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "f7d93aca920ecc0a585e047d42f7b71c2047b0e79cbb4fe535d525ccaae5dec8"
+    },
+    {
+      "name": "Sao Tome and Principe · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-st.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-st.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-st.png",
+      "family": "green",
+      "stops": [
+        "#39a05b",
+        "#2f844b",
+        "#287241"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "03eef25d549fa2498399f1dffc5ee360f923e08b0bd5b7389febe27d3122edb2"
+    },
+    {
+      "name": "Saudi Arabia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sa.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sa.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sa.png",
+      "family": "green",
+      "stops": [
+        "#0ca756",
+        "#0a8645",
+        "#086835"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "46f53025a42d98afad79ef40bdf38b4152f45f70a07ec193d458a5b69d13edcc"
+    },
+    {
+      "name": "Scotland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-sct.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gb-sct.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-sct.png",
+      "family": "blue",
+      "stops": [
+        "#108bfe",
+        "#0c6bc3",
+        "#084780"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "7c507ae8f66ceb36c863874e62a6abc41c52fba16356bdc98480e5ec1508ac68"
+    },
+    {
+      "name": "Senegal · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sn.png",
+      "family": "green",
+      "stops": [
+        "#07a754",
+        "#068644",
+        "#056835"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "8ba4fa0edb991169241c53dea4cc870f3f9dcbd0da457ef449e883f9054ce36a"
+    },
+    {
+      "name": "Serbia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-rs.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-rs.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-rs.png",
+      "family": "red",
+      "stops": [
+        "#fb5155",
+        "#d42f33",
+        "#9d2326"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "61c1d9e50732d4e195f4709e9efe5b138efa653c448c4d09a2bd3fde5097e81d"
+    },
+    {
+      "name": "Seychelles · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sc.png",
+      "family": "red",
+      "stops": [
+        "#fd4647",
+        "#d43031",
+        "#ba2a2b"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "8d9931cf992a4105ff7362058de46686526aee99ac368fc1219f39db841b7e1d"
+    },
+    {
+      "name": "Sierra Leone · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sl.png",
+      "family": "green",
+      "stops": [
+        "#2ea638",
+        "#25862d",
+        "#1d6823"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "31b57c36ce90e162a83473d9f0bc127c4425a031687e21c1ea2d1e5a6640cfdb"
+    },
+    {
+      "name": "Singapore · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sg.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d43030",
+        "#9d2424"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "3f8f3b1234c7d0000592e4b941ce256b57adb82d7e866a363e814f7677782016"
+    },
+    {
+      "name": "Sint Maarten · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sx.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sx.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sx.png",
+      "family": "red",
+      "stops": [
+        "#fd4f57",
+        "#d23239",
+        "#9c252a"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "2cad468b85a2b51ae9ccd6bed5f8bd8af567e2185ef353b41def1ad23937779c"
+    },
+    {
+      "name": "Slovakia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sk.png",
+      "family": "red",
+      "stops": [
+        "#fe4e54",
+        "#d8272d",
+        "#a11d21"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "1078f3628bb674d884663e0fe4b349a4bc26bf7c7d781faa98d0237ac8a18026"
+    },
+    {
+      "name": "Slovenia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-si.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-si.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-si.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#da2424",
+        "#a21b1b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "325bbe84c9b857154d2fbabe93b25afe210641e220825834a67343e507462808"
+    },
+    {
+      "name": "Solomon Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sb.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sb.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sb.png",
+      "family": "blue",
+      "stops": [
+        "#6b7cf8",
+        "#505fd2",
+        "#4958c1"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "944f4c12d0c009d64a450c1347e12901853038f7524b2cfa599b8d3f9b29e9aa"
+    },
+    {
+      "name": "Somalia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-so.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-so.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-so.png",
+      "family": "blue",
+      "stops": [
+        "#1d89f0",
+        "#176cbd",
+        "#1564af"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "4c8ac2b71eb742346199331bdf16412619f9b5dea1c1d8d30c223093cdab8164"
+    },
+    {
+      "name": "South Africa · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-za.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-za.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-za.png",
+      "family": "green",
+      "stops": [
+        "#02a663",
+        "#028650",
+        "#02683e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "18fa4ca5dd48a5c68d01eaabc23ca3e8606017d889aeb84012be2abf3b93cc4e"
+    },
+    {
+      "name": "South Georgia and the South Sandwich Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gs.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gs.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gs.png",
+      "family": "blue",
+      "stops": [
+        "#697bfd",
+        "#4e5fd6",
+        "#4857c5"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "b630ea507e921ad617bc081f7a351b829b62d1d988bb54a879642c609acd80f7"
+    },
+    {
+      "name": "South Sudan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ss.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ss.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ss.png",
+      "family": "blue",
+      "stops": [
+        "#4388fa",
+        "#2867cd",
+        "#1a4487"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0415f76ba0da55d91b83819997889a82dce9e32ac93f84a1f6f4b0073e5a0de6"
+    },
+    {
+      "name": "Spain · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-es.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-es.png",
+      "family": "red",
+      "stops": [
+        "#fd4646",
+        "#d03535",
+        "#b72e2e"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "d10c41823bf5afc76e72269f5cdacd7571def2c2ccc0ac4fb469e8903a610630"
+    },
+    {
+      "name": "Sri Lanka · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-lk.png",
+      "family": "red",
+      "stops": [
+        "#fe4d55",
+        "#da222a",
+        "#a3191f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "10ed612b1ad202a03f586ad641afe5308830ff39b1d595095b6a5b1a01d46acf"
+    },
+    {
+      "name": "State of Palestine · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ps.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ps.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ps.png",
+      "family": "red",
+      "stops": [
+        "#fe4d54",
+        "#d33137",
+        "#9d2429"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "4fe5e405baf3680919d9c8ac11b03ff0eb782d985ac8a547712a40f4bd57fc1e"
+    },
+    {
+      "name": "Sudan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sd.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sd.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sd.png",
+      "family": "red",
+      "stops": [
+        "#ff4d4d",
+        "#d43030",
+        "#9d2424"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "13200aeec911f2662b35b89399ce123f21a4aad7ae7b877718e20a013924dd6f"
+    },
+    {
+      "name": "Suriname · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sr.png",
+      "family": "red",
+      "stops": [
+        "#fe4c63",
+        "#d52b41",
+        "#9e2030"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "17ff7a78d5ef3927b1cdb59105c72448d1493199d050b6b9a8d6935e296234a7"
+    },
+    {
+      "name": "Svalbard and Jan Mayen · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sj.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sj.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sj.png",
+      "family": "red",
+      "stops": [
+        "#fd4548",
+        "#d13436",
+        "#b72e2f"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "2c9c92faab80232e06b87302cf1a23709161e02c50d1e6da0fe3f2e009efbc61"
+    },
+    {
+      "name": "Sweden · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-se.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-se.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-se.png",
+      "family": "blue",
+      "stops": [
+        "#2a8bfb",
+        "#1369cd",
+        "#0d4588"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "18e2dd27b6569a8d3c414df24e4457844f8b216b996bd9d9d4703c460935a3a1"
+    },
+    {
+      "name": "Switzerland · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ch.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ch.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ch.png",
+      "family": "red",
+      "stops": [
+        "#fb5252",
+        "#d92626",
+        "#a21c1c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "0c67ad3c0415c29f184c0ad68dfeee1c6b5f6ab73e93b19e906b41a107158ed6"
+    },
+    {
+      "name": "Syria · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sy.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sy.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sy.png",
+      "family": "green",
+      "stops": [
+        "#04a65e",
+        "#03864c",
+        "#02683b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "cfc8ec45cb56ebb706845370c56603fa0ffe98b480fb1e4ec46d63b445df196e"
+    },
+    {
+      "name": "Taiwan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tw.png",
+      "family": "red",
+      "stops": [
+        "#fc4747",
+        "#d92727",
+        "#be2222"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "94a3d15e50cc6332f5ec41247a0a06e975a2b820a5fd8840e5e01efc51f19c3f"
+    },
+    {
+      "name": "Tajikistan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tj.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tj.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tj.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#d62c2c",
+        "#9f2121"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "1be15ff2a8d47d64c273e100a718c7b8ffb0dce88e3ce7687d9fb0a01f54f386"
+    },
+    {
+      "name": "Tanzania · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tz.png",
+      "family": "blue",
+      "stops": [
+        "#0e8cfa",
+        "#0b6cbf",
+        "#07487f"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "7b737f3c86ac0fdd8f724bae8ec190fe6bba1585d38a35f095659eba69ad48d1"
+    },
+    {
+      "name": "Thailand · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-th.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-th.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-th.png",
+      "family": "blue",
+      "stops": [
+        "#228cf9",
+        "#1a6bc0",
+        "#11477e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "ea1d8f2325ee3f50cec8a2ae0d4a2d3e5c844966662b5e2f3c3f71b14e458b53"
+    },
+    {
+      "name": "Timor Leste · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tl.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tl.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tl.png",
+      "family": "red",
+      "stops": [
+        "#fe444c",
+        "#d9252c",
+        "#bf2027"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "edfa6990340ed38af1848648433415e8c2e4791e62332741683620bebdcfa66a"
+    },
+    {
+      "name": "Togo · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tg.png",
+      "family": "green",
+      "stops": [
+        "#10a504",
+        "#0e8803",
+        "#0c7502"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "ffdf74af2f3bf8ac3b744d4fbb6c15cef3fb7760ee77745124db0a7da1f3b535"
+    },
+    {
+      "name": "Tokelau · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tk.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tk.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tk.png",
+      "family": "blue",
+      "stops": [
+        "#4582fc",
+        "#2f65d1",
+        "#2b5ec1"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "77762420651b6136b6653636aac1cefceafc4d41736faecef9135430a4601a7c"
+    },
+    {
+      "name": "Tonga · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-to.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-to.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-to.png",
+      "family": "red",
+      "stops": [
+        "#ff4343",
+        "#d82828",
+        "#bd2424"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "2971506f70e1a7c166502f24a0fbfda222b3822ff6891e88008f38d12fb99048"
+    },
+    {
+      "name": "Trinidad and Tobago · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tt.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tt.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tt.png",
+      "family": "red",
+      "stops": [
+        "#fe4444",
+        "#dc1f1f",
+        "#c11b1b"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "b0ad952b219bb80d7f91f0a9febb3f86ac3d6f03e55946a3e8c91b27116c6877"
+    },
+    {
+      "name": "Tristan da Cunha · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-ta.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-ta.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-ta.png",
+      "family": "blue",
+      "stops": [
+        "#6a7cf8",
+        "#495de0",
+        "#4455cf"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "f437fdc9de3c4f6fd4710137ca1c7e5f5fd55a89bf50536827e70538bc182b05"
+    },
+    {
+      "name": "Tunisia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tn.png",
+      "family": "red",
+      "stops": [
+        "#fc4f59",
+        "#d2323b",
+        "#9c252c"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "dd098930839b1bf74acbcebbdb58cab88635a88fce177dc05ec6adee81ba828a"
+    },
+    {
+      "name": "Turkey · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tr.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tr.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tr.png",
+      "family": "red",
+      "stops": [
+        "#fc5050",
+        "#d92525",
+        "#a21b1b"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "15c0a1cd847b29e26be0b31c3bf7b28278f15719c97ee456dd2162f16961b8df"
+    },
+    {
+      "name": "Turkmenistan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tm.png",
+      "family": "green",
+      "stops": [
+        "#04a747",
+        "#03873a",
+        "#02682d"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "1e82cd8afd5f8a7b096e5398c35b6bd8bb4675212c1370e1a0d14a9242aaf7a0"
+    },
+    {
+      "name": "Turks and Caicos Islands · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tc.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tc.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tc.png",
+      "family": "blue",
+      "stops": [
+        "#5480fb",
+        "#3461de",
+        "#305acc"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "9a114f998a5aae9ca04d89907568960dbca8a25bb071ef6988f898bfac08db2f"
+    },
+    {
+      "name": "Tuvalu · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tv.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tv.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tv.png",
+      "family": "blue",
+      "stops": [
+        "#028edc",
+        "#0270ad",
+        "#02679f"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "56851fb34d7811601877da3c74fb54828ebc4dc4bc7221e820cd75e905af2277"
+    },
+    {
+      "name": "Uganda · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ug.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ug.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ug.png",
+      "family": "red",
+      "stops": [
+        "#fe520c",
+        "#cc3e05",
+        "#972e03"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "665c4b8d71c688f5d17aa8f3e106c7dc452edcedd52cd79182dfa8394dabbe81"
+    },
+    {
+      "name": "Ukraine · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ua.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ua.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ua.png",
+      "family": "blue",
+      "stops": [
+        "#208bfc",
+        "#146ac6",
+        "#0d4683"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "6074cea62ceed6928e21f034c6a9b557b8e9c645014000208ccd56c56074ca77"
+    },
+    {
+      "name": "United Arab Emirates · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ae.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ae.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ae.png",
+      "family": "red",
+      "stops": [
+        "#fe4e4e",
+        "#dd1d1d",
+        "#a41616"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "a96142a6077de7df444365326685da0d3d51bb745bff3d451e08755b914cdc9b"
+    },
+    {
+      "name": "United Kingdom · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gb.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb.png",
+      "family": "red",
+      "stops": [
+        "#fc4e65",
+        "#d42c43",
+        "#9e2131"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "d913879584834fe3d8f5b8795bc996fbb07c036a811ab45f5677cbf5bcc3cdd6"
+    },
+    {
+      "name": "Uruguay · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-uy.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-uy.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-uy.png",
+      "family": "blue",
+      "stops": [
+        "#4488fc",
+        "#2866d0",
+        "#1b448a"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "7060940a71c78ef1a92a5c5a4c3d46c02dc2b0be13c98dd9fb7c58df51095763"
+    },
+    {
+      "name": "Uzbekistan · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-uz.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-uz.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-uz.png",
+      "family": "cyan",
+      "stops": [
+        "#009cc7",
+        "#007899",
+        "#005369"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "2a7f7cc134bb8b04d83973262c5b5115095fcc83a40635d1214e17f3a24627a6"
+    },
+    {
+      "name": "Vanuatu · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vu.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vu.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vu.png",
+      "family": "red",
+      "stops": [
+        "#fe4259",
+        "#d13245",
+        "#b82b3c"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "4ec7afbcac9ba0d2c78e7d74b908dfd6e3691c078fe7631e794a1fe43ced854e"
+    },
+    {
+      "name": "Venezuela · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ve.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ve.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ve.png",
+      "family": "blue",
+      "stops": [
+        "#5286fc",
+        "#3163d8",
+        "#20428e"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "241318f91ba85fe395167312f48aeccdf4190eaeee6d4a915ea5109acaebaa14"
+    },
+    {
+      "name": "Vietnam · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vn.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vn.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vn.png",
+      "family": "red",
+      "stops": [
+        "#ff4439",
+        "#d52e25",
+        "#bb2920"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "6d2bb371d22bc33ee10b44cc70a359ae0da60a8cdf2e42ef89ec8bdf6a5ab7d1"
+    },
+    {
+      "name": "Virgin Islands British · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vg.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vg.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vg.png",
+      "family": "blue",
+      "stops": [
+        "#697bfd",
+        "#455aec",
+        "#3f53da"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e2074895feeb2e22c32cef90482be9ef4dcce9255b1957dbfb0c3a4b38dbab3b"
+    },
+    {
+      "name": "Wales · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-wls.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gb-wls.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gb-wls.png",
+      "family": "green",
+      "stops": [
+        "#0aa837",
+        "#08872c",
+        "#066922"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "002599b7d004c610b97e5068f599fa3033445fad525e93b37faedab6b20588f3"
+    },
+    {
+      "name": "Wallis and Futuna · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-wf.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-wf.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-wf.png",
+      "family": "red",
+      "stops": [
+        "#fc464e",
+        "#d9262f",
+        "#bf2129"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "e16cc8088e96405d69922707f4f3435dce67c28f9e349206c93176c65a5db7cb"
+    },
+    {
+      "name": "Western Sahara · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-eh.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-eh.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-eh.png",
+      "family": "red",
+      "stops": [
+        "#fe444a",
+        "#d7292f",
+        "#bd2429"
+      ],
+      "mode": "柔和渐变",
+      "alpha_sha256": "9195e47343005ffcb1442aac43dffbbf808666ba9ec94c0eeefcb8f8e9e59948"
+    },
+    {
+      "name": "Yemen · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ye.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ye.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ye.png",
+      "family": "red",
+      "stops": [
+        "#fe4f47",
+        "#d3322c",
+        "#9d2520"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "85a9466a8a82fdcd779677b8291cb9f7128a1a7c9dc8bf75a1e1ca526705aa2d"
+    },
+    {
+      "name": "Zambia · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-zm.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-zm.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-zm.png",
+      "family": "green",
+      "stops": [
+        "#36a623",
+        "#2b861c",
+        "#216816"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "be0f806f2ffce9a42109dd76e5a86c4367e971f135d57021176fbafe1893c76c"
+    },
+    {
+      "name": "Zimbabwe · 地图.png",
+      "old": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-zw.png",
+      "new": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-zw.png",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-zw.png",
+      "family": "green",
+      "stops": [
+        "#40a455",
+        "#348444",
+        "#286635"
+      ],
+      "mode": "分层渐变",
+      "alpha_sha256": "b6d9eb626aa5c5a297a8addb6b6564b43f34a82f2fbd2110d335bfafa4ff6436"
+    }
+  ]
+}
