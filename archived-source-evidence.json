@@ -10708,5 +10708,17 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-zw.png",
     "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
     "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/code-la.png": {
+    "blob": "f21c237bfec125caf3389189b3acc4c9ab968931",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-la.png",
+    "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
+    "note": "保留老挝 LA 上一版固定图。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-la.png": {
+    "blob": "f9967713c1161dfa3d3fed40a833a2b816b6ae21",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-la.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "保留老挝 LA 上一版固定图。"
   }
 }

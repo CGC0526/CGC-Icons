@@ -1556,13 +1556,25 @@
     },
     "LA": {
       "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
-      "flag_primary_sample": "#cf111e",
+      "flag_primary_sample": "#002f8a",
       "previous_visible_colors": [
         "#cf2f39",
         "#af2731"
       ],
-      "reason": "核对旗面与相邻两款；已相符，不换图。",
-      "edited": []
+      "reason": "老挝 LA 采用旗面中间的深蓝条带作代表色；旗帜本体及 Qure LA 历史款不变。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-la.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Laos/code-la.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-la.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-la.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Laos/shape-la.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-la.png"
+        }
+      ],
+      "matched_plate_top": "#143777"
     },
     "LV": {
       "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LV.png",
