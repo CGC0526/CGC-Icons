@@ -146,10 +146,15 @@ def create():
     assert re.fullmatch(r"[0-9a-f]{40}",pin), "Flag upstream must be pinned"
     mit = {x["code"]: x["source"] for x in cov["flags"]}
     qure = {x["code"]: x["reference_filename"] for x in read(f"{FLAG_DIR}/refined-originals.json")["variants"]}
-    from_flags = {}
+    from_flags, regional = {}, {}
     for x in read("Flags.json")["icons"]:
         p = image_path(x["url"])
         code = PurePosixPath(p).stem
+        if p.startswith(FLAG_DIR + "/Regional/"):
+            if p in regional:
+                raise ValueError(f"Duplicate regional variant path: {p}")
+            regional[p]=x
+            continue
         if not p.startswith(FLAG_DIR + "/Flags/") or code in from_flags:
             raise ValueError(f"Noncanonical or duplicate flag path: {p}")
         from_flags[code] = x
@@ -169,6 +174,20 @@ def create():
         a=provenance({"source":u,"source_collection":"flag-icons" if code in mit else "Qure"},treatment=n)
         flag_rows.append(public_row(x["name"],image_path(x["url"]),a))
         flag_sources.append({"name":x["name"],"url":x["url"],**a})
+    supplemental=ROOT / f"{FLAG_DIR}/Regional-Sources.json"
+    if supplemental.is_file() or regional:
+        records=read(f"{FLAG_DIR}/Regional-Sources.json")["icons"]
+        by_path={x["path"]:x for x in records}
+        codes=[x["code"] for x in records if x.get("code")]
+        if len(by_path)!=len(records) or set(by_path)!=set(regional) or len(codes)!=len(from_flags) or set(codes)!=set(from_flags):
+            raise ValueError("Regional artwork source metadata or flag abbreviation coverage differs")
+        for p,x in regional.items():
+            row=by_path[p]
+            if row["name"]!=x["name"] or row["catalog_section"]!=x.get("catalog_section") or not row.get("source"):
+                raise ValueError(f"Missing region source for {p}")
+            data=provenance(row)
+            flag_rows.append(public_row(x["name"],p,data))
+            flag_sources.append({"name":x["name"],"url":x["url"],**data})
     stable = read("Stable/Index.json")["icons"]
     stable_log = read("Stable/Provenance.json")["icons"]
     if set(stable_log) != {x["id"] for x in stable}:

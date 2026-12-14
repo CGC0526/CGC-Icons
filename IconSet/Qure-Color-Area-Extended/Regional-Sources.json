@@ -1,0 +1,4572 @@
+{
+  "version": 1,
+  "icons": [
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-af.png",
+      "name": "Afghanistan · AF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AF",
+        "Afghanistan"
+      ],
+      "code": "AF",
+      "display": "AF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AF.png",
+      "reference_color": "#209026",
+      "upper_plate_color": "#338438",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ax.png",
+      "name": "Aland Islands · AX.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AX",
+        "Aland Islands"
+      ],
+      "code": "AX",
+      "display": "AX",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AX.png",
+      "reference_color": "#0869c7",
+      "upper_plate_color": "#2778c7",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-al.png",
+      "name": "Albania · AL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AL",
+        "Albania"
+      ],
+      "code": "AL",
+      "display": "AL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AL.png",
+      "reference_color": "#d60808",
+      "upper_plate_color": "#db2828",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-dz.png",
+      "name": "Algeria · DZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DZ",
+        "Algeria"
+      ],
+      "code": "DZ",
+      "display": "DZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DZ.png",
+      "reference_color": "#00783f",
+      "upper_plate_color": "#208555",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-as.png",
+      "name": "American Samoa · AS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AS",
+        "American Samoa"
+      ],
+      "code": "AS",
+      "display": "AS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AS.png",
+      "reference_color": "#3240a1",
+      "upper_plate_color": "#4d59ad",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ad.png",
+      "name": "Andorra · AD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AD",
+        "Andorra"
+      ],
+      "code": "AD",
+      "display": "AD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AD.png",
+      "reference_color": "#3657c8",
+      "upper_plate_color": "#506dcf",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ao.png",
+      "name": "Angola · AO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AO",
+        "Angola"
+      ],
+      "code": "AO",
+      "display": "AO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AO.png",
+      "reference_color": "#f62929",
+      "upper_plate_color": "#d63d3d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ai.png",
+      "name": "Anguilla · AI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AI",
+        "Anguilla"
+      ],
+      "code": "AI",
+      "display": "AI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AI.png",
+      "reference_color": "#021e77",
+      "upper_plate_color": "#233b89",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-aq.png",
+      "name": "Antarctica · AQ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AQ",
+        "Antarctica",
+        "南极洲"
+      ],
+      "code": "AQ",
+      "display": "AQ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AQ.png",
+      "reference_color": "#1f76d8",
+      "upper_plate_color": "#3476c0",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ag.png",
+      "name": "Antigua and Barbuda · AG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AG",
+        "Antigua and Barbuda"
+      ],
+      "code": "AG",
+      "display": "AG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AG.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ar.png",
+      "name": "Argentina · AR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AR",
+        "Argentina",
+        "阿根廷",
+        "地区代码 · AR · Qure"
+      ],
+      "code": "AR",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AR.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-AR.png",
+      "previous_app_id": "app-qure-color-ar",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-am.png",
+      "name": "Armenia · AM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AM",
+        "Armenia"
+      ],
+      "code": "AM",
+      "display": "AM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AM.png",
+      "reference_color": "#cf8800",
+      "upper_plate_color": "#966a17",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-aw.png",
+      "name": "Aruba · AW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AW",
+        "Aruba"
+      ],
+      "code": "AW",
+      "display": "AW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AW.png",
+      "reference_color": "#1091d6",
+      "upper_plate_color": "#257cab",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sh-ac.png",
+      "name": "Ascension Island · ASC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH-AC",
+        "ASC",
+        "Ascension Island"
+      ],
+      "code": "SH-AC",
+      "display": "ASC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-AC.png",
+      "reference_color": "#19267f",
+      "upper_plate_color": "#374290",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-asean.png",
+      "name": "Association of Southeast Asian Nations · ASEAN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ASEAN",
+        "Association of Southeast Asian Nations"
+      ],
+      "code": "ASEAN",
+      "display": "ASEAN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ASEAN.png",
+      "reference_color": "#1e60c8",
+      "upper_plate_color": "#3971c8",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-au.png",
+      "name": "Australia · AU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AU",
+        "Australia",
+        "澳大利亚",
+        "地区代码 · AU · Qure"
+      ],
+      "code": "AU",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AU.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-AU.png",
+      "previous_app_id": "app-qure-color-au",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-at.png",
+      "name": "Austria · AT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AT",
+        "Austria"
+      ],
+      "code": "AT",
+      "display": "AT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AT.png",
+      "reference_color": "#ce1629",
+      "upper_plate_color": "#d43445",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-az.png",
+      "name": "Azerbaijan · AZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AZ",
+        "Azerbaijan"
+      ],
+      "code": "AZ",
+      "display": "AZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AZ.png",
+      "reference_color": "#04b0e0",
+      "upper_plate_color": "#1a7d9a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bs.png",
+      "name": "Bahamas · BS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BS",
+        "Bahamas"
+      ],
+      "code": "BS",
+      "display": "BS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BS.png",
+      "reference_color": "#0480a6",
+      "upper_plate_color": "#217d9a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bh.png",
+      "name": "Bahrain · BH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BH",
+        "Bahrain"
+      ],
+      "code": "BH",
+      "display": "BH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BH.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bd.png",
+      "name": "Bangladesh · BD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BD",
+        "Bangladesh"
+      ],
+      "code": "BD",
+      "display": "BD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BD.png",
+      "reference_color": "#008966",
+      "upper_plate_color": "#1d846a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bb.png",
+      "name": "Barbados · BB.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BB",
+        "Barbados"
+      ],
+      "code": "BB",
+      "display": "BB",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BB.png",
+      "reference_color": "#07308f",
+      "upper_plate_color": "#274b9e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-es-pv.png",
+      "name": "Basque Country · BAS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES-PV",
+        "BAS",
+        "Basque Country"
+      ],
+      "code": "ES-PV",
+      "display": "BAS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES-PV.png",
+      "reference_color": "#e93620",
+      "upper_plate_color": "#cd4535",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-by.png",
+      "name": "Belarus · BY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BY",
+        "Belarus"
+      ],
+      "code": "BY",
+      "display": "BY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BY.png",
+      "reference_color": "#e22025",
+      "upper_plate_color": "#d6393d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-be.png",
+      "name": "Belgium · BE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BE",
+        "Belgium"
+      ],
+      "code": "BE",
+      "display": "BE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BE.png",
+      "reference_color": "#e0b707",
+      "upper_plate_color": "#867118",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bz.png",
+      "name": "Belize · BZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BZ",
+        "Belize"
+      ],
+      "code": "BZ",
+      "display": "BZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BZ.png",
+      "reference_color": "#0151af",
+      "upper_plate_color": "#2268b9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bj.png",
+      "name": "Benin · BJ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BJ",
+        "Benin"
+      ],
+      "code": "BJ",
+      "display": "BJ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BJ.png",
+      "reference_color": "#3e9719",
+      "upper_plate_color": "#438029",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bm.png",
+      "name": "Bermuda · BM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BM",
+        "Bermuda"
+      ],
+      "code": "BM",
+      "display": "BM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BM.png",
+      "reference_color": "#ce1121",
+      "upper_plate_color": "#d4303e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bt.png",
+      "name": "Bhutan · BT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BT",
+        "Bhutan"
+      ],
+      "code": "BT",
+      "display": "BT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BT.png",
+      "reference_color": "#f7d00e",
+      "upper_plate_color": "#87751a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bo.png",
+      "name": "Bolivia · BO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BO",
+        "Bolivia"
+      ],
+      "code": "BO",
+      "display": "BO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BO.png",
+      "reference_color": "#f13e27",
+      "upper_plate_color": "#cb4839",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bq.png",
+      "name": "Bonaire Sint Eustatius and Saba · BQ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BQ",
+        "Bonaire Sint Eustatius and Saba"
+      ],
+      "code": "BQ",
+      "display": "BQ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BQ.png",
+      "reference_color": "#cf1920",
+      "upper_plate_color": "#d5373d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ba.png",
+      "name": "Bosnia and Herzegovina · BA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BA",
+        "Bosnia and Herzegovina"
+      ],
+      "code": "BA",
+      "display": "BA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BA.png",
+      "reference_color": "#26328f",
+      "upper_plate_color": "#424d9e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bw.png",
+      "name": "Botswana · BW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BW",
+        "Botswana"
+      ],
+      "code": "BW",
+      "display": "BW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BW.png",
+      "reference_color": "#07a8de",
+      "upper_plate_color": "#1d7d9e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bv.png",
+      "name": "Bouvet Island · BV.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BV",
+        "Bouvet Island"
+      ],
+      "code": "BV",
+      "display": "BV",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BV.png",
+      "reference_color": "#ef2828",
+      "upper_plate_color": "#d13c3c",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-br.png",
+      "name": "Brazil · BR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BR",
+        "Brazil",
+        "巴西",
+        "地区代码 · BR · Qure"
+      ],
+      "code": "BR",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BR.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-BR.png",
+      "previous_app_id": "app-qure-color-br",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-io.png",
+      "name": "British Indian Ocean Territory · IO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IO",
+        "British Indian Ocean Territory"
+      ],
+      "code": "IO",
+      "display": "IO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IO.png",
+      "reference_color": "#101e7e",
+      "upper_plate_color": "#2f3b8f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bn.png",
+      "name": "Brunei Darussalam · BN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BN",
+        "Brunei Darussalam"
+      ],
+      "code": "BN",
+      "display": "BN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BN.png",
+      "reference_color": "#d1ae02",
+      "upper_plate_color": "#877516",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bg.png",
+      "name": "Bulgaria · BG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BG",
+        "Bulgaria"
+      ],
+      "code": "BG",
+      "display": "BG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BG.png",
+      "reference_color": "#0e9070",
+      "upper_plate_color": "#26846e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bf.png",
+      "name": "Burkina Faso · BF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BF",
+        "Burkina Faso"
+      ],
+      "code": "BF",
+      "display": "BF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BF.png",
+      "reference_color": "#388f17",
+      "upper_plate_color": "#44842b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bi.png",
+      "name": "Burundi · BI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BI",
+        "Burundi"
+      ],
+      "code": "BI",
+      "display": "BI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BI.png",
+      "reference_color": "#cf101f",
+      "upper_plate_color": "#d52f3c",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cv.png",
+      "name": "Cabo Verde · CV.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CV",
+        "Cabo Verde"
+      ],
+      "code": "CV",
+      "display": "CV",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CV.png",
+      "reference_color": "#1f3fa8",
+      "upper_plate_color": "#3c58b3",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kh.png",
+      "name": "Cambodia · KH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KH",
+        "Cambodia"
+      ],
+      "code": "KH",
+      "display": "KH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KH.png",
+      "reference_color": "#3066d8",
+      "upper_plate_color": "#4572ce",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cm.png",
+      "name": "Cameroon · CM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CM",
+        "Cameroon"
+      ],
+      "code": "CM",
+      "display": "CM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CM.png",
+      "reference_color": "#d7a705",
+      "upper_plate_color": "#8b7019",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ca.png",
+      "name": "Canada · CA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CA",
+        "Canada",
+        "加拿大",
+        "地区代码 · CA · Qure"
+      ],
+      "code": "CA",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/CA.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-CA.png",
+      "previous_app_id": "app-qure-color-ca",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ic.png",
+      "name": "Canary Islands · IC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IC",
+        "Canary Islands"
+      ],
+      "code": "IC",
+      "display": "IC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IC.png",
+      "reference_color": "#0477c8",
+      "upper_plate_color": "#227bba",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-es-ct.png",
+      "name": "Catalonia · CAT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES-CT",
+        "CAT",
+        "Catalonia"
+      ],
+      "code": "ES-CT",
+      "display": "CAT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES-CT.png",
+      "reference_color": "#ddb807",
+      "upper_plate_color": "#847118",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ky.png",
+      "name": "Cayman Islands · KY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KY",
+        "Cayman Islands"
+      ],
+      "code": "KY",
+      "display": "KY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KY.png",
+      "reference_color": "#0d196e",
+      "upper_plate_color": "#2c3781",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cf.png",
+      "name": "Central African Republic · CF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CF",
+        "Central African Republic"
+      ],
+      "code": "CF",
+      "display": "CF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CF.png",
+      "reference_color": "#d1c105",
+      "upper_plate_color": "#7d7617",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cefta.png",
+      "name": "Central European Free Trade Agreement · CEFTA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CEFTA",
+        "Central European Free Trade Agreement"
+      ],
+      "code": "CEFTA",
+      "display": "CEFTA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CEFTA.png",
+      "reference_color": "#0a419f",
+      "upper_plate_color": "#2a5aab",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-td.png",
+      "name": "Chad · TD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TD",
+        "Chad"
+      ],
+      "code": "TD",
+      "display": "TD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TD.png",
+      "reference_color": "#e7b806",
+      "upper_plate_color": "#897117",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cl.png",
+      "name": "Chile · CL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CL",
+        "Chile"
+      ],
+      "code": "CL",
+      "display": "CL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CL.png",
+      "reference_color": "#ce1906",
+      "upper_plate_color": "#d43726",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cn.png",
+      "name": "China · CN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CN",
+        "China",
+        "中国",
+        "地区代码 · CN · Qure"
+      ],
+      "code": "CN",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/CN.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-CN.png",
+      "previous_app_id": "app-qure-color-cn",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cx.png",
+      "name": "Christmas Island · CX.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CX",
+        "Christmas Island"
+      ],
+      "code": "CX",
+      "display": "CX",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CX.png",
+      "reference_color": "#11369f",
+      "upper_plate_color": "#3050ab",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cp.png",
+      "name": "Clipperton Island · CP.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CP",
+        "Clipperton Island"
+      ],
+      "code": "CP",
+      "display": "CP",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CP.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cc.png",
+      "name": "Cocos Keeling Islands · CC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CC",
+        "Cocos Keeling Islands"
+      ],
+      "code": "CC",
+      "display": "CC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CC.png",
+      "reference_color": "#056806",
+      "upper_plate_color": "#267c26",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-co.png",
+      "name": "Colombia · CO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CO",
+        "Colombia"
+      ],
+      "code": "CO",
+      "display": "CO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CO.png",
+      "reference_color": "#f1d711",
+      "upper_plate_color": "#7f741b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-km.png",
+      "name": "Comoros · KM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KM",
+        "Comoros"
+      ],
+      "code": "KM",
+      "display": "KM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KM.png",
+      "reference_color": "#179641",
+      "upper_plate_color": "#298448",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ck.png",
+      "name": "Cook Islands · CK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CK",
+        "Cook Islands"
+      ],
+      "code": "CK",
+      "display": "CK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CK.png",
+      "reference_color": "#0d196e",
+      "upper_plate_color": "#2c3781",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cr.png",
+      "name": "Costa Rica · CR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CR",
+        "Costa Rica"
+      ],
+      "code": "CR",
+      "display": "CR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CR.png",
+      "reference_color": "#e01616",
+      "upper_plate_color": "#dc3232",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ci.png",
+      "name": "Cote d Ivoire · CI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CI",
+        "Cote d Ivoire"
+      ],
+      "code": "CI",
+      "display": "CI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CI.png",
+      "reference_color": "#0f9751",
+      "upper_plate_color": "#268554",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-hr.png",
+      "name": "Croatia · HR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HR",
+        "Croatia"
+      ],
+      "code": "HR",
+      "display": "HR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HR.png",
+      "reference_color": "#fa2d2d",
+      "upper_plate_color": "#d23d3d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cu.png",
+      "name": "Cuba · CU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CU",
+        "Cuba"
+      ],
+      "code": "CU",
+      "display": "CU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CU.png",
+      "reference_color": "#022e89",
+      "upper_plate_color": "#234998",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cw.png",
+      "name": "Curacao · CW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CW",
+        "Curacao"
+      ],
+      "code": "CW",
+      "display": "CW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CW.png",
+      "reference_color": "#022980",
+      "upper_plate_color": "#234591",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cy.png",
+      "name": "Cyprus · CY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CY",
+        "Cyprus"
+      ],
+      "code": "CY",
+      "display": "CY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CY.png",
+      "reference_color": "#d78500",
+      "upper_plate_color": "#9a6817",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cz.png",
+      "name": "Czech Republic · CZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CZ",
+        "Czech Republic"
+      ],
+      "code": "CZ",
+      "display": "CZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CZ.png",
+      "reference_color": "#ce0a0e",
+      "upper_plate_color": "#d42a2d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cd.png",
+      "name": "Democratic Republic of the Congo · CD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CD",
+        "Democratic Republic of the Congo"
+      ],
+      "code": "CD",
+      "display": "CD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CD.png",
+      "reference_color": "#0d58a8",
+      "upper_plate_color": "#2c6eb3",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-dk.png",
+      "name": "Denmark · DK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DK",
+        "Denmark"
+      ],
+      "code": "DK",
+      "display": "DK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DK.png",
+      "reference_color": "#ce1629",
+      "upper_plate_color": "#d43445",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-dg.png",
+      "name": "Diego Garcia · DG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DG",
+        "Diego Garcia"
+      ],
+      "code": "DG",
+      "display": "DG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DG.png",
+      "reference_color": "#101e7e",
+      "upper_plate_color": "#2f3b8f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-dj.png",
+      "name": "Djibouti · DJ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DJ",
+        "Djibouti"
+      ],
+      "code": "DJ",
+      "display": "DJ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DJ.png",
+      "reference_color": "#1e8e21",
+      "upper_plate_color": "#318434",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-dm.png",
+      "name": "Dominica · DM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DM",
+        "Dominica"
+      ],
+      "code": "DM",
+      "display": "DM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DM.png",
+      "reference_color": "#107008",
+      "upper_plate_color": "#2f8328",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-do.png",
+      "name": "Dominican Republic · DO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DO",
+        "Dominican Republic"
+      ],
+      "code": "DO",
+      "display": "DO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DO.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-eac.png",
+      "name": "East African Community · EAC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EAC",
+        "East African Community"
+      ],
+      "code": "EAC",
+      "display": "EAC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EAC.png",
+      "reference_color": "#0d5faf",
+      "upper_plate_color": "#2c74b9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ec.png",
+      "name": "Ecuador · EC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EC",
+        "Ecuador"
+      ],
+      "code": "EC",
+      "display": "EC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EC.png",
+      "reference_color": "#f8e015",
+      "upper_plate_color": "#7e741b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-eg.png",
+      "name": "Egypt · EG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EG",
+        "Egypt",
+        "埃及",
+        "地区代码 · EG · Qure"
+      ],
+      "code": "EG",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/EG.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-EG.png",
+      "previous_app_id": "app-qure-color-eg",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sv.png",
+      "name": "El Salvador · SV.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SV",
+        "El Salvador"
+      ],
+      "code": "SV",
+      "display": "SV",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SV.png",
+      "reference_color": "#2567d1",
+      "upper_plate_color": "#3d73c8",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gb-eng.png",
+      "name": "England · ENG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-ENG",
+        "ENG",
+        "England"
+      ],
+      "code": "GB-ENG",
+      "display": "ENG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-ENG.png",
+      "reference_color": "#dd1f2a",
+      "upper_plate_color": "#d13842",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gq.png",
+      "name": "Equatorial Guinea · GQ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GQ",
+        "Equatorial Guinea"
+      ],
+      "code": "GQ",
+      "display": "GQ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GQ.png",
+      "reference_color": "#d21508",
+      "upper_plate_color": "#d83328",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-er.png",
+      "name": "Eritrea · ER.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ER",
+        "Eritrea"
+      ],
+      "code": "ER",
+      "display": "ER",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ER.png",
+      "reference_color": "#d11e36",
+      "upper_plate_color": "#cf394d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ee.png",
+      "name": "Estonia · EE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EE",
+        "Estonia"
+      ],
+      "code": "EE",
+      "display": "EE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EE.png",
+      "reference_color": "#1881de",
+      "upper_plate_color": "#2c79bd",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sz.png",
+      "name": "Eswatini · SZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SZ",
+        "Eswatini"
+      ],
+      "code": "SZ",
+      "display": "SZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SZ.png",
+      "reference_color": "#17419f",
+      "upper_plate_color": "#355aab",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-et.png",
+      "name": "Ethiopia · ET.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ET",
+        "Ethiopia"
+      ],
+      "code": "ET",
+      "display": "ET",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ET.png",
+      "reference_color": "#d8190d",
+      "upper_plate_color": "#d5352a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-eu.png",
+      "name": "European Union · EU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EU",
+        "European Union",
+        "欧盟",
+        "地区代码 · EU · Qure"
+      ],
+      "code": "EU",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/EU.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-EU.png",
+      "previous_app_id": "app-qure-color-eu",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-fk.png",
+      "name": "Falkland Islands · FK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FK",
+        "Falkland Islands"
+      ],
+      "code": "FK",
+      "display": "FK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FK.png",
+      "reference_color": "#021e77",
+      "upper_plate_color": "#233b89",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-fo.png",
+      "name": "Faroe Islands · FO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FO",
+        "Faroe Islands"
+      ],
+      "code": "FO",
+      "display": "FO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FO.png",
+      "reference_color": "#df1d1e",
+      "upper_plate_color": "#d33637",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-fm.png",
+      "name": "Federated States of Micronesia · FM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FM",
+        "Federated States of Micronesia"
+      ],
+      "code": "FM",
+      "display": "FM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FM.png",
+      "reference_color": "#3d70af",
+      "upper_plate_color": "#4d76a7",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-fj.png",
+      "name": "Fiji · FJ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FJ",
+        "Fiji"
+      ],
+      "code": "FJ",
+      "display": "FJ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FJ.png",
+      "reference_color": "#2e7eb9",
+      "upper_plate_color": "#3e78a2",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-fi.png",
+      "name": "Finland · FI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FI",
+        "Finland",
+        "芬兰",
+        "地区代码 · FI · Qure"
+      ],
+      "code": "FI",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/FI.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-FI.png",
+      "previous_app_id": "app-qure-color-fi",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-fr.png",
+      "name": "France · FR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FR",
+        "France",
+        "法国",
+        "地区代码 · FR · Qure"
+      ],
+      "code": "FR",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/FR.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-FR.png",
+      "previous_app_id": "app-qure-color-fr",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gf.png",
+      "name": "French Guiana · GF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GF",
+        "French Guiana"
+      ],
+      "code": "GF",
+      "display": "GF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GF.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pf.png",
+      "name": "French Polynesia · PF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PF",
+        "French Polynesia"
+      ],
+      "code": "PF",
+      "display": "PF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PF.png",
+      "reference_color": "#f6412a",
+      "upper_plate_color": "#c8483a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tf.png",
+      "name": "French Southern Territories · TF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TF",
+        "French Southern Territories"
+      ],
+      "code": "TF",
+      "display": "TF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TF.png",
+      "reference_color": "#2857c8",
+      "upper_plate_color": "#446dcf",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ga.png",
+      "name": "Gabon · GA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GA",
+        "Gabon"
+      ],
+      "code": "GA",
+      "display": "GA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GA.png",
+      "reference_color": "#51ae2a",
+      "upper_plate_color": "#488232",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-es-ga.png",
+      "name": "Galicia · GAL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES-GA",
+        "GAL",
+        "Galicia"
+      ],
+      "code": "ES-GA",
+      "display": "GAL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES-GA.png",
+      "reference_color": "#069fd8",
+      "upper_plate_color": "#1d7ca1",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gm.png",
+      "name": "Gambia · GM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GM",
+        "Gambia"
+      ],
+      "code": "GM",
+      "display": "GM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GM.png",
+      "reference_color": "#f62929",
+      "upper_plate_color": "#d63d3d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ge.png",
+      "name": "Georgia · GE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GE",
+        "Georgia"
+      ],
+      "code": "GE",
+      "display": "GE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GE.png",
+      "reference_color": "#e61919",
+      "upper_plate_color": "#d93333",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-de.png",
+      "name": "Germany · DE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DE",
+        "Germany",
+        "德国",
+        "地区代码 · DE · Qure"
+      ],
+      "code": "DE",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/DE.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-DE.png",
+      "previous_app_id": "app-qure-color-de",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gh.png",
+      "name": "Ghana · GH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GH",
+        "Ghana"
+      ],
+      "code": "GH",
+      "display": "GH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GH.png",
+      "reference_color": "#015e30",
+      "upper_plate_color": "#22734b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gi.png",
+      "name": "Gibraltar · GI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GI",
+        "Gibraltar"
+      ],
+      "code": "GI",
+      "display": "GI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GI.png",
+      "reference_color": "#ce090f",
+      "upper_plate_color": "#d4292e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gr.png",
+      "name": "Greece · GR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GR",
+        "Greece"
+      ],
+      "code": "GR",
+      "display": "GR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GR.png",
+      "reference_color": "#106fcf",
+      "upper_plate_color": "#2975c0",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gl.png",
+      "name": "Greenland · GL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GL",
+        "Greenland"
+      ],
+      "code": "GL",
+      "display": "GL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GL.png",
+      "reference_color": "#d01730",
+      "upper_plate_color": "#d6354b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gd.png",
+      "name": "Grenada · GD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GD",
+        "Grenada"
+      ],
+      "code": "GD",
+      "display": "GD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GD.png",
+      "reference_color": "#ee323f",
+      "upper_plate_color": "#d0434c",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gp.png",
+      "name": "Guadeloupe · GP.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GP",
+        "Guadeloupe"
+      ],
+      "code": "GP",
+      "display": "GP",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GP.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gu.png",
+      "name": "Guam · GU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GU",
+        "Guam"
+      ],
+      "code": "GU",
+      "display": "GU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GU.png",
+      "reference_color": "#3067cf",
+      "upper_plate_color": "#4573c7",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gt.png",
+      "name": "Guatemala · GT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GT",
+        "Guatemala"
+      ],
+      "code": "GT",
+      "display": "GT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GT.png",
+      "reference_color": "#1160a7",
+      "upper_plate_color": "#3075b2",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gg.png",
+      "name": "Guernsey · GG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GG",
+        "Guernsey"
+      ],
+      "code": "GG",
+      "display": "GG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GG.png",
+      "reference_color": "#e52838",
+      "upper_plate_color": "#d03e49",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gn.png",
+      "name": "Guinea · GN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GN",
+        "Guinea"
+      ],
+      "code": "GN",
+      "display": "GN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GN.png",
+      "reference_color": "#d7c809",
+      "upper_plate_color": "#7c7519",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gw.png",
+      "name": "Guinea Bissau · GW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GW",
+        "Guinea Bissau"
+      ],
+      "code": "GW",
+      "display": "GW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GW.png",
+      "reference_color": "#08803f",
+      "upper_plate_color": "#25824f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gy.png",
+      "name": "Guyana · GY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GY",
+        "Guyana"
+      ],
+      "code": "GY",
+      "display": "GY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GY.png",
+      "reference_color": "#287706",
+      "upper_plate_color": "#428425",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ht.png",
+      "name": "Haiti · HT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HT",
+        "Haiti"
+      ],
+      "code": "HT",
+      "display": "HT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HT.png",
+      "reference_color": "#2e56c8",
+      "upper_plate_color": "#496ccf",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-hm.png",
+      "name": "Heard Island and McDonald Islands · HM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HM",
+        "Heard Island and McDonald Islands"
+      ],
+      "code": "HM",
+      "display": "HM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HM.png",
+      "reference_color": "#212d88",
+      "upper_plate_color": "#3e4897",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-va.png",
+      "name": "Holy See · VA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VA",
+        "Holy See"
+      ],
+      "code": "VA",
+      "display": "VA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VA.png",
+      "reference_color": "#efcf0d",
+      "upper_plate_color": "#84751a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-hn.png",
+      "name": "Honduras · HN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HN",
+        "Honduras"
+      ],
+      "code": "HN",
+      "display": "HN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HN.png",
+      "reference_color": "#05b7de",
+      "upper_plate_color": "#1a7d93",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-hk.png",
+      "name": "Hong Kong · HK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HK",
+        "Hong Kong",
+        "香港",
+        "地区代码 · HK · Qure"
+      ],
+      "code": "HK",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HK.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-HK.png",
+      "previous_app_id": "app-qure-color-hk",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-hu.png",
+      "name": "Hungary · HU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HU",
+        "Hungary"
+      ],
+      "code": "HU",
+      "display": "HU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HU.png",
+      "reference_color": "#ed5120",
+      "upper_plate_color": "#c15431",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-is.png",
+      "name": "Iceland · IS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IS",
+        "Iceland"
+      ],
+      "code": "IS",
+      "display": "IS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IS.png",
+      "reference_color": "#063e97",
+      "upper_plate_color": "#2657a5",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-in.png",
+      "name": "India · IN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IN",
+        "India",
+        "印度",
+        "地区代码 · IN · Qure"
+      ],
+      "code": "IN",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/IN.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-IN.png",
+      "previous_app_id": "app-qure-color-in",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-id.png",
+      "name": "Indonesia · ID.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ID",
+        "Indonesia",
+        "印度尼西亚"
+      ],
+      "code": "ID",
+      "display": "ID",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ID.png",
+      "reference_color": "#f22e37",
+      "upper_plate_color": "#d34045",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ir.png",
+      "name": "Iran · IR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IR",
+        "Iran"
+      ],
+      "code": "IR",
+      "display": "IR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IR.png",
+      "reference_color": "#d00707",
+      "upper_plate_color": "#d62727",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-iq.png",
+      "name": "Iraq · IQ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IQ",
+        "Iraq"
+      ],
+      "code": "IQ",
+      "display": "IQ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IQ.png",
+      "reference_color": "#e82d3a",
+      "upper_plate_color": "#cc3f48",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ie.png",
+      "name": "Ireland · IE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IE",
+        "Ireland"
+      ],
+      "code": "IE",
+      "display": "IE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IE.png",
+      "reference_color": "#0d904f",
+      "upper_plate_color": "#268456",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-im.png",
+      "name": "Isle of Man · IM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IM",
+        "Isle of Man"
+      ],
+      "code": "IM",
+      "display": "IM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IM.png",
+      "reference_color": "#df1919",
+      "upper_plate_color": "#db3535",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-il.png",
+      "name": "Israel · IL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IL",
+        "Israel"
+      ],
+      "code": "IL",
+      "display": "IL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IL.png",
+      "reference_color": "#2965d5",
+      "upper_plate_color": "#4171cb",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-it.png",
+      "name": "Italy · IT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IT",
+        "Italy"
+      ],
+      "code": "IT",
+      "display": "IT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IT.png",
+      "reference_color": "#098847",
+      "upper_plate_color": "#258353",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-jm.png",
+      "name": "Jamaica · JM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JM",
+        "Jamaica"
+      ],
+      "code": "JM",
+      "display": "JM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JM.png",
+      "reference_color": "#e0af04",
+      "upper_plate_color": "#8b7117",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-jp.png",
+      "name": "Japan · JP.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JP",
+        "Japan",
+        "日本",
+        "地区代码 · JP · Qure"
+      ],
+      "code": "JP",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/JP.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-JP.png",
+      "previous_app_id": "app-qure-color-jp",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-je.png",
+      "name": "Jersey · JE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JE",
+        "Jersey"
+      ],
+      "code": "JE",
+      "display": "JE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JE.png",
+      "reference_color": "#e8303f",
+      "upper_plate_color": "#cc414c",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-jo.png",
+      "name": "Jordan · JO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JO",
+        "Jordan"
+      ],
+      "code": "JO",
+      "display": "JO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JO.png",
+      "reference_color": "#e61919",
+      "upper_plate_color": "#d93333",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kz.png",
+      "name": "Kazakhstan · KZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KZ",
+        "Kazakhstan"
+      ],
+      "code": "KZ",
+      "display": "KZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KZ.png",
+      "reference_color": "#0078af",
+      "upper_plate_color": "#1e7ca7",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ke.png",
+      "name": "Kenya · KE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KE",
+        "Kenya"
+      ],
+      "code": "KE",
+      "display": "KE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KE.png",
+      "reference_color": "#cf1010",
+      "upper_plate_color": "#d52f2f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ki.png",
+      "name": "Kiribati · KI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KI",
+        "Kiribati"
+      ],
+      "code": "KI",
+      "display": "KI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KI.png",
+      "reference_color": "#f03f26",
+      "upper_plate_color": "#cb4938",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kr.png",
+      "name": "Korea · KR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KR",
+        "Korea",
+        "韩国",
+        "地区代码 · KR · Qure"
+      ],
+      "code": "KR",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/KR.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-KR.png",
+      "previous_app_id": "app-qure-color-kr",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-xk.png",
+      "name": "Kosovo · XK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "XK",
+        "Kosovo"
+      ],
+      "code": "XK",
+      "display": "XK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/XK.png",
+      "reference_color": "#103d98",
+      "upper_plate_color": "#2f56a5",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kw.png",
+      "name": "Kuwait · KW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KW",
+        "Kuwait"
+      ],
+      "code": "KW",
+      "display": "KW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KW.png",
+      "reference_color": "#d91826",
+      "upper_plate_color": "#d63440",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kg.png",
+      "name": "Kyrgyzstan · KG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KG",
+        "Kyrgyzstan"
+      ],
+      "code": "KG",
+      "display": "KG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KG.png",
+      "reference_color": "#d60808",
+      "upper_plate_color": "#db2828",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-la.png",
+      "name": "Laos · LA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LA",
+        "Laos",
+        "老挝"
+      ],
+      "code": "LA",
+      "display": "LA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lv.png",
+      "name": "Latvia · LV.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LV",
+        "Latvia"
+      ],
+      "code": "LV",
+      "display": "LV",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LV.png",
+      "reference_color": "#a80509",
+      "upper_plate_color": "#b32629",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-arab.png",
+      "name": "League of Arab States · ARAB.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ARAB",
+        "League of Arab States"
+      ],
+      "code": "ARAB",
+      "display": "ARAB",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ARAB.png",
+      "reference_color": "#007840",
+      "upper_plate_color": "#208556",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lb.png",
+      "name": "Lebanon · LB.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LB",
+        "Lebanon"
+      ],
+      "code": "LB",
+      "display": "LB",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LB.png",
+      "reference_color": "#f73136",
+      "upper_plate_color": "#cf4043",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ls.png",
+      "name": "Lesotho · LS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LS",
+        "Lesotho"
+      ],
+      "code": "LS",
+      "display": "LS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LS.png",
+      "reference_color": "#3761d7",
+      "upper_plate_color": "#4b6ecd",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lr.png",
+      "name": "Liberia · LR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LR",
+        "Liberia"
+      ],
+      "code": "LR",
+      "display": "LR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LR.png",
+      "reference_color": "#d50707",
+      "upper_plate_color": "#da2727",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ly.png",
+      "name": "Libya · LY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LY",
+        "Libya"
+      ],
+      "code": "LY",
+      "display": "LY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LY.png",
+      "reference_color": "#000540",
+      "upper_plate_color": "#212659",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-li.png",
+      "name": "Liechtenstein · LI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LI",
+        "Liechtenstein"
+      ],
+      "code": "LI",
+      "display": "LI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LI.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lt.png",
+      "name": "Lithuania · LT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LT",
+        "Lithuania"
+      ],
+      "code": "LT",
+      "display": "LT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LT.png",
+      "reference_color": "#c10607",
+      "upper_plate_color": "#c92627",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lu.png",
+      "name": "Luxembourg · LU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LU",
+        "Luxembourg"
+      ],
+      "code": "LU",
+      "display": "LU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LU.png",
+      "reference_color": "#f63640",
+      "upper_plate_color": "#cf434a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mo.png",
+      "name": "Macao · MO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MO",
+        "Macao",
+        "澳门",
+        "地区代码 · MO · Qure"
+      ],
+      "code": "MO",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/MO.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-MO.png",
+      "previous_app_id": "app-qure-color-mo",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mg.png",
+      "name": "Madagascar · MG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MG",
+        "Madagascar"
+      ],
+      "code": "MG",
+      "display": "MG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MG.png",
+      "reference_color": "#f03827",
+      "upper_plate_color": "#cb4439",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mw.png",
+      "name": "Malawi · MW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MW",
+        "Malawi"
+      ],
+      "code": "MW",
+      "display": "MW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MW.png",
+      "reference_color": "#e62718",
+      "upper_plate_color": "#d13d30",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-my.png",
+      "name": "Malaysia · MY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MY",
+        "Malaysia",
+        "马来西亚",
+        "地区代码 · MY · Qure"
+      ],
+      "code": "MY",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/MY.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-MY.png",
+      "previous_app_id": "app-qure-color-my",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mv.png",
+      "name": "Maldives · MV.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MV",
+        "Maldives"
+      ],
+      "code": "MV",
+      "display": "MV",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MV.png",
+      "reference_color": "#d1182e",
+      "upper_plate_color": "#d73649",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ml.png",
+      "name": "Mali · ML.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ML",
+        "Mali"
+      ],
+      "code": "ML",
+      "display": "ML",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ML.png",
+      "reference_color": "#d7a705",
+      "upper_plate_color": "#8b7019",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mt.png",
+      "name": "Malta · MT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MT",
+        "Malta"
+      ],
+      "code": "MT",
+      "display": "MT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MT.png",
+      "reference_color": "#e9303f",
+      "upper_plate_color": "#cd414c",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mh.png",
+      "name": "Marshall Islands · MH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MH",
+        "Marshall Islands"
+      ],
+      "code": "MH",
+      "display": "MH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MH.png",
+      "reference_color": "#1f4faf",
+      "upper_plate_color": "#3c66b9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mq.png",
+      "name": "Martinique · MQ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MQ",
+        "Martinique"
+      ],
+      "code": "MQ",
+      "display": "MQ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MQ.png",
+      "reference_color": "#13a05e",
+      "upper_plate_color": "#268157",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mr.png",
+      "name": "Mauritania · MR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MR",
+        "Mauritania"
+      ],
+      "code": "MR",
+      "display": "MR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MR.png",
+      "reference_color": "#006f38",
+      "upper_plate_color": "#218252",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mu.png",
+      "name": "Mauritius · MU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MU",
+        "Mauritius"
+      ],
+      "code": "MU",
+      "display": "MU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MU.png",
+      "reference_color": "#1f3a9e",
+      "upper_plate_color": "#3c54ab",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-yt.png",
+      "name": "Mayotte · YT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "YT",
+        "Mayotte"
+      ],
+      "code": "YT",
+      "display": "YT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/YT.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mx.png",
+      "name": "Mexico · MX.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MX",
+        "Mexico"
+      ],
+      "code": "MX",
+      "display": "MX",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MX.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-md.png",
+      "name": "Moldova · MD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MD",
+        "Moldova"
+      ],
+      "code": "MD",
+      "display": "MD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MD.png",
+      "reference_color": "#1046a8",
+      "upper_plate_color": "#2f5eb3",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mc.png",
+      "name": "Monaco · MC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MC",
+        "Monaco"
+      ],
+      "code": "MC",
+      "display": "MC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MC.png",
+      "reference_color": "#e92936",
+      "upper_plate_color": "#d43f47",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mn.png",
+      "name": "Mongolia · MN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MN",
+        "Mongolia"
+      ],
+      "code": "MN",
+      "display": "MN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MN.png",
+      "reference_color": "#f23540",
+      "upper_plate_color": "#cc424a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-me.png",
+      "name": "Montenegro · ME.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ME",
+        "Montenegro"
+      ],
+      "code": "ME",
+      "display": "ME",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ME.png",
+      "reference_color": "#c60809",
+      "upper_plate_color": "#cd2829",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ms.png",
+      "name": "Montserrat · MS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MS",
+        "Montserrat"
+      ],
+      "code": "MS",
+      "display": "MS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MS.png",
+      "reference_color": "#021e77",
+      "upper_plate_color": "#233b89",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ma.png",
+      "name": "Morocco · MA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MA",
+        "Morocco"
+      ],
+      "code": "MA",
+      "display": "MA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MA.png",
+      "reference_color": "#d00f10",
+      "upper_plate_color": "#d62e2f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mz.png",
+      "name": "Mozambique · MZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MZ",
+        "Mozambique"
+      ],
+      "code": "MZ",
+      "display": "MZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MZ.png",
+      "reference_color": "#cf9801",
+      "upper_plate_color": "#917017",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mm.png",
+      "name": "Myanmar · MM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MM",
+        "Myanmar"
+      ],
+      "code": "MM",
+      "display": "MM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MM.png",
+      "reference_color": "#d61621",
+      "upper_plate_color": "#db343e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-na.png",
+      "name": "Namibia · NA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NA",
+        "Namibia"
+      ],
+      "code": "NA",
+      "display": "NA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NA.png",
+      "reference_color": "#e71f1f",
+      "upper_plate_color": "#da3838",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-nr.png",
+      "name": "Nauru · NR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NR",
+        "Nauru"
+      ],
+      "code": "NR",
+      "display": "NR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NR.png",
+      "reference_color": "#0d40a7",
+      "upper_plate_color": "#2c59b2",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-np.png",
+      "name": "Nepal · NP.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NP",
+        "Nepal"
+      ],
+      "code": "NP",
+      "display": "NP",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NP.png",
+      "reference_color": "#c90606",
+      "upper_plate_color": "#d02626",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-nl.png",
+      "name": "Netherlands · NL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NL",
+        "Netherlands"
+      ],
+      "code": "NL",
+      "display": "NL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NL.png",
+      "reference_color": "#06388f",
+      "upper_plate_color": "#26529e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-nc.png",
+      "name": "New Caledonia · NC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NC",
+        "New Caledonia"
+      ],
+      "code": "NC",
+      "display": "NC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NC.png",
+      "reference_color": "#117fd8",
+      "upper_plate_color": "#2878b9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-nz.png",
+      "name": "New Zealand · NZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NZ",
+        "New Zealand",
+        "新西兰"
+      ],
+      "code": "NZ",
+      "display": "NZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NZ.png",
+      "reference_color": "#1f46b0",
+      "upper_plate_color": "#3c5eba",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ni.png",
+      "name": "Nicaragua · NI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NI",
+        "Nicaragua"
+      ],
+      "code": "NI",
+      "display": "NI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NI.png",
+      "reference_color": "#0a59a8",
+      "upper_plate_color": "#2a6fb3",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ne.png",
+      "name": "Niger · NE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NE",
+        "Niger"
+      ],
+      "code": "NE",
+      "display": "NE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NE.png",
+      "reference_color": "#ef7f1a",
+      "upper_plate_color": "#a96427",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ng.png",
+      "name": "Nigeria · NG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NG",
+        "Nigeria"
+      ],
+      "code": "NG",
+      "display": "NG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NG.png",
+      "reference_color": "#0d9768",
+      "upper_plate_color": "#248060",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-nu.png",
+      "name": "Niue · NU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NU",
+        "Niue"
+      ],
+      "code": "NU",
+      "display": "NU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NU.png",
+      "reference_color": "#d6af02",
+      "upper_plate_color": "#857115",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-nf.png",
+      "name": "Norfolk Island · NF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NF",
+        "Norfolk Island"
+      ],
+      "code": "NF",
+      "display": "NF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NF.png",
+      "reference_color": "#19770d",
+      "upper_plate_color": "#35842a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kp.png",
+      "name": "North Korea · KP.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KP",
+        "North Korea"
+      ],
+      "code": "KP",
+      "display": "KP",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KP.png",
+      "reference_color": "#d00f0f",
+      "upper_plate_color": "#d62e2e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mk.png",
+      "name": "North Macedonia · MK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MK",
+        "North Macedonia"
+      ],
+      "code": "MK",
+      "display": "MK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MK.png",
+      "reference_color": "#d70f0f",
+      "upper_plate_color": "#dc2e2e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gb-nir.png",
+      "name": "Northern Ireland · NIR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-NIR",
+        "NIR",
+        "Northern Ireland"
+      ],
+      "code": "GB-NIR",
+      "display": "NIR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-NIR.png",
+      "reference_color": "#de1717",
+      "upper_plate_color": "#da3333",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mp.png",
+      "name": "Northern Mariana Islands · MP.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MP",
+        "Northern Mariana Islands"
+      ],
+      "code": "MP",
+      "display": "MP",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MP.png",
+      "reference_color": "#0458a1",
+      "upper_plate_color": "#256ead",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-no.png",
+      "name": "Norway · NO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NO",
+        "Norway"
+      ],
+      "code": "NO",
+      "display": "NO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NO.png",
+      "reference_color": "#d71721",
+      "upper_plate_color": "#d4333c",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-om.png",
+      "name": "Oman · OM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "OM",
+        "Oman"
+      ],
+      "code": "OM",
+      "display": "OM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/OM.png",
+      "reference_color": "#e92620",
+      "upper_plate_color": "#d43c37",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pc.png",
+      "name": "Pacific Community · PC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PC",
+        "Pacific Community"
+      ],
+      "code": "PC",
+      "display": "PC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PC.png",
+      "reference_color": "#1e66d0",
+      "upper_plate_color": "#3772c8",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pk.png",
+      "name": "Pakistan · PK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PK",
+        "Pakistan"
+      ],
+      "code": "PK",
+      "display": "PK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PK.png",
+      "reference_color": "#056f0e",
+      "upper_plate_color": "#26822d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pw.png",
+      "name": "Palau · PW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PW",
+        "Palau"
+      ],
+      "code": "PW",
+      "display": "PW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PW.png",
+      "reference_color": "#1199d7",
+      "upper_plate_color": "#257ca6",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pa.png",
+      "name": "Panama · PA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PA",
+        "Panama"
+      ],
+      "code": "PA",
+      "display": "PA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PA.png",
+      "reference_color": "#313ea0",
+      "upper_plate_color": "#4c57ac",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pg.png",
+      "name": "Papua New Guinea · PG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PG",
+        "Papua New Guinea"
+      ],
+      "code": "PG",
+      "display": "PG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PG.png",
+      "reference_color": "#f62929",
+      "upper_plate_color": "#d63d3d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-py.png",
+      "name": "Paraguay · PY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PY",
+        "Paraguay"
+      ],
+      "code": "PY",
+      "display": "PY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PY.png",
+      "reference_color": "#f13e27",
+      "upper_plate_color": "#cb4839",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pe.png",
+      "name": "Peru · PE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PE",
+        "Peru"
+      ],
+      "code": "PE",
+      "display": "PE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PE.png",
+      "reference_color": "#de1e2a",
+      "upper_plate_color": "#d23742",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ph.png",
+      "name": "Philippines · PH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PH",
+        "Philippines",
+        "菲律宾",
+        "地区代码 · PH · Qure"
+      ],
+      "code": "PH",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PH.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-PH.png",
+      "previous_app_id": "app-qure-color-ph",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pn.png",
+      "name": "Pitcairn · PN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PN",
+        "Pitcairn"
+      ],
+      "code": "PN",
+      "display": "PN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PN.png",
+      "reference_color": "#1f46b0",
+      "upper_plate_color": "#3c5eba",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pl.png",
+      "name": "Poland · PL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PL",
+        "Poland"
+      ],
+      "code": "PL",
+      "display": "PL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PL.png",
+      "reference_color": "#d72038",
+      "upper_plate_color": "#d43b4f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pt.png",
+      "name": "Portugal · PT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PT",
+        "Portugal"
+      ],
+      "code": "PT",
+      "display": "PT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PT.png",
+      "reference_color": "#d60808",
+      "upper_plate_color": "#db2828",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pr.png",
+      "name": "Puerto Rico · PR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PR",
+        "Puerto Rico"
+      ],
+      "code": "PR",
+      "display": "PR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PR.png",
+      "reference_color": "#f83131",
+      "upper_plate_color": "#d04040",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-qa.png",
+      "name": "Qatar · QA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "QA",
+        "Qatar"
+      ],
+      "code": "QA",
+      "display": "QA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/QA.png",
+      "reference_color": "#b1152e",
+      "upper_plate_color": "#bb3349",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-cg.png",
+      "name": "Republic of the Congo · CG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CG",
+        "Republic of the Congo"
+      ],
+      "code": "CG",
+      "display": "CG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CG.png",
+      "reference_color": "#d7c809",
+      "upper_plate_color": "#7c7519",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-re.png",
+      "name": "Reunion · RE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RE",
+        "Reunion"
+      ],
+      "code": "RE",
+      "display": "RE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RE.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ro.png",
+      "name": "Romania · RO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RO",
+        "Romania"
+      ],
+      "code": "RO",
+      "display": "RO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RO.png",
+      "reference_color": "#f7d810",
+      "upper_plate_color": "#82751a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ru.png",
+      "name": "Russia · RU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RU",
+        "Russia",
+        "俄罗斯",
+        "地区代码 · RU · Qure"
+      ],
+      "code": "RU",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/RU.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-RU.png",
+      "previous_app_id": "app-qure-color-ru",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-rw.png",
+      "name": "Rwanda · RW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RW",
+        "Rwanda"
+      ],
+      "code": "RW",
+      "display": "RW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RW.png",
+      "reference_color": "#078fd0",
+      "upper_plate_color": "#207ba7",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-bl.png",
+      "name": "Saint Barthelemy · BL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BL",
+        "Saint Barthelemy"
+      ],
+      "code": "BL",
+      "display": "BL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BL.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sh-hl.png",
+      "name": "Saint Helena · SHN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH-HL",
+        "SHN",
+        "Saint Helena"
+      ],
+      "code": "SH-HL",
+      "display": "SHN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-HL.png",
+      "reference_color": "#121e75",
+      "upper_plate_color": "#313b87",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sh.png",
+      "name": "Saint Helena Ascension and Tristan da Cunha · SH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH",
+        "Saint Helena Ascension and Tristan da Cunha"
+      ],
+      "code": "SH",
+      "display": "SH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH.png",
+      "reference_color": "#d61f32",
+      "upper_plate_color": "#d33a4a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-kn.png",
+      "name": "Saint Kitts and Nevis · KN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KN",
+        "Saint Kitts and Nevis"
+      ],
+      "code": "KN",
+      "display": "KN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KN.png",
+      "reference_color": "#c70707",
+      "upper_plate_color": "#ce2727",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lc.png",
+      "name": "Saint Lucia · LC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LC",
+        "Saint Lucia"
+      ],
+      "code": "LC",
+      "display": "LC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LC.png",
+      "reference_color": "#22a0df",
+      "upper_plate_color": "#2d7ca5",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-mf.png",
+      "name": "Saint Martin · MF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MF",
+        "Saint Martin"
+      ],
+      "code": "MF",
+      "display": "MF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MF.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-pm.png",
+      "name": "Saint Pierre and Miquelon · PM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PM",
+        "Saint Pierre and Miquelon"
+      ],
+      "code": "PM",
+      "display": "PM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PM.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-vc.png",
+      "name": "Saint Vincent and the Grenadines · VC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VC",
+        "Saint Vincent and the Grenadines"
+      ],
+      "code": "VC",
+      "display": "VC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VC.png",
+      "reference_color": "#d7c709",
+      "upper_plate_color": "#7c7519",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ws.png",
+      "name": "Samoa · WS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "WS",
+        "Samoa"
+      ],
+      "code": "WS",
+      "display": "WS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WS.png",
+      "reference_color": "#cf111e",
+      "upper_plate_color": "#d5303b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sm.png",
+      "name": "San Marino · SM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SM",
+        "San Marino"
+      ],
+      "code": "SM",
+      "display": "SM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SM.png",
+      "reference_color": "#0970b6",
+      "upper_plate_color": "#277ab2",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-st.png",
+      "name": "Sao Tome and Principe · ST.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ST",
+        "Sao Tome and Principe"
+      ],
+      "code": "ST",
+      "display": "ST",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ST.png",
+      "reference_color": "#25a947",
+      "upper_plate_color": "#2f8345",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sa.png",
+      "name": "Saudi Arabia · SA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SA",
+        "Saudi Arabia"
+      ],
+      "code": "SA",
+      "display": "SA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SA.png",
+      "reference_color": "#076836",
+      "upper_plate_color": "#277c50",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gb-sct.png",
+      "name": "Scotland · SCT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-SCT",
+        "SCT",
+        "Scotland"
+      ],
+      "code": "GB-SCT",
+      "display": "SCT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-SCT.png",
+      "reference_color": "#0c66b9",
+      "upper_plate_color": "#2a76bb",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sn.png",
+      "name": "Senegal · SN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SN",
+        "Senegal"
+      ],
+      "code": "SN",
+      "display": "SN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SN.png",
+      "reference_color": "#057f40",
+      "upper_plate_color": "#248653",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-rs.png",
+      "name": "Serbia · RS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RS",
+        "Serbia"
+      ],
+      "code": "RS",
+      "display": "RS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RS.png",
+      "reference_color": "#e7292e",
+      "upper_plate_color": "#d23f42",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sc.png",
+      "name": "Seychelles · SC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SC",
+        "Seychelles"
+      ],
+      "code": "SC",
+      "display": "SC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SC.png",
+      "reference_color": "#ee2829",
+      "upper_plate_color": "#d03c3d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sl.png",
+      "name": "Sierra Leone · SL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SL",
+        "Sierra Leone"
+      ],
+      "code": "SL",
+      "display": "SL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SL.png",
+      "reference_color": "#31ae3a",
+      "upper_plate_color": "#36823b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sg.png",
+      "name": "Singapore · SG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SG",
+        "Singapore",
+        "新加坡",
+        "地区代码 · SG · Qure"
+      ],
+      "code": "SG",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/SG.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-SG.png",
+      "previous_app_id": "app-qure-color-sg",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sx.png",
+      "name": "Sint Maarten · SX.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SX",
+        "Sint Maarten"
+      ],
+      "code": "SX",
+      "display": "SX",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SX.png",
+      "reference_color": "#f63740",
+      "upper_plate_color": "#cf434a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sk.png",
+      "name": "Slovakia · SK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SK",
+        "Slovakia"
+      ],
+      "code": "SK",
+      "display": "SK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SK.png",
+      "reference_color": "#d61117",
+      "upper_plate_color": "#db3035",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-si.png",
+      "name": "Slovenia · SI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SI",
+        "Slovenia"
+      ],
+      "code": "SI",
+      "display": "SI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SI.png",
+      "reference_color": "#d00707",
+      "upper_plate_color": "#d62727",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sb.png",
+      "name": "Solomon Islands · SB.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SB",
+        "Solomon Islands"
+      ],
+      "code": "SB",
+      "display": "SB",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SB.png",
+      "reference_color": "#3947af",
+      "upper_plate_color": "#535fb9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-so.png",
+      "name": "Somalia · SO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SO",
+        "Somalia"
+      ],
+      "code": "SO",
+      "display": "SO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SO.png",
+      "reference_color": "#1668b7",
+      "upper_plate_color": "#3278b9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-za.png",
+      "name": "South Africa · ZA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ZA",
+        "South Africa"
+      ],
+      "code": "ZA",
+      "display": "ZA",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZA.png",
+      "reference_color": "#027748",
+      "upper_plate_color": "#22845d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gs.png",
+      "name": "South Georgia and the South Sandwich Islands · GS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GS",
+        "South Georgia and the South Sandwich Islands"
+      ],
+      "code": "GS",
+      "display": "GS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GS.png",
+      "reference_color": "#0d196e",
+      "upper_plate_color": "#2c3781",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ss.png",
+      "name": "South Sudan · SS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SS",
+        "South Sudan"
+      ],
+      "code": "SS",
+      "display": "SS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SS.png",
+      "reference_color": "#1a56b8",
+      "upper_plate_color": "#386cc1",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-es.png",
+      "name": "Spain · ES.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES",
+        "Spain"
+      ],
+      "code": "ES",
+      "display": "ES",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES.png",
+      "reference_color": "#f82f2f",
+      "upper_plate_color": "#d03f3f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lk.png",
+      "name": "Sri Lanka · LK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LK",
+        "Sri Lanka"
+      ],
+      "code": "LK",
+      "display": "LK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LK.png",
+      "reference_color": "#b60810",
+      "upper_plate_color": "#bf282f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ps.png",
+      "name": "State of Palestine · PS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PS",
+        "State of Palestine"
+      ],
+      "code": "PS",
+      "display": "PS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PS.png",
+      "reference_color": "#ea272e",
+      "upper_plate_color": "#d53d42",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sd.png",
+      "name": "Sudan · SD.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SD",
+        "Sudan"
+      ],
+      "code": "SD",
+      "display": "SD",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SD.png",
+      "reference_color": "#f62929",
+      "upper_plate_color": "#d63d3d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sr.png",
+      "name": "Suriname · SR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SR",
+        "Suriname"
+      ],
+      "code": "SR",
+      "display": "SR",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SR.png",
+      "reference_color": "#c8182f",
+      "upper_plate_color": "#cf364a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sj.png",
+      "name": "Svalbard and Jan Mayen · SJ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SJ",
+        "Svalbard and Jan Mayen"
+      ],
+      "code": "SJ",
+      "display": "SJ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SJ.png",
+      "reference_color": "#f72f31",
+      "upper_plate_color": "#cf3f40",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-se.png",
+      "name": "Sweden · SE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SE",
+        "Sweden"
+      ],
+      "code": "SE",
+      "display": "SE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SE.png",
+      "reference_color": "#003e88",
+      "upper_plate_color": "#215797",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ch.png",
+      "name": "Switzerland · CH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CH",
+        "Switzerland"
+      ],
+      "code": "CH",
+      "display": "CH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CH.png",
+      "reference_color": "#d01010",
+      "upper_plate_color": "#d62f2f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sy.png",
+      "name": "Syria · SY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SY",
+        "Syria"
+      ],
+      "code": "SY",
+      "display": "SY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SY.png",
+      "reference_color": "#038e51",
+      "upper_plate_color": "#1f8457",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tw.png",
+      "name": "Taiwan · TW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TW",
+        "Taiwan",
+        "台湾",
+        "地区代码 · TW · Qure"
+      ],
+      "code": "TW",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TW.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-TW.png",
+      "previous_app_id": "app-qure-color-tw",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tj.png",
+      "name": "Tajikistan · TJ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TJ",
+        "Tajikistan"
+      ],
+      "code": "TJ",
+      "display": "TJ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TJ.png",
+      "reference_color": "#ef2626",
+      "upper_plate_color": "#d13a3a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tz.png",
+      "name": "Tanzania · TZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TZ",
+        "Tanzania"
+      ],
+      "code": "TZ",
+      "display": "TZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TZ.png",
+      "reference_color": "#0a62ae",
+      "upper_plate_color": "#2a76b9",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-th.png",
+      "name": "Thailand · TH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TH",
+        "Thailand",
+        "泰国",
+        "地区代码 · TH · Qure"
+      ],
+      "code": "TH",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TH.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-TH.png",
+      "previous_app_id": "app-qure-color-th",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tl.png",
+      "name": "Timor Leste · TL.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TL",
+        "Timor Leste"
+      ],
+      "code": "TL",
+      "display": "TL",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TL.png",
+      "reference_color": "#c90710",
+      "upper_plate_color": "#d0272f",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tg.png",
+      "name": "Togo · TG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TG",
+        "Togo"
+      ],
+      "code": "TG",
+      "display": "TG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TG.png",
+      "reference_color": "#0a6602",
+      "upper_plate_color": "#2a7a23",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tk.png",
+      "name": "Tokelau · TK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TK",
+        "Tokelau"
+      ],
+      "code": "TK",
+      "display": "TK",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TK.png",
+      "reference_color": "#1a51be",
+      "upper_plate_color": "#3868c6",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-to.png",
+      "name": "Tonga · TO.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TO",
+        "Tonga"
+      ],
+      "code": "TO",
+      "display": "TO",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TO.png",
+      "reference_color": "#d00f0f",
+      "upper_plate_color": "#d62e2e",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tt.png",
+      "name": "Trinidad and Tobago · TT.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TT",
+        "Trinidad and Tobago"
+      ],
+      "code": "TT",
+      "display": "TT",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TT.png",
+      "reference_color": "#d80e0e",
+      "upper_plate_color": "#dd2d2d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-sh-ta.png",
+      "name": "Tristan da Cunha · TDC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH-TA",
+        "TDC",
+        "Tristan da Cunha"
+      ],
+      "code": "SH-TA",
+      "display": "TDC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-TA.png",
+      "reference_color": "#19267f",
+      "upper_plate_color": "#374290",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tn.png",
+      "name": "Tunisia · TN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TN",
+        "Tunisia"
+      ],
+      "code": "TN",
+      "display": "TN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TN.png",
+      "reference_color": "#f12e39",
+      "upper_plate_color": "#d24047",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tr.png",
+      "name": "Turkey · TR.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TR",
+        "Turkey",
+        "土耳其",
+        "地区代码 · TR · Qure"
+      ],
+      "code": "TR",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TR.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-TR.png",
+      "previous_app_id": "app-qure-color-tr",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tm.png",
+      "name": "Turkmenistan · TM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TM",
+        "Turkmenistan"
+      ],
+      "code": "TM",
+      "display": "TM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TM.png",
+      "reference_color": "#027030",
+      "upper_plate_color": "#23834b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tc.png",
+      "name": "Turks and Caicos Islands · TC.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TC",
+        "Turks and Caicos Islands"
+      ],
+      "code": "TC",
+      "display": "TC",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TC.png",
+      "reference_color": "#001e70",
+      "upper_plate_color": "#213b83",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-tv.png",
+      "name": "Tuvalu · TV.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TV",
+        "Tuvalu"
+      ],
+      "code": "TV",
+      "display": "TV",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TV.png",
+      "reference_color": "#0277b8",
+      "upper_plate_color": "#207bad",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ug.png",
+      "name": "Uganda · UG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UG",
+        "Uganda"
+      ],
+      "code": "UG",
+      "display": "UG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UG.png",
+      "reference_color": "#d94205",
+      "upper_plate_color": "#c14f22",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ua.png",
+      "name": "Ukraine · UA.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UA",
+        "Ukraine",
+        "乌克兰",
+        "地区代码 · UA · Qure"
+      ],
+      "code": "UA",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/UA.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-UA.png",
+      "previous_app_id": "app-qure-color-ua",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ae.png",
+      "name": "United Arab Emirates · AE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AE",
+        "United Arab Emirates"
+      ],
+      "code": "AE",
+      "display": "AE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AE.png",
+      "reference_color": "#d60808",
+      "upper_plate_color": "#db2828",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gb.png",
+      "name": "United Kingdom · UK.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB",
+        "UK",
+        "United Kingdom",
+        "英国",
+        "地区代码 · UK · Qure"
+      ],
+      "code": "GB",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/UK.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-UK.png",
+      "previous_app_id": "app-qure-color-uk",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-un.png",
+      "name": "United Nations · UN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UN",
+        "United Nations",
+        "联合国",
+        "地区代码 · UN · Qure"
+      ],
+      "code": "UN",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/UN.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-UN.png",
+      "previous_app_id": "app-qure-color-un",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-us.png",
+      "name": "United States · US.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "US",
+        "United States",
+        "美国",
+        "地区代码 · US · Qure"
+      ],
+      "code": "US",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/US.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-US.png",
+      "previous_app_id": "app-qure-color-us",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-um.png",
+      "name": "United States Minor Outlying Islands · UM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UM",
+        "United States Minor Outlying Islands"
+      ],
+      "code": "UM",
+      "display": "UM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UM.png",
+      "reference_color": "#be0001",
+      "upper_plate_color": "#c62122",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-uy.png",
+      "name": "Uruguay · UY.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UY",
+        "Uruguay"
+      ],
+      "code": "UY",
+      "display": "UY",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UY.png",
+      "reference_color": "#174fb0",
+      "upper_plate_color": "#3566ba",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-uz.png",
+      "name": "Uzbekistan · UZ.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UZ",
+        "Uzbekistan"
+      ],
+      "code": "UZ",
+      "display": "UZ",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UZ.png",
+      "reference_color": "#00a0ce",
+      "upper_plate_color": "#187c9a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-vu.png",
+      "name": "Vanuatu · VU.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VU",
+        "Vanuatu"
+      ],
+      "code": "VU",
+      "display": "VU",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VU.png",
+      "reference_color": "#ea384d",
+      "upper_plate_color": "#c74454",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ve.png",
+      "name": "Venezuela · VE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VE",
+        "Venezuela"
+      ],
+      "code": "VE",
+      "display": "VE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VE.png",
+      "reference_color": "#0d399e",
+      "upper_plate_color": "#2c53ab",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-vn.png",
+      "name": "Vietnam · VN.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VN",
+        "Vietnam",
+        "越南"
+      ],
+      "code": "VN",
+      "display": "VN",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VN.png",
+      "reference_color": "#d5190e",
+      "upper_plate_color": "#da372d",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-vg.png",
+      "name": "Virgin Islands British · VG.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VG",
+        "Virgin Islands British"
+      ],
+      "code": "VG",
+      "display": "VG",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VG.png",
+      "reference_color": "#0d196f",
+      "upper_plate_color": "#2c3782",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-vi.png",
+      "name": "Virgin Islands U S · VI.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VI",
+        "Virgin Islands U S"
+      ],
+      "code": "VI",
+      "display": "VI",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VI.png",
+      "reference_color": "#d8a608",
+      "upper_plate_color": "#8c701b",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-gb-wls.png",
+      "name": "Wales · WLS.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-WLS",
+        "WLS",
+        "Wales"
+      ],
+      "code": "GB-WLS",
+      "display": "WLS",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-WLS.png",
+      "reference_color": "#077d29",
+      "upper_plate_color": "#258441",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-wf.png",
+      "name": "Wallis and Futuna · WF.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "WF",
+        "Wallis and Futuna"
+      ],
+      "code": "WF",
+      "display": "WF",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WF.png",
+      "reference_color": "#d6111a",
+      "upper_plate_color": "#db3038",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-eh.png",
+      "name": "Western Sahara · EH.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EH",
+        "Western Sahara"
+      ],
+      "code": "EH",
+      "display": "EH",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EH.png",
+      "reference_color": "#d7181e",
+      "upper_plate_color": "#d43439",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-ye.png",
+      "name": "Yemen · YE.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "YE",
+        "Yemen"
+      ],
+      "code": "YE",
+      "display": "YE",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/YE.png",
+      "reference_color": "#f72f28",
+      "upper_plate_color": "#cf3f3a",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-zm.png",
+      "name": "Zambia · ZM.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ZM",
+        "Zambia"
+      ],
+      "code": "ZM",
+      "display": "ZM",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZM.png",
+      "reference_color": "#319720",
+      "upper_plate_color": "#3e8531",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-zw.png",
+      "name": "Zimbabwe · ZW.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ZW",
+        "Zimbabwe"
+      ],
+      "code": "ZW",
+      "display": "ZW",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZW.png",
+      "reference_color": "#f6cf0b",
+      "upper_plate_color": "#877519",
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-qure-la.png",
+      "name": "LA · Qure 旧版.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "Qure LA",
+        "LA 缩写旧版",
+        "地区代码 · LA · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LA.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-LA.png",
+      "previous_app_id": "app-qure-color-la",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-world.png",
+      "name": "世界地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "World Map",
+        "world",
+        "World_Map",
+        "世界地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/World_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-World-5f-Map.png",
+      "previous_app_id": "app-qure-color-world-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-asia.png",
+      "name": "亚洲地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Asia Map",
+        "asia",
+        "Asia_Map",
+        "亚洲地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Asia_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Asia-5f-Map.png",
+      "previous_app_id": "app-qure-color-asia-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-china.png",
+      "name": "中国地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "China Map",
+        "china",
+        "China_Map",
+        "中国地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-China-5f-Map.png",
+      "previous_app_id": "app-qure-color-china-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-united-states.png",
+      "name": "美国地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "United States Map",
+        "united-states",
+        "United_States_Map",
+        "美国地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-United-5f-States-5f-Map.png",
+      "previous_app_id": "app-qure-color-united-5f-states-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-europe.png",
+      "name": "欧洲地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Europe Map",
+        "europe",
+        "Europe_Map",
+        "欧洲地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Europe_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Europe-5f-Map.png",
+      "previous_app_id": "app-qure-color-europe-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-africa.png",
+      "name": "非洲地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Africa Map",
+        "africa",
+        "Africa_Map",
+        "非洲地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Africa_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Africa-5f-Map.png",
+      "previous_app_id": "app-qure-color-africa-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-americas.png",
+      "name": "美洲地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "America Map",
+        "americas",
+        "America_Map",
+        "美洲地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/America_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-America-5f-Map.png",
+      "previous_app_id": "app-qure-color-america-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-latin-america.png",
+      "name": "拉丁美洲地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "LA Map",
+        "latin-america",
+        "LA_Map",
+        "拉丁美洲地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LA_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-LA-5f-Map.png",
+      "previous_app_id": "app-qure-color-la-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    {
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/map-oceania.png",
+      "name": "大洋洲地图 · Qure.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Oceania Map",
+        "oceania",
+        "Oceania_Map",
+        "大洋洲地图 · Qure"
+      ],
+      "code": null,
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Oceania_Map.png",
+      "source_collection": "Qure Color",
+      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Oceania-5f-Map.png",
+      "previous_app_id": "app-qure-color-oceania-5f-map",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    }
+  ]
+}

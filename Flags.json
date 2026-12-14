@@ -1,6 +1,6 @@
 {
   "name": "CGC 地区旗帜",
-  "description": "Powered by CGC · 更新日期：2026-12-07 16:25:00",
+  "description": "Powered by CGC · 更新日期：2026-12-14",
   "icons": [
     {
       "name": "Afghanistan.png",
@@ -1081,6 +1081,2893 @@
     {
       "name": "Zimbabwe.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZW.png"
+    },
+    {
+      "name": "Afghanistan · AF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-af.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AF",
+        "Afghanistan"
+      ]
+    },
+    {
+      "name": "Aland Islands · AX.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ax.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AX",
+        "Aland Islands"
+      ]
+    },
+    {
+      "name": "Albania · AL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-al.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AL",
+        "Albania"
+      ]
+    },
+    {
+      "name": "Algeria · DZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-dz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DZ",
+        "Algeria"
+      ]
+    },
+    {
+      "name": "American Samoa · AS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-as.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AS",
+        "American Samoa"
+      ]
+    },
+    {
+      "name": "Andorra · AD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ad.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AD",
+        "Andorra"
+      ]
+    },
+    {
+      "name": "Angola · AO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ao.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AO",
+        "Angola"
+      ]
+    },
+    {
+      "name": "Anguilla · AI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ai.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AI",
+        "Anguilla"
+      ]
+    },
+    {
+      "name": "Antarctica · AQ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-aq.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AQ",
+        "Antarctica",
+        "南极洲"
+      ]
+    },
+    {
+      "name": "Antigua and Barbuda · AG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ag.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AG",
+        "Antigua and Barbuda"
+      ]
+    },
+    {
+      "name": "Argentina · AR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ar.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AR",
+        "Argentina",
+        "阿根廷",
+        "地区代码 · AR · Qure"
+      ]
+    },
+    {
+      "name": "Armenia · AM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-am.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AM",
+        "Armenia"
+      ]
+    },
+    {
+      "name": "Aruba · AW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-aw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AW",
+        "Aruba"
+      ]
+    },
+    {
+      "name": "Ascension Island · ASC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sh-ac.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH-AC",
+        "ASC",
+        "Ascension Island"
+      ]
+    },
+    {
+      "name": "Association of Southeast Asian Nations · ASEAN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-asean.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ASEAN",
+        "Association of Southeast Asian Nations"
+      ]
+    },
+    {
+      "name": "Australia · AU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-au.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AU",
+        "Australia",
+        "澳大利亚",
+        "地区代码 · AU · Qure"
+      ]
+    },
+    {
+      "name": "Austria · AT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-at.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AT",
+        "Austria"
+      ]
+    },
+    {
+      "name": "Azerbaijan · AZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-az.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AZ",
+        "Azerbaijan"
+      ]
+    },
+    {
+      "name": "Bahamas · BS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bs.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BS",
+        "Bahamas"
+      ]
+    },
+    {
+      "name": "Bahrain · BH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bh.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BH",
+        "Bahrain"
+      ]
+    },
+    {
+      "name": "Bangladesh · BD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bd.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BD",
+        "Bangladesh"
+      ]
+    },
+    {
+      "name": "Barbados · BB.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bb.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BB",
+        "Barbados"
+      ]
+    },
+    {
+      "name": "Basque Country · BAS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-es-pv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES-PV",
+        "BAS",
+        "Basque Country"
+      ]
+    },
+    {
+      "name": "Belarus · BY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-by.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BY",
+        "Belarus"
+      ]
+    },
+    {
+      "name": "Belgium · BE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-be.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BE",
+        "Belgium"
+      ]
+    },
+    {
+      "name": "Belize · BZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BZ",
+        "Belize"
+      ]
+    },
+    {
+      "name": "Benin · BJ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bj.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BJ",
+        "Benin"
+      ]
+    },
+    {
+      "name": "Bermuda · BM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BM",
+        "Bermuda"
+      ]
+    },
+    {
+      "name": "Bhutan · BT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BT",
+        "Bhutan"
+      ]
+    },
+    {
+      "name": "Bolivia · BO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bo.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BO",
+        "Bolivia"
+      ]
+    },
+    {
+      "name": "Bonaire Sint Eustatius and Saba · BQ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bq.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BQ",
+        "Bonaire Sint Eustatius and Saba"
+      ]
+    },
+    {
+      "name": "Bosnia and Herzegovina · BA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ba.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BA",
+        "Bosnia and Herzegovina"
+      ]
+    },
+    {
+      "name": "Botswana · BW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BW",
+        "Botswana"
+      ]
+    },
+    {
+      "name": "Bouvet Island · BV.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BV",
+        "Bouvet Island"
+      ]
+    },
+    {
+      "name": "Brazil · BR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-br.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BR",
+        "Brazil",
+        "巴西",
+        "地区代码 · BR · Qure"
+      ]
+    },
+    {
+      "name": "British Indian Ocean Territory · IO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-io.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IO",
+        "British Indian Ocean Territory"
+      ]
+    },
+    {
+      "name": "Brunei Darussalam · BN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BN",
+        "Brunei Darussalam"
+      ]
+    },
+    {
+      "name": "Bulgaria · BG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BG",
+        "Bulgaria"
+      ]
+    },
+    {
+      "name": "Burkina Faso · BF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BF",
+        "Burkina Faso"
+      ]
+    },
+    {
+      "name": "Burundi · BI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bi.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BI",
+        "Burundi"
+      ]
+    },
+    {
+      "name": "Cabo Verde · CV.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CV",
+        "Cabo Verde"
+      ]
+    },
+    {
+      "name": "Cambodia · KH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kh.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KH",
+        "Cambodia"
+      ]
+    },
+    {
+      "name": "Cameroon · CM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CM",
+        "Cameroon"
+      ]
+    },
+    {
+      "name": "Canada · CA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ca.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CA",
+        "Canada",
+        "加拿大",
+        "地区代码 · CA · Qure"
+      ]
+    },
+    {
+      "name": "Canary Islands · IC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ic.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IC",
+        "Canary Islands"
+      ]
+    },
+    {
+      "name": "Catalonia · CAT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-es-ct.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES-CT",
+        "CAT",
+        "Catalonia"
+      ]
+    },
+    {
+      "name": "Cayman Islands · KY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ky.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KY",
+        "Cayman Islands"
+      ]
+    },
+    {
+      "name": "Central African Republic · CF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CF",
+        "Central African Republic"
+      ]
+    },
+    {
+      "name": "Central European Free Trade Agreement · CEFTA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cefta.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CEFTA",
+        "Central European Free Trade Agreement"
+      ]
+    },
+    {
+      "name": "Chad · TD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-td.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TD",
+        "Chad"
+      ]
+    },
+    {
+      "name": "Chile · CL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CL",
+        "Chile"
+      ]
+    },
+    {
+      "name": "China · CN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CN",
+        "China",
+        "中国",
+        "地区代码 · CN · Qure"
+      ]
+    },
+    {
+      "name": "Christmas Island · CX.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cx.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CX",
+        "Christmas Island"
+      ]
+    },
+    {
+      "name": "Clipperton Island · CP.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cp.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CP",
+        "Clipperton Island"
+      ]
+    },
+    {
+      "name": "Cocos Keeling Islands · CC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CC",
+        "Cocos Keeling Islands"
+      ]
+    },
+    {
+      "name": "Colombia · CO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-co.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CO",
+        "Colombia"
+      ]
+    },
+    {
+      "name": "Comoros · KM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-km.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KM",
+        "Comoros"
+      ]
+    },
+    {
+      "name": "Cook Islands · CK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ck.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CK",
+        "Cook Islands"
+      ]
+    },
+    {
+      "name": "Costa Rica · CR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CR",
+        "Costa Rica"
+      ]
+    },
+    {
+      "name": "Cote d Ivoire · CI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ci.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CI",
+        "Cote d Ivoire"
+      ]
+    },
+    {
+      "name": "Croatia · HR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-hr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HR",
+        "Croatia"
+      ]
+    },
+    {
+      "name": "Cuba · CU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CU",
+        "Cuba"
+      ]
+    },
+    {
+      "name": "Curacao · CW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CW",
+        "Curacao"
+      ]
+    },
+    {
+      "name": "Cyprus · CY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cy.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CY",
+        "Cyprus"
+      ]
+    },
+    {
+      "name": "Czech Republic · CZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CZ",
+        "Czech Republic"
+      ]
+    },
+    {
+      "name": "Democratic Republic of the Congo · CD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cd.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CD",
+        "Democratic Republic of the Congo"
+      ]
+    },
+    {
+      "name": "Denmark · DK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-dk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DK",
+        "Denmark"
+      ]
+    },
+    {
+      "name": "Diego Garcia · DG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-dg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DG",
+        "Diego Garcia"
+      ]
+    },
+    {
+      "name": "Djibouti · DJ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-dj.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DJ",
+        "Djibouti"
+      ]
+    },
+    {
+      "name": "Dominica · DM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-dm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DM",
+        "Dominica"
+      ]
+    },
+    {
+      "name": "Dominican Republic · DO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-do.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DO",
+        "Dominican Republic"
+      ]
+    },
+    {
+      "name": "East African Community · EAC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-eac.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EAC",
+        "East African Community"
+      ]
+    },
+    {
+      "name": "Ecuador · EC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ec.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EC",
+        "Ecuador"
+      ]
+    },
+    {
+      "name": "Egypt · EG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-eg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EG",
+        "Egypt",
+        "埃及",
+        "地区代码 · EG · Qure"
+      ]
+    },
+    {
+      "name": "El Salvador · SV.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SV",
+        "El Salvador"
+      ]
+    },
+    {
+      "name": "England · ENG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gb-eng.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-ENG",
+        "ENG",
+        "England"
+      ]
+    },
+    {
+      "name": "Equatorial Guinea · GQ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gq.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GQ",
+        "Equatorial Guinea"
+      ]
+    },
+    {
+      "name": "Eritrea · ER.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-er.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ER",
+        "Eritrea"
+      ]
+    },
+    {
+      "name": "Estonia · EE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ee.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EE",
+        "Estonia"
+      ]
+    },
+    {
+      "name": "Eswatini · SZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SZ",
+        "Eswatini"
+      ]
+    },
+    {
+      "name": "Ethiopia · ET.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-et.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ET",
+        "Ethiopia"
+      ]
+    },
+    {
+      "name": "European Union · EU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-eu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EU",
+        "European Union",
+        "欧盟",
+        "地区代码 · EU · Qure"
+      ]
+    },
+    {
+      "name": "Falkland Islands · FK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FK",
+        "Falkland Islands"
+      ]
+    },
+    {
+      "name": "Faroe Islands · FO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fo.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FO",
+        "Faroe Islands"
+      ]
+    },
+    {
+      "name": "Federated States of Micronesia · FM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FM",
+        "Federated States of Micronesia"
+      ]
+    },
+    {
+      "name": "Fiji · FJ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fj.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FJ",
+        "Fiji"
+      ]
+    },
+    {
+      "name": "Finland · FI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fi.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FI",
+        "Finland",
+        "芬兰",
+        "地区代码 · FI · Qure"
+      ]
+    },
+    {
+      "name": "France · FR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "FR",
+        "France",
+        "法国",
+        "地区代码 · FR · Qure"
+      ]
+    },
+    {
+      "name": "French Guiana · GF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GF",
+        "French Guiana"
+      ]
+    },
+    {
+      "name": "French Polynesia · PF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PF",
+        "French Polynesia"
+      ]
+    },
+    {
+      "name": "French Southern Territories · TF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TF",
+        "French Southern Territories"
+      ]
+    },
+    {
+      "name": "Gabon · GA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ga.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GA",
+        "Gabon"
+      ]
+    },
+    {
+      "name": "Galicia · GAL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-es-ga.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES-GA",
+        "GAL",
+        "Galicia"
+      ]
+    },
+    {
+      "name": "Gambia · GM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GM",
+        "Gambia"
+      ]
+    },
+    {
+      "name": "Georgia · GE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ge.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GE",
+        "Georgia"
+      ]
+    },
+    {
+      "name": "Germany · DE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-de.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "DE",
+        "Germany",
+        "德国",
+        "地区代码 · DE · Qure"
+      ]
+    },
+    {
+      "name": "Ghana · GH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gh.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GH",
+        "Ghana"
+      ]
+    },
+    {
+      "name": "Gibraltar · GI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gi.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GI",
+        "Gibraltar"
+      ]
+    },
+    {
+      "name": "Greece · GR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GR",
+        "Greece"
+      ]
+    },
+    {
+      "name": "Greenland · GL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GL",
+        "Greenland"
+      ]
+    },
+    {
+      "name": "Grenada · GD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gd.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GD",
+        "Grenada"
+      ]
+    },
+    {
+      "name": "Guadeloupe · GP.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gp.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GP",
+        "Guadeloupe"
+      ]
+    },
+    {
+      "name": "Guam · GU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GU",
+        "Guam"
+      ]
+    },
+    {
+      "name": "Guatemala · GT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GT",
+        "Guatemala"
+      ]
+    },
+    {
+      "name": "Guernsey · GG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GG",
+        "Guernsey"
+      ]
+    },
+    {
+      "name": "Guinea · GN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GN",
+        "Guinea"
+      ]
+    },
+    {
+      "name": "Guinea Bissau · GW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GW",
+        "Guinea Bissau"
+      ]
+    },
+    {
+      "name": "Guyana · GY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gy.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GY",
+        "Guyana"
+      ]
+    },
+    {
+      "name": "Haiti · HT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ht.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HT",
+        "Haiti"
+      ]
+    },
+    {
+      "name": "Heard Island and McDonald Islands · HM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-hm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HM",
+        "Heard Island and McDonald Islands"
+      ]
+    },
+    {
+      "name": "Holy See · VA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-va.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VA",
+        "Holy See"
+      ]
+    },
+    {
+      "name": "Honduras · HN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-hn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HN",
+        "Honduras"
+      ]
+    },
+    {
+      "name": "Hong Kong · HK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-hk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HK",
+        "Hong Kong",
+        "香港",
+        "地区代码 · HK · Qure"
+      ]
+    },
+    {
+      "name": "Hungary · HU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-hu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "HU",
+        "Hungary"
+      ]
+    },
+    {
+      "name": "Iceland · IS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-is.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IS",
+        "Iceland"
+      ]
+    },
+    {
+      "name": "India · IN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-in.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IN",
+        "India",
+        "印度",
+        "地区代码 · IN · Qure"
+      ]
+    },
+    {
+      "name": "Indonesia · ID.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-id.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ID",
+        "Indonesia",
+        "印度尼西亚"
+      ]
+    },
+    {
+      "name": "Iran · IR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ir.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IR",
+        "Iran"
+      ]
+    },
+    {
+      "name": "Iraq · IQ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-iq.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IQ",
+        "Iraq"
+      ]
+    },
+    {
+      "name": "Ireland · IE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ie.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IE",
+        "Ireland"
+      ]
+    },
+    {
+      "name": "Isle of Man · IM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-im.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IM",
+        "Isle of Man"
+      ]
+    },
+    {
+      "name": "Israel · IL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-il.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IL",
+        "Israel"
+      ]
+    },
+    {
+      "name": "Italy · IT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-it.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "IT",
+        "Italy"
+      ]
+    },
+    {
+      "name": "Jamaica · JM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-jm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JM",
+        "Jamaica"
+      ]
+    },
+    {
+      "name": "Japan · JP.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-jp.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JP",
+        "Japan",
+        "日本",
+        "地区代码 · JP · Qure"
+      ]
+    },
+    {
+      "name": "Jersey · JE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-je.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JE",
+        "Jersey"
+      ]
+    },
+    {
+      "name": "Jordan · JO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-jo.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "JO",
+        "Jordan"
+      ]
+    },
+    {
+      "name": "Kazakhstan · KZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KZ",
+        "Kazakhstan"
+      ]
+    },
+    {
+      "name": "Kenya · KE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ke.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KE",
+        "Kenya"
+      ]
+    },
+    {
+      "name": "Kiribati · KI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ki.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KI",
+        "Kiribati"
+      ]
+    },
+    {
+      "name": "Korea · KR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KR",
+        "Korea",
+        "韩国",
+        "地区代码 · KR · Qure"
+      ]
+    },
+    {
+      "name": "Kosovo · XK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-xk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "XK",
+        "Kosovo"
+      ]
+    },
+    {
+      "name": "Kuwait · KW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KW",
+        "Kuwait"
+      ]
+    },
+    {
+      "name": "Kyrgyzstan · KG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KG",
+        "Kyrgyzstan"
+      ]
+    },
+    {
+      "name": "Laos · LA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-la.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LA",
+        "Laos",
+        "老挝"
+      ]
+    },
+    {
+      "name": "Latvia · LV.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LV",
+        "Latvia"
+      ]
+    },
+    {
+      "name": "League of Arab States · ARAB.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-arab.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ARAB",
+        "League of Arab States"
+      ]
+    },
+    {
+      "name": "Lebanon · LB.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lb.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LB",
+        "Lebanon"
+      ]
+    },
+    {
+      "name": "Lesotho · LS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ls.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LS",
+        "Lesotho"
+      ]
+    },
+    {
+      "name": "Liberia · LR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LR",
+        "Liberia"
+      ]
+    },
+    {
+      "name": "Libya · LY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ly.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LY",
+        "Libya"
+      ]
+    },
+    {
+      "name": "Liechtenstein · LI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-li.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LI",
+        "Liechtenstein"
+      ]
+    },
+    {
+      "name": "Lithuania · LT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LT",
+        "Lithuania"
+      ]
+    },
+    {
+      "name": "Luxembourg · LU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LU",
+        "Luxembourg"
+      ]
+    },
+    {
+      "name": "Macao · MO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mo.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MO",
+        "Macao",
+        "澳门",
+        "地区代码 · MO · Qure"
+      ]
+    },
+    {
+      "name": "Madagascar · MG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MG",
+        "Madagascar"
+      ]
+    },
+    {
+      "name": "Malawi · MW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MW",
+        "Malawi"
+      ]
+    },
+    {
+      "name": "Malaysia · MY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-my.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MY",
+        "Malaysia",
+        "马来西亚",
+        "地区代码 · MY · Qure"
+      ]
+    },
+    {
+      "name": "Maldives · MV.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MV",
+        "Maldives"
+      ]
+    },
+    {
+      "name": "Mali · ML.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ml.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ML",
+        "Mali"
+      ]
+    },
+    {
+      "name": "Malta · MT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MT",
+        "Malta"
+      ]
+    },
+    {
+      "name": "Marshall Islands · MH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mh.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MH",
+        "Marshall Islands"
+      ]
+    },
+    {
+      "name": "Martinique · MQ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mq.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MQ",
+        "Martinique"
+      ]
+    },
+    {
+      "name": "Mauritania · MR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MR",
+        "Mauritania"
+      ]
+    },
+    {
+      "name": "Mauritius · MU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MU",
+        "Mauritius"
+      ]
+    },
+    {
+      "name": "Mayotte · YT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-yt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "YT",
+        "Mayotte"
+      ]
+    },
+    {
+      "name": "Mexico · MX.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mx.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MX",
+        "Mexico"
+      ]
+    },
+    {
+      "name": "Moldova · MD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-md.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MD",
+        "Moldova"
+      ]
+    },
+    {
+      "name": "Monaco · MC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MC",
+        "Monaco"
+      ]
+    },
+    {
+      "name": "Mongolia · MN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MN",
+        "Mongolia"
+      ]
+    },
+    {
+      "name": "Montenegro · ME.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-me.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ME",
+        "Montenegro"
+      ]
+    },
+    {
+      "name": "Montserrat · MS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ms.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MS",
+        "Montserrat"
+      ]
+    },
+    {
+      "name": "Morocco · MA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ma.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MA",
+        "Morocco"
+      ]
+    },
+    {
+      "name": "Mozambique · MZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MZ",
+        "Mozambique"
+      ]
+    },
+    {
+      "name": "Myanmar · MM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MM",
+        "Myanmar"
+      ]
+    },
+    {
+      "name": "Namibia · NA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-na.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NA",
+        "Namibia"
+      ]
+    },
+    {
+      "name": "Nauru · NR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NR",
+        "Nauru"
+      ]
+    },
+    {
+      "name": "Nepal · NP.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-np.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NP",
+        "Nepal"
+      ]
+    },
+    {
+      "name": "Netherlands · NL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NL",
+        "Netherlands"
+      ]
+    },
+    {
+      "name": "New Caledonia · NC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NC",
+        "New Caledonia"
+      ]
+    },
+    {
+      "name": "New Zealand · NZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NZ",
+        "New Zealand",
+        "新西兰"
+      ]
+    },
+    {
+      "name": "Nicaragua · NI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ni.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NI",
+        "Nicaragua"
+      ]
+    },
+    {
+      "name": "Niger · NE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ne.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NE",
+        "Niger"
+      ]
+    },
+    {
+      "name": "Nigeria · NG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ng.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NG",
+        "Nigeria"
+      ]
+    },
+    {
+      "name": "Niue · NU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NU",
+        "Niue"
+      ]
+    },
+    {
+      "name": "Norfolk Island · NF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NF",
+        "Norfolk Island"
+      ]
+    },
+    {
+      "name": "North Korea · KP.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kp.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KP",
+        "North Korea"
+      ]
+    },
+    {
+      "name": "North Macedonia · MK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MK",
+        "North Macedonia"
+      ]
+    },
+    {
+      "name": "Northern Ireland · NIR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gb-nir.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-NIR",
+        "NIR",
+        "Northern Ireland"
+      ]
+    },
+    {
+      "name": "Northern Mariana Islands · MP.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mp.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MP",
+        "Northern Mariana Islands"
+      ]
+    },
+    {
+      "name": "Norway · NO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-no.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "NO",
+        "Norway"
+      ]
+    },
+    {
+      "name": "Oman · OM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-om.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "OM",
+        "Oman"
+      ]
+    },
+    {
+      "name": "Pacific Community · PC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PC",
+        "Pacific Community"
+      ]
+    },
+    {
+      "name": "Pakistan · PK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PK",
+        "Pakistan"
+      ]
+    },
+    {
+      "name": "Palau · PW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PW",
+        "Palau"
+      ]
+    },
+    {
+      "name": "Panama · PA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pa.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PA",
+        "Panama"
+      ]
+    },
+    {
+      "name": "Papua New Guinea · PG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PG",
+        "Papua New Guinea"
+      ]
+    },
+    {
+      "name": "Paraguay · PY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-py.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PY",
+        "Paraguay"
+      ]
+    },
+    {
+      "name": "Peru · PE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pe.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PE",
+        "Peru"
+      ]
+    },
+    {
+      "name": "Philippines · PH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ph.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PH",
+        "Philippines",
+        "菲律宾",
+        "地区代码 · PH · Qure"
+      ]
+    },
+    {
+      "name": "Pitcairn · PN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PN",
+        "Pitcairn"
+      ]
+    },
+    {
+      "name": "Poland · PL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PL",
+        "Poland"
+      ]
+    },
+    {
+      "name": "Portugal · PT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PT",
+        "Portugal"
+      ]
+    },
+    {
+      "name": "Puerto Rico · PR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PR",
+        "Puerto Rico"
+      ]
+    },
+    {
+      "name": "Qatar · QA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-qa.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "QA",
+        "Qatar"
+      ]
+    },
+    {
+      "name": "Republic of the Congo · CG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CG",
+        "Republic of the Congo"
+      ]
+    },
+    {
+      "name": "Reunion · RE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-re.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RE",
+        "Reunion"
+      ]
+    },
+    {
+      "name": "Romania · RO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ro.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RO",
+        "Romania"
+      ]
+    },
+    {
+      "name": "Russia · RU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ru.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RU",
+        "Russia",
+        "俄罗斯",
+        "地区代码 · RU · Qure"
+      ]
+    },
+    {
+      "name": "Rwanda · RW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-rw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RW",
+        "Rwanda"
+      ]
+    },
+    {
+      "name": "Saint Barthelemy · BL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "BL",
+        "Saint Barthelemy"
+      ]
+    },
+    {
+      "name": "Saint Helena · SHN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sh-hl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH-HL",
+        "SHN",
+        "Saint Helena"
+      ]
+    },
+    {
+      "name": "Saint Helena Ascension and Tristan da Cunha · SH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sh.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH",
+        "Saint Helena Ascension and Tristan da Cunha"
+      ]
+    },
+    {
+      "name": "Saint Kitts and Nevis · KN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-kn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "KN",
+        "Saint Kitts and Nevis"
+      ]
+    },
+    {
+      "name": "Saint Lucia · LC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LC",
+        "Saint Lucia"
+      ]
+    },
+    {
+      "name": "Saint Martin · MF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "MF",
+        "Saint Martin"
+      ]
+    },
+    {
+      "name": "Saint Pierre and Miquelon · PM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-pm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PM",
+        "Saint Pierre and Miquelon"
+      ]
+    },
+    {
+      "name": "Saint Vincent and the Grenadines · VC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VC",
+        "Saint Vincent and the Grenadines"
+      ]
+    },
+    {
+      "name": "Samoa · WS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ws.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "WS",
+        "Samoa"
+      ]
+    },
+    {
+      "name": "San Marino · SM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SM",
+        "San Marino"
+      ]
+    },
+    {
+      "name": "Sao Tome and Principe · ST.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-st.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ST",
+        "Sao Tome and Principe"
+      ]
+    },
+    {
+      "name": "Saudi Arabia · SA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sa.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SA",
+        "Saudi Arabia"
+      ]
+    },
+    {
+      "name": "Scotland · SCT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gb-sct.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-SCT",
+        "SCT",
+        "Scotland"
+      ]
+    },
+    {
+      "name": "Senegal · SN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SN",
+        "Senegal"
+      ]
+    },
+    {
+      "name": "Serbia · RS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-rs.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "RS",
+        "Serbia"
+      ]
+    },
+    {
+      "name": "Seychelles · SC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SC",
+        "Seychelles"
+      ]
+    },
+    {
+      "name": "Sierra Leone · SL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SL",
+        "Sierra Leone"
+      ]
+    },
+    {
+      "name": "Singapore · SG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SG",
+        "Singapore",
+        "新加坡",
+        "地区代码 · SG · Qure"
+      ]
+    },
+    {
+      "name": "Sint Maarten · SX.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sx.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SX",
+        "Sint Maarten"
+      ]
+    },
+    {
+      "name": "Slovakia · SK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SK",
+        "Slovakia"
+      ]
+    },
+    {
+      "name": "Slovenia · SI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-si.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SI",
+        "Slovenia"
+      ]
+    },
+    {
+      "name": "Solomon Islands · SB.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sb.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SB",
+        "Solomon Islands"
+      ]
+    },
+    {
+      "name": "Somalia · SO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-so.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SO",
+        "Somalia"
+      ]
+    },
+    {
+      "name": "South Africa · ZA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-za.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ZA",
+        "South Africa"
+      ]
+    },
+    {
+      "name": "South Georgia and the South Sandwich Islands · GS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gs.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GS",
+        "South Georgia and the South Sandwich Islands"
+      ]
+    },
+    {
+      "name": "South Sudan · SS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ss.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SS",
+        "South Sudan"
+      ]
+    },
+    {
+      "name": "Spain · ES.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-es.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ES",
+        "Spain"
+      ]
+    },
+    {
+      "name": "Sri Lanka · LK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-lk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "LK",
+        "Sri Lanka"
+      ]
+    },
+    {
+      "name": "State of Palestine · PS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ps.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "PS",
+        "State of Palestine"
+      ]
+    },
+    {
+      "name": "Sudan · SD.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sd.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SD",
+        "Sudan"
+      ]
+    },
+    {
+      "name": "Suriname · SR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SR",
+        "Suriname"
+      ]
+    },
+    {
+      "name": "Svalbard and Jan Mayen · SJ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sj.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SJ",
+        "Svalbard and Jan Mayen"
+      ]
+    },
+    {
+      "name": "Sweden · SE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-se.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SE",
+        "Sweden"
+      ]
+    },
+    {
+      "name": "Switzerland · CH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ch.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "CH",
+        "Switzerland"
+      ]
+    },
+    {
+      "name": "Syria · SY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sy.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SY",
+        "Syria"
+      ]
+    },
+    {
+      "name": "Taiwan · TW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TW",
+        "Taiwan",
+        "台湾",
+        "地区代码 · TW · Qure"
+      ]
+    },
+    {
+      "name": "Tajikistan · TJ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tj.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TJ",
+        "Tajikistan"
+      ]
+    },
+    {
+      "name": "Tanzania · TZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TZ",
+        "Tanzania"
+      ]
+    },
+    {
+      "name": "Thailand · TH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-th.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TH",
+        "Thailand",
+        "泰国",
+        "地区代码 · TH · Qure"
+      ]
+    },
+    {
+      "name": "Timor Leste · TL.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tl.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TL",
+        "Timor Leste"
+      ]
+    },
+    {
+      "name": "Togo · TG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TG",
+        "Togo"
+      ]
+    },
+    {
+      "name": "Tokelau · TK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tk.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TK",
+        "Tokelau"
+      ]
+    },
+    {
+      "name": "Tonga · TO.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-to.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TO",
+        "Tonga"
+      ]
+    },
+    {
+      "name": "Trinidad and Tobago · TT.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tt.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TT",
+        "Trinidad and Tobago"
+      ]
+    },
+    {
+      "name": "Tristan da Cunha · TDC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-sh-ta.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "SH-TA",
+        "TDC",
+        "Tristan da Cunha"
+      ]
+    },
+    {
+      "name": "Tunisia · TN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TN",
+        "Tunisia"
+      ]
+    },
+    {
+      "name": "Turkey · TR.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tr.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TR",
+        "Turkey",
+        "土耳其",
+        "地区代码 · TR · Qure"
+      ]
+    },
+    {
+      "name": "Turkmenistan · TM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TM",
+        "Turkmenistan"
+      ]
+    },
+    {
+      "name": "Turks and Caicos Islands · TC.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tc.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TC",
+        "Turks and Caicos Islands"
+      ]
+    },
+    {
+      "name": "Tuvalu · TV.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-tv.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "TV",
+        "Tuvalu"
+      ]
+    },
+    {
+      "name": "Uganda · UG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ug.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UG",
+        "Uganda"
+      ]
+    },
+    {
+      "name": "Ukraine · UA.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ua.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UA",
+        "Ukraine",
+        "乌克兰",
+        "地区代码 · UA · Qure"
+      ]
+    },
+    {
+      "name": "United Arab Emirates · AE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ae.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "AE",
+        "United Arab Emirates"
+      ]
+    },
+    {
+      "name": "United Kingdom · UK.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gb.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB",
+        "UK",
+        "United Kingdom",
+        "英国",
+        "地区代码 · UK · Qure"
+      ]
+    },
+    {
+      "name": "United Nations · UN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-un.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UN",
+        "United Nations",
+        "联合国",
+        "地区代码 · UN · Qure"
+      ]
+    },
+    {
+      "name": "United States · US.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-us.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "US",
+        "United States",
+        "美国",
+        "地区代码 · US · Qure"
+      ]
+    },
+    {
+      "name": "United States Minor Outlying Islands · UM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-um.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UM",
+        "United States Minor Outlying Islands"
+      ]
+    },
+    {
+      "name": "Uruguay · UY.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-uy.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UY",
+        "Uruguay"
+      ]
+    },
+    {
+      "name": "Uzbekistan · UZ.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-uz.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "UZ",
+        "Uzbekistan"
+      ]
+    },
+    {
+      "name": "Vanuatu · VU.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vu.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VU",
+        "Vanuatu"
+      ]
+    },
+    {
+      "name": "Venezuela · VE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ve.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VE",
+        "Venezuela"
+      ]
+    },
+    {
+      "name": "Vietnam · VN.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vn.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VN",
+        "Vietnam",
+        "越南"
+      ]
+    },
+    {
+      "name": "Virgin Islands British · VG.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vg.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VG",
+        "Virgin Islands British"
+      ]
+    },
+    {
+      "name": "Virgin Islands U S · VI.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vi.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "VI",
+        "Virgin Islands U S"
+      ]
+    },
+    {
+      "name": "Wales · WLS.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gb-wls.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "GB-WLS",
+        "WLS",
+        "Wales"
+      ]
+    },
+    {
+      "name": "Wallis and Futuna · WF.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-wf.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "WF",
+        "Wallis and Futuna"
+      ]
+    },
+    {
+      "name": "Western Sahara · EH.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-eh.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "EH",
+        "Western Sahara"
+      ]
+    },
+    {
+      "name": "Yemen · YE.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ye.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "YE",
+        "Yemen"
+      ]
+    },
+    {
+      "name": "Zambia · ZM.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-zm.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ZM",
+        "Zambia"
+      ]
+    },
+    {
+      "name": "Zimbabwe · ZW.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-zw.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "ZW",
+        "Zimbabwe"
+      ]
+    },
+    {
+      "name": "LA · Qure 旧版.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-qure-la.png",
+      "catalog_section": "地区缩写",
+      "style": "regional-code",
+      "aliases": [
+        "Qure LA",
+        "LA 缩写旧版",
+        "地区代码 · LA · Qure"
+      ]
+    },
+    {
+      "name": "世界地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-world.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "World Map",
+        "world",
+        "World_Map",
+        "世界地图 · Qure"
+      ]
+    },
+    {
+      "name": "亚洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-asia.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Asia Map",
+        "asia",
+        "Asia_Map",
+        "亚洲地图 · Qure"
+      ]
+    },
+    {
+      "name": "中国地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-china.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "China Map",
+        "china",
+        "China_Map",
+        "中国地图 · Qure"
+      ]
+    },
+    {
+      "name": "美国地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-united-states.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "United States Map",
+        "united-states",
+        "United_States_Map",
+        "美国地图 · Qure"
+      ]
+    },
+    {
+      "name": "欧洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-europe.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Europe Map",
+        "europe",
+        "Europe_Map",
+        "欧洲地图 · Qure"
+      ]
+    },
+    {
+      "name": "非洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-africa.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Africa Map",
+        "africa",
+        "Africa_Map",
+        "非洲地图 · Qure"
+      ]
+    },
+    {
+      "name": "美洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-americas.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "America Map",
+        "americas",
+        "America_Map",
+        "美洲地图 · Qure"
+      ]
+    },
+    {
+      "name": "拉丁美洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-latin-america.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "LA Map",
+        "latin-america",
+        "LA_Map",
+        "拉丁美洲地图 · Qure"
+      ]
+    },
+    {
+      "name": "大洋洲地图 · Qure.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-oceania.png",
+      "catalog_section": "地图轮廓",
+      "style": "regional-map",
+      "aliases": [
+        "Oceania Map",
+        "oceania",
+        "Oceania_Map",
+        "大洋洲地图 · Qure"
+      ]
     }
   ]
 }
