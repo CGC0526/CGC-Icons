@@ -8044,7 +8044,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-ac.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-sh-ac.png",
       "name": "Ascension Island · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -8056,36 +8056,33 @@
         "Ascension Island map"
       ],
       "region_code": "SH-AC",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "BAC"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-AC.png",
       "reference_color": "#19267f",
-      "silhouette_pixels_32": 152,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留北面英格兰湾、西面乔治敦海岸和东面的实际离岛；不把领海或浅滩并入陆地。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh-ac.png",
-      "foreground_top": "#6b7efe",
-      "foreground_bottom": "#324cfe",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-sh-ac.png",
       "optical_fit": {
         "visible_bounds": [
-          56,
-          66,
-          238,
-          217
-        ],
-        "uniform_scale": 1.055
+          24,
+          44,
+          264,
+          244
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-ac.png",
-      "gradient_stops": [
-        "#6f81f9",
-        "#455aea",
-        "#2e3c9a"
+      "source_version": "OpenStreetMap coastline，2026-12-14 API 回读；对象版本及原始数据校验值见 inputs。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-ac.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "detail_references": [
+        "https://data.jncc.gov.uk/data/fd585938-685d-4e59-8f74-c2ce433071ab/ot-nca-sup-sat-22-ai-may2019.pdf"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-au.png",
@@ -8876,7 +8873,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bv.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-bv.png",
       "name": "Bouvet Island · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -8887,36 +8884,34 @@
         "Bouvet Island map"
       ],
       "region_code": "BV",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "BVT"
-      ],
+      "source": "https://publicdatasets.data.npolar.no/kartdata/NP_B20_SHP.zip",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BV.png",
       "reference_color": "#ef2828",
-      "silhouette_pixels_32": 140,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "用挪威极地研究所 B20 陆面矢量描绘岬角、海湾及离岸岩岛；这是制图数据的轮廓，不是冰缘实时变化或海图。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bv.png",
-      "foreground_top": "#fc4444",
-      "foreground_bottom": "#c52121",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-bv.png",
       "optical_fit": {
         "visible_bounds": [
-          67,
-          67,
-          223,
-          223
-        ],
-        "uniform_scale": 1.055
+          30,
+          57,
+          262,
+          231
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bv.png",
-      "gradient_stops": [
-        "#ff4d4d",
-        "#d43030",
-        "#9d2424"
+      "source_version": "Norwegian Polar Institute B20 (陆地图层，2018-08-14 发布压缩包)",
+      "artwork_credit": "Map data © Norwegian Polar Institute / Kartdata © Norsk Polarinstitutt",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bv.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "detail_references": [
+        "https://data.npolar.no/geodata",
+        "https://data.npolar.no/placename/f632ff1c-0bf5-551f-922e-ca030c7aa4e3"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-br.png",
@@ -14812,7 +14807,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nu.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-nu.png",
       "name": "Niue · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -14823,42 +14818,39 @@
         "Niue map"
       ],
       "region_code": "NU",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "NIU"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NU.png",
       "reference_color": "#d6af02",
-      "silhouette_pixels_32": 121,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；最终色调：保留旗面黄色，改为不发绿的暖金。 不改轮廓、字形、尺寸和透明边缘。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留阿瓦特莱湾及东北、东岸的凸凹，不用直边近似悬崖海岸。末端极小礁石在图标尺度不能逐个辨认。",
       "palette_previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nu.png",
       "final_plate_top": "#9e6904",
       "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NU.png",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-nu.png",
-      "foreground_top": "#bb7d05",
-      "foreground_bottom": "#8a5c03",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-nu.png",
       "optical_fit": {
         "visible_bounds": [
-          69,
-          61,
-          220,
-          229
-        ],
-        "uniform_scale": 1.055
+          50,
+          30,
+          238,
+          259
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nu.png",
-      "gradient_stops": [
-        "#e09605",
-        "#b67a04",
-        "#7d5403"
+      "source_version": "OpenStreetMap coastline，2026-12-14 API 回读；对象版本及原始数据校验值见 inputs。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nu.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.niueisland.com/library/files/d2951niua3mapupdatesnov2022_hr29.pdf"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nf.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-nf.png",
       "name": "Norfolk Island · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -14869,36 +14861,33 @@
         "Norfolk Island map"
       ],
       "region_code": "NF",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "NFK"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NF.png",
       "reference_color": "#19770d",
-      "silhouette_pixels_32": 122,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留诺福克、菲利普及内皮恩三岛，海峡透明；以岛群同尺度绘制，不将海礁轮廓画作陆地。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nf.png",
-      "foreground_top": "#22a011",
-      "foreground_bottom": "#19760d",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-nf.png",
       "optical_fit": {
         "visible_bounds": [
-          63,
-          56,
-          224,
-          236
-        ],
-        "uniform_scale": 1.055
+          80,
+          24,
+          208,
+          264
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nf.png",
-      "gradient_stops": [
-        "#23a812",
-        "#1c870e",
-        "#16690b"
+      "source_version": "OpenStreetMap coastline，2026-12-14 API 回读；对象版本及原始数据校验值见 inputs。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nf.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.ga.gov.au/scientific-topics/national-location-information/geography/external-territories"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kp.png",
@@ -15944,7 +15933,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-hl.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-sh-hl.png",
       "name": "Saint Helena · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -15956,39 +15945,36 @@
         "Saint Helena map"
       ],
       "region_code": "SH-HL",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SHS"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-HL.png",
       "reference_color": "#121e75",
-      "silhouette_pixels_32": 168,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "单岛版本，以实测岸线对照官方图；Jamestown 一侧、The Barn 和 Sandy Bay 保留真实凹凸。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh-hl.png",
-      "foreground_top": "#6c7efd",
-      "foreground_bottom": "#344cfe",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-sh-hl.png",
       "optical_fit": {
         "visible_bounds": [
-          59,
-          73,
-          227,
-          216
-        ],
-        "uniform_scale": 1.055
+          30,
+          49,
+          259,
+          239
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-hl.png",
-      "gradient_stops": [
-        "#6f80fa",
-        "#495ce3",
-        "#303d96"
+      "source_version": "OpenStreetMap coastline，2026-12-14 API 回读；对象版本及原始数据校验值见 inputs。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-hl.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "detail_references": [
+        "https://www.sainthelena.gov.sh/documents/St-Helena-Island-Map-2020.pdf"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-sh.png",
       "name": "Saint Helena Ascension and Tristan da Cunha · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -15999,36 +15985,35 @@
         "Saint Helena Ascension and Tristan da Cunha map"
       ],
       "region_code": "SH",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SHN"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH.png",
       "reference_color": "#d61f32",
-      "silhouette_pixels_32": 179,
-      "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "island_inset": true,
+      "treatment": "全地区版覆盖 Ascension、Saint Helena、Tristan 和其三个主要离岛；由真实陆岸分图说明构成，不表示分图间距离或同一比例尺。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh.png",
-      "foreground_top": "#ff3e52",
-      "foreground_bottom": "#c61d2e",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-sh.png",
       "optical_fit": {
         "visible_bounds": [
-          58,
-          74,
-          228,
-          214
-        ],
-        "uniform_scale": 1.055
+          27,
+          22,
+          263,
+          266
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh.png",
-      "gradient_stops": [
-        "#fe4c5f",
-        "#d52b3d",
-        "#9f202d"
+      "source_version": "OpenStreetMap coastline，2026-12-14 API 回读；对象版本及原始数据校验值见 inputs。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://digitallibrary.un.org/record/4041089",
+        "https://www.tristandc.com/mapgroup.php",
+        "https://www.sainthelena.gov.sh/documents/St-Helena-Island-Map-2020.pdf"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kn.png",
@@ -17824,7 +17809,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-ta.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-sh-ta.png",
       "name": "Tristan da Cunha · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -17836,36 +17821,34 @@
         "Tristan da Cunha map"
       ],
       "region_code": "SH-TA",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SHT"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-TA.png",
       "reference_color": "#19267f",
-      "silhouette_pixels_32": 117,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "Tristan、Inaccessible、Nightingale 和 Gough 四座真实陆岸的独立分图；北向一致，分图间不共用比例尺，距离不按比例。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh-ta.png",
-      "foreground_top": "#6b7efe",
-      "foreground_bottom": "#324cfe",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-sh-ta.png",
       "optical_fit": {
         "visible_bounds": [
-          25,
-          96,
-          263,
-          193
-        ],
-        "uniform_scale": 1.055
+          33,
+          23,
+          256,
+          259
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sh-ta.png",
-      "gradient_stops": [
-        "#6a7cf8",
-        "#495de0",
-        "#4455cf"
+      "source_version": "OpenStreetMap coastline，2026-12-14 API 回读；对象版本及原始数据校验值见 inputs。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sh-ta.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "detail_references": [
+        "https://www.tristandc.com/mapgroup.php",
+        "https://www.tristandc.com/wildlife/atbashippingrules.php"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tn.png",
