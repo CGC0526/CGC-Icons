@@ -1,6 +1,6 @@
-# CGC 地区旗帜 · Qure Color
+# CGC 地区图标
 
-共 270 张旗帜：保留 [Koolson / Qure Color (Area)](https://github.com/Koolson/Qure) 原有的 23 个地区旗面（23 张均为独立高清重绘），并新增 247 张同风格旗帜。图标集不包含地图、占位图或字母徽标。旧 Dashboard 图标集及其自动生成流程已退役。
+共 270 张旗帜：保留 [Koolson / Qure Color (Area)](https://github.com/Koolson/Qure) 原有的 23 个地区旗面（23 张均为独立高清重绘），并新增 247 张同风格旗帜。这里的 270 张仅指旗帜，不计地图或字母缩写。旧 Dashboard 图标集及其自动生成流程已退役。
 
 - [Loon 一键导入](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FFlags.json)
 - [Flags.json 原始地址](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Flags.json)，也可复制到支持同格式的客户端
