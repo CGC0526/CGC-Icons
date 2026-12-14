@@ -9258,11 +9258,12 @@
       "note": "补回西端和东南沿岸起伏，保留官方源可辨港湾与近岸小岛。"
     },
     "flag:Ascension Island · 地图.png": {
-      "fingerprint": "5dc5fc6255245bfeade631e0e7ae9ef08ceb90a964da566767ecd673ceb69e05",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "fingerprint": "d0315663218057b0e5eec2f84c9fcf03e9cf9e7b5373dc70fac46930bf72a83b",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留北面英格兰湾、西面乔治敦海岸和东面的实际离岛；不把领海或浅滩并入陆地。"
     },
     "flag:Australia · 地图.png": {
       "fingerprint": "ac3d4a5da2dd3d5fb020d1fc8e3122cda0f07927c812b3b304583e965ab599ba",
@@ -9391,11 +9392,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Bouvet Island · 地图.png": {
-      "fingerprint": "bdfb4389f97092cd26c437e8edbbc569fa14cb46fef8303b01a834cccb10c72f",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "fingerprint": "5e9bfec03c20cb220448103365d1c3254249db79483a394122e505aba90693b1",
+      "status": "upstream-terms",
+      "source": "https://publicdatasets.data.npolar.no/kartdata/NP_B20_SHP.zip",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "用挪威极地研究所 B20 陆面矢量描绘岬角、海湾及离岸岩岛；这是制图数据的轮廓，不是冰缘实时变化或海图。"
     },
     "flag:Brazil · 地图.png": {
       "fingerprint": "bd38583113e8625aa5abdbb3a208e78554c8aaedb8929ec57b8dffedcb4b0366",
@@ -9859,11 +9861,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Guam · 地图.png": {
-      "fingerprint": "ca822109ca5fe19131df949a2850c7d21a8eda98c2b6d455122caba176fe1626",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "f7a3c612fd226fe70dee0cb51735dfbcb761d8d5a5cc366e03a95fb8f79d52a5",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留关岛主岛、阿普拉港内外岸线和可见离岛；对照 NOAA 高分辨率岸线，不采用领海边界。"
     },
     "flag:Guatemala · 地图.png": {
       "fingerprint": "2cf05c8e1febd1b79eed24010725a0ab938c0ca28ef0c3424209942f708f4aa9",
@@ -10021,11 +10024,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Jersey · 地图.png": {
-      "fingerprint": "43d13868de9b4f8f618d29acc521e6ebed79116029c7e67a19cf9d96ac70c938",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "1ef0a73dc4bc0f9543414a7bc70ecc222a256ce684d37973bd4c5ca65490c3da",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "主岛版保留圣欧恩湾、圣奥宾湾和东部海岸的实际转折；远离主岛的礁群不纳入单一主岛小图。"
     },
     "flag:Jordan · 地图.png": {
       "fingerprint": "7cd96a9ce0e64a75e472bb94da1fed079e1956a0668f788b2ba6f05c5f8e307f",
@@ -10355,18 +10359,20 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Niue · 地图.png": {
-      "fingerprint": "c933f851e11e20e8ec731c26b50008b7da896a2d3bba551bc1989bdb3f751430",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "d81a9c580c780a14a35d9e5c1a05a4e5cdb88eb99a25d0e77ee9ea89f9f69673",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留阿瓦特莱湾及东北、东岸的凸凹，不用直边近似悬崖海岸。末端极小礁石在图标尺度不能逐个辨认。"
     },
     "flag:Norfolk Island · 地图.png": {
-      "fingerprint": "b00d31dbeba601d7d5b3179e156c39d9633520b818689415874c77c3c2e2c924",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "f1f8384af3a4219e251bf1e8e45bc3690a9f34d37788b905d690d15663def1fb",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留诺福克、菲利普及内皮恩三岛，海峡透明；以岛群同尺度绘制，不将海礁轮廓画作陆地。"
     },
     "flag:North Korea · 地图.png": {
       "fingerprint": "042653def5de8dfcd139fc94cf41f574d36f288258a8e97716d1947b1cfd5a51",
@@ -10537,18 +10543,20 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Saint Helena · 地图.png": {
-      "fingerprint": "d504bce2d2abe8825247efe579c1b9cbff3122f6548f76666e53fd8b1ab3ced2",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "fingerprint": "b35c16813a41446003f04584c2fae322011bf86a0542a83f1bfbe86a1a794f9c",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "单岛版本，以公开数字岸线对照官方图；Jamestown 一侧、The Barn 和 Sandy Bay 保留真实凹凸。"
     },
     "flag:Saint Helena Ascension and Tristan da Cunha · 地图.png": {
-      "fingerprint": "d12bf6a116577ae44bd54979564ac85194fe78feafa460425de9eb97551f5934",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "2ae9eb6854e940eb5eccb472f57427ef530c6cd3351af2e2e7708100c874d565",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "全地区版覆盖 Ascension、Saint Helena、Tristan 和其三个主要离岛；由真实陆岸分图说明构成，不表示分图间距离或同一比例尺。"
     },
     "flag:Saint Kitts and Nevis · 地图.png": {
       "fingerprint": "344aa61eabbe50a257de076df54f0a8b2ab1fcbc2cae3455b5d4d2cce26a2c80",
@@ -10841,11 +10849,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Tristan da Cunha · 地图.png": {
-      "fingerprint": "893086952ba55302e110d83db8a71822db6f37a18cd8db8df9e35a78aa00d441",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "fingerprint": "5097c14e32bcad93b49d72b47dde289687818c201771e2d39d10de2049be29a0",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "Tristan、Inaccessible、Nightingale 和 Gough 四座真实陆岸的独立分图；北向一致，分图间不共用比例尺，距离不按比例。"
     },
     "flag:Tunisia · 地图.png": {
       "fingerprint": "4b1c9fb68d3cb060ba061347b3e2eaabdef228c683622fb43b3b6f9299005640",
