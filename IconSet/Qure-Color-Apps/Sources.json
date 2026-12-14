@@ -303,16 +303,16 @@
     {
       "section": "地区与地图策略图标",
       "start": 487,
-      "end": 525,
-      "icons": 39,
-      "apps": 39,
-      "first": "世界地图 · Qure",
-      "last": "地区代码 · LA · Qure"
+      "end": 489,
+      "icons": 3,
+      "apps": 3,
+      "first": "区域选择 · Qure",
+      "last": "海盗旗 · Qure"
     },
     {
       "section": "网络服务商图标",
-      "start": 526,
-      "end": 627,
+      "start": 490,
+      "end": 591,
       "icons": 102,
       "apps": 92,
       "first": "TAG · Qure",
@@ -320,8 +320,8 @@
     },
     {
       "section": "趣味策略图标",
-      "start": 628,
-      "end": 643,
+      "start": 592,
+      "end": 607,
       "icons": 16,
       "apps": 16,
       "first": "Qure · Qure",
@@ -329,8 +329,8 @@
     },
     {
       "section": "AI",
-      "start": 644,
-      "end": 716,
+      "start": 608,
+      "end": 680,
       "icons": 73,
       "apps": 51,
       "first": "ChatGPT",
@@ -338,8 +338,8 @@
     },
     {
       "section": "社交与通讯",
-      "start": 717,
-      "end": 825,
+      "start": 681,
+      "end": 789,
       "icons": 109,
       "apps": 58,
       "first": "微信 WeChat",
@@ -347,8 +347,8 @@
     },
     {
       "section": "邮箱与会议",
-      "start": 826,
-      "end": 843,
+      "start": 790,
+      "end": 807,
       "icons": 18,
       "apps": 14,
       "first": "QQ 邮箱",
@@ -356,8 +356,8 @@
     },
     {
       "section": "办公与效率",
-      "start": 844,
-      "end": 912,
+      "start": 808,
+      "end": 876,
       "icons": 69,
       "apps": 59,
       "first": "WPS Office",
@@ -365,8 +365,8 @@
     },
     {
       "section": "浏览器与搜索",
-      "start": 913,
-      "end": 933,
+      "start": 877,
+      "end": 897,
       "icons": 21,
       "apps": 17,
       "first": "百度 Baidu",
@@ -374,8 +374,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 934,
-      "end": 949,
+      "start": 898,
+      "end": 913,
       "icons": 16,
       "apps": 14,
       "first": "Speedtest by Ookla",
@@ -383,8 +383,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 950,
-      "end": 969,
+      "start": 914,
+      "end": 933,
       "icons": 20,
       "apps": 16,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 970,
-      "end": 1053,
+      "start": 934,
+      "end": 1017,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1054,
-      "end": 1120,
+      "start": 1018,
+      "end": 1084,
       "icons": 67,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1121,
-      "end": 1264,
+      "start": 1085,
+      "end": 1228,
       "icons": 144,
       "apps": 83,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1265,
-      "end": 1319,
+      "start": 1229,
+      "end": 1283,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1320,
-      "end": 1375,
+      "start": 1284,
+      "end": 1339,
       "icons": 56,
       "apps": 48,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1376,
-      "end": 1400,
+      "start": 1340,
+      "end": 1364,
       "icons": 25,
       "apps": 24,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1401,
-      "end": 1450,
+      "start": 1365,
+      "end": 1414,
       "icons": 50,
       "apps": 46,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1451,
-      "end": 1508,
+      "start": 1415,
+      "end": 1472,
       "icons": 58,
       "apps": 47,
       "first": "淘宝 Taobao",
@@ -464,8 +464,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1509,
-      "end": 1573,
+      "start": 1473,
+      "end": 1537,
       "icons": 65,
       "apps": 60,
       "first": "美团 Meituan",
@@ -473,8 +473,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1574,
-      "end": 1602,
+      "start": 1538,
+      "end": 1566,
       "icons": 29,
       "apps": 27,
       "first": "高德地图 Amap",
@@ -482,8 +482,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1603,
-      "end": 1638,
+      "start": 1567,
+      "end": 1602,
       "icons": 36,
       "apps": 35,
       "first": "携程旅行",
@@ -491,8 +491,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1639,
-      "end": 1675,
+      "start": 1603,
+      "end": 1639,
       "icons": 37,
       "apps": 36,
       "first": "Keep 运动",
@@ -500,8 +500,8 @@
     },
     {
       "section": "天气",
-      "start": 1676,
-      "end": 1684,
+      "start": 1640,
+      "end": 1648,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,8 +509,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1685,
-      "end": 1735,
+      "start": 1649,
+      "end": 1699,
       "icons": 51,
       "apps": 46,
       "first": "支付宝 Alipay",
@@ -518,8 +518,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1736,
-      "end": 1743,
+      "start": 1700,
+      "end": 1707,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -527,8 +527,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 1744,
-      "end": 1751,
+      "start": 1708,
+      "end": 1715,
       "icons": 8,
       "apps": 8,
       "first": "米家 Mi Home",
@@ -536,8 +536,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 1752,
-      "end": 1764,
+      "start": 1716,
+      "end": 1728,
       "icons": 13,
       "apps": 13,
       "first": "丁香医生",
@@ -545,8 +545,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 1765,
-      "end": 1767,
+      "start": 1729,
+      "end": 1731,
       "icons": 3,
       "apps": 3,
       "first": "GitLab",
@@ -554,8 +554,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 1768,
-      "end": 1774,
+      "start": 1732,
+      "end": 1738,
       "icons": 7,
       "apps": 7,
       "first": "学信网",
@@ -563,8 +563,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 1775,
-      "end": 1782,
+      "start": 1739,
+      "end": 1746,
       "icons": 8,
       "apps": 8,
       "first": "比亚迪汽车",
@@ -24086,42 +24086,6 @@
       "icon_id": "app-qure-color-iplc"
     },
     {
-      "app": "QurePolicy:World_Map",
-      "name": "世界地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/World_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "World_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-World-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          20,
-          100,
-          490,
-          412
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-world-5f-map"
-    },
-    {
       "app": "QurePolicy:Area",
       "name": "区域选择 · Qure",
       "group": "地区与地图策略图标",
@@ -24156,1230 +24120,6 @@
         ]
       },
       "icon_id": "app-qure-color-area"
-    },
-    {
-      "app": "QurePolicy:Asia_Map",
-      "name": "亚洲地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Asia_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "Asia_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Asia-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          20,
-          73,
-          494,
-          437
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-asia-5f-map"
-    },
-    {
-      "app": "QurePolicy:China_Map",
-      "name": "中国地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "China_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-China-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          22,
-          62,
-          493,
-          452
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-china-5f-map"
-    },
-    {
-      "app": "QurePolicy:United_States_Map",
-      "name": "美国地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "United_States_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-United-5f-States-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          21,
-          113,
-          490,
-          400
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-united-5f-states-5f-map"
-    },
-    {
-      "app": "QurePolicy:Europe_Map",
-      "name": "欧洲地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Europe_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "Europe_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Europe-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          21,
-          42,
-          491,
-          473
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-europe-5f-map"
-    },
-    {
-      "app": "QurePolicy:Africa_Map",
-      "name": "非洲地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Africa_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "Africa_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Africa-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          69,
-          21,
-          445,
-          491
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-africa-5f-map"
-    },
-    {
-      "app": "QurePolicy:America_Map",
-      "name": "美洲地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/America_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "America_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-America-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          85,
-          20,
-          426,
-          491
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-america-5f-map"
-    },
-    {
-      "app": "QurePolicy:LA_Map",
-      "name": "拉丁美洲地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LA_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "LA_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-LA-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          48,
-          20,
-          465,
-          491
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-la-5f-map"
-    },
-    {
-      "app": "QurePolicy:Oceania_Map",
-      "name": "大洋洲地图 · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Oceania_Map.png",
-      "source_collection": "Qure Color",
-      "source_name": "Oceania_Map",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Oceania-5f-Map.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          27,
-          73,
-          484,
-          439
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-oceania-5f-map"
-    },
-    {
-      "app": "QurePolicy:CN",
-      "name": "地区代码 · CN · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/CN.png",
-      "source_collection": "Qure Color",
-      "source_name": "CN",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-CN.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-cn"
-    },
-    {
-      "app": "QurePolicy:HK",
-      "name": "地区代码 · HK · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HK.png",
-      "source_collection": "Qure Color",
-      "source_name": "HK",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-HK.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-hk"
-    },
-    {
-      "app": "QurePolicy:TW",
-      "name": "地区代码 · TW · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TW.png",
-      "source_collection": "Qure Color",
-      "source_name": "TW",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-TW.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-tw"
-    },
-    {
-      "app": "QurePolicy:JP",
-      "name": "地区代码 · JP · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/JP.png",
-      "source_collection": "Qure Color",
-      "source_name": "JP",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-JP.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-jp"
-    },
-    {
-      "app": "QurePolicy:SG",
-      "name": "地区代码 · SG · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/SG.png",
-      "source_collection": "Qure Color",
-      "source_name": "SG",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-SG.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-sg"
-    },
-    {
-      "app": "QurePolicy:US",
-      "name": "地区代码 · US · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/US.png",
-      "source_collection": "Qure Color",
-      "source_name": "US",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-US.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-us"
-    },
-    {
-      "app": "QurePolicy:UK",
-      "name": "地区代码 · UK · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/UK.png",
-      "source_collection": "Qure Color",
-      "source_name": "UK",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-UK.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-uk"
-    },
-    {
-      "app": "QurePolicy:KR",
-      "name": "地区代码 · KR · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/KR.png",
-      "source_collection": "Qure Color",
-      "source_name": "KR",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-KR.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-kr"
-    },
-    {
-      "app": "QurePolicy:EU",
-      "name": "地区代码 · EU · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/EU.png",
-      "source_collection": "Qure Color",
-      "source_name": "EU",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-EU.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-eu"
-    },
-    {
-      "app": "QurePolicy:MO",
-      "name": "地区代码 · MO · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/MO.png",
-      "source_collection": "Qure Color",
-      "source_name": "MO",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-MO.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-mo"
-    },
-    {
-      "app": "QurePolicy:MY",
-      "name": "地区代码 · MY · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/MY.png",
-      "source_collection": "Qure Color",
-      "source_name": "MY",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-MY.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-my"
-    },
-    {
-      "app": "QurePolicy:PH",
-      "name": "地区代码 · PH · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/PH.png",
-      "source_collection": "Qure Color",
-      "source_name": "PH",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-PH.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-ph"
-    },
-    {
-      "app": "QurePolicy:TH",
-      "name": "地区代码 · TH · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TH.png",
-      "source_collection": "Qure Color",
-      "source_name": "TH",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-TH.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-th"
-    },
-    {
-      "app": "QurePolicy:IN",
-      "name": "地区代码 · IN · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/IN.png",
-      "source_collection": "Qure Color",
-      "source_name": "IN",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-IN.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-in"
-    },
-    {
-      "app": "QurePolicy:AU",
-      "name": "地区代码 · AU · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AU.png",
-      "source_collection": "Qure Color",
-      "source_name": "AU",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-AU.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-au"
-    },
-    {
-      "app": "QurePolicy:CA",
-      "name": "地区代码 · CA · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/CA.png",
-      "source_collection": "Qure Color",
-      "source_name": "CA",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-CA.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-ca"
-    },
-    {
-      "app": "QurePolicy:DE",
-      "name": "地区代码 · DE · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/DE.png",
-      "source_collection": "Qure Color",
-      "source_name": "DE",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-DE.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-de"
-    },
-    {
-      "app": "QurePolicy:FR",
-      "name": "地区代码 · FR · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/FR.png",
-      "source_collection": "Qure Color",
-      "source_name": "FR",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-FR.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-fr"
-    },
-    {
-      "app": "QurePolicy:FI",
-      "name": "地区代码 · FI · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/FI.png",
-      "source_collection": "Qure Color",
-      "source_name": "FI",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-FI.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-fi"
-    },
-    {
-      "app": "QurePolicy:RU",
-      "name": "地区代码 · RU · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/RU.png",
-      "source_collection": "Qure Color",
-      "source_name": "RU",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-RU.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-ru"
-    },
-    {
-      "app": "QurePolicy:UA",
-      "name": "地区代码 · UA · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/UA.png",
-      "source_collection": "Qure Color",
-      "source_name": "UA",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-UA.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-ua"
-    },
-    {
-      "app": "QurePolicy:TR",
-      "name": "地区代码 · TR · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TR.png",
-      "source_collection": "Qure Color",
-      "source_name": "TR",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-TR.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-tr"
-    },
-    {
-      "app": "QurePolicy:AR",
-      "name": "地区代码 · AR · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AR.png",
-      "source_collection": "Qure Color",
-      "source_name": "AR",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-AR.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-ar"
-    },
-    {
-      "app": "QurePolicy:BR",
-      "name": "地区代码 · BR · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BR.png",
-      "source_collection": "Qure Color",
-      "source_name": "BR",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-BR.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-br"
-    },
-    {
-      "app": "QurePolicy:EG",
-      "name": "地区代码 · EG · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/EG.png",
-      "source_collection": "Qure Color",
-      "source_name": "EG",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-EG.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-eg"
-    },
-    {
-      "app": "QurePolicy:UN",
-      "name": "地区代码 · UN · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/UN.png",
-      "source_collection": "Qure Color",
-      "source_name": "UN",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-UN.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-un"
     },
     {
       "app": "QurePolicy:Null_Nation",
@@ -25452,42 +24192,6 @@
         ]
       },
       "icon_id": "app-qure-color-pirate-5f-nation"
-    },
-    {
-      "app": "QurePolicy:LA",
-      "name": "地区代码 · LA · Qure",
-      "group": "地区与地图策略图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LA.png",
-      "source_collection": "Qure Color",
-      "source_name": "LA",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-LA.png",
-      "size": 512,
-      "catalog_section": "地区与地图策略图标",
-      "size_review": {
-        "visible_bounds_px": [
-          25,
-          90,
-          487,
-          422
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-la"
     },
     {
       "app": "Provider:TAG",
