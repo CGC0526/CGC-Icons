@@ -1,0 +1,33 @@
+name: Stage survey-checked island detail
+on:
+  push:
+    branches: [cgc-regional-detail-6]
+permissions:
+  contents: write
+jobs:
+  materialize:
+    if: github.actor == 'CGC0526' && github.repository == 'CGC0526/CGC-Icons'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - run: |
+          set -euo pipefail
+          BASE=1fabb814116ba3606528a6d547b55564da3543d2
+          test "$(git rev-parse HEAD^)" = "$BASE"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 .island-detail-activate.py
+          export PYTHONDONTWRITEBYTECODE=1
+          python3 scripts/build_rights_register.py
+          python3 scripts/generate_catalog.py
+          python3 scripts/build_gallery.py
+          python3 scripts/validate_catalog.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .island-detail-activate.py .github/workflows/stage-island-detail.yml
+          git add Flags.json IconSet/Qure-Color-Area-Extended/Regional-Sources.json artwork-review.json README.md docs
+          git commit -m "Activate the audited survey-checked island outlines"
+          python3 scripts/check_artwork_changes.py --base-ref "$BASE"
+          git push origin HEAD:refs/heads/cgc-regional-detail-6
