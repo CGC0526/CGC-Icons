@@ -1,0 +1,823 @@
+{
+  "BS": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM complete land polygons 2026-12-13, SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS OpenStreetMap Land Polygons (ODbL).",
+    "note": "以官方岛屿分布图核对主体范围。保留大巴哈马、阿巴科、安德罗斯、新普罗维登斯及大伊纳瓜等代表岛屿。各分图保留局部相对位置，不使用共同尺度。",
+    "map_insets": true,
+    "references": [
+      "https://opm.gov.bs/wp-content/uploads/2024/08/Modernising-Conveyancing-21.08.24.pdf"
+    ],
+    "source_geometry": [
+      {
+        "window": [
+          [
+            -79.9,
+            24.35,
+            -75.8,
+            27.36
+          ]
+        ],
+        "land_ids_sha256": "62229e83880e5a158646b39f71f96548daee8c796341c6b0492b1f8fbfa0eff6",
+        "components": 151
+      },
+      {
+        "window": [
+          [
+            -79.4,
+            23.34,
+            -75.58,
+            26.22
+          ]
+        ],
+        "land_ids_sha256": "a5871109c1a9aec4c97b8dfe53ec6127361cd48d174add2395d3228688623772",
+        "components": 116
+      },
+      {
+        "window": [
+          [
+            -77.93,
+            20.8,
+            -72.23,
+            25.25
+          ]
+        ],
+        "land_ids_sha256": "85b5486e1eb47566e6e4b23dde011c1ab7dfe69defee3a14a3a91d71e493e1c5",
+        "components": 121
+      }
+    ],
+    "bounds": [
+      14,
+      16,
+      274,
+      251
+    ]
+  },
+  "FM": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "分别呈现雅浦主岛、楚克泻湖中的代表陆地、波纳佩和科斯雷，保留实际岛岸与水面。四州分图非共同尺度或实际间距，不代表每个偏远环礁。",
+    "map_insets": true,
+    "references": [
+      "https://micronesia.un.org/en/285770-united-nations-micronesia-federated-states-micronesia-national-study-202425",
+      "https://dofa.gov.fm/wp-content/uploads/2025/07/FSM-PRIME_ESMF-Final-161220.pdf"
+    ],
+    "source_geometry": {
+      "component_count": [
+        8,
+        64,
+        25,
+        6
+      ],
+      "fids_used_sha256": "6c44acf98196592466ba56725e66a17042bc9bd04fc5cadd14a99b340b0a8b5b",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              138.0,
+              9.42,
+              138.24,
+              9.68
+            ]
+          ],
+          [
+            28,
+            30,
+            127,
+            126
+          ],
+          138.1,
+          1.5e-06
+        ],
+        [
+          [
+            [
+              151.42,
+              7.19,
+              152.02,
+              7.68
+            ]
+          ],
+          [
+            147,
+            22,
+            267,
+            134
+          ],
+          151.7,
+          4e-07
+        ],
+        [
+          [
+            [
+              158.03,
+              6.75,
+              158.4,
+              7.13
+            ]
+          ],
+          [
+            24,
+            150,
+            134,
+            258
+          ],
+          158.2,
+          2e-06
+        ],
+        [
+          [
+            [
+              162.88,
+              5.21,
+              163.09,
+              5.39
+            ]
+          ],
+          [
+            164,
+            155,
+            257,
+            243
+          ],
+          163,
+          1.8e-06
+        ]
+      ]
+    },
+    "bounds": [
+      24,
+      22,
+      264,
+      258
+    ]
+  },
+  "PW": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "保留巴别尔道布、科罗尔附近岛屿与南部岩岛、贝里琉及安加尔的代表岸线；小水道保留透明。分图不共比例或实际间距。",
+    "map_insets": true,
+    "references": [
+      "https://www.palaugov.pw/wp-content/uploads/Palau-2020-National-Master-Development-Plan-NMDP.pdf",
+      "https://www.un.org/Depts/Cartographic/map/profile/palau.pdf"
+    ],
+    "source_geometry": {
+      "component_count": [
+        58,
+        5,
+        189
+      ],
+      "fids_used_sha256": "c41d4a98ac45b5a320387d166825dc86c104d80dbe8f6dd7e83f4a3dff801c30",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              134.4,
+              7.3,
+              134.696,
+              7.88
+            ]
+          ],
+          [
+            15,
+            20,
+            202,
+            265
+          ],
+          134.6,
+          8e-07
+        ],
+        [
+          [
+            [
+              134.62,
+              8.0,
+              134.78,
+              8.19
+            ]
+          ],
+          [
+            187,
+            21,
+            265,
+            89
+          ],
+          134.7,
+          3e-07
+        ],
+        [
+          [
+            [
+              134.09,
+              6.89,
+              134.41,
+              7.3
+            ]
+          ],
+          [
+            159,
+            109,
+            272,
+            261
+          ],
+          134.3,
+          3e-07
+        ]
+      ]
+    },
+    "bounds": [
+      45,
+      20,
+      261,
+      265
+    ]
+  },
+  "SC": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+    "note": "保留马埃、普拉兰、拉迪格等内岛，并用独立分图表现阿尔达布拉岛礁陆地、潮道和潟湖；分图非共同尺度，不代表全部外岛。",
+    "map_insets": true,
+    "references": [
+      "https://macce.gov.sc/seychelles-heritage/",
+      "https://www.sif.sc/aldabra"
+    ],
+    "source_geometry": {
+      "component_count": [
+        36,
+        26
+      ],
+      "fids_used_sha256": "feafdabc359d07e0acc6699aa13c763ea4ac0ac1d175b6aa975c2d474327ad55",
+      "group_boxes_wgs84": [
+        [
+          [
+            [
+              55.17,
+              -4.88,
+              55.88,
+              -4.2
+            ]
+          ],
+          [
+            22,
+            27,
+            198,
+            258
+          ],
+          55.52,
+          8e-07
+        ],
+        [
+          [
+            [
+              46.16,
+              -9.58,
+              46.57,
+              -9.3
+            ]
+          ],
+          [
+            164,
+            129,
+            274,
+            255
+          ],
+          46.39,
+          7e-07
+        ]
+      ]
+    },
+    "bounds": [
+      22,
+      64,
+      274,
+      221
+    ]
+  },
+  "MO": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM land polygons extracted 2026-12-13; source archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9; boundary result SHA-256 b6ed5fbd1d0cdcabf94275ebd5640288cbef271559191f04313e81f5d84683c4",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS OpenStreetMap land polygons and OSM administrative outline (ODbL).",
+    "note": "取澳门范围内最新可获得的 OSM 岸边陆地，与官方 2025 岸线图核对。保留澳门半岛、氹仔—路氹—路环、新城及澳门口岸相关陆地，不把澳门水域、珠海或整座横琴画成澳门。",
+    "map_insets": false,
+    "references": [
+      "https://geomatics.dsscu.gov.mo/en/geo_coastline_intro_details/article/geo_coastline_intro.html",
+      "https://geomatics.dsscu.gov.mo/en/geo_statistic_web6.html",
+      "https://www.openstreetmap.org/relation/1867188"
+    ],
+    "source_geometry": {
+      "used_land_polygons": 14,
+      "fids_used_sha256": "e5474fc37fe3fc464e5c5a95575c205807412fab89b05423e78f4ed5161adc98",
+      "osm_relation": 1867188
+    },
+    "bounds": [
+      76,
+      30,
+      213,
+      257
+    ]
+  },
+  "SX": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM land polygons extracted 2026-12-13; source archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9; boundary result SHA-256 060d74762da67df83f175ddacb04be8bf79c72d69011114edf45456acef5ebeb",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS OpenStreetMap land polygons and OSM administrative outline (ODbL).",
+    "note": "用实体海岸线呈现荷属圣马丁南部、西姆森湾及附近陆地。只裁入荷属一侧，不把同岛北部或领海画作荷属陆地。",
+    "map_insets": false,
+    "references": [
+      "https://english.defensie.nl/documents/2025/03/12/maritime-zones-sint-maarten",
+      "https://www.openstreetmap.org/relation/1231790"
+    ],
+    "source_geometry": {
+      "used_land_polygons": 8,
+      "fids_used_sha256": "064e4b18e0bd925375209d28895e311296d7a5965e16ff481e2a5bca64129c88",
+      "osm_relation": 1231790
+    },
+    "bounds": [
+      19,
+      88,
+      270,
+      199
+    ]
+  },
+  "PN": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM physical polygons 2026-12-13 SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9; versioned shallow reef relations read 2026-12-14.",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS land polygons and OSM reef relations (ODbL).",
+    "note": "保留皮特凯恩、亨德森陆地，奥埃诺保留实际露出岛屿而不把浅潟湖涂满；迪西用实际礁缘表现潟湖，以透明度区分陆地与浅礁；分图不代表实际距离或共同尺度。",
+    "map_insets": true,
+    "references": [
+      "https://www.government.pn/home",
+      "https://digitallibrary.un.org/record/3902430/files/A_AC.109_2021_12-EN.pdf",
+      "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1922287/full"
+    ],
+    "source_geometry": {
+      "Pitcairn": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "869a3f409417007752fce5d38ec6be5858cd1694d3274223a82430e17867a00f",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -130.117,
+          -25.103,
+          -130.064,
+          -25.045
+        ]
+      },
+      "Henderson": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "3aa726791af770b6152e3a1330578a158ae9af0801773e2c2d160b2791f8461e",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -128.406,
+          -24.455,
+          -128.246,
+          -24.29
+        ]
+      },
+      "Oeno": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "127bf83df6f62b360e61eb1ad3925f96b4a19d6b93d3db3c68792b7131128a59",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -130.79,
+          -23.958,
+          -130.697,
+          -23.87
+        ]
+      },
+      "Ducie": {
+        "reef_object_versions": [
+          "relation/10699222@3"
+        ],
+        "land_ids_sha256": "1904d456cd6bd9f2a4f0f95021e1f4128230360ed68fda3140c1d52312fde501",
+        "reef_readback_sha256": [
+          [
+            "reef-10699222.osm",
+            "154c0cf7894d9fa712ad8813561de163505d455c3c22c611d1beeb8c660a18a6"
+          ]
+        ],
+        "sample_window": [
+          -124.83,
+          -24.715,
+          -124.728,
+          -24.635
+        ]
+      }
+    },
+    "bounds": [
+      33,
+      20,
+      265,
+      260
+    ]
+  },
+  "IO": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM physical polygons 2026-12-13 SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9; versioned shallow reef relations read 2026-12-14.",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS land polygons and OSM reef relations (ODbL).",
+    "note": "保留迪戈加西亚、佩罗斯巴纽斯、萨洛蒙的代表陆地和礁盘。分图不代表实际距离或共同比例尺，不表达管辖权主张。",
+    "map_insets": true,
+    "references": [
+      "https://chip.chagos-trust.org/uploads/factsheets/042%20Spur%20and%20grooves%202008.pdf"
+    ],
+    "source_geometry": {
+      "Diego Garcia": {
+        "reef_object_versions": [
+          "relation/10723575@2",
+          "relation/18114062@1"
+        ],
+        "land_ids_sha256": "ff637131ccc5d437f7e93418113da90e5d8ace343283a6acb376e5386d32eae6",
+        "reef_readback_sha256": [
+          [
+            "io-diego.osm",
+            "0878402d091878ad12874f56197e422238fe82b5efb8e13806a98a9d6f83d59e"
+          ],
+          [
+            "reef-18114062.osm",
+            "aa56b160748503626b0c03dd98a620489d4ec8819642108267ae19f6542e758b"
+          ],
+          [
+            "reef-10723575.osm",
+            "0d1def2a981d46ad741c3c2dd51cf2a57a8d749a1e5cf9d2e96cf5aa946f3518"
+          ]
+        ],
+        "sample_window": [
+          72.3,
+          -7.48,
+          72.51,
+          -7.2
+        ]
+      },
+      "Peros Banhos": {
+        "reef_object_versions": [
+          "relation/7109642@1",
+          "relation/7109643@2",
+          "relation/7109644@1",
+          "relation/7109645@2",
+          "relation/7109647@2",
+          "relation/7109648@1",
+          "relation/7109649@1",
+          "relation/7109650@1",
+          "relation/7109651@1",
+          "relation/7868265@2",
+          "relation/9531900@1",
+          "way/32599306@2",
+          "way/550420243@2",
+          "way/687019393@1",
+          "way/687020680@1",
+          "way/687020681@1",
+          "way/687020682@1",
+          "way/687020683@1",
+          "way/687020684@1",
+          "way/687020685@1",
+          "way/687020686@1",
+          "way/687020687@1",
+          "way/687020688@1",
+          "way/687020689@1",
+          "way/687020691@1",
+          "way/687020692@1",
+          "way/687020693@1",
+          "way/687020694@1",
+          "way/687020695@1",
+          "way/687020696@1",
+          "way/687020697@1",
+          "way/687020698@1",
+          "way/687020699@1",
+          "way/687020700@1",
+          "way/687020701@1",
+          "way/687020702@1",
+          "way/687020703@1",
+          "way/687020704@1",
+          "way/687020705@1",
+          "way/687020706@1",
+          "way/687020707@1",
+          "way/687020708@1",
+          "way/687020709@1",
+          "way/687020710@1",
+          "way/687020711@1",
+          "way/687020712@1",
+          "way/687020713@1",
+          "way/687020714@1",
+          "way/687020715@1",
+          "way/687020716@1",
+          "way/687020717@1",
+          "way/687020718@1",
+          "way/687020719@1",
+          "way/687020720@1",
+          "way/687020721@1",
+          "way/687020722@1",
+          "way/687020723@1",
+          "way/687020724@1",
+          "way/687020725@1",
+          "way/687020726@1",
+          "way/687020727@1",
+          "way/687020728@1",
+          "way/687020729@1",
+          "way/687020730@1",
+          "way/687020731@1"
+        ],
+        "land_ids_sha256": "11393c9c0ca6f9872c96927b1fbfb0526269c68f904238b456a7cda0ec78ac29",
+        "reef_readback_sha256": [
+          [
+            "io-peros.osm",
+            "2aeadbfe61f4559166a100b39ddbb9f0b5a04df817fe30f14ee15e6f34e663bc"
+          ]
+        ],
+        "sample_window": [
+          71.66,
+          -5.465,
+          72.015,
+          -5.2
+        ]
+      },
+      "Salomon": {
+        "reef_object_versions": [
+          "relation/7692390@15"
+        ],
+        "land_ids_sha256": "cb5209676e48d2a2fcd15865f1c58f593a58eb14c4bb59b34afc60d291e2a1df",
+        "reef_readback_sha256": [
+          [
+            "io-salomon.osm",
+            "51e88f851deea679a1bfeddd338b1dd3bc59a11af325e5d86dbcadb6d19bb675"
+          ],
+          [
+            "reef-7692390.osm",
+            "cf4cbb9f30f26f343e9c25f7036c7e74a678cca4f65787aba16b54151ff4beac"
+          ]
+        ],
+        "sample_window": [
+          72.19,
+          -5.39,
+          72.34,
+          -5.22
+        ]
+      }
+    },
+    "bounds": [
+      33,
+      25,
+      273,
+      269
+    ]
+  },
+  "KI": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM physical polygons 2026-12-13 SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9; versioned shallow reef relations read 2026-12-14.",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS land polygons and OSM reef relations (ODbL).",
+    "note": "用塔拉瓦、坎顿和基里蒂马蒂代表三大岛群。保留实际陆地与透空水面，不把坎顿潟湖涂满，不表示实际间距和共同比例尺。",
+    "map_insets": true,
+    "references": [
+      "https://nso.gov.ki/kiribati-districts/",
+      "https://digitallibrary.un.org/record/3823044/files/HRI_CORE_KIR_2019-EN.pdf"
+    ],
+    "source_geometry": {
+      "Tarawa": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "5cafb6368b4b4bd7fa296a640404dfd6ecfdedaa8c8663324e057397c1bf39b2",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          172.89,
+          1.32,
+          173.19,
+          1.64
+        ]
+      },
+      "Kanton": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "231843066dc3f9babce260d02dee3fc56a0072a83de166045559ea98f8a662f7",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -171.82,
+          -2.88,
+          -171.5,
+          -2.73
+        ]
+      },
+      "Kiritimati": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "30853744ac8becf63b047e90b224e4e342be6c6b9cbddb7cc9fb8cbea7f5028d",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -157.61,
+          1.61,
+          -157.11,
+          2.1
+        ]
+      }
+    },
+    "bounds": [
+      34,
+      46,
+      276,
+      261
+    ]
+  },
+  "CK": {
+    "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "source_version": "OSM physical polygons 2026-12-13 SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9; versioned shallow reef relations read 2026-12-14.",
+    "license": "https://www.openstreetmap.org/copyright",
+    "credit": "© OpenStreetMap contributors, FOSSGIS land polygons and OSM reef relations (ODbL).",
+    "note": "突出拉罗汤加、艾图塔基、彭林、曼加伊阿四个代表轮廓。彭林图标用较低不透明度表示围合潟湖的浅礁；分图不表示实际距离和共同尺度。",
+    "map_insets": true,
+    "references": [
+      "https://www.linz.govt.nz/products-services/maps/antarctic-pacific-and-nz-offshore-islands-maps/pacific-region-maps",
+      "https://ici.gov.ck/cook-islands-geoportal/"
+    ],
+    "source_geometry": {
+      "Rarotonga": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "0b0003042220b099866d06121d2314fb85530bd56dd54963d0f8a78ed459bd9f",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -159.87,
+          -21.35,
+          -159.68,
+          -21.16
+        ]
+      },
+      "Aitutaki": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "7ba14ab47a81e8ea60aebfc42b6aec17528182b88588936a9edc084f83f589e9",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -159.86,
+          -18.98,
+          -159.7,
+          -18.79
+        ]
+      },
+      "Penrhyn": {
+        "reef_object_versions": [
+          "relation/8168026@6"
+        ],
+        "land_ids_sha256": "96ef063ceb42ab8f1da4f71306ae4219ae1490424931364a2def67ff6f7b907f",
+        "reef_readback_sha256": [
+          [
+            "ck-penrhyn.osm",
+            "f3319ca399b9beb3095a393015e03a843664b5b72b38b576efc513e8835756a7"
+          ],
+          [
+            "reef-8168026.osm",
+            "2f496acd764f10f6478b8782a719046171b5a0ebba56938978a27315123abccc"
+          ]
+        ],
+        "sample_window": [
+          -158.19,
+          -9.16,
+          -157.81,
+          -8.845
+        ]
+      },
+      "Mangaia": {
+        "reef_object_versions": [],
+        "land_ids_sha256": "4311b5cc9f2849d9a246384bf5cb512ab18231068d900fa8be71976f9b5c217c",
+        "reef_readback_sha256": [],
+        "sample_window": [
+          -157.99,
+          -22.03,
+          -157.85,
+          -21.86
+        ]
+      }
+    },
+    "bounds": [
+      23,
+      25,
+      265,
+      245
+    ]
+  },
+  "UG": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UGA/ADM0/geoBoundaries-UGA-ADM0.geojson",
+    "license": "https://www.geoboundaries.org/index.html",
+    "source_version": "geoBoundaries gbOpen ADM0 + OpenStreetMap water, rendered 2026-12-14. Raw boundary SHA-256 94553b6593e1235246b75bf4a72c214a1413aac11fd8c986e5f3fc54942fd9f3",
+    "credit": "geoBoundaries (William & Mary geoLab), CC BY 4.0. Selected water geometries © OpenStreetMap contributors (ODbL).",
+    "map_insets": false,
+    "references": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9588083/",
+      "https://wtss.go.ug/chart?id=850",
+      "https://www.openstreetmap.org/relation/2606941",
+      "https://www.openstreetmap.org/relation/326665",
+      "https://www.openstreetmap.org/relation/1110965",
+      "https://www.openstreetmap.org/relation/940893",
+      "https://www.openstreetmap.org/relation/940900"
+    ],
+    "note": "采用公开国土范围和实际湖岸，维多利亚湖、基奥加湖、艾伯特湖、爱德华湖及乔治湖水面留透明，保留可辨认的岛屿与湖湾。仅表示物理陆面，不解释跨湖边界。",
+    "source_geometry": [
+      {
+        "name": "Victoria",
+        "osm_relation": 2606941,
+        "source_sha256": "f096a935753c65fdfc56e8417ea7aaa52af978b5c7dbd57a0a5368156c349217",
+        "link": "https://www.openstreetmap.org/relation/2606941"
+      },
+      {
+        "name": "Kyoga",
+        "osm_relation": 326665,
+        "source_sha256": "b6e8fbdbc27674956a24a7d08cee0d200e4cff7e5d08efaf8f3532dafcf06420",
+        "link": "https://www.openstreetmap.org/relation/326665"
+      },
+      {
+        "name": "Albert",
+        "osm_relation": 1110965,
+        "source_sha256": "67d97a810b770088770d07c155f7917405bb6635c63006b45f2915587a0ee719",
+        "link": "https://www.openstreetmap.org/relation/1110965"
+      },
+      {
+        "name": "Edward",
+        "osm_relation": 940893,
+        "source_sha256": "09bf542fc9fcf51c5b314d7c088ee85acb3a76664c4b36cf8c8130af53ff3e01",
+        "link": "https://www.openstreetmap.org/relation/940893"
+      },
+      {
+        "name": "George",
+        "osm_relation": 940900,
+        "source_sha256": "5bf63fdbe0e9da71b98dc381ef86293a257ce5937eb1edce340c7b36311bad1b",
+        "link": "https://www.openstreetmap.org/relation/940900"
+      }
+    ],
+    "bounds": [
+      49,
+      44,
+      239,
+      244
+    ]
+  },
+  "MW": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MWI/ADM0/geoBoundaries-MWI-ADM0.geojson",
+    "license": "https://www.geoboundaries.org/index.html",
+    "source_version": "geoBoundaries gbOpen ADM0 + OpenStreetMap water, rendered 2026-12-14. Raw boundary SHA-256 3c91e92b04d196e5bfb0461c116d98b061e7cefb1f4d2767d54b8ae98fdb9b03",
+    "credit": "geoBoundaries (William & Mary geoLab), CC BY 4.0. Selected water geometries © OpenStreetMap contributors (ODbL).",
+    "map_insets": false,
+    "references": [
+      "https://visitmalawi.mw/lakes-and-islands/",
+      "https://whc.unesco.org/en/list/289/",
+      "https://www.openstreetmap.org/relation/2631184"
+    ],
+    "note": "按公开地理轮廓保留真实马拉维湖岸线，并保留利科马和奇祖穆卢岛的陆面；水面不画为国土色，不表示跨湖法律界线。",
+    "source_geometry": [
+      {
+        "name": "Malawi",
+        "osm_relation": 2631184,
+        "source_sha256": "e5897de826aaa2f2eca3ce683e627ccaa8e68d448621a3c0e4a8f3e6717a459c",
+        "link": "https://www.openstreetmap.org/relation/2631184"
+      }
+    ],
+    "bounds": [
+      93,
+      14,
+      198,
+      272
+    ]
+  },
+  "KZ": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KAZ/ADM0/geoBoundaries-KAZ-ADM0.geojson",
+    "license": "https://www.geoboundaries.org/index.html",
+    "source_version": "geoBoundaries gbOpen ADM0 + OpenStreetMap water, rendered 2026-12-14. Raw boundary SHA-256 a41b7f99d9a4c70d715844a907b6ae48e217c6184329f80d3f5980b54d435335",
+    "credit": "geoBoundaries (William & Mary geoLab), CC BY 4.0. Selected water geometries © OpenStreetMap contributors (ODbL).",
+    "map_insets": false,
+    "references": [
+      "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/kazakhstan_3771_r8_mar26.pdf",
+      "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/",
+      "https://www.openstreetmap.org/relation/3987743",
+      "https://www.openstreetmap.org/relation/19025268",
+      "https://www.openstreetmap.org/relation/8728779"
+    ],
+    "note": "对照联合国示意图和地图水体图层，调整里海东岸、北咸海与巴尔喀什湖的陆水分隔。属数据时点的可辨认地貌，而非实时水位或行政界。",
+    "source_geometry": [
+      {
+        "name": "Caspian",
+        "osm_relation": 3987743,
+        "source_sha256": "05cd14cc2f097078e689f17f1c7f56c9dbe8cfd19393835aa0916387c3e868c4",
+        "link": "https://www.openstreetmap.org/relation/3987743"
+      },
+      {
+        "name": "Balkhash",
+        "osm_relation": 19025268,
+        "source_sha256": "0aa7ec0af1f452d60d33bf2bf350408debf7dff5ebf2d4fd1f3f7e2f7ba67717",
+        "link": "https://www.openstreetmap.org/relation/19025268"
+      },
+      {
+        "name": "NorthAral",
+        "osm_relation": 8728779,
+        "source_sha256": "5558fc8388568b1fac491a8c3a217c9415215c4f36d43acfaed9d7b2ad23b786",
+        "link": "https://www.openstreetmap.org/relation/8728779"
+      }
+    ],
+    "bounds": [
+      15,
+      75,
+      271,
+      215
+    ]
+  }
+}
