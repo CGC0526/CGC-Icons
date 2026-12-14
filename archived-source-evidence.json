@@ -9088,5 +9088,1625 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-zw.png",
     "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
     "note": "旧配色版本及原固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-world.png": {
+    "blob": "4e7a9342a1850cc0fd1f716ce16fb902e569dbf6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-world.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/World_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-asia.png": {
+    "blob": "65c251ff6ebe5eca24db0a27f142616d06882783",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-asia.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Asia_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-china.png": {
+    "blob": "ee77cc70e0d99c44eb9b94d6b0f0960902791c4c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-china.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-united-states.png": {
+    "blob": "88e4f894d5612599e6fefc9561a921527e26afd5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-united-states.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-europe.png": {
+    "blob": "1f3621278dc5c4e2a5f33ba8636c96c7bf701a0a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-europe.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Europe_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-africa.png": {
+    "blob": "96a6d76ede8e009c02b8052ae7f6fd93fe9abacf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-africa.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Africa_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-americas.png": {
+    "blob": "c7b5c492a7bdb44b44f084da871d58470668b6b2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-americas.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/America_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-latin-america.png": {
+    "blob": "80f656efa020e27a73932af78c9519bd6f2ac1fc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-latin-america.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LA_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/map-oceania.png": {
+    "blob": "d0baf23d32b70e5ccd45e8d738b17cbbb10ce2b8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-oceania.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Oceania_Map.png",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-af.png": {
+    "blob": "e35cc16abaf5df79bf7fe72be356422eab23e554",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-af.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ax.png": {
+    "blob": "56c015cd9668672172f8dd3622ab1f91645d452d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ax.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-al.png": {
+    "blob": "6dee3dbebe9237641f15ca34771936c50c73bce9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-al.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-dz.png": {
+    "blob": "30d2ff6cec053483b95a9083cd16fa4c3d5fdbee",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-dz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-as.png": {
+    "blob": "f775d0cdef83775d173de4f45c4d6f3ecb530f1d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-as.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ad.png": {
+    "blob": "be637fda128a28aa9e0db7a1aff8847f8524d3cc",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ad.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ao.png": {
+    "blob": "e9b002d4b82802d21e963e7b0a29e40aa3ad708d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ao.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ai.png": {
+    "blob": "b16c0550111e99fccbbd67eb9e0a1068b9a3a787",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ai.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-aq.png": {
+    "blob": "fc0f05ee5af30b515ba0bc12db050d8e91b6c340",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-aq.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ag.png": {
+    "blob": "e00268797f7c2bdaa1d6b10f3721eafcb484dabf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ag.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ar.png": {
+    "blob": "ee59515b0c8fd72b88ba91d6541fbbe2b77c32b6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ar.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-am.png": {
+    "blob": "ddf42bd1ff4ded6f7a89aadfc1ba9a52ee664d48",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-am.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-aw.png": {
+    "blob": "554bca6df352cdd40afe84e97b189131cd0e3f94",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-aw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sh-ac.png": {
+    "blob": "e347905c77e0fed009fe912e7d5abfb7029f882b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh-ac.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-au.png": {
+    "blob": "55e48bec75c4752dcf061c59c48184c6cc87298d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-au.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-at.png": {
+    "blob": "658043325421fee4aa8beb6601d682fc0a24461f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-at.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-az.png": {
+    "blob": "8f2764a767f65ffa8a9f5998b422165b227c28db",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-az.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bs.png": {
+    "blob": "90ea78b52c35a327edbd759f54c893d86b53cdcf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bs.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bh.png": {
+    "blob": "08335441107d9368ff6303c3d3e48d566043d991",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bh.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bd.png": {
+    "blob": "f2ab472ef65f7e69a079121391847cb20202df5a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bd.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bb.png": {
+    "blob": "2668a07c74e271db49b31eee1a38b2920cd924fd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bb.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-es-pv.png": {
+    "blob": "d5f63b25a8c0c8faf3bde0fdf5247c6631090755",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-es-pv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_1_states_provinces.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-by.png": {
+    "blob": "94c8a943b9bd7a5842e59103d22ee139966d5c67",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-by.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-be.png": {
+    "blob": "ef8960756cd606fb4888667c6fbb681720ee480e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-be.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bz.png": {
+    "blob": "7a793749ed3e8f60cd4da9a562e12f33c8cfb1be",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bj.png": {
+    "blob": "03fa43d189c577a6a0cd0af91acb098d4a66fa68",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bj.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bm.png": {
+    "blob": "675274df4d607dc06b58f3c2a46507c8f4641725",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-bt.png": {
+    "blob": "10df1774bba261e6101378fb92b4073a8a5a9e82",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-bt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bo.png": {
+    "blob": "7b4822664b9b40df91db28d2e7091383f6ce361c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bo.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bq.png": {
+    "blob": "de7cbd91b636ee2f8642338fc78ee37face9cdeb",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bq.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ba.png": {
+    "blob": "c60943472849986a4b1dd8af956dcf7460772c5e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ba.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bw.png": {
+    "blob": "deeac16cf0a8dcd09abb2f689e175c9e4015f339",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bv.png": {
+    "blob": "f4c726faf457e26a6be9143de877794dae1f0825",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-br.png": {
+    "blob": "4a0a358c5db2530c77a3469dbd6871b6eddd988a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-br.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-io.png": {
+    "blob": "f45378cf64e7083d5728c20c77bda0370e1f98df",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-io.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-bn.png": {
+    "blob": "e3dd3f4ce97da485c2fc3e1096849683f1cc8ed6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-bn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bg.png": {
+    "blob": "c4e92282a1a133d20836ff69409a3ae33b75a396",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bf.png": {
+    "blob": "a4f88d8255c45c320bd55e206c9790952b91c53d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bi.png": {
+    "blob": "d5d30df7d60b6e330a070a1b4eeed98b147ee39a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bi.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cv.png": {
+    "blob": "6be59ec21f423692c0d15294bf21738f6976da0e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kh.png": {
+    "blob": "7ba4a48c0099a03998af092065abb8ac37162823",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kh.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cm.png": {
+    "blob": "3a04eb0b8bd67741dadac1bccad524c11691a925",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ca.png": {
+    "blob": "de1aa3241bf2eeb94306c9dabc5d25c2d08c5b73",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ca.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ic.png": {
+    "blob": "864eb1c2b8023b7c8557fcdc4189940ac49915be",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ic.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-es-ct.png": {
+    "blob": "9348fb5586720043a21154ff5b89365b56799b7c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-es-ct.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_1_states_provinces.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ky.png": {
+    "blob": "fb4dca29f9f7b80f9ea2b687a777724bd923116b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ky.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cf.png": {
+    "blob": "3f6d2ca61135a0c51c2e3c0ee15bd69dfe7bf762",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-td.png": {
+    "blob": "914f3e2be350902c8384c527c26dc330ddb491dd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-td.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cl.png": {
+    "blob": "3a4ec4c564385856ee83cd18de857e061f7c24b5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cn.png": {
+    "blob": "f83ff4ec063716fa979a167544dfbc0ec043a9d6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cx.png": {
+    "blob": "75f0e8c2404b3411ab0089a3dff3b5843109129f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cx.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cp.png": {
+    "blob": "8537df45efb088b1fdd075852a1849e163326eb0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cp.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cc.png": {
+    "blob": "a93e9a4a3e0d1f6422422a652b46e4c36422354c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-co.png": {
+    "blob": "717d424ec35876523704959d9ba18b3c733502bd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-co.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-km.png": {
+    "blob": "165a9aa495e2ad7d95f4a0f37face53f6be26234",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-km.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ck.png": {
+    "blob": "f9d3759046dd8af75d71e40891d8d40f819c05cf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ck.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cr.png": {
+    "blob": "5da37874f45f8d304e4b0fc49d6c6e82d590970e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ci.png": {
+    "blob": "3c51a8d52cfafc0cb040825fe6249f733a1ecd2f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ci.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-hr.png": {
+    "blob": "556f00f4a8ebbeae5f1718564bee99671d805672",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-hr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cu.png": {
+    "blob": "5dc30f400c0f3b7629a29d1b66f10c0469edd8d4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cw.png": {
+    "blob": "feb461b159251dcd5f8968c33779c8d5d7472309",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cy.png": {
+    "blob": "5c7d4d2a6662ea899aa847b72c034d8a2cee3c8b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cy.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cz.png": {
+    "blob": "1545647b806f57b93b0c4370c2031a65aba5840f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-cd.png": {
+    "blob": "4e0a46f8a773d3e76e78ab2d22d82e3811362b90",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cd.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-dk.png": {
+    "blob": "2e4213aef4595cd78c5e921dca51c138ebeaf268",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-dk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-dg.png": {
+    "blob": "cfbb95f9caef5ce1b79c15f9908115e2e2c34a36",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-dg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-dj.png": {
+    "blob": "cd7eb633f7ea5514a1b32ea92d5e57031e53cf99",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-dj.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-dm.png": {
+    "blob": "c02e15c7d717afc5b4cad6786963e052bb566e07",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-dm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-do.png": {
+    "blob": "4cb6ad305fac8bfb20f23a109c1722f057f86242",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-do.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ec.png": {
+    "blob": "eecf3f912917297c7b1bd36eb5105902438065ee",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ec.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-eg.png": {
+    "blob": "7e9dfd548a48f9a6897816b060ddcb026b1dca76",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-eg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sv.png": {
+    "blob": "aaade86c347f087bcd060ef5a8f38fe3bb9df091",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gb-eng.png": {
+    "blob": "9dbb547b4e5cf5afa38b600a28c83842b68836d9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gb-eng.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gq.png": {
+    "blob": "628efbb2969dc9867e73c1b0466a5ece06cd73e7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gq.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-er.png": {
+    "blob": "231c2d596ffc18df6a6600bfe639df5bdceec63e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-er.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ee.png": {
+    "blob": "789f1ea3b524829fb988224dc9674856ca996ae7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ee.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sz.png": {
+    "blob": "5b4c99611951133189567f1afe763c84b671471b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-et.png": {
+    "blob": "e20602ba8055cd16899540ae9a4dcd776d3c1773",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-et.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-fk.png": {
+    "blob": "74c55b6ab6aef8b68cf09f605adc246bf077cc4b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-fo.png": {
+    "blob": "42da088c485d4077a6d4f5d3b9576199ae98064e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fo.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-fm.png": {
+    "blob": "d979c40d2000f869dd87fc92a68298e61123fd68",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-fj.png": {
+    "blob": "47c37bd2d9a712a1ae21d0169d8bef6cf813e3e5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fj.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-fi.png": {
+    "blob": "9284916406c72f43be2c43bb86347caa3ead443b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-fi.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-fr.png": {
+    "blob": "de7c52ff7d14bdb5cb8bd67c36fa86ae94a19e67",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gf.png": {
+    "blob": "93bb04d43d12a6503863666dd92f02b81488e8a3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pf.png": {
+    "blob": "70b8dcbec9673eba7429b41723b171443f863169",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tf.png": {
+    "blob": "8bdcb7452d73da1cb80dda66ccdd171aad9a700f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ga.png": {
+    "blob": "ea9b015d6c597fa597cf4c703ed61602d9750dba",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ga.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-es-ga.png": {
+    "blob": "e47925a02387338e39808e0cd3a4aa50b19703ad",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-es-ga.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_1_states_provinces.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gm.png": {
+    "blob": "62e3e77e6adf2a95b9d40076c6ae3b08740485bd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ge.png": {
+    "blob": "09980029543fe2f01e6e3e52bbb6bcb4f53ca4c3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ge.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-de.png": {
+    "blob": "ca226366327235058ac8b843c65c6d7e1ba42914",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-de.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gh.png": {
+    "blob": "aea59698dac92b22b631617a1c1e061804cb5d49",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gh.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gi.png": {
+    "blob": "c1dc5197a64c42ae3f5c4cea40fa68f1edce49fa",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gi.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gr.png": {
+    "blob": "7429001f1ae0daf29b6374bad2d58f0a245e5d2c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gl.png": {
+    "blob": "975568ce4da0a051cd4eacc8466dc875ecb41a65",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gd.png": {
+    "blob": "d24ed01f0b84968ec5a0e87eca59b4baa9730ac1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gd.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gp.png": {
+    "blob": "33a027a60028bec1ca1bde32718860a80705aca1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gp.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gu.png": {
+    "blob": "3f2ee610c52f8f65ad4b21bcea5f8505d3542fc5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gt.png": {
+    "blob": "a24248df3e46dcae4241d85a9e4b38a75e822d38",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gg.png": {
+    "blob": "9e02297c2f224690d0fd8b0b9560cf0aefd0fd37",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-gn.png": {
+    "blob": "123b693f1855657633752cd28c70d3a9a9345e0d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-gn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gw.png": {
+    "blob": "0f0e32c98b311b78b7c9a34e9e66ec6d20be2789",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gy.png": {
+    "blob": "8c2f4d4c1772e556f8e0f97094a57820a87f5334",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gy.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ht.png": {
+    "blob": "643507cf492e9e59643515e952b9e95cfbbc8974",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ht.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-hm.png": {
+    "blob": "a1606e58b05931213d746045de67b00d4e023c0f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-hm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-va.png": {
+    "blob": "4b158021702d4a5ba4e656e8f78c8e020999cf52",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-va.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-hn.png": {
+    "blob": "5c45e80cab50c1ae85add45f6f1d7433f99c09ca",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-hn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-hk.png": {
+    "blob": "54b524f49aad42eb5feb98cec33aec48b1d0b9be",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-hk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-hu.png": {
+    "blob": "faf182dbc543775c494459a21e062105230f3f45",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-hu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-is.png": {
+    "blob": "71802821282b1a922aa9450dd14f4b53a281fb89",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-is.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-in.png": {
+    "blob": "7384543d210b28623a085184e689bc4771f876d6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-in.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-id.png": {
+    "blob": "d81ee13ef95a03920cdc9dbf4bd0f95f90db5c73",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-id.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ir.png": {
+    "blob": "510dd87e5de8de3ff46cabcd7c15db0114c48a9d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ir.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-iq.png": {
+    "blob": "5aefda737c8d9773b5c2922ec287956094808c99",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-iq.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ie.png": {
+    "blob": "be0549db349696fe085b43d92cbd28f8ad723930",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ie.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-im.png": {
+    "blob": "c6ceb4d4c42cb7262957979a0ae1f8c4f230e256",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-im.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-il.png": {
+    "blob": "d2c00ab55d8d2929fd580c4c80b67e8f5fbe567a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-il.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-it.png": {
+    "blob": "ddc125f6a8478ad2629ef48076ae070a3abab58d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-it.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-jm.png": {
+    "blob": "ed99c09b09ca257f115f4d0efaa9b8ff6739621b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-jm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-jp.png": {
+    "blob": "defed71d658ece008ec80e42ab51774d0e56433b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-jp.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-je.png": {
+    "blob": "160fcc3ca4ac7688d73c52806e9fc5b2c1382083",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-je.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-jo.png": {
+    "blob": "24be90d3f6035e72b6c0678a97eed84c0847887e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-jo.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kz.png": {
+    "blob": "35949ecc84ccec860689609d5b08dea0a0cd3b8e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ke.png": {
+    "blob": "50cf68dd8d787028ddf35d188a46a5128a07c68c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ke.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ki.png": {
+    "blob": "5558272da5fbc17c017c85b3c3bfa0e65c6d899f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ki.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kr.png": {
+    "blob": "7855959a1985bbff4b0139ee63b69e23f9d62dbd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-xk.png": {
+    "blob": "efe51024db9fb9f4352db96456859e9362fc017f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-xk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kw.png": {
+    "blob": "d3cd2d3aa2d2008ca41555c9b0bec3a9af4b9500",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kg.png": {
+    "blob": "1a4f34c87c434e31e352587c70ab3d7016d4cc30",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-la.png": {
+    "blob": "03965f3fbbb31b8eab392621dc15c52a7d35ffb0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-la.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lv.png": {
+    "blob": "efb181d3d91feff9b89d5a8607f99da9f2ff88e0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lb.png": {
+    "blob": "f0d8f43414efd17ebfa1c229a3e6e11871849220",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lb.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ls.png": {
+    "blob": "4d057d108aecc705a52cc9570cb87730d58e610b",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ls.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lr.png": {
+    "blob": "74ddb96289cef9098076b3f3da2e9f688223ea50",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ly.png": {
+    "blob": "539be5244b17d98a9b5fe0e4b51e645a69a24cb9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ly.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-li.png": {
+    "blob": "c0f45ea73690b3c985c63e874cc4d57985d91aa8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-li.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lt.png": {
+    "blob": "855591eecbe48f02ef2f911bea5a4ec51fefebb8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lu.png": {
+    "blob": "cb3b5f1605a51e1225e72afcfcaa66e1ea58fe48",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-mo.png": {
+    "blob": "eaef31075fa1077b3f9b8804c0933e2af3d55c51",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-mo.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mg.png": {
+    "blob": "901f8c454397ecf8615728510bf3659ccd987be0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mw.png": {
+    "blob": "adf314d0e01f0a02b0f86565a2d9ad33ed56f3ae",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-my.png": {
+    "blob": "aa394266f2fa35e7c13100cbfb284e49e157b592",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-my.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mv.png": {
+    "blob": "4174f441dafef86a2dbc1c232dce2716a0e0a83d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ml.png": {
+    "blob": "51afd01c1e1d180bbfaa106bbe430f592020a137",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ml.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mt.png": {
+    "blob": "7adf1eaba5f90a1ce789d190e0fc936757b7c1d7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mq.png": {
+    "blob": "734a4f4de28b698bc71a35a20ef837156c1e1959",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mq.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mr.png": {
+    "blob": "1f60c8ea0f44b1a5504075cb233ee7f672849898",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mu.png": {
+    "blob": "d2b4bf2723771272784e80186213be9cdcd9614a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-yt.png": {
+    "blob": "8f57157f63f54d66aca0292c9c892061d98d2506",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-yt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mx.png": {
+    "blob": "ad2c4d28ff08fad04f634659b29249ee445ea3ad",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mx.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-md.png": {
+    "blob": "522f259869d4a46f88e4bba0cdc734c8d275c3b6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-md.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mc.png": {
+    "blob": "676512c82bd9a04393d659d7facd06c18aa2be17",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mn.png": {
+    "blob": "160406cc5e5d8951b0ee29a00719d999e9048c7d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-me.png": {
+    "blob": "31c18ef9ff3a2d367983e2409224ede6558a9c72",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-me.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ms.png": {
+    "blob": "1ed583077ba948fa1ba628f16b85e05d5b977686",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ms.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ma.png": {
+    "blob": "b20d5ae34b9f1f486839612461d7cff2db07afcf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ma.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-mz.png": {
+    "blob": "fd0685809877bc45e5a9e086fdfac03314e49683",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-mz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mm.png": {
+    "blob": "304d5ed6918d1ee2d1454b47f283af636b58d5e5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-na.png": {
+    "blob": "d85edf43dfd9dae769b240d2bd5f8d44004c9d67",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-na.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-nr.png": {
+    "blob": "e9c32b8705511e4db43d7a29d0ab3db8a001a1e0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-np.png": {
+    "blob": "3a00ae93cf0d2ac51988fd83f8bfde2a76885631",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-np.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-nl.png": {
+    "blob": "03c4f700edac94022f06a30fd8a76ce7e876e093",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-nc.png": {
+    "blob": "60b55fac82a645cfbb8fe95228475807f4c4b146",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-nz.png": {
+    "blob": "d1f2b4cb4197187c7da58280cc9951973510f719",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ni.png": {
+    "blob": "3922f496ab797fae390d4083fd295c4b47b94661",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ni.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ne.png": {
+    "blob": "4a041210d41b413db90f35c3d615a8e383c6cbef",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ne.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ng.png": {
+    "blob": "44f306d40653103158ec78d35d3c95547d2b244a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ng.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-nu.png": {
+    "blob": "ba253d88824b9183ca2a41a4c27d56f582f65749",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-nu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-nf.png": {
+    "blob": "faa4b63d96d57aa248f0e30fc61b00a6b24d81de",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kp.png": {
+    "blob": "e41176bd0803f9141dbc06b7055fd050ce4c1382",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kp.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mk.png": {
+    "blob": "adb0ad81224bdd270eab6ee535d314b4f8e21a90",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gb-nir.png": {
+    "blob": "be45c59d19027c796009330110fc16277a8e8b9a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gb-nir.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mp.png": {
+    "blob": "964b150be48bdec558521cf05392182883fb7b5e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mp.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-no.png": {
+    "blob": "df277a7a4ce52eeb8614c7ebbbde906f3ee696d7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-no.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-om.png": {
+    "blob": "fecb2882d3055210f4451f0fbe487b301edaa9b4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-om.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pk.png": {
+    "blob": "ba7cbc6a8ab435011f18cb2a26c889ad329580ce",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pw.png": {
+    "blob": "5f9c06a5643f10ceaae212260136cdd6d225fbba",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pa.png": {
+    "blob": "6d51143c3fec0e6b679c64513d1c4d17a16a7e58",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pa.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pg.png": {
+    "blob": "cb8bed068dbe1d6dc306c837ff9d7a0a14009b53",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-py.png": {
+    "blob": "859de6285d9a43cc20b4831e3cef60ec4c2d27e9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-py.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pe.png": {
+    "blob": "c2e659e11eaa368c39b88160c67c54413599d253",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pe.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ph.png": {
+    "blob": "9da4d10846b41db7f74cc473a5217d3975b9220f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ph.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pn.png": {
+    "blob": "20c12805ae7137ab971f31f95622ba475a442a26",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pl.png": {
+    "blob": "4813327427931a88486957319305834341f03bce",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pt.png": {
+    "blob": "4ca0a6286a1364838f0ca59b08fe7502c9fad7c4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pr.png": {
+    "blob": "6c799043b894229962eb15d7885aac3726b1db61",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-qa.png": {
+    "blob": "8cfdb87d84c29ab9a23716ccb083c1ed2f720c2e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-qa.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cg.png": {
+    "blob": "c9a03704b020d0c002d0042d6c9c875ae16f6d46",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-re.png": {
+    "blob": "c9433187dc88fba62d460c6c270688f5e7f425f4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-re.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ro.png": {
+    "blob": "a2b36d858149ddeafaf4a017fb83771a632d474f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ro.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ru.png": {
+    "blob": "061b4984026e8377f418d80a4eda88a7483e6e09",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ru.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-rw.png": {
+    "blob": "5a9aa35cfb41de17475aff207962ccbfb541075d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-rw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-bl.png": {
+    "blob": "8f4907fc0b562e06ba8bcb09b38ec1c224c4901f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sh-hl.png": {
+    "blob": "b4ce1957d24335907c81c443f7aa4cc485fd2eb4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh-hl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sh.png": {
+    "blob": "01801b35c709bc6a8c93761d592be6bcfe6ddf33",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-kn.png": {
+    "blob": "219786c3176ab37e83e4d85f1e20be23424f9131",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lc.png": {
+    "blob": "3d0f056b5aa530dfeac7be8b9473611ad749f0d7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-mf.png": {
+    "blob": "dfa9ab51d0bfd2a7eb73749cc180e33c363af791",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-pm.png": {
+    "blob": "25f6c1b42e2eb4b88b51bb37539901aad5500256",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-vc.png": {
+    "blob": "00c36e764aaaa880c9cb813fe87a9149f48b459a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-vc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ws.png": {
+    "blob": "dda7e11d94a9aba95970ba5f62c701a8bd69a50c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ws.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sm.png": {
+    "blob": "4cca586e5940fd961754465a1147ba912e82e9ea",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-st.png": {
+    "blob": "062cbb59203aea4a9e6564468220a3c1d43ab8de",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-st.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sa.png": {
+    "blob": "d13795c276bb9bef365692765f70cd436cafc8e3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sa.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gb-sct.png": {
+    "blob": "1d5d34f3319d37cfeba14dbf2de57f76e859e0b6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gb-sct.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sn.png": {
+    "blob": "249ff0c546d2e74289dc5f5f6b855ca66f19a1c6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-rs.png": {
+    "blob": "c30a09274466897557b93845b8b82a5d8cd364e4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-rs.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sc.png": {
+    "blob": "9e52c310e8943685cb8ece483c1203199507c5e9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sl.png": {
+    "blob": "71cd9e4f23aa40e85fae29a8fe53f9225fc334cb",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sg.png": {
+    "blob": "02b532a40813510eecc3daf2ec990fab556f5c50",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sx.png": {
+    "blob": "5ca087baf453fe813b9cc44954a271fe3b42db9e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sx.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sk.png": {
+    "blob": "ccad373445c334ab4b28d77c52984d092953a9af",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-si.png": {
+    "blob": "586ee043b3da844f07b5897c887b2bbf9b10323a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-si.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sb.png": {
+    "blob": "c538ce31544be0a2ab5c9ee053d4c66e4afd8d0e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sb.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-so.png": {
+    "blob": "525616db1aa88f02d9952311acf89a83a1046198",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-so.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-za.png": {
+    "blob": "b066a12e76ea2ed54839142ef84474694b2537b7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-za.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gs.png": {
+    "blob": "37d1ccba2b5483af2befb6a3a5171ed187a4c813",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gs.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ss.png": {
+    "blob": "77b3d56203e124515c483ba4496bf895e7527fc5",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ss.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-es.png": {
+    "blob": "ece8d63f4bcffcc01060c74b0f9f7174152c1631",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-es.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-lk.png": {
+    "blob": "be6c1aab8dc60af3f770ebb4302cb943de5bb74e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-lk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ps.png": {
+    "blob": "66a350e16f94709d63bf438d60a8660c18ef5237",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ps.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sd.png": {
+    "blob": "b7680c32f3de0e7ceeefe3ffcb913369991be00c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sd.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sr.png": {
+    "blob": "f29301c281894573872101654857ed58cd56ff75",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sj.png": {
+    "blob": "51e1b3ceb52490bb0e2b4a7229bb70a85b3f6dff",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sj.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-se.png": {
+    "blob": "bace702fc8d85644c6b74336453f1c84afac3417",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-se.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ch.png": {
+    "blob": "c84b96f7518e878bdc3d8ef99352cffd8207f209",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ch.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sy.png": {
+    "blob": "dd814b97125fda500bb40f93a84e8f738bad95c8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sy.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tw.png": {
+    "blob": "11a2201c01b8a45b21fe13a53a877f014b9e8eb0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tj.png": {
+    "blob": "b7e3e836e095bc6cce69cc21c96c77aafa7ce5f9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tj.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tz.png": {
+    "blob": "6a50a185ff36d5caf79f87c16194fa7fd2e0a224",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-th.png": {
+    "blob": "4183eecfb3f2a459de3017c728e394d76d1a3ea9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-th.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tl.png": {
+    "blob": "a282d82e8da5e326d76a6d4bf1ed5f903b5e5357",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tl.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tg.png": {
+    "blob": "62da8e6048015818455d644e76d6f88dc1f8e97c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tk.png": {
+    "blob": "ebb812253d023469d79ee27de266c08ce5c86486",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tk.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-to.png": {
+    "blob": "aa380200621058694aae936c62ce1027589d09bf",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-to.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tt.png": {
+    "blob": "8e0d62ff45fb4691239b64222198a431ee7ba7c7",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tt.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-sh-ta.png": {
+    "blob": "5a965597907c7c0bb7d2a8759507a059d2ac319e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sh-ta.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tn.png": {
+    "blob": "d6adee807c036b3dcb6e2589cb2b3f23c68f89fb",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tr.png": {
+    "blob": "9f12d64996869cba9057d7eac0298a2452e3d49c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tr.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tm.png": {
+    "blob": "bea760f4ca08b135d9bcb64c6fbe75bd17da33bd",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tc.png": {
+    "blob": "0cc513a94750cc407b0c9f4f54a26b0d3ebc43de",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tc.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-tv.png": {
+    "blob": "bf85f26e7cfa391273ca0b873c10d97af961f71d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tv.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ug.png": {
+    "blob": "91ceb0c0f6c6d0c32bcdd78d7f9bb2f7f84ca6de",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ug.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ua.png": {
+    "blob": "8eda1cf17d97085a7cff8dbe8e51a348a3307812",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ua.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ae.png": {
+    "blob": "1e5654defce68de3691eff8a1cc6b393c667cbf3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ae.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gb.png": {
+    "blob": "33a4405e25953d6c0882b4e7bb0514564fb7832f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gb.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-us.png": {
+    "blob": "7430e4bc646cc9bc76c8470320c82e932994198a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-us.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-uy.png": {
+    "blob": "42489d03d0c47f07b3a6180abced33932123b185",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-uy.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-uz.png": {
+    "blob": "fce6f4cb328aacbe35d3ea6f9873a883a19154b1",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-uz.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-vu.png": {
+    "blob": "8154df8e4b164695b23bb3fefd535c609a376194",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vu.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ve.png": {
+    "blob": "c4d9682e60a581ce1bafad04f93704d1183d15f9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ve.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-vn.png": {
+    "blob": "01649f868e7f0584adc6547b0b101e478dd8b79c",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-vg.png": {
+    "blob": "91fb74541e9999fe57d0d43d198d96a9ead89026",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vg.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-vi.png": {
+    "blob": "acbff2cc951fe63aa4606e5d4aa47fb7171c1dc6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-vi.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-gb-wls.png": {
+    "blob": "7dc3e4e30bdcfb54da638d0c8cc3e2894cbf29d8",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gb-wls.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-wf.png": {
+    "blob": "65ff77e3297e10c9185b15205d90185876954879",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-wf.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-eh.png": {
+    "blob": "9be1eb9dfdaf265e64e3d4455143fa9d049148b6",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-eh.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-ye.png": {
+    "blob": "c259de9ff23869fc8fdea71fc614b046980131a2",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ye.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/shape-zm.png": {
+    "blob": "4d8783617af6eea399c070d344ad14341ad3a87f",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-zm.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-zw.png": {
+    "blob": "71894be8a666ead613421a17d1967e2c0a4d097e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-zw.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "上一版本及固定链接保留。"
   }
 }
