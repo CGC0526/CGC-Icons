@@ -9523,18 +9523,20 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Clipperton Island · 地图.png": {
-      "fingerprint": "5bad27393616a08e69dc55526053d3431e38412b0cec1f778a3794d553564232",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "fingerprint": "ef304204628e2d7315636acf70c23fc1250ea9a33201b867af2d90568d24779d",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/way/160415456/history",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留不规则环礁外缘、中央潟湖与较大的湖中小岛；透明画布。"
     },
     "flag:Cocos Keeling Islands · 地图.png": {
-      "fingerprint": "2375d0dab5f039b034cf39208eb796fe0903f4088f10fffc556ebef4975e1e0d",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "fingerprint": "098427df24a6fd1bfba9529a7f60a9c52c31c4f4e218f41c9ca3e13f5db4dfb8",
+      "status": "upstream-terms",
+      "source": "https://catalogue.data.wa.gov.au/en/dataset/cocos-coast-outline-2011",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "南环礁采用 Geoscience Australia 2011 海岸多部件；北基林用更细的海岸和潟湖。南、北放入独立比例的分图，保留陆地间水道，不代表真实岛间距离。"
     },
     "flag:Colombia · 地图.png": {
       "fingerprint": "2ac37cdfd87b78cdcd20a05d1f5295c03638d96041a21d9b76b29ea1b8e27938",
@@ -10804,11 +10806,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Tokelau · 地图.png": {
-      "fingerprint": "43f0a5084f5bc48ec00189ca9a703749920f401608cd97029735fde31e32d7d9",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "fingerprint": "681e4b361ca60f009ead9b4bfc089a97b07e91145161168414bd25862b043eba",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/relation/8548080/history",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "Atafu、Nukunonu、Fakaofo 三座环礁分别按真实形状与正北方向等比排入一枚图标，不表达岛间距离。较大的潟湖留透明。亮蓝表示可见陆地；较浅半透明蓝表示部分有源图依据的浅礁。"
     },
     "flag:Tonga · 地图.png": {
       "fingerprint": "35bea1f3ede3233110c297f40a882de6a42467b2166ddc43502860b4c374ffb7",
