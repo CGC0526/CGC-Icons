@@ -39,6 +39,8 @@ jobs:
           "$py" scripts/build_regional_variants.py activate --asset "$asset" --base "$BASE"
           "$py" scripts/generate_catalog.py
           "$py" scripts/refresh_overview.py
+          "$py" -c 'import json; assert len(json.load(open("Apps.json"))["icons"]) == 1746'
+          git rm -- docs/rights/apps-08.csv
           "$py" scripts/build_rights_register.py
           "$py" scripts/build_gallery.py
           git add -- IconSet/Qure-Color-Apps/Sources.json Apps.json Flags.json VPN.json Apps-Categories.md README.md artwork-review.json archived-source-evidence.json docs/catalog.json docs/rights/
