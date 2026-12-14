@@ -162,8 +162,19 @@ def create():
         raise ValueError("Flag evidence must cover every catalog entry exactly once")
     if not (ROOT / f"{FLAG_DIR}/LICENSE-flag-icons").read_text(encoding="utf-8").strip():
         raise ValueError("Upstream MIT notice is missing")
+    official = cov.get("official_references", {})
+    if not isinstance(official,dict) or set(official) - set(from_flags):
+        raise ValueError("Official flag references do not match the active flag codes")
     flag_sources = []
     for code,x in from_flags.items():
+        if code in official:
+            r=official[code]
+            if r.get("image") != image_path(x["url"]) or not r.get("source") or not r.get("color_basis"):
+                raise ValueError(f"Missing official flag reference or mismatched version: {code}")
+            a=provenance(r,treatment=r["treatment"]+"；"+r["color_basis"])
+            flag_rows.append(public_row(x["name"],image_path(x["url"]),a))
+            flag_sources.append({"name":x["name"],"url":x["url"],**a})
+            continue
         if code in mit:
             path = mit[code]
             if not re.fullmatch(r"flags/4x3/[a-z0-9-]+\.svg", path):

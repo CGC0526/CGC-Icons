@@ -1488,5 +1488,91 @@
   "original_qure_count": 23,
   "total_flags": 270,
   "local_rendered_px": 288,
-  "local_flag_count": 270
+  "local_flag_count": 270,
+  "official_references": {
+    "CN": {
+      "source": "https://www.sac.gov.cn/jdbnhbz/bzgs/art/2021/art_f4bbe011c1e94650bc6e30c11aee541a.html",
+      "color_basis": "官方网络标准图纯色 #EE1C25、#FFFF00",
+      "treatment": "按国旗制法重建五颗星的比例、位置和朝向。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/CN.png"
+    },
+    "EU": {
+      "source": "https://eur-lex.europa.eu/eli/reg_impl/2022/129/oj/eng",
+      "color_basis": "欧盟网页规范 RGB #003399 / #FFCC00",
+      "treatment": "12 颗正向星按规定在圆周等距排布，纠正原样星径。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/EU.png"
+    },
+    "US": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Eca_design_guide%281%29.pdf#page=7",
+      "color_basis": "美国国务院 ECA 数字发布指南 #B31942 / #0A3161 / #FFFFFF，不等同于织物色样",
+      "treatment": "按 Executive Order 10834 重建 50 星、13 条，星位为 6/5 交错九行。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/US.png"
+    },
+    "MY": {
+      "source": "https://dbook.penerangan.gov.my/dbook/dmdocuments/risalah_tip_kibar_jalur_gemilang.pdf#page=2",
+      "color_basis": "马来西亚新闻局数字指南 #FF0D00 / #0040FF / #FFE800；白 #FFFFFF",
+      "treatment": "按新闻局制图资料恢复 14 条并保留十四芒星与月牙，末条为白。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "flag-icons 矢量轮廓，按官方资料核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/MY.png"
+    },
+    "KR": {
+      "source": "https://mois.go.kr/eng/sub/a03/nationalSymbol/screen.do",
+      "color_basis": "行政安全部官方 AI 矢量的屏幕 RGB 转换 #CD313A / #124A9C / #231F20 / #FFFFFF，非 CIE 色值的唯一换算",
+      "treatment": "依据官方下载矢量恢复完整四卦、红蓝太极；无装饰高光。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/KR.png"
+    },
+    "EG": {
+      "source": "https://www.presidency.eg/media/49814/%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%89jpg.jpg",
+      "color_basis": "总统府发布示意图取红 #CE1127、白 #FFFFFF、黑 #000000；徽章金色保留参考绘图近似值，未认证唯一 RGB",
+      "treatment": "恢复完整萨拉丁金鹰及阿拉伯文绶带。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "flag-icons 矢量轮廓，按官方资料核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/EG.png"
+    },
+    "GB": {
+      "source": "https://www.college-of-arms.gov.uk/resources/union-flag-approved-designs",
+      "color_basis": "纹章院批准 5:3 陆用图示的建议屏幕 RGB #012169 / #C8102E / #FFFFFF，并非唯一法定颜色",
+      "treatment": "按正式图样保留非对称红色斜条及正向构图。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/GB.png"
+    },
+    "CA": {
+      "source": "https://www.canada.ca/en/canadian-heritage/services/commercial-use-symbols-canada.html",
+      "color_basis": "加拿大政府原始 4800 像素 PNG 的 sRGB 平涂 #EE1C25 / #FFFFFF",
+      "treatment": "保留国家旗帜原始枫叶轮廓。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/CA.png"
+    },
+    "AU": {
+      "source": "https://www.pmc.gov.au/resources/flag-images-and-template-files-download",
+      "color_basis": "总理与内阁部网页模板主体 RGB #232C65 / #E31E2D / #FFFFFF，不等同于旗布 Pantone",
+      "treatment": "保留联邦星和南十字星整体布局。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "flag-icons 矢量轮廓，按官方资料核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/AU.png"
+    },
+    "HK": {
+      "source": "https://www.protocol.gov.hk/en/flags-emblems-anthem.html",
+      "color_basis": "礼宾处规定区旗红与中国国旗同色；用中国官方网络标准图 #EE1C25 与白 #FFFFFF",
+      "treatment": "按官方示意核对五瓣紫荆及瓣内图案，保留圆角图标版式。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "flag-icons 矢量轮廓，按官方资料核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/HK.png"
+    },
+    "JP": {
+      "source": "https://www8.cao.go.jp/chosei/kokkikokka/",
+      "color_basis": "内阁府官方网页示意图 #FF0000 / #FFFFFF，并非法律公布的唯一 RGB",
+      "treatment": "按白底与正中圆日制图，圆直径为旗高六成；不复制网页外框。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/JP.png"
+    },
+    "LA": {
+      "source": "https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf",
+      "color_basis": "东盟礼宾示意图取色红 #CE1127、深蓝 #002768、白 #FFFFFF，示意取样而非老挝法定数字",
+      "treatment": "按礼宾图样绘制 1:2:1 横带与中央圆盘。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/LA.png"
+    }
+  }
 }

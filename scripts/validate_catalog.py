@@ -13,7 +13,7 @@ from urllib import error, parse, request
 import json
 import zlib
 
-from catalog_identity import verify_policy
+from catalog_identity import FLAG_ROOT, regional_asset, regional_png_size, verify_policy
 
 SOURCES = "IconSet/Qure-Color-Apps/Sources.json"
 INDEXES = ("Apps.json", "VPN.json", "Flags.json")
@@ -201,7 +201,7 @@ class Check:
                 continue
             urls[url] += 1
             entries.append((name, url))
-            self.remotes[url].append((path, name, (288, 288) if path == "Flags.json" else (512, 512)))
+            self.remotes[url].append((path, name, regional_png_size(FLAG_ROOT + regional_asset(e)) if path == "Flags.json" else (512, 512)))
         repeated = sum(n - 1 for n in urls.values() if n > 1)
         if repeated:
             self.notes.append(f"{path}: {repeated} repeated-URL entries (review aliases rather than automatically deleting).")

@@ -20,6 +20,13 @@ FLAGS = "Flags.json"
 FLAG_PREFIX = "https://raw.githubusercontent.com/CGC0526/CGC-Icons/"
 FLAG_ROOT = "IconSet/Qure-Color-Area-Extended/"
 FLAG_REGISTRY = "regional_assets_by_id"
+QURE_ORIGINAL_PATH = re.compile(r"IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/[A-Z]{2}\.png")
+
+
+def regional_png_size(path):
+    """Allow original-size Qure flag references in their dedicated namespace only."""
+    return (144, 144) if QURE_ORIGINAL_PATH.fullmatch(path) else (288, 288)
+
 FLAG_RULE = re.compile(r"flag-[a-z0-9]+(?:-[a-z0-9]+)*")
 RULE = re.compile(r"app-[a-z0-9]+(?:-[a-z0-9]+)*")
 PIN = re.compile(r"[a-f0-9]{40}")

@@ -15,6 +15,7 @@ import time
 from urllib import error, parse, request
 import zlib
 
+from catalog_identity import regional_png_size
 from validate_catalog import GITHUB_RAW, HASH, MAX_BODY, PNG_SIG, REPO, png_info
 
 APP = "IconSet/Qure-Color-Apps/Sources.json"
@@ -136,7 +137,7 @@ def fetch_png(url, opener=None, sleep=time.sleep):
 
 def dimensions(row, title):
     if title == "旗帜":
-        return (288, 288)
+        return regional_png_size(pinned_image_path(row["url"]))
     value = row.get("size")
     if value is None:
         return None
