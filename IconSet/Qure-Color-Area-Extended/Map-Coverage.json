@@ -2,7 +2,7 @@
   "version": 1,
   "data_source": "https://github.com/nvkelso/natural-earth-vector/tree/f1890d9f152c896d250a77557a5751a93d494776",
   "coverage": 270,
-  "maps": 261,
+  "maps": 260,
   "not_included": {
     "ASEAN": "组织旗帜，不对应单一地理轮廓",
     "CEFTA": "组织旗帜，不对应单一地理轮廓",
@@ -13,5 +13,8 @@
     "PC": "组织旗帜，不对应单一地理轮廓",
     "UN": "组织旗帜，不对应单一地理轮廓",
     "UM": "岛礁横跨多个海域，合为单一轮廓在小尺寸下不可读"
+  },
+  "legacy_substitutions": {
+    "US": "美国地图仅收录原有 Qure 轮廓；自行绘制版仅保留旧固定链接。"
   }
 }
