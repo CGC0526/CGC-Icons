@@ -18042,7 +18042,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tv.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Pacific/shape-tv.png",
       "name": "Tuvalu · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18053,36 +18053,35 @@
         "Tuvalu map"
       ],
       "region_code": "TV",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "TUV"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TV.png",
       "reference_color": "#0277b8",
-      "silhouette_pixels_32": 55,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "纳入九个岛／环礁。保留真正礁环、潟湖、入海缺口及陆地岛礁；仅对分图按辨识度等比放大，间距及分图比例不能用于地理读数。未将领海基线用作岸线。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tv.png",
-      "foreground_top": "#0290de",
-      "foreground_bottom": "#026aa4",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-tv.png",
       "optical_fit": {
         "visible_bounds": [
-          24,
-          78,
-          262,
-          206
-        ],
-        "uniform_scale": 1.055
+          12,
+          12,
+          268,
+          280
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tv.png",
-      "gradient_stops": [
-        "#028edc",
-        "#0270ad",
-        "#02679f"
+      "source_version": "OpenStreetMap API v0.6，2026-12-14 回读的 natural=coastline、natural=reef 和湖／潟湖；查询范围及对象版本见分组记录。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tv.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://whc.unesco.org/en/tentativelists/6707/",
+        "https://tuvalufisheries.tv/wp-content/uploads/2024/10/Declaration-of-Territorial-Sea-Baselines.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "陆地和礁盘分层",
+        "真实潟湖",
+        "地理分图不同尺比"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ug.png",
@@ -18604,7 +18603,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-wf.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Pacific/shape-wf.png",
       "name": "Wallis and Futuna · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18615,36 +18614,35 @@
         "Wallis and Futuna map"
       ],
       "region_code": "WF",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "WLF"
-      ],
+      "source": "https://www.openstreetmap.org/",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WF.png",
       "reference_color": "#d6111a",
-      "silhouette_pixels_32": 99,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 4.2%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "将乌韦阿和周围岛礁作为一组，富图纳与阿洛菲作为另一组；保留潟湖、礁环和真实岛间水道，用正北向分图，不再用两个粗略块面替代三座岛。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-wf.png",
-      "foreground_top": "#fe4149",
-      "foreground_bottom": "#cb1019",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-wf.png",
       "optical_fit": {
         "visible_bounds": [
-          34,
-          64,
-          269,
-          222
-        ],
-        "uniform_scale": 1.04167
+          41,
+          24,
+          246,
+          255
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-wf.png",
-      "gradient_stops": [
-        "#fc464e",
-        "#d9262f",
-        "#bf2129"
+      "source_version": "OpenStreetMap API v0.6，2026-12-14 回读的 natural=coastline、natural=reef 和湖／潟湖；查询范围及对象版本见分组记录。",
+      "artwork_credit": "© OpenStreetMap contributors",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-wf.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://portal.iho.int/share/files/AAAAAAAAbM0/Satellite%20Derived%20Bathymetry%20Processing%20Chains/Retex_SDB_SWPHC_Shom_France_20250228.pdf",
+        "https://services.data.shom.fr/geonetwork/upload/api/records/CARTO_GEOTIFF_7234_pal300.xml"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "陆地和礁盘分层",
+        "真实潟湖",
+        "地理分图不同尺比"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-eh.png",

@@ -10876,11 +10876,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Tuvalu · 地图.png": {
-      "fingerprint": "97dc45998cd7bf5c612303ea2e456d7e44433a6e4d36c392358c817c538de850",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "0e1e36dc70717c7a01b31f6ba3b156d4e4e0150358e033b7b0ff8716112cffab",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "纳入九个岛／环礁。保留真正礁环、潟湖、入海缺口及陆地岛礁；仅对分图按辨识度等比放大，间距及分图比例不能用于地理读数。未将领海基线用作岸线。"
     },
     "flag:Uganda · 地图.png": {
       "fingerprint": "6662aafbeda3ea1393ac6c688705e6f28f58bfbc68a4199378aa36136434083a",
@@ -10974,11 +10975,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Wallis and Futuna · 地图.png": {
-      "fingerprint": "cb75376872ae943bc9e5dd7ec1da9818f405f7008e413ed5db64a8141a933b7b",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "6d8a3771786ad31f10115316005ffe8ac5bb099a5f96c92a5ea25425f9c207cc",
+      "status": "upstream-terms",
+      "source": "https://www.openstreetmap.org/",
+      "evidence": "https://www.openstreetmap.org/copyright",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "将乌韦阿和周围岛礁作为一组，富图纳与阿洛菲作为另一组；保留潟湖、礁环和真实岛间水道，用正北向分图，不再用两个粗略块面替代三座岛。"
     },
     "flag:Western Sahara · 地图.png": {
       "fingerprint": "dd9bd5d0fbfd9e074cad3fe1ec1e1e58b1e5008b9a6b63f807e827fa833e4d5f",
