@@ -9194,11 +9194,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:American Samoa · 地图.png": {
-      "fingerprint": "a698011633c161544d64aea4ab7308e627a377a13538c7f852692d68b6c65a4d",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "de924a94379ac4cf61d31435d255058f46f48b07bc0f5a21fa3772754e41644d",
+      "status": "upstream-terms",
+      "source": "https://www.fisheries.noaa.gov/inport/item/39249",
+      "evidence": "https://www.fisheries.noaa.gov/inport/item/39249/full-list",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留图图伊拉港湾和奥努乌、马努阿三主岛、罗斯环礁与斯温斯岛。用较低不透明度区分礁盘，保留罗斯外海开口及斯温斯潟湖。独立分图不代表共同尺度或实际间距；并非近期航海测绘。"
     },
     "flag:Andorra · 地图.png": {
       "fingerprint": "bebc92fd92a4d26063e935f8564e1ae8a5ac358674f9ced18139346cf122efd3",
@@ -10713,11 +10714,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:South Georgia and the South Sandwich Islands · 地图.png": {
-      "fingerprint": "040c575c4ce747b7dba0cbebbc20a7aa19c5d38068c862763ddece9c2ca5a29e",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "db1ab7b9b1ce920a8f920bf0f28a19e2a524b319bd52372b15ea1e33487a8069",
+      "status": "upstream-terms",
+      "source": "https://doi.org/10.5285/c1d83502-8799-4e3c-bdca-21db6a4405d4",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "使用改进的南乔治亚湾口、近岸小岛与南桑威奇群岛轮廓。两组分别等比呈现，保留组内相对位置，不代表两组间实际距离、共同尺度或实时冰缘。南乔治亚主组不单独放大偏远的沙格礁和克拉克礁。"
     },
     "flag:South Sudan · 地图.png": {
       "fingerprint": "dff846ae094233de07a17aeb7ea6b96daff21d3b3eb81f12389a17c3da570022",

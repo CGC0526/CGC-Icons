@@ -7645,7 +7645,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-as.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandGroups/shape-as.png",
       "name": "American Samoa · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -7656,36 +7656,35 @@
         "American Samoa map"
       ],
       "region_code": "AS",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "ASM"
-      ],
+      "source": "https://www.fisheries.noaa.gov/inport/item/39249",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AS.png",
       "reference_color": "#3240a1",
-      "silhouette_pixels_32": 58,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留图图伊拉港湾和奥努乌、马努阿三主岛、罗斯环礁与斯温斯岛。用较低不透明度区分礁盘，保留罗斯外海开口及斯温斯潟湖。独立分图不代表共同尺度或实际间距；并非近期航海测绘。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-as.png",
-      "foreground_top": "#6d7ffa",
-      "foreground_bottom": "#4457da",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-as.png",
       "optical_fit": {
         "visible_bounds": [
-          20,
-          117,
-          258,
-          173
-        ],
-        "uniform_scale": 1.055
+          35,
+          31,
+          248,
+          225
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-as.png",
-      "gradient_stops": [
-        "#697cfc",
-        "#5160cd",
-        "#4a59bd"
+      "source_version": "IKONOS 2001 coastline (2002 publication) and NOAA NCCOS benthic habitat polygons, supplemented by NOAA NGS AS0401. 输入校验：tutuila_cdn.zip:065599cba0c4c4595486d9ca942bf500922191dd7072f5e84f048d72758c04ae, manua_cdn.zip:2b53192d05f86d7c754c7c9ff121bdb3899ef03a784d9261345d5c16d2f7835a, swains_cdn.zip:72cd6cb277ebc09287acff5367681c9f55213e4a3afe9220b8c43f86212c8017, rose_cdn.zip:ba25a1592a55d582ca0453de73adc0d525f522f125469e2ba0fc53749eb452f9, rose_hab.zip:7fa5a04f906cbb6708d653b6e36909a3583795b1891e84a3f1818a5bbf4bf6ae, swains_hab.zip:cbf0387b1e18a25ac52dfd84472befeb4604c4547f56530cb86bbe8a99fcd2e9, AS0401.zip:0e7684da6ca2a9dd67ed3faf5b541e6ad3bc058b3a391487919decbb0df44e60。",
+      "artwork_credit": "NOAA National Centers for Coastal Ocean Science (NCCOS), 2001 IKONOS shorelines and coral-habitat mapping; NOAA National Geodetic Survey (NGS), GC10565 (Swains lagoon).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-as.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://products.coastalscience.noaa.gov/collections/benthic/e99us_pac/data_as.aspx",
+        "https://www.fisheries.noaa.gov/inport/item/61317",
+        "https://americansamoa.noaa.gov/about/location.html"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ad.png",
@@ -16921,7 +16920,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gs.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandGroups/shape-gs.png",
       "name": "South Georgia and the South Sandwich Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16932,36 +16931,34 @@
         "South Georgia and the South Sandwich Islands map"
       ],
       "region_code": "GS",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SGS"
-      ],
+      "source": "https://doi.org/10.5285/c1d83502-8799-4e3c-bdca-21db6a4405d4",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GS.png",
       "reference_color": "#0d196e",
-      "silhouette_pixels_32": 84,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 4.2%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "使用改进的南乔治亚湾口、近岸小岛与南桑威奇群岛轮廓。两组分别等比呈现，保留组内相对位置，不代表两组间实际距离、共同尺度或实时冰缘。南乔治亚主组不单独放大偏远的沙格礁和克拉克礁。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gs.png",
-      "foreground_top": "#6e7ff7",
-      "foreground_bottom": "#364ef8",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-gs.png",
       "optical_fit": {
         "visible_bounds": [
-          20,
-          65,
-          255,
-          229
-        ],
-        "uniform_scale": 1.04167
+          16,
+          54,
+          248,
+          271
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-gs.png",
-      "gradient_stops": [
-        "#697bfd",
-        "#4e5fd6",
-        "#4857c5"
+      "source_version": "SCAR Sub-Antarctic coastline v7.3, dataset version 1.0. 输入校验：gs.gpkg:77ea3007847bc7d8fd38a1fef31e92680af2488da4f1d7ff8cd77ae20a25210e。",
+      "artwork_credit": "L. Gerrish (2020), UK Polar Data Centre / British Antarctic Survey / SCAR Antarctic Digital Database; South Georgia GIS coastline; CC BY 4.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-gs.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://data.bas.ac.uk/items/c1d83502-8799-4e3c-bdca-21db6a4405d4/",
+        "https://sggis.gov.gs/"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ss.png",
