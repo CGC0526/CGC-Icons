@@ -1573,6 +1573,55 @@
       "treatment": "按礼宾图样绘制 1:2:1 横带与中央圆盘。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。",
       "artwork_credit": "",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/LA.png"
+    },
+    "CZ": {
+      "source": "https://mzv.gov.cz/public/8a/34/d9/13912_14945_vlajka_original.ai",
+      "color_basis": "外交部原制图文件转 sRGB，平涂中心 #FFFFFF / #BF2E37 / #054EA2；非法律唯一色值",
+      "treatment": "保留左边及中点间的蓝楔，上白下红。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "捷克外交部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/CZ.png"
+    },
+    "EE": {
+      "source": "https://riigikantselei.ee/sites/default/files/2022-04/Eesti%20lipp_06.04.2022.svg",
+      "color_basis": "爱沙尼亚总理府数字图 #0072CE / #000000 / #FFFFFF，与布旗标准分开",
+      "treatment": "三条等高横带，旗面高宽 7:11；不渲染指南注释或外框。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/EE.png"
+    },
+    "LT": {
+      "source": "https://lrv.lt/uploads/main/documents/files/Naudinga_informacija/Valstybes_ir_vyriausybes_simboliai/LR_veliava_ir_herbas.pdf",
+      "color_basis": "立陶宛政府总理府数字规范 #FDB913 / #006A44 / #C1272D",
+      "treatment": "三条等高横带，旗面高宽 3:5。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/LT.png"
+    },
+    "MO": {
+      "source": "https://yearbook.gcs.gov.mo/yearbook_pdf/2026/myb2026ePA01CH09.pdf",
+      "color_basis": "澳门新闻局《澳门年鉴2026》电子矢量图取色 #006047 / #FFEF00 / #FFFFFF，并非唯一法定 RGB",
+      "treatment": "保留五颗星、三瓣莲花、桥、海水；按官方矢量整图输出。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "澳门特别行政区政府新闻局",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/MO.png"
+    },
+    "PT": {
+      "source": "https://www.presidencia.pt/media/povd31yj/bandeiranacional.svg",
+      "color_basis": "葡萄牙总统府 SVG 色板，旗面 #006035 / #ED1C24；数字原件而非唯一法定 RGB",
+      "treatment": "总统府原旗矢量，保留浑天仪与完整盾徽。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "葡萄牙共和国总统府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/PT.png"
+    },
+    "TH": {
+      "source": "https://www.mairiang.go.th/storage/uploads/a_301121_143351.pdf",
+      "color_basis": "总理办公室数字显示指南第8页 #A51931 / #F4F5F8 / #2D2A4A",
+      "treatment": "按 1:1:2:1:1 的五条横带重制。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/TH.png"
+    },
+    "UA": {
+      "source": "https://uinp.gov.ua/informaciyni-materialy/rekomendaciyi-ukrayinskogo-instytutu-nacionalnoyi-pamyati-shchodo-vykorystannya-derzhavnogo-prapora-ukrayiny",
+      "color_basis": "乌克兰国家记忆研究所数字使用指南 #005BBB / #FFD500",
+      "treatment": "蓝上黄下等宽，旗面高宽 2:3。 保持旗面比例与库内透明圆角，不加渐变。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/UA.png"
     }
   }
 }
