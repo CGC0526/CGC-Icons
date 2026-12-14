@@ -4,7 +4,10 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from catalog_identity import alias_projection, assign_missing, bootstrap_stable, by_id, check_transition, flag_id, verify_policy
+from catalog_identity import (
+    FLAG_ROOT, alias_projection, assign_missing, bootstrap_stable, by_id,
+    check_regional_transition, check_transition, regional_ids, verify_policy,
+)
 
 ROOT = "https://raw.githubusercontent.com/CGC0526/CGC-Icons/"
 PIN = "a" * 40
@@ -17,8 +20,12 @@ def item(n="Example", u=BASE+"Example-LibraryFit.png", brand="Example", identity
 
 
 def policy(**extra):
-    return dict(identity_version=1, search_aliases={}, search_aliases_by_id={},
-                stable_links_by_id={}, **extra)
+    return dict(dict(identity_version=1, search_aliases={}, search_aliases_by_id={},
+                     stable_links_by_id={}, regional_assets_by_id={}), **extra)
+
+
+def region(path="Flags/GB-ENG.png", name="英格兰", pin=PIN):
+    return dict(name=name, url=ROOT + pin + "/" + FLAG_ROOT + path)
 
 
 class CatalogIdentityTests(unittest.TestCase):
@@ -67,10 +74,55 @@ class CatalogIdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unknown"):
             verify_policy([current], p, [], [])
 
-    def test_flag_id_independent_of_display_language(self):
-        flag = dict(url=BASE+"GB-ENG.png", name="英格兰")
-        self.assertEqual(flag_id(flag), "flag-gb-eng")
-        self.assertEqual(flag_id(dict(flag, name="England")), "flag-gb-eng")
+    def test_regional_migration_preserves_existing_id(self):
+        row = region()
+        fixture = policy(regional_assets_by_id={"flag-gb-eng": "Flags/GB-ENG.png"})
+        check_regional_transition([row], {}, [row], fixture)
+        self.assertEqual(regional_ids([row], fixture), {"Flags/GB-ENG.png": "flag-gb-eng"})
+
+    def test_regional_id_survives_name_file_and_revision_changes(self):
+        original, changed = region(), region("Flags/England-v2.png", "England", P2)
+        before = policy(regional_assets_by_id={"flag-gb-eng": "Flags/GB-ENG.png"})
+        after = policy(regional_assets_by_id={"flag-gb-eng": "Flags/England-v2.png"})
+        check_regional_transition([original], before, [changed], after)
+        self.assertEqual(regional_ids([changed], after), {"Flags/England-v2.png": "flag-gb-eng"})
+        self.assertEqual(regional_ids([region(pin=P2)], before), regional_ids([original], before))
+
+    def test_regional_ids_fail_on_missing_stale_or_duplicate_bindings(self):
+        row = region()
+        with self.assertRaisesRegex(ValueError, "not registered"):
+            regional_ids([row], policy())
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            regional_ids([], policy(regional_assets_by_id={"flag-gb-eng": "Flags/GB-ENG.png"}))
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            regional_ids([row], policy(regional_assets_by_id={
+                "flag-gb-eng": "Flags/GB-ENG.png", "flag-another": "Flags/GB-ENG.png"
+            }))
+        with self.assertRaisesRegex(ValueError, "Invalid permanent"):
+            regional_ids([row], policy(regional_assets_by_id={"app-gb-eng": "Flags/GB-ENG.png"}))
+
+    def test_regional_transition_allows_new_variants_but_not_renumbering(self):
+        rows = [region()]
+        new = [*rows, region("Regional/code-eng.png", "ENG")]
+        before = policy(regional_assets_by_id={"flag-gb-eng": "Flags/GB-ENG.png"})
+        after = policy(regional_assets_by_id={
+            "flag-gb-eng": "Flags/GB-ENG.png", "flag-code-eng": "Regional/code-eng.png"
+        })
+        check_regional_transition(rows, before, new, after)
+        after["regional_assets_by_id"]["flag-gb-eng"] = "Regional/code-eng.png"
+        after["regional_assets_by_id"]["flag-code-eng"] = "Flags/GB-ENG.png"
+        with self.assertRaisesRegex(ValueError, "must keep"):
+            check_regional_transition(rows, before, new, after)
+        with self.assertRaisesRegex(ValueError, "disappeared"):
+            check_regional_transition(rows, before, rows, policy(
+                regional_assets_by_id={"flag-england": "Flags/GB-ENG.png"}))
+
+    def test_retired_regional_id_stays_reserved(self):
+        active = policy(regional_assets_by_id={"flag-gb-eng": "Flags/GB-ENG.png"})
+        retired = policy(regional_assets_by_id={"flag-gb-eng": None})
+        check_regional_transition([region()], active, [], retired)
+        with self.assertRaisesRegex(ValueError, "cannot be reused"):
+            check_regional_transition([], retired, [region()], active)
 
 
 if __name__ == "__main__":

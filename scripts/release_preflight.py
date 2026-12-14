@@ -5,6 +5,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from importlib.metadata import PackageNotFoundError, version
 import os
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -12,6 +13,7 @@ import sys
 from urllib.parse import quote
 sys.dont_write_bytecode = True
 
+from catalog_identity import FLAGS, POLICY, check_regional_transition, load
 from check_release_links import (
     Candidate,
     LinkRejected,
@@ -176,6 +178,13 @@ def main():
             for step in CHECKS:
                 call(*step)
             if args.base_ref:
+                flags = load(ROOT, FLAGS)["icons"]
+                check_regional_transition(
+                    json.loads(run_git("show", f"{args.base_ref}:{FLAGS}"))["icons"],
+                    json.loads(run_git("show", f"{args.base_ref}:{POLICY}")),
+                    flags, load(ROOT, POLICY),
+                )
+                print(f"Regional identity continuity verified for {len(flags)} entries.", flush=True)
                 call("check_artwork_changes.py", "--base-ref", args.base_ref, "--offline")
                 call("check_stable_release.py", "--base-ref", args.base_ref, "--offline")
                 call("stable_provenance.py", "--base-ref", args.base_ref)
