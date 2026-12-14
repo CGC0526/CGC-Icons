@@ -1345,20 +1345,6 @@
       ]
     },
     {
-      "name": "China · 地图.png",
-      "catalog_section": "地图轮廓",
-      "style": "regional-map-matched",
-      "aliases": [
-        "CN",
-        "China",
-        "中国",
-        "地区代码 · CN · Qure",
-        "CN 地图",
-        "China map"
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cn.png"
-    },
-    {
       "name": "中国地图 · Qure.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-china.png",
       "catalog_section": "地图轮廓",
@@ -1367,7 +1353,11 @@
         "China Map",
         "china",
         "China_Map",
-        "中国地图 · Qure"
+        "中国地图 · Qure",
+        "CN",
+        "China",
+        "中国",
+        "CN 地图"
       ]
     },
     {

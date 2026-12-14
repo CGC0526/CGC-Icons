@@ -15514,5 +15514,11 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-zw.png",
     "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
     "note": "保留旧渐变版本及固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cn.png": {
+    "blob": "1d3eeb23e5331b2fbb375ad5c7e1b5a1e595ae05",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cn.png",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+    "note": "已移出地区图标列表，历史 PNG 固定链接保留。"
   }
 }
