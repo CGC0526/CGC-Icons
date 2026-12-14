@@ -10982,7 +10982,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fj.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-fj.png",
       "name": "Fiji · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -10993,36 +10993,33 @@
         "Fiji map"
       ],
       "region_code": "FJ",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "FJI"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FJ.png",
       "reference_color": "#2e7eb9",
-      "silhouette_pixels_32": 81,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.0%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按跨日期变更线连续经度绘制维提岛、瓦努阿岛、塔韦乌尼、坎达武与劳群岛代表岛屿；罗图马另作分图，不按组间距离。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fj.png",
-      "foreground_top": "#3490d3",
-      "foreground_bottom": "#276a9b",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-fj.png",
       "optical_fit": {
         "visible_bounds": [
-          32,
-          104,
-          269,
-          183
-        ],
-        "uniform_scale": 1.05042
+          22,
+          31,
+          251,
+          263
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fj.png",
-      "gradient_stops": [
-        "#338dcf",
-        "#286fa4",
-        "#256796"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fj.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.met.gov.fj/documents/28048/Suva_2026.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-fi.png",
@@ -11159,7 +11156,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pf.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-pf.png",
       "name": "French Polynesia · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -11170,36 +11167,34 @@
         "French Polynesia map"
       ],
       "region_code": "PF",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "PYF"
-      ],
+      "source": "https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Trait_De_Cote/FeatureServer/0",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PF.png",
       "reference_color": "#f6412a",
-      "silhouette_pixels_32": 55,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "分区保留法属波利尼西亚代表性的岛屿和珊瑚礁。官方图层区分出露陆地与浅礁，沿用透明潟湖并轻色呈现浅礁；不把外海、实测海域边界或全部 118 岛塞进 32 像素。分图不共比例尺。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pf.png",
-      "foreground_top": "#fe432b",
-      "foreground_bottom": "#bc3220",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-pf.png",
       "optical_fit": {
         "visible_bounds": [
-          24,
-          116,
-          263,
-          174
-        ],
-        "uniform_scale": 1.055
+          15,
+          17,
+          264,
+          273
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pf.png",
-      "gradient_stops": [
-        "#fd4831",
-        "#d03723",
-        "#b7301f"
+      "source_version": "TeFenua Terre/Récif layer, data requests 2026-12-14, object ID SHA-256 898dd32467beabd2a7a7978719fa4a1ab4f1da9973ae8f99783c8872933ae7fa",
+      "artwork_credit": "Polynésie française, Direction du Système d’Information / TeFenua. Délimitations des récifs des îles et atolls de Polynésie française. Licence Ouverte Etalab 2.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pf.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.service-public.pf/daf/cellule-topo_nosservices/",
+        "https://services.arcgis.com/L4H4rU26VyhEF588/arcgis/rest/services/Trait_De_Cote/FeatureServer/0"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tf.png",
@@ -13915,7 +13910,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mu.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-mu.png",
       "name": "Mauritius · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -13926,36 +13921,34 @@
         "Mauritius map"
       ],
       "region_code": "MU",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "MUS"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MU.png",
       "reference_color": "#1f3a9e",
-      "silhouette_pixels_32": 118,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留毛里求斯岛及罗德里格斯、阿加莱加、圣布兰登的陆地。分图不按共同尺度或实际距离，亦不代表海域或管辖主张。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mu.png",
-      "foreground_top": "#5e81ff",
-      "foreground_bottom": "#2e56e9",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-mu.png",
       "optical_fit": {
         "visible_bounds": [
-          68,
-          55,
-          217,
-          228
-        ],
-        "uniform_scale": 1.055
+          30,
+          38,
+          257,
+          256
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mu.png",
-      "gradient_stops": [
-        "#5a7efe",
-        "#3d60dc",
-        "#3959cb"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mu.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://govmu.org/EN/infoservices/govadministration/Pages/outerislands.aspx",
+        "https://npcs.govmu.org/Documents/Reports/CBD%20Strategy%20and%20Action%20Plan%20-%20Mauritius.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-yt.png",
@@ -15004,7 +14997,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mp.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-mp.png",
       "name": "Northern Mariana Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -15015,36 +15008,36 @@
         "Northern Mariana Islands map"
       ],
       "region_code": "MP",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "MNP"
-      ],
+      "source": "https://products.coastalscience.noaa.gov/collections/benthic/e99us_pac/data_cnmi.aspx",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MP.png",
       "reference_color": "#0458a1",
-      "silhouette_pixels_32": 87,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留塞班、天宁、阿吉甘、罗塔及 Census 可辨认的北部岛链；北部按原有组内相对位置分图。分图不表示实际距离或共同尺度。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mp.png",
-      "foreground_top": "#068afc",
-      "foreground_bottom": "#0566ba",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-mp.png",
       "optical_fit": {
         "visible_bounds": [
-          29,
-          89,
-          268,
-          199
-        ],
-        "uniform_scale": 1.055
+          27,
+          18,
+          245,
+          262
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mp.png",
-      "gradient_stops": [
-        "#0788f8",
-        "#056bc4",
-        "#0563b5"
+      "source_version": "NOAA NCCOS IKONOS 2001–2002 land contours and US Census 2025 cartographic land, ZIP SHA-256 rota c45acc603e30eff246e61d56d5756920b19373f2d00358bb20b563a6269fd427, saipan 6a716b1b11505d5009ee504bb2ee286aa32a5c20a604ac2340bca91a42652de5, tinian dac7f927bf3bfcab51f141e3f418ee9f3645a5b94eb2068ed678adc45fac2a3a, census aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+      "artwork_credit": "NOAA National Centers for Coastal Ocean Science, NOAA NCCOS vector shorelines; U.S. Census Bureau 2025 1:500,000 cartographic boundary files (Aguijan and Northern Islands).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mp.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.fisheries.noaa.gov/inport/item/39473",
+        "https://www.fisheries.noaa.gov/inport/item/39476",
+        "https://www.fisheries.noaa.gov/inport/item/39587",
+        "https://www.census.gov/programs-surveys/geography/about/glossary.html"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-no.png",
@@ -16784,7 +16777,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sb.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-sb.png",
       "name": "Solomon Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16795,36 +16788,34 @@
         "Solomon Islands map"
       ],
       "region_code": "SB",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SLB"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SB.png",
       "reference_color": "#3947af",
-      "silhouette_pixels_32": 51,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留从肖特兰至马基拉、伦内尔的主要岛群；圣克鲁斯与泰莫图列为分图，不把布干维尔纳入。组间非实距。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-sb.png",
-      "foreground_top": "#6c7efe",
-      "foreground_bottom": "#4657d7",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-sb.png",
       "optical_fit": {
         "visible_bounds": [
-          30,
-          89,
-          268,
-          199
-        ],
-        "uniform_scale": 1.055
+          11,
+          57,
+          267,
+          263
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-sb.png",
-      "gradient_stops": [
-        "#6b7cf8",
-        "#505fd2",
-        "#4958c1"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sb.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://solomons.gov.sb/about-solomon-islands/",
+        "https://www.mecdm.gov.sb/resources/maps.html"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-so.png",
@@ -17698,7 +17689,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-to.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-to.png",
       "name": "Tonga · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -17709,36 +17700,33 @@
         "Tonga map"
       ],
       "region_code": "TO",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "TON"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TO.png",
       "reference_color": "#d00f0f",
-      "silhouette_pixels_32": 63,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 4.2%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "分别保留汤加塔布、哈派、瓦瓦乌和最北部代表性岛屿的陆地轮廓；组间不是同一比例尺。火山岛外轮廓是数据时点记录。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-to.png",
-      "foreground_top": "#fc4444",
-      "foreground_bottom": "#cb0f0f",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-to.png",
       "optical_fit": {
         "visible_bounds": [
-          19,
-          87,
-          254,
-          202
-        ],
-        "uniform_scale": 1.04167
+          17,
+          18,
+          266,
+          259
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-to.png",
-      "gradient_stops": [
-        "#ff4343",
-        "#d82828",
-        "#bd2424"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-to.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.tongastats.gov.to/"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tt.png",
@@ -17957,7 +17945,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tc.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-tc.png",
       "name": "Turks and Caicos Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -17968,36 +17956,34 @@
         "Turks and Caicos Islands map"
       ],
       "region_code": "TC",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "TCA"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TC.png",
       "reference_color": "#001e70",
-      "silhouette_pixels_32": 53,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "使用 OpenStreetMap 实体海岸线，与特克斯和凯科斯政府的 2020 陆地范围对照。区分凯科斯与大特克、盐礁岛，以两个等比分图保留湾口和岛间水道。未复制需要相同方式共享的官方数据。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tc.png",
-      "foreground_top": "#5883fa",
-      "foreground_bottom": "#1351fc",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-tc.png",
       "optical_fit": {
         "visible_bounds": [
-          25,
-          116,
-          263,
-          174
-        ],
-        "uniform_scale": 1.055
+          43,
+          57,
+          252,
+          264
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-tc.png",
-      "gradient_stops": [
-        "#5480fb",
-        "#3461de",
-        "#305acc"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tc.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://dataportal.gov.tc/dataset/shoreline-tci",
+        "https://gov.tc/decr/images/docs/Protected_Areas_of_TCI.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Pacific/shape-tv.png",
@@ -18305,7 +18291,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vu.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-vu.png",
       "name": "Vanuatu · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18316,36 +18302,34 @@
         "Vanuatu map"
       ],
       "region_code": "VU",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "VUT"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VU.png",
       "reference_color": "#ea384d",
-      "silhouette_pixels_32": 89,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "精化托雷斯、班克斯至阿内蒂乌姆的主岛链，北中南分图不按共同尺度或实际间距。保留海峡与主要可辨认岛群，不描绘海域和有争议的远处岛屿。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vu.png",
-      "foreground_top": "#ff3d54",
-      "foreground_bottom": "#bd2d3e",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-vu.png",
       "optical_fit": {
         "visible_bounds": [
-          26,
-          89,
-          265,
-          197
-        ],
-        "uniform_scale": 1.055
+          27,
+          28,
+          261,
+          271
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vu.png",
-      "gradient_stops": [
-        "#fe4259",
-        "#d13245",
-        "#b82b3c"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vu.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.gov.vu/index.php/about/about-vanuatu",
+        "https://ndmo.gov.vu/resources/downloads/15-maps/23-provincial-maps"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ve.png",
@@ -18435,7 +18419,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vg.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-vg.png",
       "name": "Virgin Islands British · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18446,36 +18430,33 @@
         "Virgin Islands British map"
       ],
       "region_code": "VG",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "VGB"
-      ],
+      "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VG.png",
       "reference_color": "#0d196f",
-      "silhouette_pixels_32": 25,
-      "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "island_inset": true,
+      "treatment": "以实际岸线呈现托尔托拉、维尔京戈尔达、约斯特范代克及近岛；阿内加达单作分图。不画入美属维京群岛。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vg.png",
-      "foreground_top": "#6e7ff8",
-      "foreground_bottom": "#364ef8",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-vg.png",
       "optical_fit": {
         "visible_bounds": [
-          23,
-          37,
-          261,
-          242
-        ],
-        "uniform_scale": 1.055
+          16,
+          29,
+          268,
+          224
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vg.png",
-      "gradient_stops": [
-        "#697bfd",
-        "#455aec",
-        "#3f53da"
+      "source_version": "OpenStreetMap complete land polygons, extracted 2026-12-13, archive SHA-256 67c6c103d829ff1eee833c73c8fdd48f6c97aab86d79498eb6a6d9e1b4edfea9",
+      "artwork_credit": "© OpenStreetMap contributors; OpenStreetMap-derived land polygons distributed by FOSSGIS (ODbL).",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vg.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://digitallibrary.un.org/record/4045019/files/A_AC.109_2024_4-EN.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-vi.png",
