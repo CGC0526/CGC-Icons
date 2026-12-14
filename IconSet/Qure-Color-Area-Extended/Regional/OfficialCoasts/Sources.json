@@ -1,0 +1,129 @@
+{
+  "FO": {
+    "source": "https://gis.us.fo/arcgis/rest/services/oyggjar/us_oyggjar/MapServer/0",
+    "source_version": "Oyggjar，Faroese Environment Agency 岛屿陆面图层，2026-12-14 读取的网页服务。",
+    "credit": "Data from the Faroese Environment Agency, Umhvørvisstovan: Oyggjar, webservice, 2026-12-14.",
+    "license": "https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english",
+    "note": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。",
+    "references": [
+      "https://www.foroyakort.fo/vevtaenastur",
+      "https://cdn.foroyakort.fo/geodata/raster/topografiskt_foroyakort/F100_FDS_2021.pdf"
+    ],
+    "bounds": [
+      70,
+      35,
+      218,
+      253
+    ],
+    "map_insets": false,
+    "source_sha256": "ae51e5cb88832ede29df14f6ef7625fed3cc75940917f94fd9cc6a5ef2e4413b"
+  },
+  "PM": {
+    "source": "https://data.geopf.fr/wfs/ows",
+    "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+    "credit": "© IGN – ADMIN EXPRESS COG 2026",
+    "license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "note": "保留 Miquelon、Langlade 之间的陆地沙坝与两侧海湾，同时还原 Saint-Pierre、Île aux Marins 和近岸离岛，不纳入领海。",
+    "references": [
+      "https://geoservices.ign.fr/adminexpress",
+      "https://www.saint-pierre-et-miquelon.gouv.fr/contenu/telechargement/11014/103199/file/4_MIQUELON_EE_commune_02_08_2024%20Op.pdf"
+    ],
+    "bounds": [
+      60,
+      22,
+      227,
+      266
+    ],
+    "map_insets": false,
+    "object": {
+      "cleabs": "COLLTERR0000000000000975",
+      "nom_officiel": "Collectivité territoriale de Saint-Pierre-et-Miquelon",
+      "nom_officiel_en_majuscules": "COLLECTIVITE TERRITORIALE DE SAINT-PIERRE-ET-MIQUELON",
+      "code_insee": "975",
+      "code_insee_de_la_region": "NR",
+      "code_siren": "229750013"
+    },
+    "feature_sha256": "3f44bfb1afe1a04f990f9741486eab790307f0468e351ded670bccdd90d10fdf"
+  },
+  "YT": {
+    "source": "https://data.geopf.fr/wfs/ows",
+    "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+    "credit": "© IGN – ADMIN EXPRESS COG 2026",
+    "license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "note": "保留 Grande-Terre、Petite-Terre、南部岬角及沿岸地形；不填充外海潟湖，也不把领海画为陆地。",
+    "references": [
+      "https://geoservices.ign.fr/adminexpress",
+      "https://www.ceb-mayotte.fr/images/5-Outils_de_gestion/Gestion_du_risque_Inondation/PGRI.pdf"
+    ],
+    "bounds": [
+      53,
+      22,
+      236,
+      266
+    ],
+    "map_insets": false,
+    "object": {
+      "cleabs": "COLLTERR000000000000976R",
+      "nom_officiel": "Département-Région de Mayotte",
+      "nom_officiel_en_majuscules": "DEPARTEMENT-REGION DE MAYOTTE",
+      "code_insee": "976R",
+      "code_insee_de_la_region": "06",
+      "code_siren": "229850003"
+    },
+    "feature_sha256": "0b22b9ab786480acafd811b5e83666b620336dc47534324a980e8b696539735d"
+  },
+  "BL": {
+    "source": "https://data.geopf.fr/wfs/ows",
+    "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+    "credit": "© IGN – ADMIN EXPRESS COG 2026",
+    "license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "note": "保留主岛、近岸岛礁、勒古斯塔维亚港凹口和东岸；偏远西北离岛为独立分图，不表示实际距离。",
+    "references": [
+      "https://geoservices.ign.fr/adminexpress",
+      "https://geoservices.ign.fr/adminexpress"
+    ],
+    "bounds": [
+      25,
+      33,
+      264,
+      255
+    ],
+    "map_insets": true,
+    "object": {
+      "cleabs": "COLLTERR0000000000000977",
+      "nom_officiel": "Collectivité de Saint-Barthélemy",
+      "nom_officiel_en_majuscules": "COLLECTIVITE DE SAINT-BARTHELEMY",
+      "code_insee": "977",
+      "code_insee_de_la_region": "NR",
+      "code_siren": "219711231"
+    },
+    "feature_sha256": "606c58380dcc84852b2a3d72ff49a3a96442bc88d7cf4ccb0671c19b7a4404b4"
+  },
+  "MF": {
+    "source": "https://data.geopf.fr/wfs/ows",
+    "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+    "credit": "© IGN – ADMIN EXPRESS COG 2026",
+    "license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "note": "采用法属 Saint-Martin 官方统计区的陆面；保留北部海角、Marigot 湾和海岸与共享陆上边界的接点，不画成整岛。",
+    "references": [
+      "https://geoservices.ign.fr/adminexpress",
+      "https://www.ministryofdefence.nl/topics/h/hydrography/maritime-limits-and-boundaries/maritime-boundaries-of-the-caribbean-part-of-the-kingdom"
+    ],
+    "bounds": [
+      22,
+      88,
+      266,
+      200
+    ],
+    "map_insets": false,
+    "object": {
+      "cleabs": "COLLTERR0000000000000978",
+      "nom_officiel": "Collectivité de Saint-Martin",
+      "nom_officiel_en_majuscules": "COLLECTIVITE DE SAINT-MARTIN",
+      "code_insee": "978",
+      "code_insee_de_la_region": "NR",
+      "code_siren": "219711272"
+    },
+    "feature_sha256": "9cf8efa133fe294a8e91b961d6724921e719eeee7bcd8c9871c429cb919aba44"
+  }
+}
