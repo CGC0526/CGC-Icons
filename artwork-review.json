@@ -10998,6 +10998,251 @@
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
       "reviewed_on": "2026-12-15",
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+    },
+    "flag:China.png": {
+      "fingerprint": "fdef8bdca03d940562bc067bb5ea5402fa7eca3f8e886cdfc08d0e9f9671f8f1",
+      "status": "source-only",
+      "source": "https://www.sac.gov.cn/jdbnhbz/bzgs/art/2021/art_f4bbe011c1e94650bc6e30c11aee541a.html",
+      "reviewed_on": "2026-12-15",
+      "note": "按国旗制法重建五颗星的比例、位置和朝向。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:European_Union.png": {
+      "fingerprint": "59e1170e25444f7f2bbc5a8ed7e172ccc6effacc8e2120710fb03dd19a79932c",
+      "status": "source-only",
+      "source": "https://eur-lex.europa.eu/eli/reg_impl/2022/129/oj/eng",
+      "reviewed_on": "2026-12-15",
+      "note": "12 颗正向星按规定在圆周等距排布，纠正原样星径。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:United_States.png": {
+      "fingerprint": "a6440672668507eef7167909ec4f93c1d542008ffa01f017f349bd618afe423f",
+      "status": "source-only",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Eca_design_guide%281%29.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "按 Executive Order 10834 重建 50 星、13 条，星位为 6/5 交错九行。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Malaysia.png": {
+      "fingerprint": "edd3933b53d815f531fbfc9ef04187ac1495de6955313aa896906eaccde72c53",
+      "status": "source-only",
+      "source": "https://dbook.penerangan.gov.my/dbook/dmdocuments/risalah_tip_kibar_jalur_gemilang.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "按新闻局制图资料恢复 14 条并保留十四芒星与月牙，末条为白。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Korea.png": {
+      "fingerprint": "2466eff072270f0790198a947cd7ec5f8dab2737b0fd183c2d45b63aa566ab72",
+      "status": "source-only",
+      "source": "https://mois.go.kr/eng/sub/a03/nationalSymbol/screen.do",
+      "reviewed_on": "2026-12-15",
+      "note": "依据官方下载矢量恢复完整四卦、红蓝太极；无装饰高光。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Egypt.png": {
+      "fingerprint": "b973c7d3c6349a7da936eef66fce211ef62d4e2c66607f06153322b002c9ad6a",
+      "status": "source-only",
+      "source": "https://www.presidency.eg/media/49814/%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%89jpg.jpg",
+      "reviewed_on": "2026-12-15",
+      "note": "恢复完整萨拉丁金鹰及阿拉伯文绶带。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:United_Kingdom.png": {
+      "fingerprint": "cf25e5f8719220bd43d572dbae47660fef325cafbee8fd36686a5bff86aab6c5",
+      "status": "source-only",
+      "source": "https://www.college-of-arms.gov.uk/resources/union-flag-approved-designs",
+      "reviewed_on": "2026-12-15",
+      "note": "按正式图样保留非对称红色斜条及正向构图。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Canada.png": {
+      "fingerprint": "0bbd99804ec0f7da08b69e7b436e5c0b6ae8ca4f7cffbc35e464eb12cd4319c2",
+      "status": "source-only",
+      "source": "https://www.canada.ca/en/canadian-heritage/services/commercial-use-symbols-canada.html",
+      "reviewed_on": "2026-12-15",
+      "note": "保留国家旗帜原始枫叶轮廓。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Australia.png": {
+      "fingerprint": "be518dcf11afde5e10783b09df4ece96b59bd40fd9704ca4a15d5f39aeb877a6",
+      "status": "source-only",
+      "source": "https://www.pmc.gov.au/resources/flag-images-and-template-files-download",
+      "reviewed_on": "2026-12-15",
+      "note": "保留联邦星和南十字星整体布局。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Hong_Kong.png": {
+      "fingerprint": "6e8e07e5c41e0b469098c469c266b752ab69d0353006269fc94c2cb9e89cf321",
+      "status": "source-only",
+      "source": "https://www.protocol.gov.hk/en/flags-emblems-anthem.html",
+      "reviewed_on": "2026-12-15",
+      "note": "按官方示意核对五瓣紫荆及瓣内图案，保留圆角图标版式。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Japan.png": {
+      "fingerprint": "4daccc95e61eb973a470bc4e52f15c89aa18083828eebc4bccc958151b00d34d",
+      "status": "source-only",
+      "source": "https://www8.cao.go.jp/chosei/kokkikokka/",
+      "reviewed_on": "2026-12-15",
+      "note": "按白底与正中圆日制图，圆直径为旗高六成；不复制网页外框。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Laos.png": {
+      "fingerprint": "1d1f4be6ff46b8a99486d3b335ca9f27955c705b35feac2e868c9c00ffd2791d",
+      "status": "source-only",
+      "source": "https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "按礼宾图样绘制 1:2:1 横带与中央圆盘。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
+    },
+    "flag:Canada · Qure 原图.png": {
+      "fingerprint": "94708edf599bc3f2c43ce14ab455a8f6e4638cf2d3ecceb9740a53ca3335bc6c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Canada.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Egypt · Qure 原图.png": {
+      "fingerprint": "bbff1c554fbb2b5d4ea420ae9f450d63a31c9bceca1e5eda298c6a6c2ed1afa1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Egypt.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Finland · Qure 原图.png": {
+      "fingerprint": "17ed4ac89c1033d899ee08ff828089885475f65e7d04d236e828b5a1e1428fec",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Finland.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:France · Qure 原图.png": {
+      "fingerprint": "5ec3bdeeab9c004cd39eb024d049faa8fa014131e2be33012d94ccf112636036",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/France.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Japan · Qure 原图.png": {
+      "fingerprint": "6595184ffb161a1f0be059357d50e42e4f3ab12a3132890c56d04c07ea643edb",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Japan.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Russia · Qure 原图.png": {
+      "fingerprint": "7798fa3653b774b5e3c86d931965de4afec6a7c4385172a6260b89a4ce906ebe",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Russia.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Thailand · Qure 原图.png": {
+      "fingerprint": "dea7b77c16d43e581bafc54f4c9709aa31267447718510972bb9313db4628456",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Thailand.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Australia · Qure 原图.png": {
+      "fingerprint": "dead2d74bf139193c7ba54fefac3bb4e327f2c7bb4f279195159540af0973418",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Australia.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Brazil · Qure 原图.png": {
+      "fingerprint": "47df6c9219d2cd69dddb5194857cbf9cce13e0f5207628e5595c052678981dbe",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Brazil.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:China · Qure 原图.png": {
+      "fingerprint": "8900936c8358f915d647978b0fc8e9b8fab56b3178fa216984e9f0a73c08ece8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:European Union · Qure 原图.png": {
+      "fingerprint": "6a5b2c5fbcdc3289546d59dfc84431c7d8189d6b027c7acf620d3b9653a3ffdc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/European_Union.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Germany · Qure 原图.png": {
+      "fingerprint": "a7fb40d47e4cf3b75d5cc29412b6048054ca01c83137c377dbf8c3c847100cee",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Germany.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Hong Kong · Qure 原图.png": {
+      "fingerprint": "73b3e55619af3bee5e24d350dad1daf3c5abe91f06f85685a575506bf0dda26e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Hong_Kong.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:India · Qure 原图.png": {
+      "fingerprint": "a77811d990cd39d9f928421d0fdad778d2c702bc0b6a2d472633d11ecd119ac4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/India.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Korea · Qure 原图.png": {
+      "fingerprint": "be289ebf032d0e830748dfd4332dd13f7aa1ee56a6c043423f06ba0563e62899",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Korea.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Macao · Qure 原图.png": {
+      "fingerprint": "2b187ea51633d70bd863eabb31b485e55e7c1f816fdd3ae9b3402e08a3992b37",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Macao.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Malaysia · Qure 原图.png": {
+      "fingerprint": "8bc9797068bd33ff0b09c340f3815895720e3737889ed3a028754c5ff81d3d99",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Malaysia.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Philippines · Qure 原图.png": {
+      "fingerprint": "d7de9c274b149b7f9cfab584036d4d5ae5cd2d1f5add4a4fd4615a2e09d4edad",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Philippines.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Singapore · Qure 原图.png": {
+      "fingerprint": "9323d81123cccf5cac70fee54e6af0dc8434ba73ff635f3434c36f4b445d5ac4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Singapore.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:Turkey · Qure 原图.png": {
+      "fingerprint": "e85ec37e5cf89bc1dd8f68f31e7adedd7b28c67fae1d8c94b64ac671666c4f86",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Turkey.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:United Kingdom · Qure 原图.png": {
+      "fingerprint": "8dff56b896921b78a009644313bb3f653bd30b9aac0e5841d18df6b7c1f21664",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_Kingdom.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:United Nations · Qure 原图.png": {
+      "fingerprint": "4a160c7a2d3e97058968ad413317900e0651c32278dfe73157996d30e704ddc3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_Nations.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
+    },
+    "flag:United States · Qure 原图.png": {
+      "fingerprint": "0516fee23bb6182e349dc4bfa6c6264bcae952f398f19ec08bfb6f9d180c258c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States.png",
+      "reviewed_on": "2026-12-15",
+      "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
     }
   },
   "removals": {

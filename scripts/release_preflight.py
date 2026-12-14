@@ -13,7 +13,7 @@ import sys
 from urllib.parse import quote
 sys.dont_write_bytecode = True
 
-from catalog_identity import FLAGS, POLICY, check_regional_transition, load
+from catalog_identity import FLAGS, POLICY, check_regional_transition, load, regional_png_size
 from check_release_links import (
     Candidate,
     LinkRejected,
@@ -126,8 +126,9 @@ def verify_asset_stage(base, ref, online=False, *, root=ROOT, download=fetch_png
         pinned_image_path(url)
         png = run_git("cat-file", "blob", blob, root=root)
         size = static_png_info(png)
-        if (path.startswith("IconSet/Qure-Color-Area-Extended/") and size != (288, 288)):
-            raise ValueError(f"Regional PNG must be 288×288: {path!r}")
+        if (path.startswith("IconSet/Qure-Color-Area-Extended/") and size != regional_png_size(path)):
+            edge = regional_png_size(path)[0]
+            raise ValueError(f"Regional PNG must be {edge}×{edge}: {path!r}")
         data[path] = png
         items[path] = Candidate(path, url, path, size, blob)
     if online:

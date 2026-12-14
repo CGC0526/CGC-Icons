@@ -18982,5 +18982,77 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-vg.png",
     "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
     "note": "保留微调前渐变及固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/CN.png": {
+    "blob": "36c521a608cff0296b2448c2181c9e7b61602294",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CN.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/EU.png": {
+    "blob": "546ad6e3dd77d9b2da1842c0a4bd8ac3f226fb36",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EU.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/European_Union.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/US.png": {
+    "blob": "48b73eef7ef7afc43d668c62e788a331e18257d9",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/US.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/MY.png": {
+    "blob": "7b3a44a5fcaafa9513f1902a29984f16329a85ed",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MY.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Malaysia.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/KR.png": {
+    "blob": "1f19049ffce21609e53a96d4a64b56736c0cc79a",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KR.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Korea.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/EG.png": {
+    "blob": "4c0bca98a8af7fd5306fd066cb891e2928ba1562",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EG.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Egypt.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/GB.png": {
+    "blob": "4a55db62dc257d1dfa31ca42d2037a7043bca406",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_Kingdom.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/CA.png": {
+    "blob": "c17fe8a4d155b599332050f0a084fc4fabf88e75",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CA.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Canada.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/AU.png": {
+    "blob": "6eb3c93bf9659a708917a1dd8a01b7635dc4bc1e",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AU.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Australia.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/HK.png": {
+    "blob": "c059bb244e31c3a3df2835fddb5acfddad4ff5d0",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HK.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Hong_Kong.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/JP.png": {
+    "blob": "d64b27cd6279bb5635e632fb2681c30a80ce15e3",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JP.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Japan.png",
+    "note": "保留旧风格旗帜和固定链接。"
+  },
+  "IconSet/Qure-Color-Area-Extended/Flags/LA.png": {
+    "blob": "68587c13bab4e7140c8e2fbf4dc68aaf9de9bfc4",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
+    "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/la.svg",
+    "note": "保留旧风格旗帜和固定链接。"
   }
 }

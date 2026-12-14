@@ -1,5 +1,10 @@
 # CGC 地区图标
 
+旗帜区分「Qure 原图」与按官方资料核对的旗面。Qure 原图按上游原文件保留原有分辨率，不放大充作高清；官方参考版由制图坐标、官方矢量或官方高清资料重制，保持 288 像素客户端画布。旗面主色使用平涂，不套用地图与缩写的渐变。
+
+色值依据在 [旗帜出处](../../docs/rights/flags.csv) 中分别标注。只有明确的数字规范才按对应 RGB 标示；官方图示取样、色彩空间换算以及只有旗布色号的图样，不能视为同一国家唯一的法定屏幕色。尚未核得对应官方色样的旧旗面继续可用。旗形在图标中适配统一展示框，不能用作旗帜制作尺寸标准。
+
+
 共 270 张旗帜：保留 [Koolson / Qure Color (Area)](https://github.com/Koolson/Qure) 原有的 23 个地区旗面（23 张均为独立高清重绘），并新增 247 张同风格旗帜。这里的 270 张仅指旗帜，不计地图或字母缩写。旧 Dashboard 图标集及其自动生成流程已退役。
 
 - [Loon 一键导入](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FFlags.json)

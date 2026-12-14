@@ -390,7 +390,17 @@
     },
     {
       "name": "Australia.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AU.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/AU.png"
+    },
+    {
+      "name": "Australia · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/AU.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "AU",
+        "Australia Qure 原图"
+      ]
     },
     {
       "name": "Australia · AU.png",
@@ -893,6 +903,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BR.png"
     },
     {
+      "name": "Brazil · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/BR.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "BR",
+        "Brazil Qure 原图"
+      ]
+    },
+    {
       "name": "Brazil · BR.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-br.png",
       "catalog_section": "地区缩写",
@@ -1128,7 +1148,17 @@
     },
     {
       "name": "Canada.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CA.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/CA.png"
+    },
+    {
+      "name": "Canada · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "CA",
+        "Canada Qure 原图"
+      ]
     },
     {
       "name": "Canada · CA.png",
@@ -1330,7 +1360,17 @@
     },
     {
       "name": "China.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CN.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/CN.png"
+    },
+    {
+      "name": "China · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CN.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "CN",
+        "China Qure 原图"
+      ]
     },
     {
       "name": "China · CN.png",
@@ -1896,7 +1936,17 @@
     },
     {
       "name": "Egypt.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EG.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/EG.png"
+    },
+    {
+      "name": "Egypt · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/EG.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "EG",
+        "Egypt Qure 原图"
+      ]
     },
     {
       "name": "Egypt · EG.png",
@@ -2110,7 +2160,17 @@
     },
     {
       "name": "European_Union.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EU.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/EU.png"
+    },
+    {
+      "name": "European Union · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/EU.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "EU",
+        "European_Union Qure 原图"
+      ]
     },
     {
       "name": "European Union · EU.png",
@@ -2233,6 +2293,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FI.png"
     },
     {
+      "name": "Finland · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/FI.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "FI",
+        "Finland Qure 原图"
+      ]
+    },
+    {
       "name": "Finland · FI.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-fi.png",
       "catalog_section": "地区缩写",
@@ -2261,6 +2331,16 @@
     {
       "name": "France.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FR.png"
+    },
+    {
+      "name": "France · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/FR.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "FR",
+        "France Qure 原图"
+      ]
     },
     {
       "name": "France · FR.png",
@@ -2475,6 +2555,16 @@
     {
       "name": "Germany.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DE.png"
+    },
+    {
+      "name": "Germany · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/DE.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "DE",
+        "Germany Qure 原图"
+      ]
     },
     {
       "name": "Germany · DE.png",
@@ -2920,7 +3010,17 @@
     },
     {
       "name": "Hong_Kong.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HK.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/HK.png"
+    },
+    {
+      "name": "Hong Kong · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/HK.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "HK",
+        "Hong_Kong Qure 原图"
+      ]
     },
     {
       "name": "Hong Kong · HK.png",
@@ -3003,6 +3103,16 @@
     {
       "name": "India.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IN.png"
+    },
+    {
+      "name": "India · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/IN.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "IN",
+        "India Qure 原图"
+      ]
     },
     {
       "name": "India · IN.png",
@@ -3242,7 +3352,17 @@
     },
     {
       "name": "Japan.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JP.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/JP.png"
+    },
+    {
+      "name": "Japan · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/JP.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "JP",
+        "Japan Qure 原图"
+      ]
     },
     {
       "name": "Japan · JP.png",
@@ -3402,7 +3522,17 @@
     },
     {
       "name": "Korea.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KR.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/KR.png"
+    },
+    {
+      "name": "Korea · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/KR.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "KR",
+        "Korea Qure 原图"
+      ]
     },
     {
       "name": "Korea · KR.png",
@@ -3510,7 +3640,7 @@
     },
     {
       "name": "Laos.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/LA.png"
     },
     {
       "name": "Laos · LA.png",
@@ -3763,6 +3893,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MO.png"
     },
     {
+      "name": "Macao · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/MO.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "MO",
+        "Macao Qure 原图"
+      ]
+    },
+    {
       "name": "Macao · MO.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-mo.png",
       "catalog_section": "地区缩写",
@@ -3842,7 +3982,17 @@
     },
     {
       "name": "Malaysia.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MY.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/MY.png"
+    },
+    {
+      "name": "Malaysia · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/MY.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "MY",
+        "Malaysia Qure 原图"
+      ]
     },
     {
       "name": "Malaysia · MY.png",
@@ -4921,6 +5071,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PH.png"
     },
     {
+      "name": "Philippines · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/PH.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "PH",
+        "Philippines Qure 原图"
+      ]
+    },
+    {
       "name": "Philippines · PH.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-ph.png",
       "catalog_section": "地区缩写",
@@ -5157,6 +5317,16 @@
     {
       "name": "Russia.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RU.png"
+    },
+    {
+      "name": "Russia · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/RU.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "RU",
+        "Russia Qure 原图"
+      ]
     },
     {
       "name": "Russia · RU.png",
@@ -5659,6 +5829,16 @@
     {
       "name": "Singapore.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SG.png"
+    },
+    {
+      "name": "Singapore · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/SG.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "SG",
+        "Singapore Qure 原图"
+      ]
     },
     {
       "name": "Singapore · SG.png",
@@ -6215,6 +6395,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TH.png"
     },
     {
+      "name": "Thailand · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/TH.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "TH",
+        "Thailand Qure 原图"
+      ]
+    },
+    {
       "name": "Thailand · TH.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-th.png",
       "catalog_section": "地区缩写",
@@ -6429,6 +6619,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TR.png"
     },
     {
+      "name": "Turkey · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/TR.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "TR",
+        "Turkey Qure 原图"
+      ]
+    },
+    {
       "name": "Turkey · TR.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-tr.png",
       "catalog_section": "地区缩写",
@@ -6616,7 +6816,17 @@
     },
     {
       "name": "United_Kingdom.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/GB.png"
+    },
+    {
+      "name": "United Kingdom · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/GB.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "GB",
+        "United_Kingdom Qure 原图"
+      ]
     },
     {
       "name": "United Kingdom · UK.png",
@@ -6651,6 +6861,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UN.png"
     },
     {
+      "name": "United Nations · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/UN.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "UN",
+        "United_Nations Qure 原图"
+      ]
+    },
+    {
       "name": "United Nations · UN.png",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-un.png",
       "catalog_section": "地区缩写",
@@ -6664,7 +6884,17 @@
     },
     {
       "name": "United_States.png",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/US.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Flags/Official/US.png"
+    },
+    {
+      "name": "United States · Qure 原图.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/US.png",
+      "catalog_section": "Qure 原图",
+      "style": "qure-flag-original",
+      "aliases": [
+        "US",
+        "United_States Qure 原图"
+      ]
     },
     {
       "name": "United States · US.png",
