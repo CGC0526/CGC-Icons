@@ -10903,7 +10903,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fo.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-fo.png",
       "name": "Faroe Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -10914,36 +10914,34 @@
         "Faroe Islands map"
       ],
       "region_code": "FO",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "FRO"
-      ],
+      "source": "https://gis.us.fo/arcgis/rest/services/oyggjar/us_oyggjar/MapServer/0",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FO.png",
       "reference_color": "#df1d1e",
-      "silhouette_pixels_32": 36,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fo.png",
-      "foreground_top": "#fe4142",
-      "foreground_bottom": "#c81a1b",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-fo.png",
       "optical_fit": {
         "visible_bounds": [
-          69,
-          38,
-          213,
-          265
-        ],
-        "uniform_scale": 1.055
+          70,
+          35,
+          218,
+          253
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fo.png",
-      "gradient_stops": [
-        "#fc4748",
-        "#d33132",
-        "#b92b2b"
+      "source_version": "Oyggjar，Faroese Environment Agency 岛屿陆面图层，2026-12-14 读取的网页服务。",
+      "artwork_credit": "Data from the Faroese Environment Agency, Umhvørvisstovan: Oyggjar, webservice, 2026-12-14.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fo.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://www.foroyakort.fo/vevtaenastur",
+        "https://cdn.foroyakort.fo/geodata/raster/topografiskt_foroyakort/F100_FDS_2021.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fm.png",
@@ -13967,7 +13965,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-yt.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-yt.png",
       "name": "Mayotte · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -13978,36 +13976,34 @@
         "Mayotte map"
       ],
       "region_code": "YT",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "MYT"
-      ],
+      "source": "https://data.geopf.fr/wfs/ows",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/YT.png",
       "reference_color": "#d6111a",
-      "silhouette_pixels_32": 78,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留 Grande-Terre、Petite-Terre、南部岬角及沿岸地形；不填充外海潟湖，也不把领海画为陆地。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-yt.png",
-      "foreground_top": "#fe4149",
-      "foreground_bottom": "#cb1019",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-yt.png",
       "optical_fit": {
         "visible_bounds": [
-          67,
-          31,
-          229,
-          258
-        ],
-        "uniform_scale": 1.055
+          53,
+          22,
+          236,
+          266
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-yt.png",
-      "gradient_stops": [
-        "#fc5057",
-        "#d72931",
-        "#a01f24"
+      "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+      "artwork_credit": "© IGN – ADMIN EXPRESS COG 2026",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-yt.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "detail_references": [
+        "https://geoservices.ign.fr/adminexpress",
+        "https://www.ceb-mayotte.fr/images/5-Outils_de_gestion/Gestion_du_risque_Inondation/PGRI.pdf"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mx.png",
@@ -15885,7 +15881,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bl.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-bl.png",
       "name": "Saint Barthelemy · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -15896,36 +15892,34 @@
         "Saint Barthelemy map"
       ],
       "region_code": "BL",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "BLM"
-      ],
+      "source": "https://data.geopf.fr/wfs/ows",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BL.png",
       "reference_color": "#d6111a",
-      "silhouette_pixels_32": 167,
-      "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "island_inset": true,
+      "treatment": "保留主岛、近岸岛礁、勒古斯塔维亚港凹口和东岸；偏远西北离岛为独立分图，不表示实际距离。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bl.png",
-      "foreground_top": "#fe4149",
-      "foreground_bottom": "#cb1019",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-bl.png",
       "optical_fit": {
         "visible_bounds": [
-          44,
-          77,
-          249,
-          211
-        ],
-        "uniform_scale": 1.055
+          25,
+          33,
+          264,
+          255
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bl.png",
-      "gradient_stops": [
-        "#fd4e56",
-        "#d82730",
-        "#a11d24"
+      "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+      "artwork_credit": "© IGN – ADMIN EXPRESS COG 2026",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bl.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://geoservices.ign.fr/adminexpress",
+        "https://geoservices.ign.fr/adminexpress"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandCoasts/shape-sh-hl.png",
@@ -16097,7 +16091,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mf.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-mf.png",
       "name": "Saint Martin · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16108,39 +16102,37 @@
         "Saint Martin map"
       ],
       "region_code": "MF",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "MAF"
-      ],
+      "source": "https://data.geopf.fr/wfs/ows",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MF.png",
       "reference_color": "#d6111a",
-      "silhouette_pixels_32": 142,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "采用法属 Saint-Martin 官方统计区的陆面；保留北部海角、Marigot 湾和海岸与共享陆上边界的接点，不画成整岛。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mf.png",
-      "foreground_top": "#fe4149",
-      "foreground_bottom": "#cb1019",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-mf.png",
       "optical_fit": {
         "visible_bounds": [
-          26,
-          68,
-          247,
-          219
-        ],
-        "uniform_scale": 1.055
+          22,
+          88,
+          266,
+          200
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-mf.png",
-      "gradient_stops": [
-        "#ff4c54",
-        "#d9262e",
-        "#a11c22"
+      "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+      "artwork_credit": "© IGN – ADMIN EXPRESS COG 2026",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-mf.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://geoservices.ign.fr/adminexpress",
+        "https://www.ministryofdefence.nl/topics/h/hydrography/maritime-limits-and-boundaries/maritime-boundaries-of-the-caribbean-part-of-the-kingdom"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pm.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-pm.png",
       "name": "Saint Pierre and Miquelon · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16151,36 +16143,34 @@
         "Saint Pierre and Miquelon map"
       ],
       "region_code": "PM",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "SPM"
-      ],
+      "source": "https://data.geopf.fr/wfs/ows",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PM.png",
       "reference_color": "#d6111a",
-      "silhouette_pixels_32": 48,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留 Miquelon、Langlade 之间的陆地沙坝与两侧海湾，同时还原 Saint-Pierre、Île aux Marins 和近岸离岛，不纳入领海。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-pm.png",
-      "foreground_top": "#fe4149",
-      "foreground_bottom": "#cb1019",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-pm.png",
       "optical_fit": {
         "visible_bounds": [
-          98,
-          28,
-          198,
-          255
-        ],
-        "uniform_scale": 1.055
+          60,
+          22,
+          227,
+          266
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-pm.png",
-      "gradient_stops": [
-        "#fe4e55",
-        "#d8272e",
-        "#a11d23"
+      "source_version": "IGN ADMIN EXPRESS COG LATEST (2026) WFS, collectivite_territoriale, read 2026-12-14",
+      "artwork_credit": "© IGN – ADMIN EXPRESS COG 2026",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-pm.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://geoservices.ign.fr/adminexpress",
+        "https://www.saint-pierre-et-miquelon.gouv.fr/contenu/telechargement/11014/103199/file/4_MIQUELON_EE_commune_02_08_2024%20Op.pdf"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-vc.png",

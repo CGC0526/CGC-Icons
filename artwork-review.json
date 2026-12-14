@@ -9727,11 +9727,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Faroe Islands · 地图.png": {
-      "fingerprint": "7e1cb8139cf6fd4146097ef411d2d30a7b661ce174181cc91da66e04236efdd3",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "75cce5f0fb2b485f4e53c5b4e5740ab66fe0deccecf039ca573e4118e30e991a",
+      "status": "upstream-terms",
+      "source": "https://gis.us.fo/arcgis/rest/services/oyggjar/us_oyggjar/MapServer/0",
+      "evidence": "https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。"
     },
     "flag:Federated States of Micronesia · 地图.png": {
       "fingerprint": "ba1238a8eb0aa1a420f186566eb4d545d1a71b1b99a153fd457f0e637355abdc",
@@ -10223,11 +10224,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Mayotte · 地图.png": {
-      "fingerprint": "7b7b293486c5a680fbbd787cc51285aca3f5e35989130d7ec47dac544d72791b",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "fingerprint": "a70e1e22a24dcf237efc37fcf0cb7ce5d3becd574a58cbe96c6653a38f29af53",
+      "status": "upstream-terms",
+      "source": "https://data.geopf.fr/wfs/ows",
+      "evidence": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留 Grande-Terre、Petite-Terre、南部岬角及沿岸地形；不填充外海潟湖，也不把领海画为陆地。"
     },
     "flag:Mexico · 地图.png": {
       "fingerprint": "2f1c346d2227e40be467415d6fb08fcf8bec0134f29d524705c0df85c1ce84fe",
@@ -10536,11 +10538,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Saint Barthelemy · 地图.png": {
-      "fingerprint": "54f637fb703b93f59576ed05e3ea8fded6a3cf8f2e4c02ae36afee375a85e3a6",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "2608d3416da38533bf26376208a46dc914394573c14fc17f282eb93eb1bed381",
+      "status": "upstream-terms",
+      "source": "https://data.geopf.fr/wfs/ows",
+      "evidence": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留主岛、近岸岛礁、勒古斯塔维亚港凹口和东岸；偏远西北离岛为独立分图，不表示实际距离。"
     },
     "flag:Saint Helena · 地图.png": {
       "fingerprint": "b35c16813a41446003f04584c2fae322011bf86a0542a83f1bfbe86a1a794f9c",
@@ -10573,18 +10576,20 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Saint Martin · 地图.png": {
-      "fingerprint": "f68a3be5ac46698dcd056d624a517b52e755038224bd595e37a29e0975141b48",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "f188719952dbab477d26914b2a88dc1c3cc5690b3ecf43b9498bd1e441b7f8c1",
+      "status": "upstream-terms",
+      "source": "https://data.geopf.fr/wfs/ows",
+      "evidence": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "采用法属 Saint-Martin 官方统计区的陆面；保留北部海角、Marigot 湾和海岸与共享陆上边界的接点，不画成整岛。"
     },
     "flag:Saint Pierre and Miquelon · 地图.png": {
-      "fingerprint": "8d786bf26ebc07abca3d9c32cd57cdcad6c9e9318ed033e7b528910f8bdcada8",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "00617167c80dadd84d2870217035cec0b1db01bf18295b2d27bc3e156ee97d84",
+      "status": "upstream-terms",
+      "source": "https://data.geopf.fr/wfs/ows",
+      "evidence": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留 Miquelon、Langlade 之间的陆地沙坝与两侧海湾，同时还原 Saint-Pierre、Île aux Marins 和近岸离岛，不纳入领海。"
     },
     "flag:Saint Vincent and the Grenadines · 地图.png": {
       "fingerprint": "7cd8f055528a1a3cf29b12d311f40a3d7937fdca572dc2770beb92b80c05f101",
