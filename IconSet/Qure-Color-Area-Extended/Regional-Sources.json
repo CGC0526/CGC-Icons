@@ -8597,14 +8597,16 @@
         "United States Map",
         "united-states",
         "United_States_Map",
-        "美国地图 · Qure"
+        "美国地图 · Qure",
+        "美国相连本土 48 州",
+        "Contiguous United States"
       ],
       "code": null,
       "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States_Map.png",
       "source_collection": "Qure Color",
       "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-United-5f-States-5f-Map.png",
       "previous_app_id": "app-qure-color-united-5f-states-5f-map",
-      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。；沿用原彩色透明轮廓；仅按可见面积与重心等比适配画布，不添加底板。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。",
+      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。；沿用原彩色透明轮廓；仅按可见面积与重心等比适配画布，不添加底板。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；依原 Qure 构图，仅示美国相连本土 48 州，不含阿拉斯加和夏威夷。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-united-states.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/map-united-states.png",
       "optical_fit": {
@@ -8734,10 +8736,10 @@
       }
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-oceania.png",
-      "name": "大洋洲地图 · Qure.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedScope/map-oceania.png",
+      "name": "大洋洲地图.png",
       "catalog_section": "地图轮廓",
-      "style": "regional-map",
+      "style": "regional-map-matched",
       "aliases": [
         "Oceania Map",
         "oceania",
@@ -8745,11 +8747,10 @@
         "大洋洲地图 · Qure"
       ],
       "code": null,
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Oceania_Map.png",
-      "source_collection": "Qure Color",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
       "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Oceania-5f-Map.png",
       "previous_app_id": "app-qure-color-oceania-5f-map",
-      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。；沿用原彩色透明轮廓；仅按可见面积与重心等比适配画布，不添加底板。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。",
+      "treatment": "依据 Natural Earth 地理轮廓重绘，纳入澳大利亚、新西兰、巴布亚新几内亚和西部及中部太平洋的代表性岛群；少数远洋岛屿以最小可辨识点示意，不表示其面积。旧 Qure 版及永久链接保留。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/map-oceania.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/map-oceania.png",
       "optical_fit": {
@@ -8760,7 +8761,40 @@
           215
         ],
         "uniform_scale": 1.055
-      }
+      },
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-oceania.png",
+      "previous_scope_source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Oceania_Map.png",
+      "source_features": [
+        "ASM",
+        "ATC",
+        "AUS",
+        "CSI",
+        "FJI",
+        "FQI",
+        "FSM",
+        "GUM",
+        "HQI",
+        "JQI",
+        "KIR",
+        "MHL",
+        "MNP",
+        "NCL",
+        "NFK",
+        "NIU",
+        "NRU",
+        "NZL",
+        "PLW",
+        "PNB",
+        "PNX",
+        "SLB",
+        "TKL",
+        "TON",
+        "TUV",
+        "VUT",
+        "WLF",
+        "WSM"
+      ],
+      "geographic_scope_reference": "https://unstats.un.org/unsd/methodology/m49/overview/"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-af.png",
@@ -8935,7 +8969,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/IslandGroups/shape-as.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-as.png",
       "name": "American Samoa · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -8950,7 +8984,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AS.png",
       "reference_color": "#3240a1",
       "island_inset": true,
-      "treatment": "保留图图伊拉港湾和奥努乌、马努阿三主岛、罗斯环礁与斯温斯岛。用较低不透明度区分礁盘，保留罗斯外海开口及斯温斯潟湖。独立分图不代表共同尺度或实际间距；并非近期航海测绘。",
+      "treatment": "保留图图伊拉港湾和奥努乌、马努阿三主岛、罗斯环礁与斯温斯岛。用较低不透明度区分礁盘，保留罗斯外海开口及斯温斯潟湖。独立分图不代表共同尺度或实际间距；并非近期航海测绘。；透明轮廓按小尺寸显示等比放大 8.0%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-as.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-as.png",
       "optical_fit": {
@@ -8974,7 +9008,17 @@
       "detail_features": [
         "真实岸线",
         "主岛及代表性近岸离岛"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/894e22284d50ba65a517793a9001e10d19c49181/IconSet/Qure-Color-Area-Extended/Regional/IslandGroups/shape-as.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          26,
+          37,
+          257,
+          248
+        ],
+        "uniform_scale": 1.08
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ad.png",
@@ -10854,7 +10898,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cl.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-cl.png",
       "name": "Chile · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -10874,7 +10918,7 @@
       "reference_color": "#ce1906",
       "silhouette_pixels_32": 19,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cl.png",
       "foreground_top": "#ff412e",
       "foreground_bottom": "#c91806",
@@ -10894,7 +10938,17 @@
         "#d62d1c",
         "#bc2819"
       ],
-      "gradient_style": "柔和渐变"
+      "gradient_style": "柔和渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cl.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          120,
+          23,
+          168,
+          264
+        ],
+        "uniform_scale": 1.0534
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Coastline/shape-cx.png",
@@ -10943,7 +10997,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureDetail/shape-cp.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-cp.png",
       "name": "Clipperton Island · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -10958,7 +11012,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CP.png",
       "reference_color": "#d6111a",
       "island_inset": false,
-      "treatment": "保留不规则环礁外缘、中央潟湖与较大的湖中小岛；透明画布。",
+      "treatment": "保留不规则环礁外缘、中央潟湖与较大的湖中小岛；透明画布。；透明轮廓按小尺寸显示等比放大 6.3%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cp.png",
       "foreground_top": "#fe4149",
       "foreground_bottom": "#cb1019",
@@ -10990,7 +11044,17 @@
       "detail_features": [
         "119 段海岸线",
         "1 个主要潟湖"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2811950b96733e1301cde67438b4b067bc56d7e/IconSet/Qure-Color-Area-Extended/Regional/QureDetail/shape-cp.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          24,
+          31,
+          264,
+          257
+        ],
+        "uniform_scale": 1.06311
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureDetail/shape-cc.png",
@@ -11346,7 +11410,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Coastline/shape-cw.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-cw.png",
       "name": "Curacao · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -11361,7 +11425,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CW.png",
       "reference_color": "#022980",
       "island_inset": false,
-      "treatment": "突出中段内湾和东南端海湾侵入，保留小库拉索岛；对湾口保留透明孔。",
+      "treatment": "突出中段内湾和东南端海湾侵入，保留小库拉索岛；对湾口保留透明孔。；透明轮廓按小尺寸显示等比放大 6.3%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cw.png",
       "foreground_top": "#4f85fb",
       "foreground_bottom": "#0451fd",
@@ -11389,7 +11453,17 @@
       "detail_features": [
         "不做领海声明",
         "保留源轮廓"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5af1aacdbb8c5cd05cafc7992cd5ca6154d212d9/IconSet/Qure-Color-Area-Extended/Regional/Coastline/shape-cw.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          24,
+          47,
+          264,
+          241
+        ],
+        "uniform_scale": 1.06311
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cy.png",
@@ -11567,7 +11641,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Coastline/shape-dg.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-dg.png",
       "name": "Diego Garcia · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -11582,7 +11656,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DG.png",
       "reference_color": "#101e7e",
       "island_inset": false,
-      "treatment": "用实地海岸线还原马蹄形环礁，中央水域保持透明，北端保留自然开口和陆地小岛；不采用旧图近似三角线段。",
+      "treatment": "用实地海岸线还原马蹄形环礁，中央水域保持透明，北端保留自然开口和陆地小岛；不采用旧图近似三角线段。；透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-dg.png",
       "foreground_top": "#6c7efd",
       "foreground_bottom": "#334dfc",
@@ -11612,7 +11686,17 @@
       "detail_features": [
         "不做领海声明",
         "保留源轮廓"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5af1aacdbb8c5cd05cafc7992cd5ca6154d212d9/IconSet/Qure-Color-Area-Extended/Regional/Coastline/shape-dg.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          66,
+          24,
+          222,
+          265
+        ],
+        "uniform_scale": 1.0534
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-dj.png",
@@ -12180,7 +12264,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-fo.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-fo.png",
       "name": "Faroe Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -12195,7 +12279,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FO.png",
       "reference_color": "#df1d1e",
       "island_inset": false,
-      "treatment": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。",
+      "treatment": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。；透明轮廓按小尺寸显示等比放大 8.0%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fo.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-fo.png",
       "optical_fit": {
@@ -12218,7 +12302,17 @@
       "detail_features": [
         "真实岸线",
         "主岛及代表性近岸离岛"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa48dba80dd82b26b8b10b878ea6ff9af28bf96d/IconSet/Qure-Color-Area-Extended/Regional/OfficialCoasts/shape-fo.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          65,
+          26,
+          224,
+          262
+        ],
+        "uniform_scale": 1.08
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/CoastAndLakes/shape-fm.png",
@@ -12477,7 +12571,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tf.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedScope/shape-tf.png",
       "name": "French Southern Territories · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -12497,7 +12591,7 @@
       "reference_color": "#2857c8",
       "silhouette_pixels_32": 120,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "用独立分图显示凯尔盖朗、克罗泽、阿姆斯特丹岛与圣保罗岛，以及法属散布群岛的代表性海岸轮廓；分图位置及倍率仅为图标排版，不表示组间距离或比例。此图不纳入南极阿黛利地。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tf.png",
       "foreground_top": "#5284fb",
       "foreground_bottom": "#2b5dd5",
@@ -12517,7 +12611,10 @@
         "#3664d1",
         "#23428b"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tf.png",
+      "previous_scope_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "geographic_scope_reference": "https://taaf.fr/collectivites/presentation/"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ga.png",
@@ -13309,7 +13406,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hm.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedScope/shape-hm.png",
       "name": "Heard Island and McDonald Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -13320,16 +13417,17 @@
         "Heard Island and McDonald Islands map"
       ],
       "region_code": "HM",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "source": "https://www.openstreetmap.org/way/164827841/history",
       "source_collection": "Natural Earth v5.1.2",
       "source_features": [
-        "HMD"
+        "OSM way 164827841 v36",
+        "Natural Earth HMD"
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HM.png",
       "reference_color": "#212d88",
       "silhouette_pixels_32": 117,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "赫德岛取自 Natural Earth 10m（HMD），麦克唐纳主岛取自 OpenStreetMap 海岸线；与澳大利亚南极局地图互校。保留麦克唐纳岛在赫德岛以西的关系，左侧放大分图不表示实际距离或面积。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-hm.png",
       "foreground_top": "#6e7ff9",
       "foreground_bottom": "#3b50f1",
@@ -13349,7 +13447,12 @@
         "#4b5dde",
         "#323d93"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-hm.png",
+      "previous_scope_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "geographic_scope_reference": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/mapping/",
+      "artwork_credit": "© OpenStreetMap contributors (McDonald Island); Natural Earth v5.1.2 (Heard Island).",
+      "license_reference": "https://www.openstreetmap.org/copyright"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Microstates/shape-va.png",
@@ -13841,7 +13944,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-il.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-il.png",
       "name": "Israel · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -13861,7 +13964,7 @@
       "reference_color": "#2965d5",
       "silhouette_pixels_32": 40,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-il.png",
       "foreground_top": "#4485ff",
       "foreground_bottom": "#2760c9",
@@ -13881,7 +13984,17 @@
         "#2f66cd",
         "#2b5fbd"
       ],
-      "gradient_style": "柔和渐变"
+      "gradient_style": "柔和渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-il.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          101,
+          24,
+          189,
+          265
+        ],
+        "uniform_scale": 1.0534
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-it.png",
@@ -16659,7 +16772,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ph.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-ph.png",
       "name": "Philippines · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16681,7 +16794,7 @@
       "reference_color": "#2077c0",
       "silhouette_pixels_32": 34,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ph.png",
       "foreground_top": "#268ee4",
       "foreground_bottom": "#1c68a9",
@@ -16701,7 +16814,17 @@
         "#1d6eb1",
         "#1b65a4"
       ],
-      "gradient_style": "柔和渐变"
+      "gradient_style": "柔和渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ph.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          71,
+          23,
+          213,
+          260
+        ],
+        "uniform_scale": 1.03586
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/CoastAndLakes/shape-pn.png",
@@ -17265,7 +17388,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kn.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-kn.png",
       "name": "Saint Kitts and Nevis · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -17285,7 +17408,7 @@
       "reference_color": "#c70707",
       "silhouette_pixels_32": 58,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-kn.png",
       "foreground_top": "#fe4242",
       "foreground_bottom": "#cc0707",
@@ -17305,7 +17428,17 @@
         "#d72a2a",
         "#bd2525"
       ],
-      "gradient_style": "柔和渐变"
+      "gradient_style": "柔和渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-kn.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          27,
+          27,
+          261,
+          264
+        ],
+        "uniform_scale": 1.03586
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-lc.png",
@@ -18088,7 +18221,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-so.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-so.png",
       "name": "Somalia · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18108,7 +18241,7 @@
       "reference_color": "#1668b7",
       "silhouette_pixels_32": 59,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-so.png",
       "foreground_top": "#1d8bf4",
       "foreground_bottom": "#1667b4",
@@ -18128,7 +18261,17 @@
         "#176cbd",
         "#1564af"
       ],
-      "gradient_style": "柔和渐变"
+      "gradient_style": "柔和渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-so.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          55,
+          24,
+          236,
+          260
+        ],
+        "uniform_scale": 1.03586
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-za.png",
@@ -18516,7 +18659,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-se.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-se.png",
       "name": "Sweden · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18536,7 +18679,7 @@
       "reference_color": "#003e88",
       "silhouette_pixels_32": 57,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 4.4%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-se.png",
       "foreground_top": "#2689fe",
       "foreground_bottom": "#0060d2",
@@ -18556,7 +18699,17 @@
         "#1369cd",
         "#0d4588"
       ],
-      "gradient_style": "分层渐变"
+      "gradient_style": "分层渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-se.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          92,
+          25,
+          199,
+          264
+        ],
+        "uniform_scale": 1.0444
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ch.png",
@@ -18864,7 +19017,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tg.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-tg.png",
       "name": "Togo · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -18884,7 +19037,7 @@
       "reference_color": "#0a6602",
       "silhouette_pixels_32": 58,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 4.5%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tg.png",
       "foreground_top": "#10a003",
       "foreground_bottom": "#0c7602",
@@ -18904,7 +19057,17 @@
         "#0e8803",
         "#0c7502"
       ],
-      "gradient_style": "柔和渐变"
+      "gradient_style": "柔和渐变",
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-tg.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          96,
+          24,
+          189,
+          262
+        ],
+        "uniform_scale": 1.04463
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureDetail/shape-tk.png",
@@ -19215,7 +19378,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-tc.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-tc.png",
       "name": "Turks and Caicos Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -19230,7 +19393,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TC.png",
       "reference_color": "#001e70",
       "island_inset": true,
-      "treatment": "使用 OpenStreetMap 实体海岸线，与特克斯和凯科斯政府的 2020 陆地范围对照。区分凯科斯与大特克、盐礁岛，以两个等比分图保留湾口和岛间水道。未复制需要相同方式共享的官方数据。",
+      "treatment": "使用 OpenStreetMap 实体海岸线，与特克斯和凯科斯政府的 2020 陆地范围对照。区分凯科斯与大特克、盐礁岛，以两个等比分图保留湾口和岛间水道。未复制需要相同方式共享的官方数据。；透明轮廓按小尺寸显示等比放大 8.0%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-tc.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-tc.png",
       "optical_fit": {
@@ -19253,7 +19416,17 @@
       "detail_features": [
         "真实岸线",
         "主岛及代表性近岸离岛"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/919ab168442581d9167d5307b69af7e01ef2428a/IconSet/Qure-Color-Area-Extended/Regional/SurveyedIslands/shape-tc.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          33,
+          33,
+          259,
+          258
+        ],
+        "uniform_scale": 1.08
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Pacific/shape-tv.png",
@@ -19815,7 +19988,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Pacific/shape-wf.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-wf.png",
       "name": "Wallis and Futuna · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -19830,7 +20003,7 @@
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WF.png",
       "reference_color": "#d6111a",
       "island_inset": true,
-      "treatment": "将乌韦阿和周围岛礁作为一组，富图纳与阿洛菲作为另一组；保留潟湖、礁环和真实岛间水道，用正北向分图，不再用两个粗略块面替代三座岛。",
+      "treatment": "将乌韦阿和周围岛礁作为一组，富图纳与阿洛菲作为另一组；保留潟湖、礁环和真实岛间水道，用正北向分图，不再用两个粗略块面替代三座岛。；透明轮廓按小尺寸显示等比放大 4.0%，各岛与内湖一起缩放，保留配色和安全留白。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-wf.png",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-wf.png",
       "optical_fit": {
@@ -19854,7 +20027,17 @@
         "陆地和礁盘分层",
         "真实潟湖",
         "地理分图不同尺比"
-      ]
+      ],
+      "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1d35bda1a6e67045325c7c1e60bbdf0377df60a8/IconSet/Qure-Color-Area-Extended/Regional/Pacific/shape-wf.png",
+      "small_icon_optical_fit": {
+        "visible_bounds": [
+          39,
+          24,
+          248,
+          261
+        ],
+        "uniform_scale": 1.04046
+      }
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-eh.png",
