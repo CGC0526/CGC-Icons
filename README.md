@@ -56,6 +56,8 @@
 
 **图标出处：** [应用图标](IconSet/Qure-Color-Apps/Sources.json) · [地区旗帜](IconSet/Qure-Color-Area-Extended/README.md) · [稳定链接图标](Stable/Provenance.json)
 
+**地理数据署名：** [环礁地图来源](IconSet/Qure-Color-Area-Extended/Regional/QureDetail/ATTRIBUTION.md)。
+
 ## 免责声明
 
 1. **独立项目与商标。** CGC-Icons 是独立维护的图标项目，与所列应用、品牌及客户端的开发者或运营方无隶属、合作或背书关系。品牌名称与标识用于识别对应产品；本项目的 MIT 许可不授予商标权，也不改变依法适用的国旗等标志使用规则。
