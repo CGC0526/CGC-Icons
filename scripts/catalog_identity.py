@@ -17,6 +17,10 @@ APP = "IconSet/Qure-Color-Apps/Sources.json"
 POLICY = "catalog-policy.json"
 STABLE = "Stable/Index.json"
 FLAGS = "Flags.json"
+FLAG_PREFIX = "https://raw.githubusercontent.com/CGC0526/CGC-Icons/"
+FLAG_ROOT = "IconSet/Qure-Color-Area-Extended/"
+FLAG_REGISTRY = "regional_assets_by_id"
+FLAG_RULE = re.compile(r"flag-[a-z0-9]+(?:-[a-z0-9]+)*")
 RULE = re.compile(r"app-[a-z0-9]+(?:-[a-z0-9]+)*")
 PIN = re.compile(r"[a-f0-9]{40}")
 KNOWN_VARIANT_SUFFIX = re.compile(r"(?:-FamilyFit|-LibraryFit|-Optical|-StoreCGC|-CGC-Detail)$", re.I)
@@ -49,11 +53,76 @@ def by_id(rows):
     return out
 
 
-def flag_id(row):
+def legacy_flag_id(row):
+    """Reconstruct the published ID only when reading a pre-registry baseline."""
     stem = PurePosixPath(unquote(urlsplit(row["url"]).path)).stem.lower()
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", stem):
         raise ValueError(f"Unusable fixed flag ID: {row['name']!r}")
     return "flag-" + stem
+
+
+def regional_asset(row):
+    # Ignore the pinned revision, but require the correct repository and PNG path.
+    url = urlsplit(row["url"])
+    prefix, separator, tail = row["url"].removeprefix(FLAG_PREFIX).partition("/")
+    path = unquote(tail)
+    if (not separator or not PIN.fullmatch(prefix) or url.query or url.fragment
+            or not path.startswith(FLAG_ROOT) or not path.endswith(".png")
+            or any(part in {"", ".", ".."} for part in path.split("/"))
+            or any(c in path for c in ("\\", "\x00"))):
+        raise ValueError(f"{row['name']!r}: expected a fixed regional PNG URL")
+    return path.removeprefix(FLAG_ROOT)
+
+
+def regional_ids(rows, policy):
+    """Resolve all active regional entries from explicit, committed ID bindings."""
+    registry = policy.get(FLAG_REGISTRY)
+    if not isinstance(registry, dict):
+        raise ValueError(f"Missing {FLAG_REGISTRY} in {POLICY}")
+    bindings = {}
+    for identity, path in registry.items():
+        if not isinstance(identity, str) or len(identity) > 120 or not FLAG_RULE.fullmatch(identity):
+            raise ValueError(f"Invalid permanent regional ID: {identity!r}")
+        if path is None:
+            continue  # Approved retirement; reserve the ID permanently.
+        if not isinstance(path, str) or path in bindings:
+            raise ValueError(f"Invalid or duplicate regional asset binding: {path!r}")
+        bindings[path] = identity
+
+    indexed = {}
+    for row in rows:
+        path = regional_asset(row)
+        if path in indexed:
+            raise ValueError(f"Duplicate regional catalog path: {path!r}")
+        if path not in bindings:
+            raise ValueError(f"Regional PNG not registered: {path!r}; keep the existing ID when replacing it")
+        indexed[path] = bindings[path]
+    if bindings.keys() - indexed.keys():
+        raise ValueError(f"Stale regional asset binding: {sorted(bindings.keys() - indexed.keys())[0]!r}")
+    return indexed
+
+
+def check_regional_transition(old_rows, old_policy, rows, policy):
+    before = (regional_ids(old_rows, old_policy) if FLAG_REGISTRY in old_policy
+              else {regional_asset(row): legacy_flag_id(row) for row in old_rows})
+    after = regional_ids(rows, policy)
+    previous = old_policy.get(FLAG_REGISTRY, {i: p for p, i in before.items()})
+    registry = policy[FLAG_REGISTRY]
+    for identity, path in previous.items():
+        if identity not in registry:
+            raise ValueError(f"Regional ID disappeared: {identity!r}; do not reassign or delete it")
+        if path is None and registry[identity] is not None:
+            raise ValueError(f"Retired regional ID cannot be reused: {identity!r}")
+    for identity in registry.keys() - previous.keys():
+        if registry[identity] is None:
+            raise ValueError(f"Cannot retire an unknown regional ID: {identity!r}")
+    old_names = {row["name"]: before[regional_asset(row)] for row in old_rows}
+    for row in rows:
+        path = regional_asset(row)
+        identity = after[path]
+        if before.get(path, identity) != identity or old_names.get(row["name"], identity) != identity:
+            raise ValueError(f"Published regional icon must keep its existing ID: {row['name']!r}")
+    # Artwork preflight separately requires explicit approval for delisting.
 
 
 def assign_missing(rows):
@@ -101,9 +170,7 @@ def alias_projection(rows, policy):
 def verify_policy(rows, policy, flags, stable):
     alias_projection(rows, policy)
     active = set(by_id(rows))
-    flag_ids = [flag_id(r) for r in flags]
-    if active & set(flag_ids) or len(flag_ids) != len(set(flag_ids)):
-        raise ValueError("Flag IDs must be unique and separate from app IDs")
+    flag_ids = set(regional_ids(flags, policy).values())
     s = {r["id"] for r in stable}
     m = policy.get("stable_links_by_id")
     if not isinstance(m, dict):
@@ -165,7 +232,7 @@ def bootstrap_stable(rows, flags, stable, bare_dir=None):
         by_blob[r["sha"]].add(r["id"])
     result, proof, trees = {}, {}, {}
     for x in rows + flags:
-        ident = x.get("icon_id") or flag_id(x)
+        ident = x.get("icon_id") or legacy_flag_id(x)
         current = x["url"]
         possible = by_pin[current].copy()
         method = "exact pin"
@@ -205,6 +272,7 @@ def bootstrap(root, bare):
     policy.update(identity_version=1, search_aliases={},
                   search_aliases_by_id={names[x]: v for x, v in old_aliases.items()},
                   vpn_preferred_ids=order, stable_links_by_id=links)
+    policy[FLAG_REGISTRY] = dict(sorted((legacy_flag_id(row), regional_asset(row)) for row in flags))
     verify_policy(rows, policy, flags, stable)
     dump(root / APP, source);dump(root / POLICY, policy)
     print(f"Assigned {n} application/strategy icon IDs; {len(links)} proven Stable relations.")

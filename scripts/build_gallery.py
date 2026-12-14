@@ -11,7 +11,7 @@ import json
 import subprocess
 from pathlib import Path
 
-from catalog_identity import alias_projection, flag_id
+from catalog_identity import alias_projection, regional_asset, regional_ids
 from restore_app_icon import validate_snapshot_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +34,9 @@ def optional_strings(value):
 
 
 def snapshot():
+    policy = load("policy")
+    flags = load("flags")["icons"]
+    flag_ids = regional_ids(flags, policy)
     meta = load("metadata")["icons"]
     by_url = {row["url"]: row for row in meta}
     by_name = {row["name"]: row for row in meta}
@@ -41,7 +44,7 @@ def snapshot():
     collections = {}
     for key in ("apps", "vpn", "flags"):
         entries = collections[key] = []
-        for row in load(key)["icons"]:
+        for row in (flags if key == "flags" else load(key)["icons"]):
             name, url = row["name"], row["url"]
             if url not in ids:
                 ids[url] = len(urls)
@@ -54,8 +57,10 @@ def snapshot():
                     urls.append([prefix_ids[prefix], filename])
                 else:
                     urls.append(url)
-            record = {"icon_id":flag_id(row)} if key == "flags" else by_name.get(name) or by_url.get(url, {})
-            record = {**record, **row}
+            if key == "flags":
+                record = {**row, "icon_id": flag_ids[regional_asset(row)]}
+            else:
+                record = {**(by_name.get(name) or by_url.get(url, {})), **row}
             app = record.get("app")
             if app in (name, name.split(" · ")[0]):
                 app = None
@@ -74,7 +79,6 @@ def snapshot():
         target = row.get("url")
         if pinned in ids and isinstance(target, str) and target.startswith(REPO + "main/"):
             stable[str(ids[pinned])] = target.removeprefix(REPO + "main/")
-    policy = load("policy")
     stable_ids = {row["id"]: row for row in stable_rows}
     stable_links = {}
     for identity, sid in policy["stable_links_by_id"].items():
