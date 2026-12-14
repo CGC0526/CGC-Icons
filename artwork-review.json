@@ -9164,6 +9164,1833 @@
       "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Oceania_Map.png",
       "reviewed_on": "2026-12-14",
       "note": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。"
+    },
+    "flag:Afghanistan · 地图.png": {
+      "fingerprint": "6da71e1b02d7ddadbcac67a8874ae8ab30a0d2c7df06caaf58879761ba2c5a6d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Aland Islands · 地图.png": {
+      "fingerprint": "22c92124cdc04020d4e63b79701bec794a1b29784ecc7fe6b5721f27772ee9f5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Albania · 地图.png": {
+      "fingerprint": "4af55e916ffc5c9b054251c5e85b271aa4d3cd881d7e67b72c610fb40cc121c8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Algeria · 地图.png": {
+      "fingerprint": "110a8fd0f74b7c25a99f4a803f431a1bf6febae90117d12f31dccb6260080950",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:American Samoa · 地图.png": {
+      "fingerprint": "5ef8a856c542f8d6b9f7b0553e9667b35acae47846b4adec6615ccdac5e62263",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Andorra · 地图.png": {
+      "fingerprint": "519c37837a1541a02b3d907d602acf7ee6fe9daa9a73ecf3ad60b2e1bb3fae6e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Angola · 地图.png": {
+      "fingerprint": "71a34b6c840aee55c3b87543404062481208bc810ead367202d0eeb341ca4f60",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Anguilla · 地图.png": {
+      "fingerprint": "679cf2061e23e88d64eaeaf51da96d5fe07056647ff7d19307cdab4a46b2ef9b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Antarctica · 地图.png": {
+      "fingerprint": "6bff11be6e6b7493901be4bca8b9b33a89bafa80c3e903a323ce1d11f8560932",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Antigua and Barbuda · 地图.png": {
+      "fingerprint": "b09d05640c218e14a003215c45567331ca539dbe08afa28fa1e052f8bf88e03e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Argentina · 地图.png": {
+      "fingerprint": "ccf3efb5b1f785090452f4c984b95351fe6495eb556b829bfc0ee593bc2bd808",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Armenia · 地图.png": {
+      "fingerprint": "bd99ad08904b6b68e8d6493b2898f696b2143ed72af0d77760144162f9feda68",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Aruba · 地图.png": {
+      "fingerprint": "04f6ed7c2089bff0c2ed600cb465ae693c85a5f474cf017011548dbe3d433b98",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Ascension Island · 地图.png": {
+      "fingerprint": "fc91574906ee89e118bbb41341721c886833f438ccfcadc6e412172ee9b25801",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Australia · 地图.png": {
+      "fingerprint": "2427a9290c32aee93f13a03dd6fa7ea1ead309cbe3ec266c3144f37aa50abb70",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Austria · 地图.png": {
+      "fingerprint": "b660f42d3253caa3a829538f127be2cc84cfbd025a2db9896fc28da7e96ac9a0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Azerbaijan · 地图.png": {
+      "fingerprint": "d3bf2d60af84f00b01ce705e684dcaa7d0f36b5dbf874346a1b9018aeb972aa0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Bahamas · 地图.png": {
+      "fingerprint": "faaff83c3d5c28924197fcd29e33835776129db35ea9606d1387a360f1ca3f2e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Bahrain · 地图.png": {
+      "fingerprint": "c5349cebacdd11039424140b39534d566b44c6b7bbcaa893690f352f32d7ff5c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bangladesh · 地图.png": {
+      "fingerprint": "99d8d4c4914e3027749483ad983c58182a96544539d61836587ca735bb1fd14f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Barbados · 地图.png": {
+      "fingerprint": "47014d76f433e5816b31e44390ae18078c57edd67f37f692fa9287be22166a18",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Basque Country · 地图.png": {
+      "fingerprint": "85aac0ed973410cea755a35d5c8595afc1ed7f20946f3f03a370e1f7ad28a543",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_1_states_provinces.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Belarus · 地图.png": {
+      "fingerprint": "99e959ef8265e39633894470034f8398d4b16458c613b1e4aa4e2d2de16a0532",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Belgium · 地图.png": {
+      "fingerprint": "ece55e7fdeecd4f5fb4d0517c9c5a0309cfcbdc426154d64ee1bada7e2cc3441",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Belize · 地图.png": {
+      "fingerprint": "9930905973466d6766fc920ff3117ec776a6dbb08cc8391dcf5702391a79279a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Benin · 地图.png": {
+      "fingerprint": "377217599118997853e2f53e676ffb07e08c26276845f3d74fa03fe8b6ab0774",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bermuda · 地图.png": {
+      "fingerprint": "c70782022b0667be8bfce902009c5f04ab27d023d136e3f8e67cee95db80a208",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bhutan · 地图.png": {
+      "fingerprint": "d17b6cb650190849b535a67a332adf874f08d9a8771a57eae1ee2e199e6f3145",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bolivia · 地图.png": {
+      "fingerprint": "56c22a263263bd37df27344c8b2a4b74a179b01742e5606d45c36d922631cc91",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bonaire Sint Eustatius and Saba · 地图.png": {
+      "fingerprint": "2487207d79a444f715896a8442f616226bb9f97fa0d9d744998626a78f6b4b42",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Bosnia and Herzegovina · 地图.png": {
+      "fingerprint": "66b7602a4239df225e06c00adae2d9676065fc7ca9d108e56312517cc657ee62",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Botswana · 地图.png": {
+      "fingerprint": "6bbc1178919899dec22d126acbce4d725abd51e3ad09b34e7bcf476116ab0fab",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bouvet Island · 地图.png": {
+      "fingerprint": "8b5251163116c20a5c28a9ee92bdf53e52ec400f6dfff3728ff6e080ad113bdf",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Brazil · 地图.png": {
+      "fingerprint": "287efa3e5591b86aab61a255e12e36b80df1924f2a1215382c5ef2b986c2eebc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:British Indian Ocean Territory · 地图.png": {
+      "fingerprint": "ef73848ff96f6e4e534ff0046d6db5905b8ab8f5adec3338a318f49b8d9cd03c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Brunei Darussalam · 地图.png": {
+      "fingerprint": "cffbd4fdf56237476cf74c92dbaa2e0c2c47d8a78c7428399fb3dec140384212",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Bulgaria · 地图.png": {
+      "fingerprint": "87efbe020a90faeb492a00b6c804ac16d9171de208ec777a732767f70b080eef",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Burkina Faso · 地图.png": {
+      "fingerprint": "4237fa1c1426c976bb621e2845313c002206f7cb841c621fdf365361ebe57e12",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Burundi · 地图.png": {
+      "fingerprint": "1597428ca05494c2e37820c4a377af0f621ffd1572880f58d1525588e554c922",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Cabo Verde · 地图.png": {
+      "fingerprint": "61831368c7c150596d409d1eee450ada7c33251aeba584058a54f740e82fcb27",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Cambodia · 地图.png": {
+      "fingerprint": "9cad2aec932119aefc06f82401f6231cfe93550de2145acfb0b48cb5c1d03b51",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Cameroon · 地图.png": {
+      "fingerprint": "6a6904af769ad782eec2426df95693530ff68d64ce8e6ed71b0eeed21f3f7ea0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Canada · 地图.png": {
+      "fingerprint": "fe2df05d97a2180f26fe1a6110081cc2806e9935f7be865a799ee71e7de4cf51",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Canary Islands · 地图.png": {
+      "fingerprint": "e9b98dabd3f39954dd33ab4d756e55442f0a70a64a10644e86e103fd9afb9a2f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Catalonia · 地图.png": {
+      "fingerprint": "de988ae3797b4957af56ebc5069f8c80922983da07eb5ab07b47092e4d71f902",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_1_states_provinces.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Cayman Islands · 地图.png": {
+      "fingerprint": "1f73adec60f929ce354e1528e671c39a54e2ed040456d63ba2b1a554e33b760c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Central African Republic · 地图.png": {
+      "fingerprint": "db3aef69fb5ff20dc63b8c2c1ad0172d4ef9af05458e006bf52c07b8f388bf5c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Chad · 地图.png": {
+      "fingerprint": "971eab40f2e03e19e05359442f8f3f27a3a853610597010f5bdc165102a92951",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Chile · 地图.png": {
+      "fingerprint": "4c8cf02e53741e1924fc6fd5f5a5912e4dcb590c3a4399753a2f31eb1fff02b7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:China · 地图.png": {
+      "fingerprint": "ebcb1f72ee3338acc44c46bc4b221e452708d979c9e69bb62ef511ee67422798",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Christmas Island · 地图.png": {
+      "fingerprint": "b6f84a83d54fd2446bda8ae2d90ce0db08f6afbf18bb49ddbaff169faa2eb196",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Clipperton Island · 地图.png": {
+      "fingerprint": "64d67fa67d6c4ea61bd866dac22ff4cd503a1e147cd51e1a895c7dc721c5b17b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Cocos Keeling Islands · 地图.png": {
+      "fingerprint": "b80a957452ec05f089087b758ca2b806aa2c977d858afff2cb6e3a559f3bac4d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Colombia · 地图.png": {
+      "fingerprint": "17426923cd046559ef924201bb4766c3ccae98b8650e2d0f5bc30691ca9b22d2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Comoros · 地图.png": {
+      "fingerprint": "ce8c80b112bccb271f3e823afb8a6d27ffd3fe73a1d167cc946285c8dd6f3e67",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Cook Islands · 地图.png": {
+      "fingerprint": "3aac91544abe706983fdc6f598af07f6eb60a623221f9688084694a9cd6af8b7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Costa Rica · 地图.png": {
+      "fingerprint": "6b7ad77762c9a99f42ded22bf47bedc5efeae0223c076a2bb4f64b0e66d72e90",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Cote d Ivoire · 地图.png": {
+      "fingerprint": "ce0684fb591f47ac92591bf49cf92b9c74a2c9604526aa52dec2c61083944277",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Croatia · 地图.png": {
+      "fingerprint": "dc934b2561774dbcb75708bb97c8d019e62e13decab224e56ff87fc6708f230b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Cuba · 地图.png": {
+      "fingerprint": "b8d59dedb5e2751240f2c86d6438718ead8c92088e771d722bbeba36d23146b1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Curacao · 地图.png": {
+      "fingerprint": "8543722603351e80eefaa6585d854b138a54861d17824808fc10fb4013c564e2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Cyprus · 地图.png": {
+      "fingerprint": "552a3cdfd9cdb2870b0ec8cf6602d9536cb856e1b1ba49597f734e84cc7aebbc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Czech Republic · 地图.png": {
+      "fingerprint": "673801fbe8858dbeebba1ef9c1297d0fabcbd71d60dca2120853f3a1487d2804",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Democratic Republic of the Congo · 地图.png": {
+      "fingerprint": "5958f39fd17e4345ea110629f39fa7b1ded26400ab4c4627a7870a80053d2f39",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Denmark · 地图.png": {
+      "fingerprint": "bdc1ee99117c8993b10fa7698947185316fba9be4e3a9de403bfead45669a176",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Diego Garcia · 地图.png": {
+      "fingerprint": "f6165cc05ed86626c9fe9cff71430c6dec7be592ef5467d9ca3c8630e94cecde",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Djibouti · 地图.png": {
+      "fingerprint": "83a4552955d8b33f208661bb071f6d34db674b52a32218f9f4bee237ec88a0b9",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Dominica · 地图.png": {
+      "fingerprint": "8c269a5b8310f4a401ec16d77739989acb8b5171fc14ca04326e6814390311c1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Dominican Republic · 地图.png": {
+      "fingerprint": "7f1c600b28889ee5f84e7301e19d18c1909241e5e97e74eab4aaf9352f97ef6f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Ecuador · 地图.png": {
+      "fingerprint": "844b9e26883bc5e489fcd7e40c50a562a2214946ab347ac6178e0d4d0f50b0af",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Egypt · 地图.png": {
+      "fingerprint": "3233c5ee8e9bc98d61c9388663658950892bc88294fc0f9e7b38d86594ba941b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:El Salvador · 地图.png": {
+      "fingerprint": "4b63b1b7756ec5b9d9d6a1c36c5bd26b93116bfe9b8769f35754808f47f8ba9c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:England · 地图.png": {
+      "fingerprint": "031dcb19b2fcb7b7663e7d4f46e17a8bf1ac2b992470e776dbb73c30319eadb1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Equatorial Guinea · 地图.png": {
+      "fingerprint": "a68434383faec7c16880d241c90588ab57aa00aecf2ed720b4310c376bf4596f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Eritrea · 地图.png": {
+      "fingerprint": "5392d07b58b8ad39875b6353ec3d8a6e16bd2e7030abcda347c592bd5e4bbc98",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Estonia · 地图.png": {
+      "fingerprint": "dbd14014de61468bf7c2dff90c380a879c24b64b20fc3e01690d4c63b8f7ee01",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Eswatini · 地图.png": {
+      "fingerprint": "4c48a0af43b071f827826d64fe8fbcf11aa94d0b373520f77270f5db87511e28",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Ethiopia · 地图.png": {
+      "fingerprint": "3ef14bd9ba689924f179af21c15e931660c9ac9ebb2a10b563339dfe667b0ff2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Falkland Islands · 地图.png": {
+      "fingerprint": "2000325843067e0db5a899d23a75e11892c2726e8fdad8bb855c6a727803976f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Faroe Islands · 地图.png": {
+      "fingerprint": "769177e7984f2576b17d6ca74a0c313a81f1d79fc3d5eee5e647d84f263a08e3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Federated States of Micronesia · 地图.png": {
+      "fingerprint": "9f04193c44a1a18a94da3729f87f8c1a3b6ce573d149df60e9a579cfc9b642d3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Fiji · 地图.png": {
+      "fingerprint": "f99daa2fb046f431bc225cd632a8f273537e7d7455ba46067edbb8baa3525d8a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Finland · 地图.png": {
+      "fingerprint": "28648e0fd5e5fc306b1948ead957f9503f7e72a615b16f2fa69b36bcd168c6c0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:France · 地图.png": {
+      "fingerprint": "0a7062d1875bc7ae6ff68135b0e2b1bc0dec0146a593098c784e0ff05f00b868",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:French Guiana · 地图.png": {
+      "fingerprint": "990c6de2e8a94a1d0054d21edfef05f74179044a22810572c0a10679eb4328c8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:French Polynesia · 地图.png": {
+      "fingerprint": "721559b49a31f37fa14de70078be9efec87bb4b9dbbe3e522f4982608574b50a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:French Southern Territories · 地图.png": {
+      "fingerprint": "cad03c3386a6298ef8a27e7a20fa02b75a65f755e7ff820fd9b45ef6e67429cf",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Gabon · 地图.png": {
+      "fingerprint": "76b417452a078e1fb20f1ab23f4e4e96f7a4ed506b48c1e814b5da85749bc0f3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Galicia · 地图.png": {
+      "fingerprint": "c90f1cb09b9618061b38a7414a876f490f288adb3d0be10de46d4b30fd8807f7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_1_states_provinces.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Gambia · 地图.png": {
+      "fingerprint": "62bc2d614f28ed39afc8524512100c0ff4743b03816987d1a17d4657f98a7df5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Georgia · 地图.png": {
+      "fingerprint": "a090966b9a21e12cddb468822aeb99153cda5f83454088bf5ed5ff3fcb31a2cd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Germany · 地图.png": {
+      "fingerprint": "7ac1bcdafa3492cbc4c83441032722bedaef92a1a8dfbea4e014f4315ee96312",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Ghana · 地图.png": {
+      "fingerprint": "712f20b941761c83ad4ec7e174710b7e99ca7b8cad1486fe6e3272b9c11af26f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Gibraltar · 地图.png": {
+      "fingerprint": "58d52e4d5d2de316fc32b19df61268435383f285d112a618b1165b5b5d7c19fd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Greece · 地图.png": {
+      "fingerprint": "584864a8da398c2bc4c7fade7ba32e27cb02772cde849d37c1f3e06d6c70d61e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Greenland · 地图.png": {
+      "fingerprint": "65e58a305cf50cb83a8363ceb435fb2fc8942328ce034ac5102d0e0f92efc201",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Grenada · 地图.png": {
+      "fingerprint": "0198b0ecfe5406cc70085fdb5cae83a736cff6ad17bd51c694cd9cac8757e5ee",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guadeloupe · 地图.png": {
+      "fingerprint": "25d3599b3bb1914dd07337e2af85b29329f85507b767fc3a285e1c6c7586d5cc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guam · 地图.png": {
+      "fingerprint": "dc4c50ba1c3ff3710138473f6aff3e61008e82d82145f755091a2994c88a0724",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guatemala · 地图.png": {
+      "fingerprint": "6ab9e95fceb92848ffa7042b5f51c10a8b648d79dbf07882aa9674dc78b6b340",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guernsey · 地图.png": {
+      "fingerprint": "6e6abed3460827457bfb9e5ac603e82cdda4584d8fe8b58e8f2f01360c31e159",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guinea · 地图.png": {
+      "fingerprint": "c1b241e7279dcd148a09edce0be23bb6b3db2f01487279b5e52e2e677b94fe11",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guinea Bissau · 地图.png": {
+      "fingerprint": "dcf592cd9123c58f04210fc00217b3706708a464511cd07b861cdbb88d1b180d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Guyana · 地图.png": {
+      "fingerprint": "4d914c3fa89d41ca2e52d5176d4aae51bad99d8f64c42b9b87d4ea2cf482f3af",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Haiti · 地图.png": {
+      "fingerprint": "df5a40c85fd8aaebd0d3aa489908bb1dbedf43d0a1bd3b7ce0767b1979457e61",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Heard Island and McDonald Islands · 地图.png": {
+      "fingerprint": "34f25d4ce83335ec764991841116f5d1046ff832684ed009b4ab50428b83281f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Holy See · 地图.png": {
+      "fingerprint": "e4c95de3b9e1f783c1a472588a7a873dc3f5f79e13968c0a6ffc7a000b3727bf",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Honduras · 地图.png": {
+      "fingerprint": "a57bcb6149a84789e9121dc10e3e1758aaacac808331dafc199e8ab48b859802",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Hong Kong · 地图.png": {
+      "fingerprint": "70986f2f89bd86418ebdd35324fd40545dc38547c2e7dfc83a53acecd161505b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Hungary · 地图.png": {
+      "fingerprint": "d63096c835a3cd42b4883ebc58eeaf4fd9b28b2dec10cbcea10076dfe667e325",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Iceland · 地图.png": {
+      "fingerprint": "fdd3ac2e62002e8040ce464d0dea745383f55d6043ffd9ceac2743bb4e1a095f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:India · 地图.png": {
+      "fingerprint": "10d3f3d98bf73d3d5ed78a475f724b1e2fec87ade15fe5b4126e35c20b0ee62c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Indonesia · 地图.png": {
+      "fingerprint": "4f1bc41b917ada16c4ca8ff03c7cfd0ef0d07328ccb2d3905890a666f9a784b4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Iran · 地图.png": {
+      "fingerprint": "8076605fef3d967a02ecfd7a9be036770018d707866bb824bfc7743a7cd8284a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Iraq · 地图.png": {
+      "fingerprint": "34053094f077f048cea75bf5581ac8791761b7f97e56eb97344c45bf1e50db85",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Ireland · 地图.png": {
+      "fingerprint": "dad346391cbad88b74eb0ad988ae97f84f82560dbeaf4615ec06b000ee66afa2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Isle of Man · 地图.png": {
+      "fingerprint": "4d9281dce10a521095017c89af2eb633431403865fd7b1011daec873fc0cadb3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Israel · 地图.png": {
+      "fingerprint": "03c5451de0421c50785f739ce7feeb781e2f2fc65c6fc37ccd6dd18b01c5d28f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Italy · 地图.png": {
+      "fingerprint": "b2dd4762c889d6d4002ed48d10016750cebd7eca79a9e938939470c3256eba1e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Jamaica · 地图.png": {
+      "fingerprint": "69bb35d7053585785042a5ac6f50ffc8acc28ef14065aa398314ad8c37359316",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Japan · 地图.png": {
+      "fingerprint": "04e06a9c33045241dd55facc9321b9056c48730db31f47167aba509ba6adf57f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Jersey · 地图.png": {
+      "fingerprint": "3fdb98a286708fd277487ca2b7f123fd1c8cf7b79bb5fc1c0c6a30f353f948f2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Jordan · 地图.png": {
+      "fingerprint": "cb2df52b34221a7d8bb4f479beef32846743f257bb0f7d35653e65ea2f9b3aec",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Kazakhstan · 地图.png": {
+      "fingerprint": "b4f73ae8796b1e490135705970a0f4a3523f2ce094f2197f883ef2c8df55b591",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Kenya · 地图.png": {
+      "fingerprint": "9f0e334a0bcf7870fbda2d14e14c36f7edd0ea3d156a68baf87f228b5de88a7c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Kiribati · 地图.png": {
+      "fingerprint": "531d6ac5d516a31e51c9ca0e72f27ceab553202aa7f281396b67f852958c86bd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Korea · 地图.png": {
+      "fingerprint": "dfa3befc14683a2b7f93233f02610c1f319cd9289dc7c26c52e49493cbc146fa",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Kosovo · 地图.png": {
+      "fingerprint": "ed4d8d4acd27c4b1a2eacb4914fc401ae9cd745d1683649412679af03c983681",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Kuwait · 地图.png": {
+      "fingerprint": "2af072594756ac905d8155baf2d1acac4465351fbe4e973a7e04e5bb240adea4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Kyrgyzstan · 地图.png": {
+      "fingerprint": "14da7fbb122f37be6613993fe383f21a6173726ce3511047fea2bc09b2d6e38e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Laos · 地图.png": {
+      "fingerprint": "636b582a090c6dc2c72a0f3723f3d7e380edc66d84bb791363471b6233bc6703",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Latvia · 地图.png": {
+      "fingerprint": "65e2aa5d7a1cafc890c5c62f0713ef7ac152c609483241fdd90a0ae45b248c99",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Lebanon · 地图.png": {
+      "fingerprint": "600d9a0bff96c24f3d7b362f3f0932dd9f19bb32a740e647f316549c6cdaf06b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Lesotho · 地图.png": {
+      "fingerprint": "6137c3af3210cd9cfcd1c81826d52f4f5aa045dfd215210ba8f1cf311304f575",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Liberia · 地图.png": {
+      "fingerprint": "84d9e8cc628a4a11b7ee1073e9e5ac5801a7979a6da7b6899de4b546f64c4078",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Libya · 地图.png": {
+      "fingerprint": "8efdd3e5e10db8f910008d4e14c7b16ee2c683fbad3e840185ba448859b7df88",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Liechtenstein · 地图.png": {
+      "fingerprint": "2db5e57d74b761ff0a8354118bbaf59051087b01ddf5aefdc1cf543c973fc6b7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Lithuania · 地图.png": {
+      "fingerprint": "e27dbbdbdc59c93e5a2fba6c7448184fa5f9ca4c5230b91a71b6a3ee2f2ae0f5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Luxembourg · 地图.png": {
+      "fingerprint": "24110c654dead00759e23e929c3358d01b61412edf37303c6a2a6a93d7cf76b9",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Macao · 地图.png": {
+      "fingerprint": "03f59fdccc3e13ab4737dc99ea65f7920d61cc798f6534d65860cd7487889430",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Madagascar · 地图.png": {
+      "fingerprint": "3a9b219e36fe5451c37d09d7c31568016450dcf2d0977cf76553e0945a213e7c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Malawi · 地图.png": {
+      "fingerprint": "1702d11c854e53e84a055208bdb2c9b98c796b9c8ea267f55d38a83eb88d158a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Malaysia · 地图.png": {
+      "fingerprint": "49c000cf49eebcc560539e00e13a7b0bfafcb52dc59e531cf795adda7faedb25",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Maldives · 地图.png": {
+      "fingerprint": "56486585ff132e5375d999ee146a95de50f636db38b9eef4299a0f41e39b8cab",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Mali · 地图.png": {
+      "fingerprint": "c443118239d7139f94d4eac00973e409a035415fdac5eb258aeda64d2b45752b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Malta · 地图.png": {
+      "fingerprint": "7ee766abf2ef4ce94afa582020a71f5a0055a375de13c77199982ea097b50705",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Martinique · 地图.png": {
+      "fingerprint": "8ff919b6f6a59b2ede6f66f7ac3eca32fabbafaf73516028c1f3e8b537865a64",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Mauritania · 地图.png": {
+      "fingerprint": "76688e78157f2c47f9ac054b3a0516d4a375b9c50c9944bd0f67ef993ad4293a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Mauritius · 地图.png": {
+      "fingerprint": "f9f4088c1aa5c6569fd16588e09bfad9c1a312655dc90d9f29e38e4d8a8a7ba8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Mayotte · 地图.png": {
+      "fingerprint": "e11ca606459bf094d9cae016ce7ffa97b4a2429eb0a73bd85ab9e7597c88289f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Mexico · 地图.png": {
+      "fingerprint": "743b92fffc48e7115d98317d0c30045bab2ae0a1af0c4d8d4ef027ce19a131f6",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Moldova · 地图.png": {
+      "fingerprint": "963396555424c1a5be2742c077111a85b7de41477db6a0a1eb73d61bfb7beec0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Monaco · 地图.png": {
+      "fingerprint": "036fd5c11b9b71fc75833fb820eff50a5a5bba36318528192ca4ef7b1977f76f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Mongolia · 地图.png": {
+      "fingerprint": "c60f2dc9c9530fdba1d06ff9b747d9ec320f64f5ec7c240f875d13e2e8f89360",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Montenegro · 地图.png": {
+      "fingerprint": "6536ac2b62aebd29d6344e387cf55e7a1b7de9c4d80a3ad9bd0dc2cdede84781",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Montserrat · 地图.png": {
+      "fingerprint": "2b3413c665c9809178b77c8e6aea4dbe3c4801c9064686c3c5e1d03b976ec396",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Morocco · 地图.png": {
+      "fingerprint": "6d18f4797e6cb2d2bc10ff9f35f1777d4244ab374022c3dc74125947bc255c3e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Mozambique · 地图.png": {
+      "fingerprint": "70e20369afcb3bfa63c5f23aebd579bb02f1a0a24e7263aa3270fe7002a95c26",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Myanmar · 地图.png": {
+      "fingerprint": "31b80c6df798ff03f21586117d4a557b0669644ba2fccce6f2b2067ad0532398",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Namibia · 地图.png": {
+      "fingerprint": "80b3be3943a667e5b489933718438bb523276d6440b16237bb7be3f6b6c1ce26",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Nauru · 地图.png": {
+      "fingerprint": "623769daba3e8c519ecc470024e6949cc8e306c779b86b65be00f5c0e86a0dbc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Nepal · 地图.png": {
+      "fingerprint": "889e5a1e7957dd880450e30635c01af4dcd1985a2738236f59c7bc9796067009",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Netherlands · 地图.png": {
+      "fingerprint": "d9cfb3c9605e9b4e9f740e02e310342871654a7c15cb8b8f7c5582fe58f05c5b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:New Caledonia · 地图.png": {
+      "fingerprint": "16d691473701c04e2f7bc52a6d839e49f14ebb588b2a223daa2cd43b565da761",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:New Zealand · 地图.png": {
+      "fingerprint": "99786f8bdf376998aba569b401fd30225659b3db56c1f6cd4b48a5e7b388868d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Nicaragua · 地图.png": {
+      "fingerprint": "29b059977630eb7bf7169d11c495ac15ee7dbe056bcb879f268492c8e3a4b607",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Niger · 地图.png": {
+      "fingerprint": "67055beafe95f7c9325e8d79f82e644f798bc53b449b3eebc5adca5250627b43",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Nigeria · 地图.png": {
+      "fingerprint": "c148ab559ac1fa28a072eed1c15d160d2059d2de1a52350fae8da3cdf71bab36",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Niue · 地图.png": {
+      "fingerprint": "0ca45e9a3f035bdf9eb835bef568712865b32dec3ade4ae6691b98ebbcea9422",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Norfolk Island · 地图.png": {
+      "fingerprint": "2c250ce9a1632ed713fedcded94c845517bddac702be0b8e06cfc71b6c6cd9d6",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:North Korea · 地图.png": {
+      "fingerprint": "34600840c703746963972257b16e02d13133d517dba76e0500f978f63d22f330",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:North Macedonia · 地图.png": {
+      "fingerprint": "e0557f0e7d054c8ef0958a7ed423b0f9c69e9e07b8874242b409ce63ebfb7dcf",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Northern Ireland · 地图.png": {
+      "fingerprint": "7e8cd578080c19e9c61dceec1eac4d8464a54dfb49cf5eabc68c5edbe91faf94",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Northern Mariana Islands · 地图.png": {
+      "fingerprint": "e7fc74ca23e6363da9aaef417a012cb4a29dc2603947d15cfd9e5e4a286422b8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Norway · 地图.png": {
+      "fingerprint": "5c961b514803bffbea5596a00352f78e379c1aa7ba594c093f73429f524fa230",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Oman · 地图.png": {
+      "fingerprint": "22f2358faf95c6e7093783f6a807eb39cbe30732adb3236651239ae6c703211b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Pakistan · 地图.png": {
+      "fingerprint": "4a12e2d6385801d3796eefd252e9506f248fd0a46dcd365f1ff6bcfde5401d39",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Palau · 地图.png": {
+      "fingerprint": "27c1e1f1c66155dec83759262a3e9a3b368690c1d252782f332aaba2d676a0e5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Panama · 地图.png": {
+      "fingerprint": "efe489848051425fa764ee22e9895131cd9f863891cea4754863116bb5ba0569",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Papua New Guinea · 地图.png": {
+      "fingerprint": "9856d8e477dcc8e6dfe8ec496844c300c191b5426701059b59feccfaab055f29",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Paraguay · 地图.png": {
+      "fingerprint": "559b04a74d2e1c5645cb1cf9b9ddba3d669c47fb03854d2cf18cbfd339691fb3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Peru · 地图.png": {
+      "fingerprint": "44d44ddf6991160f8b91524684aa0aed475ccf53bea8be3c3bf5ae33efe8c2c1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Philippines · 地图.png": {
+      "fingerprint": "eca58fd0237e8bd5a32b55b3365beed828175ee38740b64c78242e7594e46e54",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Pitcairn · 地图.png": {
+      "fingerprint": "b89f7ea4b29bbb0eb48bc3f86547e2390d7f34e2107d01b909ef11ad9f98c8e4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Poland · 地图.png": {
+      "fingerprint": "bf0e27e93c55e52eb71f0ef57b77e3158d6807c161f374f24d652dc977e4e37f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Portugal · 地图.png": {
+      "fingerprint": "8976470f1f3983d98876a470a5f17c31a8c7f35c175b824dea509ecd83e50b2f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Puerto Rico · 地图.png": {
+      "fingerprint": "36c078d6fc3d866a84132aeef0474ae4e649d330e8e1316b814b650a4c66d08a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Qatar · 地图.png": {
+      "fingerprint": "edd9258c0dca3f16320d3317261b6f9f666271c330e41f116dcc78e6a8a0b79b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Republic of the Congo · 地图.png": {
+      "fingerprint": "b7335e53c8ecba1f9fb5a14c4f356f79371e6dd53915193ee992b2ec4056b879",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Reunion · 地图.png": {
+      "fingerprint": "be16dfded7564ca1d61b8339fb0212f2b3535607b1086e437e6bd35379ed27ae",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Romania · 地图.png": {
+      "fingerprint": "c762e99defadd84fca41085a0d81a980d4bf3319519208173d7397cdcff01acf",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Russia · 地图.png": {
+      "fingerprint": "ae20f9bf6d46528551c03f2b8f56a52e8f9a9f106b0520a139731311ad3a349d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Rwanda · 地图.png": {
+      "fingerprint": "e9faeaa573bcdabe0044abf3f4227bee5dd02d199cccf7016f6002e0ab5db46b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Barthelemy · 地图.png": {
+      "fingerprint": "d2a563485c84d340871cc14ac540bb6fb1349be7b6d09bca59d0392fc0028e9a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Helena · 地图.png": {
+      "fingerprint": "45a337f19249f92d72bc28ea074494940e825bf8e256f54767d62599912c28ad",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Helena Ascension and Tristan da Cunha · 地图.png": {
+      "fingerprint": "2e122a88db9a1c08e8afbe6e137b2cfc47353c1e8bf0d346f5538f9f59e84dd0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Saint Kitts and Nevis · 地图.png": {
+      "fingerprint": "8fa9d84e08363f2638838ed66a75ccc8dfa0af8cf0da6693ce5297d64450e5d0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Lucia · 地图.png": {
+      "fingerprint": "860402d2145b68d22e4cff8048c3f5356636969e2f4dd91ba80a74b73998ace0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Martin · 地图.png": {
+      "fingerprint": "3a1a0e6702b7cbdf243bb7e2d3c26afd071f86eec67f4569015389efc74476e3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Pierre and Miquelon · 地图.png": {
+      "fingerprint": "d902edcb7f539ab0d9899bf5bc89d4bc7c60219e13ac9f2982eca7aee0a1e6c2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Saint Vincent and the Grenadines · 地图.png": {
+      "fingerprint": "a79fae4ccf96fa23e1a08fe0937a99daa8bbd201f91c893404ee7ec96cbef4e6",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Samoa · 地图.png": {
+      "fingerprint": "7aa7e90624b11a0b478f87191a78124d158cbb8f44019c6872e92e0be57f44fd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:San Marino · 地图.png": {
+      "fingerprint": "cb823b9073b7ee41ecee053e6986cffc285c8d85e38265cef5601894fb0f991d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Sao Tome and Principe · 地图.png": {
+      "fingerprint": "9ad0fd5e49276aa61aff1933d7711f1b17bb6f063510abe981d86973f09c5fe3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Saudi Arabia · 地图.png": {
+      "fingerprint": "77a1bf1994542f0f5bc109fab66ba58c48970202d122c2919dae141afe1ded20",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Scotland · 地图.png": {
+      "fingerprint": "f6b0b6f29c593665a569afe2147624a15c2836bd92fb66169bfd39b019a8bf17",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Senegal · 地图.png": {
+      "fingerprint": "915e300bfd00ccc1c668f5f6ad63666898b2c5d3a3384d280d5a44b49092e719",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Serbia · 地图.png": {
+      "fingerprint": "d47774ab0b37ef08f80118192cdbc0715bf509cd1eee735746ebcc4e6c7a9ee3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Seychelles · 地图.png": {
+      "fingerprint": "8d83b00cd6750cc0a22b572c6c556e73878492fc4e9acff255f69ee8d563aeef",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Sierra Leone · 地图.png": {
+      "fingerprint": "9cfa04ad8d862f45be75a9e5e46b2232cb89b603331e7f3703818dd54610ac2e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Singapore · 地图.png": {
+      "fingerprint": "87000b32d18e46f4f24a739ca00ecea6bea74f3bd4a73d1431b73aadb3d15ccd",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Sint Maarten · 地图.png": {
+      "fingerprint": "4c4126f3623734ded1bdeae9fcd4b5954925e36bac11cf32c98ec078bac40995",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Slovakia · 地图.png": {
+      "fingerprint": "2e3f0197f07f3543fe22b1622e8c6ad5a0bf33fcc799da71f64a6a5ffa4efc32",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Slovenia · 地图.png": {
+      "fingerprint": "b80cbb571dc43e222e98c3ee9b1fc82aa57e0836fb8592e14a61fdb2593106e7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Solomon Islands · 地图.png": {
+      "fingerprint": "972a552b3f37f7290ad96ea0eeb8baeb15c5b45f58cb505a35b659e8df5c4364",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Somalia · 地图.png": {
+      "fingerprint": "eb9c5b7532973d896f53658b1c40fd376fb0ea1755280396d8aec30f034c4e19",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:South Africa · 地图.png": {
+      "fingerprint": "e6bd06216a52894a30002e01cd6baa4a82f0b19c35d93b457bc4214e547259b6",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:South Georgia and the South Sandwich Islands · 地图.png": {
+      "fingerprint": "a1a2d2f5a592085b8112f51260b388341b9cb7741f83609b18c79623c3126682",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:South Sudan · 地图.png": {
+      "fingerprint": "28bab6242c540fd5a3be3129381f75f0bef13fc0050c3d689d079d1630b829d3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Spain · 地图.png": {
+      "fingerprint": "562ae4ebd6678bfb8289bd435053ce51750971383910764c130e6687807853fc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Sri Lanka · 地图.png": {
+      "fingerprint": "77737a41e17a187ec597c4e7706a2e937f0015b436e8674ff5a77168905fff03",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:State of Palestine · 地图.png": {
+      "fingerprint": "e96139b31d4c49a6a547adff6b6bee0d17b8b8e82535d5d6d0abe2bc3a5048ff",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Sudan · 地图.png": {
+      "fingerprint": "cc73ab6b1a770714843094e63a817466e9c9fdb36e2f244a6dae178eb35a06aa",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Suriname · 地图.png": {
+      "fingerprint": "39e052c5a1da1bd22b1587c991a5f786c02e8d53fefb6e0d9c9098c5316350f3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Svalbard and Jan Mayen · 地图.png": {
+      "fingerprint": "375cf95e99128be339e30519243c0e71d2178593617a3ae4511748ab1dca8a0d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Sweden · 地图.png": {
+      "fingerprint": "a6ac56d3d7b51d0b0180eb8ba3684e51b2bd969d202863747454dc6cc059d939",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Switzerland · 地图.png": {
+      "fingerprint": "b2ba63c6666c891a39afcab388e036da7adc70bdf03bbb8aafb518e482187c94",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Syria · 地图.png": {
+      "fingerprint": "f23a1049dbbca27dcecd9dda645c0e6cb05d65a1029d081517ff2cbbed684ade",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Taiwan · 地图.png": {
+      "fingerprint": "5b751a23595ce6bc852d104f1dccbba7a9ede40d1df9734865be9d566756ac17",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Tajikistan · 地图.png": {
+      "fingerprint": "a49987a9e9fdaa0527f64fa886bfbcd852cc572e8a04c5c7e370c6f251b6c4fe",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Tanzania · 地图.png": {
+      "fingerprint": "430396e2695d83c24d759429bbbf5267e63e456fc0adab1962a0fc7adbeaecce",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Thailand · 地图.png": {
+      "fingerprint": "1b7f12505782df99025174389abd523c09f25ce338e01121f8540b2aa7afb928",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Timor Leste · 地图.png": {
+      "fingerprint": "1e9dd197f0e74b3cbd41fec0ba8cf57a6a23b847d8ccc77c354214052881dbe3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Togo · 地图.png": {
+      "fingerprint": "34d42cf31d287b080eb96837b2db4714a43c159b23013045673759eff4d7e24a",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Tokelau · 地图.png": {
+      "fingerprint": "dbf1310a74152f4cf86d321716fac7f5afab136e0c2805dc05b71ed0d72a281d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Tonga · 地图.png": {
+      "fingerprint": "e8bd943c0bbc70c2bf2224480c8034e98f974371975b82939acd85b31d4ead96",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Trinidad and Tobago · 地图.png": {
+      "fingerprint": "be090c1d361e3ba6a012acd0aaad2e6adfcfe98207abbc53821cd3246783ad75",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Tristan da Cunha · 地图.png": {
+      "fingerprint": "b966b53c79bfd9df05e1510cf8f01e72426a9f6e371d249f74e1092324aa5960",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Tunisia · 地图.png": {
+      "fingerprint": "e33f608b14942e72320f7aef899d7d470d3f376b2111097af301031b143193d0",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Turkey · 地图.png": {
+      "fingerprint": "87cb27779f64f8e818e1a91db89bf551e3832688a13f869ba5684504ad42c628",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Turkmenistan · 地图.png": {
+      "fingerprint": "f00f60ace9aa53c1192c76f2e7f9dbe5a0af7ac7ced8c459d8822e1465c34707",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Turks and Caicos Islands · 地图.png": {
+      "fingerprint": "3d03de4fea9320b4d3afe4c547da9d3b240e9530b14fbe99c0a0103a332c1fa1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Tuvalu · 地图.png": {
+      "fingerprint": "9c3ed76120bfecb3aed2e5b5bef64e08ac10f62eadd1d44b473fb84057dd7c8e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Uganda · 地图.png": {
+      "fingerprint": "a72652aad6a87425fea608e09f8e24496f5083cb427eb2583de3dbbf3d986252",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Ukraine · 地图.png": {
+      "fingerprint": "75d97e5fe7b55b4622327fc0d8c0a96dc2408c26449655d4adbc4dc2c53636e1",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:United Arab Emirates · 地图.png": {
+      "fingerprint": "413dfe04acc81ffb3b5a8377cc3a58d877499269100de0f2bb3fea30d024cf4d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:United Kingdom · 地图.png": {
+      "fingerprint": "dd04275628558e8c970541148f88cb09e3be5ca4caff54614f643ee4a5e92be8",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:United States · 地图.png": {
+      "fingerprint": "b0751930791ce93639054459d02d1df5f9d1266bee8cca24b71ade41bc6f07fc",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。阿拉斯加和夏威夷以独立小图保留，非比例尺拼合。"
+    },
+    "flag:Uruguay · 地图.png": {
+      "fingerprint": "d45daeb5d1bfd11f304fddbd1ec4131d41d5b1301a6965a3b3841183f495ad16",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Uzbekistan · 地图.png": {
+      "fingerprint": "b8beac04d91ea798a3adc412aa8a6a72d6573abf0a2d90260e4bc0e772aaadf4",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Vanuatu · 地图.png": {
+      "fingerprint": "33e83dce3709709cea94deb36b136e73c9ac65e12d246b0fc4e4291cd428d214",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Venezuela · 地图.png": {
+      "fingerprint": "ace2ff8307c3245b0dc4a35a542b7e4338e6bd878595fef42db2b9fe44e4dd93",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Vietnam · 地图.png": {
+      "fingerprint": "f574957bc1ed8c50b19a1c9782dba79f4b4a7460b946f3ef3f6a84dc7433837b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Virgin Islands British · 地图.png": {
+      "fingerprint": "071af049f9917656b6204c92344e03089900ac4864fa1cd9c53809f126a8bb60",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Virgin Islands U S · 地图.png": {
+      "fingerprint": "1c67fc21882df0f41cf06056534079a6e2e186f8a836e19e7a4a3f62ddded69c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Wales · 地图.png": {
+      "fingerprint": "8eae83a56442230fa304d182e6e3e644f4c78a420adc1e32a337ce80d50ddfa7",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_subunits.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Wallis and Futuna · 地图.png": {
+      "fingerprint": "618b14a4c3326d972e1e1d8aae319206db827abc5e8c224b0345acc92e5d436f",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。"
+    },
+    "flag:Western Sahara · 地图.png": {
+      "fingerprint": "6430139ac68f23b8179bd23fd2b639d1b77267ca1fb53b32c93b833672038bac",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Yemen · 地图.png": {
+      "fingerprint": "f49feb1561c63dd5496fad97d1a1c8f2779e94d079e404851008a9476ca73f26",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。"
+    },
+    "flag:Zambia · 地图.png": {
+      "fingerprint": "6422554419218cf2f75da75c563ce2f9da842e1c00c368409f147d7ef282160d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
+    },
+    "flag:Zimbabwe · 地图.png": {
+      "fingerprint": "42827735634da957d93c636fd9e19d5504a77ef2329bb7cf976aa029742fc373",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "reviewed_on": "2026-12-14",
+      "note": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。"
     }
   },
   "removals": {
