@@ -1,0 +1,3040 @@
+{
+  "version": 1,
+  "review_count": 270,
+  "regions": {
+    "AF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AF.png",
+      "flag_primary_sample": "#209026",
+      "previous_visible_colors": [
+        "#317f36",
+        "#318036"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AX": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AX.png",
+      "flag_primary_sample": "#0869c7",
+      "previous_visible_colors": [
+        "#2060a0",
+        "#2060a0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AL.png",
+      "flag_primary_sample": "#d60808",
+      "previous_visible_colors": [
+        "#af2020",
+        "#af2020"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DZ.png",
+      "flag_primary_sample": "#00783f",
+      "previous_visible_colors": [
+        "#1f8052",
+        "#1f7f51"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AS.png",
+      "flag_primary_sample": "#3240a1",
+      "previous_visible_colors": [
+        "#4a56a7",
+        "#4752a0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AD.png",
+      "flag_primary_sample": "#3657c8",
+      "previous_visible_colors": [
+        "#4d69c8",
+        "#4d69c8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AO.png",
+      "flag_primary_sample": "#f62929",
+      "previous_visible_colors": [
+        "#af3131",
+        "#c83939"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AI.png",
+      "flag_primary_sample": "#021e77",
+      "previous_visible_colors": [
+        "#1d306f",
+        "#1d306f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AQ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AQ.png",
+      "flag_primary_sample": "#1f76d8",
+      "previous_visible_colors": [
+        "#3271b8",
+        "#3271b8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AG.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#cf2f39",
+        "#af2731"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AR.png",
+      "flag_primary_sample": "#4980b7",
+      "previous_visible_colors": [
+        "#3790f4",
+        "#416080"
+      ],
+      "reason": "取旗帜浅天蓝，用更清晰的同系蓝统一两款。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-ar.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-ar.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ar.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-ar.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ar.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ar.png"
+        }
+      ],
+      "matched_plate_top": "#2675a7"
+    },
+    "AM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AM.png",
+      "flag_primary_sample": "#cf8800",
+      "previous_visible_colors": [
+        "#906616",
+        "#795612"
+      ],
+      "reason": "保留三色旗的杏橙代表色，提纯偏棕的旧色。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-am.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-am.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-am.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-am.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-am.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-am.png"
+        }
+      ],
+      "matched_plate_top": "#a75c12"
+    },
+    "AW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AW.png",
+      "flag_primary_sample": "#1091d6",
+      "previous_visible_colors": [
+        "#2479a7",
+        "#1f688f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SH-AC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-AC.png",
+      "flag_primary_sample": "#19267f",
+      "previous_visible_colors": [
+        "#2e3676",
+        "#2e3677"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ASEAN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ASEAN.png",
+      "flag_primary_sample": "#1e60c8",
+      "previous_visible_colors": [
+        "#2f5ea7"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AU.png",
+      "flag_primary_sample": "#2049b7",
+      "previous_visible_colors": [
+        "#0f37a0",
+        "#32509f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AT.png",
+      "flag_primary_sample": "#ce1629",
+      "previous_visible_colors": [
+        "#a82a36",
+        "#a82a36"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AZ.png",
+      "flag_primary_sample": "#04b0e0",
+      "previous_visible_colors": [
+        "#197a96",
+        "#16677f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BS.png",
+      "flag_primary_sample": "#0480a6",
+      "previous_visible_colors": [
+        "#207a96",
+        "#207a96"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BH.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#cf2f39",
+        "#af2731"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BD.png",
+      "flag_primary_sample": "#008966",
+      "previous_visible_colors": [
+        "#1c8067",
+        "#1c8067"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BB": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BB.png",
+      "flag_primary_sample": "#07308f",
+      "previous_visible_colors": [
+        "#264898",
+        "#264897"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ES-PV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES-PV.png",
+      "flag_primary_sample": "#e93620",
+      "previous_visible_colors": [
+        "#a7382b",
+        "#a03529"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BY.png",
+      "flag_primary_sample": "#e22025",
+      "previous_visible_colors": [
+        "#af2e32",
+        "#c83539"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BE.png",
+      "flag_primary_sample": "#e0b707",
+      "previous_visible_colors": [
+        "#695913",
+        "#695913"
+      ],
+      "reason": "黑黄红中的金黄作识别色，避免偏橄榄。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-be.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-be.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-be.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-be.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-be.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-be.png"
+        }
+      ],
+      "matched_plate_top": "#936707"
+    },
+    "BZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BZ.png",
+      "flag_primary_sample": "#0151af",
+      "previous_visible_colors": [
+        "#1b5291",
+        "#1c5598"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BJ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BJ.png",
+      "flag_primary_sample": "#3e9719",
+      "previous_visible_colors": [
+        "#366721",
+        "#366721"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BM.png",
+      "flag_primary_sample": "#ce1121",
+      "previous_visible_colors": [
+        "#a82631",
+        "#cf2f3c"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BT.png",
+      "flag_primary_sample": "#f7d00e",
+      "previous_visible_colors": [
+        "#6f6016",
+        "#806f19"
+      ],
+      "reason": "主色从暗黄绿校到旗面的橙金色。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-bt.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-bt.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bt.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-bt.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-bt.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bt.png"
+        }
+      ],
+      "matched_plate_top": "#aa570f"
+    },
+    "BO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BO.png",
+      "flag_primary_sample": "#f13e27",
+      "previous_visible_colors": [
+        "#a0392d",
+        "#a0392d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BQ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BQ.png",
+      "flag_primary_sample": "#cf1920",
+      "previous_visible_colors": [
+        "#af2d32",
+        "#af2d32"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BA.png",
+      "flag_primary_sample": "#26328f",
+      "previous_visible_colors": [
+        "#3f4a98",
+        "#404a98"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BW.png",
+      "flag_primary_sample": "#07a8de",
+      "previous_visible_colors": [
+        "#1c7898",
+        "#186681"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BV.png",
+      "flag_primary_sample": "#ef2828",
+      "previous_visible_colors": [
+        "#a83030",
+        "#a83030"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BR.png",
+      "flag_primary_sample": "#109f4f",
+      "previous_visible_colors": [
+        "#119d51",
+        "#1d693f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IO.png",
+      "flag_primary_sample": "#101e7e",
+      "previous_visible_colors": [
+        "#2d3887",
+        "#283177"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BN.png",
+      "flag_primary_sample": "#d1ae02",
+      "previous_visible_colors": [
+        "#806f15",
+        "#806f15"
+      ],
+      "reason": "黄色旗底，调整为适合白字的暖金。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-bn.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-bn.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-bn.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-bn.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-bn.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bn.png"
+        }
+      ],
+      "matched_plate_top": "#986808"
+    },
+    "BG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BG.png",
+      "flag_primary_sample": "#0e9070",
+      "previous_visible_colors": [
+        "#1e6857",
+        "#1e6857"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BF.png",
+      "flag_primary_sample": "#388f17",
+      "previous_visible_colors": [
+        "#42802a",
+        "#42802a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BI.png",
+      "flag_primary_sample": "#cf101f",
+      "previous_visible_colors": [
+        "#cf2e3a",
+        "#af2732"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CV.png",
+      "flag_primary_sample": "#1f3fa8",
+      "previous_visible_colors": [
+        "#30478f",
+        "#314790"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KH.png",
+      "flag_primary_sample": "#3066d8",
+      "previous_visible_colors": [
+        "#426ec7",
+        "#385da8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CM.png",
+      "flag_primary_sample": "#d7a705",
+      "previous_visible_colors": [
+        "#6f5914",
+        "#806717"
+      ],
+      "reason": "取旗面中央红色，保留红色与黄色原有区别。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-cm.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-cm.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cm.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-cm.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cm.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cm.png"
+        }
+      ],
+      "matched_plate_top": "#a93436"
+    },
+    "CA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CA.png",
+      "flag_primary_sample": "#b80000",
+      "previous_visible_colors": [
+        "#c00707",
+        "#b81f1f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IC.png",
+      "flag_primary_sample": "#0477c8",
+      "previous_visible_colors": [
+        "#1f6fa7",
+        "#1f6fa8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ES-CT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES-CT.png",
+      "flag_primary_sample": "#ddb807",
+      "previous_visible_colors": [
+        "#806e17",
+        "#806e18"
+      ],
+      "reason": "取金黄旗地，保留与西班牙红底款的识别区别。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-es-ct.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-es-ct.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-es-ct.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-es-ct.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-es-ct.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-es-ct.png"
+        }
+      ],
+      "matched_plate_top": "#9d6908"
+    },
+    "KY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KY.png",
+      "flag_primary_sample": "#0d196e",
+      "previous_visible_colors": [
+        "#263070",
+        "#283376"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CF.png",
+      "flag_primary_sample": "#d1c105",
+      "previous_visible_colors": [
+        "#777116",
+        "#777016"
+      ],
+      "reason": "取旗面横带的蓝色，不把黄、绿混成橄榄。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-cf.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-cf.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cf.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-cf.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cf.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cf.png"
+        }
+      ],
+      "matched_plate_top": "#23599e"
+    },
+    "CEFTA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CEFTA.png",
+      "flag_primary_sample": "#0a419f",
+      "previous_visible_colors": [
+        "#214788"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TD.png",
+      "flag_primary_sample": "#e7b806",
+      "previous_visible_colors": [
+        "#866e16",
+        "#7f6915"
+      ],
+      "reason": "选旗面较深的蓝，保留与罗马尼亚蓝底的深浅差。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-td.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-td.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-td.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-td.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-td.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-td.png"
+        }
+      ],
+      "matched_plate_top": "#263d78"
+    },
+    "CL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CL.png",
+      "flag_primary_sample": "#ce1906",
+      "previous_visible_colors": [
+        "#cf3625",
+        "#af2e20"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CN.png",
+      "flag_primary_sample": "#c00707",
+      "previous_visible_colors": [
+        "#c00707",
+        "#9f1f1f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CX": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CX.png",
+      "flag_primary_sample": "#11369f",
+      "previous_visible_colors": [
+        "#263f88",
+        "#263f88"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CP": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CP.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#af262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CC.png",
+      "flag_primary_sample": "#056806",
+      "previous_visible_colors": [
+        "#257725",
+        "#226f22"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CO.png",
+      "flag_primary_sample": "#f1d711",
+      "previous_visible_colors": [
+        "#685e16",
+        "#685f17"
+      ],
+      "reason": "保留占半面的黄色，以暖金显示，不偏橄榄。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-co.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-co.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-co.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-co.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-co.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-co.png"
+        }
+      ],
+      "matched_plate_top": "#9b6a04"
+    },
+    "KM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KM.png",
+      "flag_primary_sample": "#179641",
+      "previous_visible_colors": [
+        "#287f46",
+        "#257741"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CK.png",
+      "flag_primary_sample": "#0d196e",
+      "previous_visible_colors": [
+        "#263070",
+        "#232c68"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CR.png",
+      "flag_primary_sample": "#e01616",
+      "previous_visible_colors": [
+        "#af2828",
+        "#af2828"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CI.png",
+      "flag_primary_sample": "#0f9751",
+      "previous_visible_colors": [
+        "#258051",
+        "#258051"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "HR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HR.png",
+      "flag_primary_sample": "#fa2d2d",
+      "previous_visible_colors": [
+        "#a83030",
+        "#af3232"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CU.png",
+      "flag_primary_sample": "#022e89",
+      "previous_visible_colors": [
+        "#224691",
+        "#214590"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CW.png",
+      "flag_primary_sample": "#022980",
+      "previous_visible_colors": [
+        "#1d3877",
+        "#214087"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CY.png",
+      "flag_primary_sample": "#d78500",
+      "previous_visible_colors": [
+        "#966516",
+        "#7f5512"
+      ],
+      "reason": "白旗面取岛形铜橙作为可识别辅色。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-cy.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-cy.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cy.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-cy.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cy.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cy.png"
+        }
+      ],
+      "matched_plate_top": "#9d5428"
+    },
+    "CZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CZ.png",
+      "flag_primary_sample": "#ce0a0e",
+      "previous_visible_colors": [
+        "#c8282a",
+        "#c8282a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CD.png",
+      "flag_primary_sample": "#0d58a8",
+      "previous_visible_colors": [
+        "#23588f",
+        "#22588f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DK.png",
+      "flag_primary_sample": "#ce1629",
+      "previous_visible_colors": [
+        "#a82a36",
+        "#c83141"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DG.png",
+      "flag_primary_sample": "#101e7e",
+      "previous_visible_colors": [
+        "#2d3888",
+        "#283178"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DJ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DJ.png",
+      "flag_primary_sample": "#1e8e21",
+      "previous_visible_colors": [
+        "#2f8032",
+        "#2f8032"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DM.png",
+      "flag_primary_sample": "#107008",
+      "previous_visible_colors": [
+        "#2e7f27",
+        "#286f22"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DO.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#cf2f39",
+        "#af2731"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "EAC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EAC.png",
+      "flag_primary_sample": "#0d5faf",
+      "previous_visible_colors": [
+        "#2a6eb0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "EC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EC.png",
+      "flag_primary_sample": "#f8e015",
+      "previous_visible_colors": [
+        "#675e17",
+        "#675f17"
+      ],
+      "reason": "保留占半面的旗帜黄，改为不偏绿的暖金。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-ec.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-ec.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ec.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-ec.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ec.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ec.png"
+        }
+      ],
+      "matched_plate_top": "#9b6a04"
+    },
+    "EG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EG.png",
+      "flag_primary_sample": "#af0b0b",
+      "previous_visible_colors": [
+        "#c00707",
+        "#b02929"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SV.png",
+      "flag_primary_sample": "#2567d1",
+      "previous_visible_colors": [
+        "#3a6ec0",
+        "#3a6ec0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GB-ENG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-ENG.png",
+      "flag_primary_sample": "#dd1f2a",
+      "previous_visible_colors": [
+        "#a82d35",
+        "#c8363f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GQ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GQ.png",
+      "flag_primary_sample": "#d21508",
+      "previous_visible_colors": [
+        "#af2a20",
+        "#af2a20"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ER": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ER.png",
+      "flag_primary_sample": "#d11e36",
+      "previous_visible_colors": [
+        "#c8374a",
+        "#a82e3f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "EE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EE.png",
+      "flag_primary_sample": "#1881de",
+      "previous_visible_colors": [
+        "#2b75b7",
+        "#2b76b8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SZ.png",
+      "flag_primary_sample": "#17419f",
+      "previous_visible_colors": [
+        "#2a4788",
+        "#2a4787"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ET": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ET.png",
+      "flag_primary_sample": "#d8190d",
+      "previous_visible_colors": [
+        "#a82921",
+        "#a72921"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "EU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EU.png",
+      "flag_primary_sample": "#1060b7",
+      "previous_visible_colors": [
+        "#1672d7"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "FK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FK.png",
+      "flag_primary_sample": "#021e77",
+      "previous_visible_colors": [
+        "#1d306f",
+        "#1d306f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "FO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FO.png",
+      "flag_primary_sample": "#df1d1e",
+      "previous_visible_colors": [
+        "#ce3536",
+        "#af2d2e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "FM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FM.png",
+      "flag_primary_sample": "#3d70af",
+      "previous_visible_colors": [
+        "#3f6087",
+        "#3f6088"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "FJ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FJ.png",
+      "flag_primary_sample": "#2e7eb9",
+      "previous_visible_colors": [
+        "#315f80",
+        "#315f80"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "FI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FI.png",
+      "flag_primary_sample": "#0080c1",
+      "previous_visible_colors": [
+        "#00a7df",
+        "#1c79a9"
+      ],
+      "reason": "取白底蓝十字，缩写和地图统一为更接近旗面的蓝。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-fi.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-fi.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-fi.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-fi.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-fi.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fi.png"
+        }
+      ],
+      "matched_plate_top": "#17658d"
+    },
+    "FR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FR.png",
+      "flag_primary_sample": "#1060b7",
+      "previous_visible_colors": [
+        "#1672d7",
+        "#2d70b8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GF.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#af262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PF.png",
+      "flag_primary_sample": "#f6412a",
+      "previous_visible_colors": [
+        "#9f3a2e",
+        "#c04537"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TF.png",
+      "flag_primary_sample": "#2857c8",
+      "previous_visible_colors": [
+        "#4269c7",
+        "#4269c8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GA.png",
+      "flag_primary_sample": "#51ae2a",
+      "previous_visible_colors": [
+        "#396828",
+        "#396828"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ES-GA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES-GA.png",
+      "flag_primary_sample": "#069fd8",
+      "previous_visible_colors": [
+        "#17627f",
+        "#186887"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GM.png",
+      "flag_primary_sample": "#f62929",
+      "previous_visible_colors": [
+        "#af3131",
+        "#b03232"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GE.png",
+      "flag_primary_sample": "#e61919",
+      "previous_visible_colors": [
+        "#af2929",
+        "#af2929"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "DE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DE.png",
+      "flag_primary_sample": "#df314e",
+      "previous_visible_colors": [
+        "#c98700",
+        "#785e1a"
+      ],
+      "reason": "保留三色旗的金色，缩写与地图使用同一暖金底。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-de.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-de.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-de.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-de.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-de.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-de.png"
+        }
+      ],
+      "matched_plate_top": "#986815"
+    },
+    "GH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GH.png",
+      "flag_primary_sample": "#015e30",
+      "previous_visible_colors": [
+        "#216f48",
+        "#216f48"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GI.png",
+      "flag_primary_sample": "#ce090f",
+      "previous_visible_colors": [
+        "#a82024",
+        "#af2226"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GR.png",
+      "flag_primary_sample": "#106fcf",
+      "previous_visible_colors": [
+        "#2770b8",
+        "#21619f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GL.png",
+      "flag_primary_sample": "#d01730",
+      "previous_visible_colors": [
+        "#c83146",
+        "#c83146"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GD.png",
+      "flag_primary_sample": "#ee323f",
+      "previous_visible_colors": [
+        "#a8363e",
+        "#bf3e46"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GP": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GP.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#b0262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GU.png",
+      "flag_primary_sample": "#3067cf",
+      "previous_visible_colors": [
+        "#426ebf",
+        "#426fbf"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GT.png",
+      "flag_primary_sample": "#1160a7",
+      "previous_visible_colors": [
+        "#275f90",
+        "#275f90"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GG.png",
+      "flag_primary_sample": "#e52838",
+      "previous_visible_colors": [
+        "#a7323a",
+        "#b83740"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GN.png",
+      "flag_primary_sample": "#d7c809",
+      "previous_visible_colors": [
+        "#777118",
+        "#787118"
+      ],
+      "reason": "三色旗选首列红色，与邻近同色系旗帜拉开。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-gn.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-gn.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-gn.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-gn.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-gn.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-gn.png"
+        }
+      ],
+      "matched_plate_top": "#ae363c"
+    },
+    "GW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GW.png",
+      "flag_primary_sample": "#08803f",
+      "previous_visible_colors": [
+        "#1d683f",
+        "#1d683f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GY.png",
+      "flag_primary_sample": "#287706",
+      "previous_visible_colors": [
+        "#376f1f",
+        "#386f1f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "HT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HT.png",
+      "flag_primary_sample": "#2e56c8",
+      "previous_visible_colors": [
+        "#4668c7",
+        "#4668c8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "HM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HM.png",
+      "flag_primary_sample": "#212d88",
+      "previous_visible_colors": [
+        "#313978",
+        "#313977"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VA.png",
+      "flag_primary_sample": "#efcf0d",
+      "previous_visible_colors": [
+        "#7f7119",
+        "#807119"
+      ],
+      "reason": "白黄旗面选黄色，暖金代替黄绿底。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-va.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-va.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-va.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-va.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-va.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-va.png"
+        }
+      ],
+      "matched_plate_top": "#986808"
+    },
+    "HN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HN.png",
+      "flag_primary_sample": "#05b7de",
+      "previous_visible_colors": [
+        "#19798f",
+        "#156678"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "HK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HK.png",
+      "flag_primary_sample": "#c00707",
+      "previous_visible_colors": [
+        "#c00707",
+        "#c02626"
+      ],
+      "reason": "保留用户截图的红底参考款。",
+      "edited": []
+    },
+    "HU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HU.png",
+      "flag_primary_sample": "#ed5120",
+      "previous_visible_colors": [
+        "#b8502f",
+        "#b8502f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IS.png",
+      "flag_primary_sample": "#063e97",
+      "previous_visible_colors": [
+        "#1f4787",
+        "#1f4787"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IN.png",
+      "flag_primary_sample": "#e99727",
+      "previous_visible_colors": [
+        "#f29f27",
+        "#96692a"
+      ],
+      "reason": "选旗面上部的藏红花橙，统一两款，白图不被亮底吞没。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-in.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-in.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-in.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-in.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-in.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-in.png"
+        }
+      ],
+      "matched_plate_top": "#aa5509"
+    },
+    "ID": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ID.png",
+      "flag_primary_sample": "#f22e37",
+      "previous_visible_colors": [
+        "#c83d41",
+        "#c73d41"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IR.png",
+      "flag_primary_sample": "#d00707",
+      "previous_visible_colors": [
+        "#d02626",
+        "#d02626"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IQ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IQ.png",
+      "flag_primary_sample": "#e82d3a",
+      "previous_visible_colors": [
+        "#c73d46",
+        "#c73d46"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IE.png",
+      "flag_primary_sample": "#0d904f",
+      "previous_visible_colors": [
+        "#206f48",
+        "#206f48"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IM.png",
+      "flag_primary_sample": "#df1919",
+      "previous_visible_colors": [
+        "#af2a2a",
+        "#b02a2a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IL.png",
+      "flag_primary_sample": "#2965d5",
+      "previous_visible_colors": [
+        "#355da7",
+        "#355ea7"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "IT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IT.png",
+      "flag_primary_sample": "#098847",
+      "previous_visible_colors": [
+        "#1f6f46",
+        "#1f6f46"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "JM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JM.png",
+      "flag_primary_sample": "#e0af04",
+      "previous_visible_colors": [
+        "#876e16",
+        "#876e16"
+      ],
+      "reason": "使用圣安德鲁十字两侧的绿色，替换偏橄榄金的旧底。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-jm.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-jm.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-jm.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-jm.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-jm.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-jm.png"
+        }
+      ],
+      "matched_plate_top": "#287648"
+    },
+    "JP": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JP.png",
+      "flag_primary_sample": "#e01f1f",
+      "previous_visible_colors": [
+        "#c00707",
+        "#af2e2e"
+      ],
+      "reason": "保留用户截图的红底参考款。",
+      "edited": []
+    },
+    "JE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JE.png",
+      "flag_primary_sample": "#e8303f",
+      "previous_visible_colors": [
+        "#c73f4a",
+        "#c73f4a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "JO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JO.png",
+      "flag_primary_sample": "#e61919",
+      "previous_visible_colors": [
+        "#b02929",
+        "#b02929"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KZ.png",
+      "flag_primary_sample": "#0078af",
+      "previous_visible_colors": [
+        "#1d77a0",
+        "#1d76a0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KE.png",
+      "flag_primary_sample": "#cf1010",
+      "previous_visible_colors": [
+        "#cf2e2e",
+        "#af2727"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KI.png",
+      "flag_primary_sample": "#f03f26",
+      "previous_visible_colors": [
+        "#a0392d",
+        "#a0392d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KR.png",
+      "flag_primary_sample": "#e02121",
+      "previous_visible_colors": [
+        "#c00707",
+        "#af3030"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "XK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/XK.png",
+      "flag_primary_sample": "#103d98",
+      "previous_visible_colors": [
+        "#274687",
+        "#274687"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KW.png",
+      "flag_primary_sample": "#d91826",
+      "previous_visible_colors": [
+        "#d0333e",
+        "#d0333e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KG.png",
+      "flag_primary_sample": "#d60808",
+      "previous_visible_colors": [
+        "#af2020",
+        "#af2020"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#cf2f39",
+        "#af2731"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LV.png",
+      "flag_primary_sample": "#a80509",
+      "previous_visible_colors": [
+        "#8f1f21",
+        "#8f1f21"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ARAB": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ARAB.png",
+      "flag_primary_sample": "#007840",
+      "previous_visible_colors": [
+        "#1e7e52"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LB": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LB.png",
+      "flag_primary_sample": "#f73136",
+      "previous_visible_colors": [
+        "#c83e41",
+        "#b03739"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LS.png",
+      "flag_primary_sample": "#3761d7",
+      "previous_visible_colors": [
+        "#3d5aa7",
+        "#3d5aa7"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LR.png",
+      "flag_primary_sample": "#d50707",
+      "previous_visible_colors": [
+        "#b02020",
+        "#b02020"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LY.png",
+      "flag_primary_sample": "#000540",
+      "previous_visible_colors": [
+        "#1a1f48",
+        "#1a1f48"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LI.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#af2731",
+        "#c82d37"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LT.png",
+      "flag_primary_sample": "#c10607",
+      "previous_visible_colors": [
+        "#a01e1f",
+        "#9f1e1f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LU.png",
+      "flag_primary_sample": "#f63640",
+      "previous_visible_colors": [
+        "#c84147",
+        "#c84147"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MO.png",
+      "flag_primary_sample": "#1db08f",
+      "previous_visible_colors": [
+        "#1db08f",
+        "#206858"
+      ],
+      "reason": "统一为旗面绿青色，而不是地图偏暗、缩写偏亮的两种色调。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-mo.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-mo.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mo.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-mo.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-mo.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mo.png"
+        }
+      ],
+      "matched_plate_top": "#187d6b"
+    },
+    "MG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MG.png",
+      "flag_primary_sample": "#f03827",
+      "previous_visible_colors": [
+        "#a0362d",
+        "#a7382f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MW.png",
+      "flag_primary_sample": "#e62718",
+      "previous_visible_colors": [
+        "#a83126",
+        "#a83126"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MY.png",
+      "flag_primary_sample": "#e08181",
+      "previous_visible_colors": [
+        "#c00707",
+        "#986060"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MV.png",
+      "flag_primary_sample": "#d1182e",
+      "previous_visible_colors": [
+        "#d03447",
+        "#d03447"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ML": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ML.png",
+      "flag_primary_sample": "#d7a705",
+      "previous_visible_colors": [
+        "#6f5914",
+        "#806717"
+      ],
+      "reason": "取三色旗首列绿，与旗面主色及同组变体协调。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-ml.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-ml.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ml.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-ml.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ml.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ml.png"
+        }
+      ],
+      "matched_plate_top": "#287747"
+    },
+    "MT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MT.png",
+      "flag_primary_sample": "#e9303f",
+      "previous_visible_colors": [
+        "#c73f4a",
+        "#c83f4a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MH.png",
+      "flag_primary_sample": "#1f4faf",
+      "previous_visible_colors": [
+        "#3961b0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MQ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MQ.png",
+      "flag_primary_sample": "#13a05e",
+      "previous_visible_colors": [
+        "#1f6846",
+        "#1f6846"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MR.png",
+      "flag_primary_sample": "#006f38",
+      "previous_visible_colors": [
+        "#1a6841",
+        "#1a6741"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MU.png",
+      "flag_primary_sample": "#1f3a9e",
+      "previous_visible_colors": [
+        "#3a52a7",
+        "#384fa0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "YT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/YT.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#b0262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MX": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MX.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#cf2f39",
+        "#a7252e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MD.png",
+      "flag_primary_sample": "#1046a8",
+      "previous_visible_colors": [
+        "#264a8e",
+        "#284f98"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MC.png",
+      "flag_primary_sample": "#e92936",
+      "previous_visible_colors": [
+        "#a83238",
+        "#cf3d46"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MN.png",
+      "flag_primary_sample": "#f23540",
+      "previous_visible_colors": [
+        "#c74048",
+        "#c74048"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ME": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ME.png",
+      "flag_primary_sample": "#c60809",
+      "previous_visible_colors": [
+        "#c72728",
+        "#c82728"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MS.png",
+      "flag_primary_sample": "#021e77",
+      "previous_visible_colors": [
+        "#1d306f",
+        "#21377f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MA.png",
+      "flag_primary_sample": "#d00f10",
+      "previous_visible_colors": [
+        "#d02d2e",
+        "#b02627"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MZ.png",
+      "flag_primary_sample": "#cf9801",
+      "previous_visible_colors": [
+        "#8e6d16",
+        "#876815"
+      ],
+      "reason": "取旗面上方绿色，不把黄黑边界误作主色。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-mz.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-mz.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-mz.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-mz.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-mz.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-mz.png"
+        }
+      ],
+      "matched_plate_top": "#247645"
+    },
+    "MM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MM.png",
+      "flag_primary_sample": "#d61621",
+      "previous_visible_colors": [
+        "#b02a32",
+        "#af2a32"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NA.png",
+      "flag_primary_sample": "#e71f1f",
+      "previous_visible_colors": [
+        "#b02e2e",
+        "#b02d2d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NR.png",
+      "flag_primary_sample": "#0d40a7",
+      "previous_visible_colors": [
+        "#23488f",
+        "#2b57ae"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NP": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NP.png",
+      "flag_primary_sample": "#c90606",
+      "previous_visible_colors": [
+        "#a81f1f",
+        "#c82525"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NL.png",
+      "flag_primary_sample": "#06388f",
+      "previous_visible_colors": [
+        "#254f98",
+        "#1f427f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NC.png",
+      "flag_primary_sample": "#117fd8",
+      "previous_visible_colors": [
+        "#206197",
+        "#2671af"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NZ.png",
+      "flag_primary_sample": "#1f46b0",
+      "previous_visible_colors": [
+        "#3959b1",
+        "#3959b0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NI.png",
+      "flag_primary_sample": "#0a59a8",
+      "previous_visible_colors": [
+        "#22598f",
+        "#22598f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NE.png",
+      "flag_primary_sample": "#ef7f1a",
+      "previous_visible_colors": [
+        "#875020",
+        "#875020"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NG.png",
+      "flag_primary_sample": "#0d9768",
+      "previous_visible_colors": [
+        "#1d684e",
+        "#1d684e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NU.png",
+      "flag_primary_sample": "#d6af02",
+      "previous_visible_colors": [
+        "#695911",
+        "#6f5f12"
+      ],
+      "reason": "保留旗面黄色，改为不发绿的暖金。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-nu.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-nu.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-nu.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-nu.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-nu.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nu.png"
+        }
+      ],
+      "matched_plate_top": "#9e6904"
+    },
+    "NF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NF.png",
+      "flag_primary_sample": "#19770d",
+      "previous_visible_colors": [
+        "#2a6821",
+        "#2a6821"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KP": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KP.png",
+      "flag_primary_sample": "#d00f0f",
+      "previous_visible_colors": [
+        "#d02d2d",
+        "#d02d2d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MK.png",
+      "flag_primary_sample": "#d70f0f",
+      "previous_visible_colors": [
+        "#af2525",
+        "#af2525"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GB-NIR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-NIR.png",
+      "flag_primary_sample": "#de1717",
+      "previous_visible_colors": [
+        "#b02929",
+        "#d03131"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MP": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MP.png",
+      "flag_primary_sample": "#0458a1",
+      "previous_visible_colors": [
+        "#1d5788",
+        "#1d5788"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "NO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NO.png",
+      "flag_primary_sample": "#d71721",
+      "previous_visible_colors": [
+        "#a82930",
+        "#c73039"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "OM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/OM.png",
+      "flag_primary_sample": "#e92620",
+      "previous_visible_colors": [
+        "#cf3a35",
+        "#cf3a35"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PC.png",
+      "flag_primary_sample": "#1e66d0",
+      "previous_visible_colors": [
+        "#356ec0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PK.png",
+      "flag_primary_sample": "#056f0e",
+      "previous_visible_colors": [
+        "#216f26",
+        "#216f26"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PW.png",
+      "flag_primary_sample": "#1199d7",
+      "previous_visible_colors": [
+        "#2478a1",
+        "#227197"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PA.png",
+      "flag_primary_sample": "#313ea0",
+      "previous_visible_colors": [
+        "#3f488f",
+        "#3f488f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PG.png",
+      "flag_primary_sample": "#f62929",
+      "previous_visible_colors": [
+        "#af3131",
+        "#af3131"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PY.png",
+      "flag_primary_sample": "#f13e27",
+      "previous_visible_colors": [
+        "#a0392d",
+        "#a0392d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PE.png",
+      "flag_primary_sample": "#de1e2a",
+      "previous_visible_colors": [
+        "#af2e37",
+        "#af2e37"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PH.png",
+      "flag_primary_sample": "#c00707",
+      "previous_visible_colors": [
+        "#2077c0",
+        "#316ea0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PN.png",
+      "flag_primary_sample": "#1f46b0",
+      "previous_visible_colors": [
+        "#3959b0",
+        "#3959b0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PL.png",
+      "flag_primary_sample": "#d72038",
+      "previous_visible_colors": [
+        "#cf3a4d",
+        "#cf3a4d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PT.png",
+      "flag_primary_sample": "#d60808",
+      "previous_visible_colors": [
+        "#af2020",
+        "#b72121"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PR.png",
+      "flag_primary_sample": "#f83131",
+      "previous_visible_colors": [
+        "#c83e3e",
+        "#c83e3e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "QA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/QA.png",
+      "flag_primary_sample": "#b1152e",
+      "previous_visible_colors": [
+        "#b63247",
+        "#b63247"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CG.png",
+      "flag_primary_sample": "#d7c809",
+      "previous_visible_colors": [
+        "#777118",
+        "#777118"
+      ],
+      "reason": "取斜三色旗主绿，避免混成黄绿。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-cg.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-cg.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-cg.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-cg.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-cg.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cg.png"
+        }
+      ],
+      "matched_plate_top": "#256c40"
+    },
+    "RE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RE.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#af262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "RO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RO.png",
+      "flag_primary_sample": "#f7d810",
+      "previous_visible_colors": [
+        "#7e7119",
+        "#7f7219"
+      ],
+      "reason": "取旗面三色中的蓝，替换偏橄榄底。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-ro.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-ro.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-ro.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-ro.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-ro.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ro.png"
+        }
+      ],
+      "matched_plate_top": "#2658a2"
+    },
+    "RU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RU.png",
+      "flag_primary_sample": "#1946b7",
+      "previous_visible_colors": [
+        "#103eb0",
+        "#355ab7"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "RW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RW.png",
+      "flag_primary_sample": "#078fd0",
+      "previous_visible_colors": [
+        "#1f76a0",
+        "#1f76a0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "BL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BL.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#af262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SH-HL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-HL.png",
+      "flag_primary_sample": "#121e75",
+      "previous_visible_colors": [
+        "#2f3880",
+        "#2e3880"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH.png",
+      "flag_primary_sample": "#d61f32",
+      "previous_visible_colors": [
+        "#a72e3a",
+        "#ce3948"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "KN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KN.png",
+      "flag_primary_sample": "#c70707",
+      "previous_visible_colors": [
+        "#c72626",
+        "#b02121"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LC.png",
+      "flag_primary_sample": "#22a0df",
+      "previous_visible_colors": [
+        "#256687",
+        "#256688"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "MF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MF.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#af262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PM.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#b8282f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VC.png",
+      "flag_primary_sample": "#d7c709",
+      "previous_visible_colors": [
+        "#777118",
+        "#777118"
+      ],
+      "reason": "取旗面绿菱形与绿条的绿色，用鲜明实色提高清晰度。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-vc.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-vc.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vc.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-vc.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-vc.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vc.png"
+        }
+      ],
+      "matched_plate_top": "#2b7340"
+    },
+    "WS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WS.png",
+      "flag_primary_sample": "#cf111e",
+      "previous_visible_colors": [
+        "#cf2f39",
+        "#cf2f39"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SM.png",
+      "flag_primary_sample": "#0970b6",
+      "previous_visible_colors": [
+        "#2677ae",
+        "#2677ae"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ST": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ST.png",
+      "flag_primary_sample": "#25a947",
+      "previous_visible_colors": [
+        "#256836",
+        "#256836"
+      ],
+      "reason": "取旗面上下缘绿，减少旧底偏暗的青灰。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-st.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-st.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-st.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-st.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-st.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-st.png"
+        }
+      ],
+      "matched_plate_top": "#2b7744"
+    },
+    "SA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SA.png",
+      "flag_primary_sample": "#076836",
+      "previous_visible_colors": [
+        "#26784d",
+        "#26784e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GB-SCT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-SCT.png",
+      "flag_primary_sample": "#0c66b9",
+      "previous_visible_colors": [
+        "#226097",
+        "#276faf"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SN.png",
+      "flag_primary_sample": "#057f40",
+      "previous_visible_colors": [
+        "#22804f",
+        "#22804f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "RS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RS.png",
+      "flag_primary_sample": "#e7292e",
+      "previous_visible_colors": [
+        "#a83234",
+        "#af3537"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SC.png",
+      "flag_primary_sample": "#ee2829",
+      "previous_visible_colors": [
+        "#a83131",
+        "#a83131"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SL.png",
+      "flag_primary_sample": "#31ae3a",
+      "previous_visible_colors": [
+        "#347e39",
+        "#357f39"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SG.png",
+      "flag_primary_sample": "#e82727",
+      "previous_visible_colors": [
+        "#c00707",
+        "#a83030"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SX": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SX.png",
+      "flag_primary_sample": "#f63740",
+      "previous_visible_colors": [
+        "#c84147",
+        "#c84147"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SK.png",
+      "flag_primary_sample": "#d61117",
+      "previous_visible_colors": [
+        "#af262a",
+        "#af262a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SI.png",
+      "flag_primary_sample": "#d00707",
+      "previous_visible_colors": [
+        "#d02626",
+        "#d02626"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SB": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SB.png",
+      "flag_primary_sample": "#3947af",
+      "previous_visible_colors": [
+        "#414a91",
+        "#4e5aaf"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SO.png",
+      "flag_primary_sample": "#1668b7",
+      "previous_visible_colors": [
+        "#296197",
+        "#2f71af"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ZA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZA.png",
+      "flag_primary_sample": "#027748",
+      "previous_visible_colors": [
+        "#217f5a",
+        "#217f5a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GS.png",
+      "flag_primary_sample": "#0d196e",
+      "previous_visible_colors": [
+        "#232c68",
+        "#263070"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SS.png",
+      "flag_primary_sample": "#1a56b8",
+      "previous_visible_colors": [
+        "#3667b8",
+        "#3667b8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ES": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ES.png",
+      "flag_primary_sample": "#f82f2f",
+      "previous_visible_colors": [
+        "#c83d3d",
+        "#b03535"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "LK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LK.png",
+      "flag_primary_sample": "#b60810",
+      "previous_visible_colors": [
+        "#b8272d",
+        "#b8272d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "PS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PS.png",
+      "flag_primary_sample": "#ea272e",
+      "previous_visible_colors": [
+        "#af3236",
+        "#af3236"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SD": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SD.png",
+      "flag_primary_sample": "#f62929",
+      "previous_visible_colors": [
+        "#af3131",
+        "#a82f2f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SR.png",
+      "flag_primary_sample": "#c8182f",
+      "previous_visible_colors": [
+        "#c83448",
+        "#c93548"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SJ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SJ.png",
+      "flag_primary_sample": "#f72f31",
+      "previous_visible_colors": [
+        "#c83d3e",
+        "#af3637"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SE.png",
+      "flag_primary_sample": "#003e88",
+      "previous_visible_colors": [
+        "#1a4578",
+        "#1e4e87"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "CH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CH.png",
+      "flag_primary_sample": "#d01010",
+      "previous_visible_colors": [
+        "#d02e2e",
+        "#d02e2e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SY.png",
+      "flag_primary_sample": "#038e51",
+      "previous_visible_colors": [
+        "#1a6f49",
+        "#1a6f49"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TW.png",
+      "flag_primary_sample": "#d60808",
+      "previous_visible_colors": [
+        "#c00707",
+        "#b02020"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TJ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TJ.png",
+      "flag_primary_sample": "#ef2626",
+      "previous_visible_colors": [
+        "#a82e2e",
+        "#a82e2e"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TZ.png",
+      "flag_primary_sample": "#0a62ae",
+      "previous_visible_colors": [
+        "#226097",
+        "#226198"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TH.png",
+      "flag_primary_sample": "#1861ae",
+      "previous_visible_colors": [
+        "#074e97",
+        "#2c6198"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TL": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TL.png",
+      "flag_primary_sample": "#c90710",
+      "previous_visible_colors": [
+        "#a82026",
+        "#a82026"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TG.png",
+      "flag_primary_sample": "#0a6602",
+      "previous_visible_colors": [
+        "#297622",
+        "#267020"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TK": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TK.png",
+      "flag_primary_sample": "#1a51be",
+      "previous_visible_colors": [
+        "#3765c0",
+        "#3765c0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TO": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TO.png",
+      "flag_primary_sample": "#d00f0f",
+      "previous_visible_colors": [
+        "#d02d2d",
+        "#af2626"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TT": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TT.png",
+      "flag_primary_sample": "#d80e0e",
+      "previous_visible_colors": [
+        "#b72626",
+        "#cf2a2a"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "SH-TA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH-TA.png",
+      "flag_primary_sample": "#19267f",
+      "previous_visible_colors": [
+        "#2e3677",
+        "#2e3677"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TN.png",
+      "flag_primary_sample": "#f12e39",
+      "previous_visible_colors": [
+        "#ce3e46",
+        "#bf3a40"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TR": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TR.png",
+      "flag_primary_sample": "#c00707",
+      "previous_visible_colors": [
+        "#c00707",
+        "#bf2626"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TM.png",
+      "flag_primary_sample": "#027030",
+      "previous_visible_colors": [
+        "#227f49",
+        "#227f49"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TC": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TC.png",
+      "flag_primary_sample": "#001e70",
+      "previous_visible_colors": [
+        "#20397f",
+        "#20397f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "TV": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TV.png",
+      "flag_primary_sample": "#0277b8",
+      "previous_visible_colors": [
+        "#1f77a7",
+        "#1f77a7"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "UG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UG.png",
+      "flag_primary_sample": "#d94205",
+      "previous_visible_colors": [
+        "#983e1b",
+        "#983e1b"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "UA": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UA.png",
+      "flag_primary_sample": "#1169c7",
+      "previous_visible_colors": [
+        "#0861c0",
+        "#2a6fb8"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "AE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AE.png",
+      "flag_primary_sample": "#d60808",
+      "previous_visible_colors": [
+        "#af2020",
+        "#d02626"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "GB": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB.png",
+      "flag_primary_sample": "#da2940",
+      "previous_visible_colors": [
+        "#d1182f",
+        "#b03747"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "UN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UN.png",
+      "flag_primary_sample": "#0f69b1",
+      "previous_visible_colors": [
+        "#49aef7"
+      ],
+      "reason": "保留联合国蓝色底，略压亮度改善白字识别。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-un.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-un.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-un.png"
+        }
+      ],
+      "matched_plate_top": "#2975a7"
+    },
+    "US": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/US.png",
+      "flag_primary_sample": "#bf0707",
+      "previous_visible_colors": [
+        "#2077c0",
+        "#36678f"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "UM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UM.png",
+      "flag_primary_sample": "#be0001",
+      "previous_visible_colors": [
+        "#bf2021"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "UY": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UY.png",
+      "flag_primary_sample": "#174fb0",
+      "previous_visible_colors": [
+        "#3261b0",
+        "#3260b0"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "UZ": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UZ.png",
+      "flag_primary_sample": "#00a0ce",
+      "previous_visible_colors": [
+        "#177996",
+        "#187996"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VU": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VU.png",
+      "flag_primary_sample": "#ea384d",
+      "previous_visible_colors": [
+        "#c04251",
+        "#c04251"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VE.png",
+      "flag_primary_sample": "#0d399e",
+      "previous_visible_colors": [
+        "#224287",
+        "#224187"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VN": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VN.png",
+      "flag_primary_sample": "#d5190e",
+      "previous_visible_colors": [
+        "#b12d25",
+        "#c03027"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VG": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VG.png",
+      "flag_primary_sample": "#0d196f",
+      "previous_visible_colors": [
+        "#2a357e",
+        "#263070"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "VI": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VI.png",
+      "flag_primary_sample": "#d8a608",
+      "previous_visible_colors": [
+        "#6f5916",
+        "#776017"
+      ],
+      "reason": "白色旗面选鹰徽的金棕识别色，去掉偏绿的褐底。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-vi.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-vi.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-vi.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-vi.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-vi.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-vi.png"
+        }
+      ],
+      "matched_plate_top": "#835821"
+    },
+    "GB-WLS": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-WLS.png",
+      "flag_primary_sample": "#077d29",
+      "previous_visible_colors": [
+        "#24803f",
+        "#1f6f37"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "WF": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WF.png",
+      "flag_primary_sample": "#d6111a",
+      "previous_visible_colors": [
+        "#af262d",
+        "#af262d"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "EH": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EH.png",
+      "flag_primary_sample": "#d7181e",
+      "previous_visible_colors": [
+        "#a82a2d",
+        "#b82d31"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "YE": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/YE.png",
+      "flag_primary_sample": "#f72f28",
+      "previous_visible_colors": [
+        "#c83d38",
+        "#c83d38"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ZM": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZM.png",
+      "flag_primary_sample": "#319720",
+      "previous_visible_colors": [
+        "#316926",
+        "#316926"
+      ],
+      "reason": "核对旗面与相邻两款；已相符，不换图。",
+      "edited": []
+    },
+    "ZW": {
+      "flag": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZW.png",
+      "flag_primary_sample": "#f6cf0b",
+      "previous_visible_colors": [
+        "#6e5f15",
+        "#6f6015"
+      ],
+      "reason": "取旗面外侧绿条，不以黑黄混色为主色。",
+      "edited": [
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/code-zw.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/code-zw.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-zw.png"
+        },
+        {
+          "old": "IconSet/Qure-Color-Area-Extended/Regional/shape-zw.png",
+          "new": "IconSet/Qure-Color-Area-Extended/Regional/Final/shape-zw.png",
+          "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-zw.png"
+        }
+      ],
+      "matched_plate_top": "#2c713b"
+    }
+  }
+}
