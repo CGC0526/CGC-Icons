@@ -2235,7 +2235,7 @@
       "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/code-la.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Laos/code-la.png",
       "name": "Laos · LA.png",
       "catalog_section": "地区缩写",
       "style": "regional-code",
@@ -2247,9 +2247,13 @@
       "code": "LA",
       "display": "LA",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
-      "reference_color": "#cf111e",
+      "reference_color": "#002f8a",
       "upper_plate_color": "#d5303b",
-      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。"
+      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。；老挝 LA 采用旗面中间的深蓝条带作代表色；旗帜本体及 Qure LA 历史款不变。 保留原字形或地图轮廓、比例与透明边缘。",
+      "palette_previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-la.png",
+      "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
+      "flag_specification": "https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf",
+      "final_plate_top": "#143777"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/code-lv.png",
@@ -8143,7 +8147,7 @@
       "foreground_bottom": "#cc0808"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-la.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Laos/shape-la.png",
       "name": "Laos · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -8161,13 +8165,16 @@
         "LAO"
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
-      "reference_color": "#cf111e",
+      "reference_color": "#002f8a",
       "silhouette_pixels_32": 69,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。",
+      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；老挝 LA 采用旗面中间的深蓝条带作代表色；旗帜本体及 Qure LA 历史款不变。 保留原字形或地图轮廓、比例与透明边缘。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-la.png",
-      "foreground_top": "#fd414e",
-      "foreground_bottom": "#ca111d"
+      "foreground_top": "#3369b7",
+      "foreground_bottom": "#113574",
+      "palette_previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-la.png",
+      "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LA.png",
+      "flag_specification": "https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-lv.png",
