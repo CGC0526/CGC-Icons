@@ -7,21 +7,41 @@
 - 发布应用更新时，在 `catalog-policy.json` 更新 `apps_updated_on`；别名用 `search_aliases_by_id`，不重复建立图标。用 `python3 scripts/catalog_identity.py --assign` 仅为新款分配永久 `icon_id`；移动分类、改展示名或换 PNG 时，必须保留原款 ID。不借用旧 ID 指代另一个 App。
 - 生成器同步客户端索引、应用分类范围、首页数量；图册只读独立的轻量快照，完整出处在查看详细图源时再读。在线图册读取 `main` 的轻量目录；站点界面本身单独部署，不要把 GitHub Pages 当作当前入口。
 
+## 一次发布、一个 PR
+
+使用 [快速入门](docs/TOOLS-QUICKSTART.md) 的 Python 3.12 环境。依赖版本只写在 `requirements-release.txt`；本地和 GitHub Actions 都从这里安装。先更新 `origin/main`，从它建本批的发布分支，并保留其完整提交号作为 `BASE`。同一目标内的样稿、微调和修错都先留在本地；不要为每次尝试推新分支、写临时 workflow 或打开 PR。
+
+有新 PNG 时，按下面的顺序操作。素材提交里只新增 `IconSet/` 下的 PNG，不写入任何会引用它的目录；旧图和旧路径保持原样。
+
 ```sh
-python3 scripts/generate_catalog.py
-python3 scripts/build_gallery.py
-python3 scripts/validate_catalog.py
-python3 scripts/generate_catalog.py --check
-python3 scripts/build_gallery.py --check
+BASE=$(git rev-parse origin/main)
+BRANCH=release/icons-my-batch
+ASSET=$(git rev-parse HEAD) # 此时 HEAD 是以 BASE 为唯一父提交的纯素材提交
+python scripts/release_preflight.py assets --base-ref "$BASE" --asset-ref "$ASSET"
+git push origin "HEAD:refs/heads/$BRANCH"
+python scripts/release_preflight.py assets --base-ref "$BASE" --asset-ref "$ASSET" --online
 ```
 
-PR 检查生成物必须一致。也可手动运行 `python3 scripts/validate_catalog.py --network`，核对全部公开链接和尺寸。新图还应人工比对 32 px 和约 104 px 深浅底预览，检查裁切、原色和可辨识度。
+这里的第二次检查按提交号逐图读回，确认公网 PNG 和 Git 内容完全一致。**仅在它通过后**，才把该提交号写进索引，并在**同一分支**提交清单和生成物。没有新 PNG（例如回退到已发布的旧图或仅改文档）时，跳过纯素材提交；如改了引用，仍需通过下面的线上验链。已经被目录引用的素材提交必须保持可达；合并后保留对应分支或其他引用，不要删除唯一的素材引用。
+
+```sh
+# 先暂存本批新增或修改的清单、图片与来源，再生成派生文件。
+python scripts/release_preflight.py prepare
+# 审阅并提交清单及生成物之后，先跑本地门槛：
+python scripts/release_preflight.py local --base-ref "$BASE" --preview /tmp/cgc-preview.html
+# 该步使用已公开的固定图，检查失败不合并：
+python scripts/release_preflight.py links --base-ref "$BASE"
+git push origin "HEAD:refs/heads/$BRANCH"
+# 这时才从同一分支开一个 PR，等待 CI 通过后合并。
+```
+
+`prepare` 只在工作区生成派生文件，不提交也不上线；`local` 是和 PR CI 相同的离线预检，不读取公网图片；`links` 是第二道联网门槛。线上校验不要关闭。若主分支已更新，先同步新基准重新验收，不为临时失败另开 PR。新增图还应人工比对深浅底下 32 px 和约 104 px 的可辨识度。定期全库巡检与合并后的公开入口检查保留。
 
 ## 链接类型、发布验链和回退
 
 - 固定导入入口仍是根目录 `Apps.json`、`VPN.json`、`Flags.json`，客户端 JSON 结构不变。带完整 Git 提交号的 PNG 是锁定外观的固定单图。只有 `Stable/Index.json` 里登记过的稳定路径才会跟随维护更新。图库绑定 `stable_links_by_id`，固定版和 Stable 来源版本不同时会明确显示并列对照，不按标题猜测。
 - PR 只对新增或换过的固定 PNG 先联网检查：是静态 PNG、尺寸与发布图一致、文件摘要与发布树一致。重定向、错误内容、404 拦截；临时超时和限流有限次重试，仍无法验证就等网络恢复，不删除、下架或替换现有链接。全库定期巡查仍沿用原计划。
-- 本地也可执行 `python3 scripts/check_artwork_changes.py --base-ref <完整旧提交号> --network`。新图 Pin 必须先在发布分支的可达素材提交上可公开读取；随后再合并使用它的新目录。检验失败不跳过。
+- 本地和 CI 统一用 `release_preflight.py local` 核对来源、目录与结构，用 `release_preflight.py links --base-ref <完整旧提交号>` 联网核对新增及改过的引用。链接没通过不合并。
 - 图册的「固定目录快照」对应已验证的 Git 完整提交号，不替代日常导入地址。新增稳定发布点可用 `python3 scripts/restore_app_icon.py snapshot --from-commit <完整提交号> --label '简短名称' --apply` 验证并登记三份目录；默认省略 `--apply` 只预览，不写批次记录。
 - 普通应用单图回退使用 `python3 scripts/restore_app_icon.py restore <icon_id> --from-commit <完整历史提交号>`。默认只预览，核对旧 PNG 及出处再加 `--apply`；没有永久 ID 的老提交还需传 `--legacy-name '完全相同的旧名称'`，歧义时停止。此命令只修改对应行及版本证据，不覆盖图片，不改 Stable 或配置。应用后重新运行目录、图册及出处生成器，再走 PR。先选择正确的同款变体，不拿同名产品或另一平台冒充上一版。
 

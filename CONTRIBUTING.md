@@ -7,3 +7,4 @@
 - 维护代码或图标请先看[图标风格与验收规范](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md)、[快速入门](docs/TOOLS-QUICKSTART.md)、[维护流程](MAINTENANCE.md)和[逐图登记](docs/rights/README.md)。
 
 - 新增款先分配永久 `icon_id`；修图、改名与移动分类时保留该 ID。默认导入链接与历史固定图不随改名迁移。
+- 同一目标的图标变更合成一批、一个 PR；先在本地用统一入口验收，再开 PR。新增素材先验证固定图能公开读取，之后才更新客户端目录。见[一次发布、一个 PR](MAINTENANCE.md#一次发布一个-pr)。

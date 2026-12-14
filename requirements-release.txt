@@ -1,0 +1,3 @@
+# Shared by local release preflight and GitHub Actions (CPython 3.12).
+Pillow==13.0.0
+numpy==2.3.5

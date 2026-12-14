@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.parse import unquote, urlsplit
@@ -79,7 +80,7 @@ def release_diff(previous, current):
     return changed
 
 
-def verify(row, root=ROOT, download=fetch):
+def verify_local(row, root=ROOT):
     p = root / row["path"]
     if p.is_symlink() or not p.resolve().is_relative_to(root.resolve() / "Stable" / "Icons"):
         raise ValueError(f"{row['id']}: unexpected asset path")
@@ -87,6 +88,11 @@ def verify(row, root=ROOT, download=fetch):
     saved = hashlib.sha1(b"blob " + str(len(local)).encode("ascii") + b"\0" + local).hexdigest()
     if not local.startswith(PNG) or saved != row["sha"]:
         raise ValueError(f"{row['id']}: wrong staged PNG or SHA")
+    return local
+
+
+def verify(row, root=ROOT, download=fetch):
+    local = verify_local(row, root)
     if download(pinned(row["pinned_url"])) != local:
         raise ValueError(f"{row['id']}: immutable source and stable PNG differ")
     return row["id"]
@@ -95,12 +101,21 @@ def verify(row, root=ROOT, download=fetch):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--base-ref", required=True, help="published commit containing the previous Stable manifest")
+    p.add_argument("--offline", action="store_true", help="verify staged Stable PNGs and aliases from Git without fetching")
     opt = p.parse_args()
     if not HEX.fullmatch(opt.base_ref) or not opt.base_ref.strip("0"):
         p.error("--base-ref must be a published, nonzero commit SHA")
-    previous = json.loads(fetch(f"{REPO}{opt.base_ref}/Stable/Index.json", 2 * 1024 * 1024))
+    if opt.offline:
+        previous = json.loads(subprocess.check_output(["git", "show", f"{opt.base_ref}:Stable/Index.json"], cwd=ROOT))
+    else:
+        previous = json.loads(fetch(f"{REPO}{opt.base_ref}/Stable/Index.json", 2 * 1024 * 1024))
     current = json.loads((ROOT / "Stable" / "Index.json").read_text(encoding="utf-8"))
     changed = release_diff(previous, current)
+    if opt.offline:
+        for row in changed:
+            verify_local(row)
+        print(f"Stable local check: {len(changed)} changed aliases verified; no network used.")
+        return
     with ThreadPoolExecutor(max_workers=6) as pool:
         checked = list(pool.map(verify, changed))
     print(f"Stable update check: {len(checked)} changed aliases verified" + (": " + ", ".join(checked) if checked else "."))

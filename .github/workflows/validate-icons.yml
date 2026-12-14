@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   catalog:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 50
     steps:
       - name: Check out the repository
@@ -26,9 +26,12 @@ jobs:
           fetch-depth: 2
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /.python-version
+            /requirements-release.txt
             /README.md
             /Apps-Categories.md
             /docs/catalog.json
+            /docs/catalog-snapshots.json
             /docs/rights/
             /IconSet/Original-Compatibility/Sources.json
             /IconSet/Qure-Color-Area-Extended/coverage.json
@@ -51,65 +54,27 @@ jobs:
             /IconSet/Qure-Color-Apps/Reference/
             /scripts/
             /Stable/
-      - name: Validate catalog structure, aliases and local PNG integrity
-        run: python3 scripts/validate_catalog.py
-      - name: Ensure README overview reflects published catalog counts
-        run: python3 scripts/refresh_overview.py --check
-      - name: Guard additions, replacements and removals of artwork
-        if: github.event_name == 'pull_request'
-        env:
-          BASE_REF: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/check_artwork_changes.py --base-ref "$BASE_REF"
-      - name: Test artwork change policy
+      - name: Set up the shared release runtime
         run: |
-          python3 -m unittest discover -s tests -p 'test_artwork_changes.py'
-          python3 -m unittest discover -s tests -p 'test_release_impact.py'
-          python3 -m unittest discover -s tests -p 'test_reference_geometry.py'
-      - name: Check artwork source and rights register
-        run: python3 scripts/build_rights_register.py --check
-      - name: Check canonical catalog projections
-        run: python3 scripts/generate_catalog.py --check
-      - name: Test stable image release and local rollback
-        run: python3 -m unittest discover -s tests -p 'test_release_stable.py'
-      - name: Check lightweight gallery snapshot
-        run: python3 scripts/build_gallery.py --check
-      - name: Verify changed stable images before merging
-        if: github.event_name == 'pull_request'
-        env:
-          BASE_REF: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/check_stable_release.py --base-ref "$BASE_REF"
-      - name: Check stable artwork provenance
-        env:
-          BASE_REF: ${{ github.event.pull_request.base.sha }}
-        run: |
-          if [ -n "$BASE_REF" ]; then
-            python3 scripts/stable_provenance.py --base-ref "$BASE_REF"
-          else
-            python3 scripts/stable_provenance.py
-          fi
-      - name: Set up visual preview dependencies
-        if: github.event_name == 'pull_request'
-        run: |
-          python3 -m venv "$RUNNER_TEMP/icon-preview-venv"
-          "$RUNNER_TEMP/icon-preview-venv/bin/python" -m pip install --only-binary=:all: --no-deps Pillow==13.0.0 numpy==2.3.5
-      - name: Test stable visual and provenance checks
-        if: github.event_name == 'pull_request'
-        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_stable_quality.py"'
-      - name: Test continuous App corner geometry
-        if: github.event_name == 'pull_request'
-        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_continuous_corners.py"'
-      - name: Test optical motif fit preserves the tile
-        if: github.event_name == 'pull_request'
-        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_fit_app_motif.py"'
-      - name: Test freeform fit and protect flags
-        if: github.event_name == 'pull_request'
-        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" -m unittest discover -s tests -p "test_freeform_fit.py"'
-      - name: Generate before/after preview for changed stable icons
+          test "$(/usr/bin/python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')" = "$(cat .python-version)"
+          /usr/bin/python3 -m venv "$RUNNER_TEMP/cgc-release"
+          "$RUNNER_TEMP/cgc-release/bin/python" -m pip install --only-binary=:all: --no-deps -r requirements-release.txt
+      - name: Run the same local preflight used before a push
         id: stable-preview
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python="$RUNNER_TEMP/cgc-release/bin/python"
+          if [ -n "$BASE_REF" ]; then
+            "$python" scripts/release_preflight.py local --base-ref "$BASE_REF" --preview "$RUNNER_TEMP/stable-visual-review.html"
+          else
+            "$python" scripts/release_preflight.py local
+          fi
+      - name: Verify already-published fixed links before merging
         if: github.event_name == 'pull_request'
         env:
           BASE_REF: ${{ github.event.pull_request.base.sha }}
-        run: '"$RUNNER_TEMP/icon-preview-venv/bin/python" scripts/stable_visual_review.py --base-ref "$BASE_REF" --output "$RUNNER_TEMP/stable-visual-review.html"'
+        run: '"$RUNNER_TEMP/cgc-release/bin/python" scripts/release_preflight.py links --base-ref "$BASE_REF"'
       - name: Upload the visual review
         if: steps.stable-preview.outputs.images != '' && steps.stable-preview.outputs.images != '0'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -121,7 +86,7 @@ jobs:
   live-assets:
     if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
     needs: catalog
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - name: Check out main
