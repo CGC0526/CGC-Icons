@@ -11,7 +11,7 @@ BEGIN, END = "<!-- overview:start -->", "<!-- overview:end -->"
 ROWS = (
     ("应用与策略组", "Apps.json", "Apps-Categories.md"),
     ("VPN 专库", "VPN.json", "IconSet/Qure-Color-Apps/README.md#vpn-与网络代理"),
-    ("地区图标（旗帜、缩写、地图）", "Flags.json", "IconSet/Qure-Color-Area-Extended/README.md"),
+    ("CGC 地区图标", "Flags.json", "IconSet/Qure-Color-Area-Extended/README.md"),
 )
 
 def read_json(p):
