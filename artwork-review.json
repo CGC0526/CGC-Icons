@@ -11341,6 +11341,12 @@
       "approved_by": "CGC0526",
       "approved_on": "2026-12-14",
       "reason": "美国地图在地区库仅保留 Qure 版；其他图不变，旧固定链接保留。"
+    },
+    "flag:China · 地图.png": {
+      "fingerprint": "9af1c161a3ffd6a14fe6d5d0608abe164b26f5db472521d20b5c892f79b0ed61",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-14",
+      "reason": "同一国家地图只保留一款，中国保留 Qure 轮廓；其他图不变，旧固定链接保留。"
     }
   }
 }
