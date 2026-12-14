@@ -9194,12 +9194,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:American Samoa · 地图.png": {
-      "fingerprint": "de924a94379ac4cf61d31435d255058f46f48b07bc0f5a21fa3772754e41644d",
-      "status": "upstream-terms",
+      "fingerprint": "791f4517c4c2057231ff0f97eff0f431068e033a75995024f8f292c4936431ad",
+      "status": "source-only",
       "source": "https://www.fisheries.noaa.gov/inport/item/39249",
-      "evidence": "https://www.fisheries.noaa.gov/inport/item/39249/full-list",
-      "reviewed_on": "2026-12-14",
-      "note": "保留图图伊拉港湾和奥努乌、马努阿三主岛、罗斯环礁与斯温斯岛。用较低不透明度区分礁盘，保留罗斯外海开口及斯温斯潟湖。独立分图不代表共同尺度或实际间距；并非近期航海测绘。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 8.0%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Andorra · 地图.png": {
       "fingerprint": "bebc92fd92a4d26063e935f8564e1ae8a5ac358674f9ced18139346cf122efd3",
@@ -9512,11 +9511,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Chile · 地图.png": {
-      "fingerprint": "7dfd1901130839f476291e279ccc58e1cbf4c1ad417fecfcc6394f5073440daa",
+      "fingerprint": "5129d97a0a54a55ecfee2faa9708f3497377abbb9bd438b0d72a175f5e7d2b65",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:China · 地图.png": {
       "fingerprint": "9af1c161a3ffd6a14fe6d5d0608abe164b26f5db472521d20b5c892f79b0ed61",
@@ -9534,12 +9533,11 @@
       "note": "以官方 LiDAR 派生海岸线替换旧版粗线。保留东岸凸点、东北岸湾与南部半岛比例；不把测绘潮位差异解释为实际疆界变化。"
     },
     "flag:Clipperton Island · 地图.png": {
-      "fingerprint": "ef304204628e2d7315636acf70c23fc1250ea9a33201b867af2d90568d24779d",
-      "status": "upstream-terms",
+      "fingerprint": "618c5c8a3d0346847c878c638ea855b7901f64396df66192e92de8b7baed35c0",
+      "status": "source-only",
       "source": "https://www.openstreetmap.org/way/160415456/history",
-      "evidence": "https://www.openstreetmap.org/copyright",
-      "reviewed_on": "2026-12-14",
-      "note": "保留不规则环礁外缘、中央潟湖与较大的湖中小岛；透明画布。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 6.3%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Cocos Keeling Islands · 地图.png": {
       "fingerprint": "098427df24a6fd1bfba9529a7f60a9c52c31c4f4e218f41c9ca3e13f5db4dfb8",
@@ -9600,12 +9598,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Curacao · 地图.png": {
-      "fingerprint": "f764acff397abcbe7f88d868f2b5b637aada396bef740c5b96f76362eedea30d",
-      "status": "upstream-terms",
+      "fingerprint": "c425a67cb2f100b33e9ddca321435f80c78d3ca461f8b8a790ec796136b1a8c5",
+      "status": "source-only",
       "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CUW/ADM0/geoBoundaries-CUW-ADM0.geojson",
-      "evidence": "https://creativecommons.org/licenses/by/4.0/",
-      "reviewed_on": "2026-12-14",
-      "note": "突出中段内湾和东南端海湾侵入，保留小库拉索岛；对湾口保留透明孔。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 6.3%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Cyprus · 地图.png": {
       "fingerprint": "3f4a6d75225d57cdead278433fc6b2511ebb1218e09a14f9eedc9aca24e08963",
@@ -9636,12 +9633,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Diego Garcia · 地图.png": {
-      "fingerprint": "3e206691e932195907ad87586fd4e2917c1696c0e68c286fefdd96a961337dcf",
-      "status": "upstream-terms",
+      "fingerprint": "7767aabc5c25b61052a944ee34be73466f2c104079b2f468a2486bb464e26948",
+      "status": "source-only",
       "source": "https://www.openstreetmap.org/way/23047024/history",
-      "evidence": "https://www.openstreetmap.org/copyright",
-      "reviewed_on": "2026-12-14",
-      "note": "用实地海岸线还原马蹄形环礁，中央水域保持透明，北端保留自然开口和陆地小岛；不采用旧图近似三角线段。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Djibouti · 地图.png": {
       "fingerprint": "71ba4d219c7e33ec57cca7887070804638caedfda7b7091bf48439e275b06f42",
@@ -9735,12 +9731,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Faroe Islands · 地图.png": {
-      "fingerprint": "75cce5f0fb2b485f4e53c5b4e5740ab66fe0deccecf039ca573e4118e30e991a",
-      "status": "upstream-terms",
+      "fingerprint": "5bc2e01ea4c1d7ddb09a9312256419a280fb0682bd69ab8fd475191a432e1e46",
+      "status": "source-only",
       "source": "https://gis.us.fo/arcgis/rest/services/oyggjar/us_oyggjar/MapServer/0",
-      "evidence": "https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english",
-      "reviewed_on": "2026-12-14",
-      "note": "保留法罗群岛的岛间海峡、主峡湾和小离岛的真实相对位置。对官方 Oyggjar 陆面多边形等比渲染，不填海、不合并岛组，也不作为航海图。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 8.0%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Federated States of Micronesia · 地图.png": {
       "fingerprint": "cd0864463bd6159cfdd98177061aecd7c1e8765d4d154decdeab9dae5eb49f73",
@@ -9789,11 +9784,11 @@
       "note": "分区保留法属波利尼西亚代表性的岛屿和珊瑚礁。官方图层区分出露陆地与浅礁，沿用透明潟湖并轻色呈现浅礁；不把外海、实测海域边界或全部 118 岛塞进 32 像素。分图不共比例尺。"
     },
     "flag:French Southern Territories · 地图.png": {
-      "fingerprint": "bf784d0c977a1e6e93a5a1d8c64913e6da47403df2c0bfbffe3483113f4a7324",
+      "fingerprint": "97457f9eb911b908ec1963a85bdcd689fd6b1178a0617b3c2b2229e253b32edb",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "用独立分图显示凯尔盖朗、克罗泽、阿姆斯特丹岛与圣保罗岛，以及法属散布群岛的代表性海岸轮廓；分图位置及倍率仅为图标排版，不表示组间距离或比例。此图不纳入南极阿黛利地。"
     },
     "flag:Gabon · 地图.png": {
       "fingerprint": "27c01ad0e061c3bfdc6102c2555d3bc64f94c2fd92fd59950e29f65aa0f378b5",
@@ -9924,11 +9919,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Heard Island and McDonald Islands · 地图.png": {
-      "fingerprint": "a79392f79fa00395a4d0508bd97229ee6fba4c23c1f1f793117940c3ef48fdc9",
+      "fingerprint": "9ae191275de7d0d1c506802457920c8d46ae3245b576171842464d18b37dda28",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "source": "https://www.openstreetmap.org/way/164827841/history",
+      "reviewed_on": "2026-12-15",
+      "note": "赫德岛取自 Natural Earth 10m（HMD），麦克唐纳主岛取自 OpenStreetMap 海岸线；与澳大利亚南极局地图互校。保留麦克唐纳岛在赫德岛以西的关系，左侧放大分图不表示实际距离或面积。"
     },
     "flag:Holy See · 地图.png": {
       "fingerprint": "91a8eb6fe7974657e8b227c0c7243233c32fd379a6bde54ff644a5c528851624",
@@ -10009,11 +10004,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Israel · 地图.png": {
-      "fingerprint": "4e5752bd4051347b9c9b9200688c3dcb44cf633286152efcd44399a735276888",
+      "fingerprint": "1c74cb98b372372d6472fba5904c08bf92d4579624e41574bc3b31c91eac82f9",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Italy · 地图.png": {
       "fingerprint": "83bd008742fb9efe701cb401a67b594079989823d53eb126cae257f8e2a49cd1",
@@ -10480,11 +10475,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Philippines · 地图.png": {
-      "fingerprint": "b2b5d7c815d0139853fa2f70d926453faa922821ef1b005a733f6409d56d7fa3",
+      "fingerprint": "724c052a6d08dceb6bbb42f94b21c6c55efdc7df8594f92169fdfb88e90d3268",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Pitcairn · 地图.png": {
       "fingerprint": "ad456689c68db99819af7c6f41efb0117768d30f9dd3cf97b224394f0c10d65e",
@@ -10582,11 +10577,11 @@
       "note": "全地区版覆盖 Ascension、Saint Helena、Tristan 和其三个主要离岛；由真实陆岸分图说明构成，不表示分图间距离或同一比例尺。"
     },
     "flag:Saint Kitts and Nevis · 地图.png": {
-      "fingerprint": "344aa61eabbe50a257de076df54f0a8b2ab1fcbc2cae3455b5d4d2cce26a2c80",
+      "fingerprint": "138d55fe6a4b226c063b38295954cf258e448cbc9bc03c7f890a488cf30fa401",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Saint Lucia · 地图.png": {
       "fingerprint": "bde46b9c2a014ed878525bc4689444f2ae94519a8b8eb8c84ffddc48b814763a",
@@ -10723,11 +10718,11 @@
       "note": "保留从肖特兰至马基拉、伦内尔的主要岛群；圣克鲁斯与泰莫图列为分图，不把布干维尔纳入。组间非实距。"
     },
     "flag:Somalia · 地图.png": {
-      "fingerprint": "923d1cf0211269b611ff3e6a825a3f6a676a5cea5293b715b834ab82bb49df20",
+      "fingerprint": "48dc590b7680728338d8673078dce8edb7bd34726e290e45541ee1e94bed88ca",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:South Africa · 地图.png": {
       "fingerprint": "16089010636b811b7cfffbfd5b40cb9a7b95bff6c961a118cf743cfe9dca246f",
@@ -10794,11 +10789,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Sweden · 地图.png": {
-      "fingerprint": "ca40376184404c5324483e13f1f5e6327583c1c9d2dd8afe26e3ac2372f1168d",
+      "fingerprint": "63c8bad79ab00b54268190d6840df16d588da2c81dfe83ea981f52e38cbe6246",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 4.4%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Switzerland · 地图.png": {
       "fingerprint": "77b4c0f3f1e739ad1a2757329ae25aed1baeff42ef2f5a1639c26f639d30a344",
@@ -10850,11 +10845,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Togo · 地图.png": {
-      "fingerprint": "ae4a3552f534bb6ac1952d3e424210e993829afa3c229c14fe8f53e064c9a616",
+      "fingerprint": "e87395e5c4fb5c75343c04fb7ff28d5a481d8e88097a280dfdb0b6eeb612a2be",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 4.5%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Tokelau · 地图.png": {
       "fingerprint": "681e4b361ca60f009ead9b4bfc089a97b07e91145161168414bd25862b043eba",
@@ -10909,12 +10904,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Turks and Caicos Islands · 地图.png": {
-      "fingerprint": "dcb760b380f88adc973335f5367a7fe9c250d8b9f2b8531e961e0fe83cde3e3f",
-      "status": "upstream-terms",
+      "fingerprint": "5670ec9d91cfee895ff3dd382bf8bf6a59da201d26a20f622b6d52a110003a5e",
+      "status": "source-only",
       "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
-      "evidence": "https://www.openstreetmap.org/copyright",
-      "reviewed_on": "2026-12-14",
-      "note": "使用 OpenStreetMap 实体海岸线，与特克斯和凯科斯政府的 2020 陆地范围对照。区分凯科斯与大特克、盐礁岛，以两个等比分图保留湾口和岛间水道。未复制需要相同方式共享的官方数据。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 8.0%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Tuvalu · 地图.png": {
       "fingerprint": "0e1e36dc70717c7a01b31f6ba3b156d4e4e0150358e033b7b0ff8716112cffab",
@@ -11019,12 +11013,11 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Wallis and Futuna · 地图.png": {
-      "fingerprint": "6d8a3771786ad31f10115316005ffe8ac5bb099a5f96c92a5ea25425f9c207cc",
-      "status": "upstream-terms",
+      "fingerprint": "6d0591ee48cfb87007c0f0e1a66c60f7271e590a1971b83b84bc1c49a3e17290",
+      "status": "source-only",
       "source": "https://www.openstreetmap.org/",
-      "evidence": "https://www.openstreetmap.org/copyright",
-      "reviewed_on": "2026-12-14",
-      "note": "将乌韦阿和周围岛礁作为一组，富图纳与阿洛菲作为另一组；保留潟湖、礁环和真实岛间水道，用正北向分图，不再用两个粗略块面替代三座岛。"
+      "reviewed_on": "2026-12-15",
+      "note": "透明轮廓按小尺寸显示等比放大 4.0%，各岛与内湖一起缩放，保留配色和安全留白。"
     },
     "flag:Western Sahara · 地图.png": {
       "fingerprint": "dd9bd5d0fbfd9e074cad3fe1ec1e1e58b1e5008b9a6b63f807e827fa833e4d5f",
@@ -11053,6 +11046,13 @@
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-14",
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+    },
+    "flag:大洋洲地图.png": {
+      "fingerprint": "685c4132d8bb9edb6d5dd414b3211cda8df6c05bfece324e79663a1e5f6304ca",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "reviewed_on": "2026-12-15",
+      "note": "依据 Natural Earth 地理轮廓重绘，纳入澳大利亚、新西兰、巴布亚新几内亚和西部及中部太平洋的代表性岛群；少数远洋岛屿以最小可辨识点示意，不表示其面积。旧 Qure 版及永久链接保留。"
     }
   },
   "removals": {

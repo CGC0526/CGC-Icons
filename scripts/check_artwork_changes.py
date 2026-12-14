@@ -99,6 +99,36 @@ def snapshot(root, ref):
     return result, tree
 
 
+def regional_renames(root, base, head):
+    """Pair changed regional labels only when the permanent catalog ID survives."""
+    from catalog_identity import FLAGS as INDEX, POLICY, FLAG_REGISTRY, regional_asset, regional_ids
+
+    def read(ref, path):
+        return json.loads(git(root, "show", f"{ref}:{path}"))
+
+    def names(ref, policy):
+        rows = read(ref, INDEX)["icons"]
+        ids = regional_ids(rows, policy)
+        return {ids[regional_asset(row)]: "flag:" + row["name"] for row in rows}
+
+    before, after = read(base, POLICY), read(head, POLICY)
+    if FLAG_REGISTRY not in before or FLAG_REGISTRY not in after:
+        return {}
+    old_names, new_names = names(base, before), names(head, after)
+    return {name: new_names[key] for key, name in old_names.items()
+            if key in new_names and name != new_names[key]}
+
+
+def align_regional_names(old, new, renames):
+    result = dict(old)
+    for before, after in renames.items():
+        # Never hide a removal by overwriting or reusing another display key.
+        if before not in old or after in old or before in new or after not in new:
+            raise ValueError(f"Ambiguous regional rename: {before!r} → {after!r}")
+        result[after] = result.pop(before)
+    return result
+
+
 def changes(old,new,oldtree,newtree):
     changed={k:v["fingerprint"] for k,v in new.items()
              if (k not in old or v!=old[k]) and not (k.startswith("archive:") and v["path"] in oldtree
@@ -199,7 +229,11 @@ def main():
     policy=json.loads(git(root,"show",f"{a.head_ref}:{EVIDENCE}"))
     if policy.get("schema_version")!=1 or not isinstance(policy.get("reviews"),dict) or not isinstance(policy.get("removals"),dict):
         raise SystemExit("Invalid artwork evidence schema")
-    c,d=changes(old,new,oldtree,newtree)
+    try:
+        aligned=align_regional_names(old,new,regional_renames(root,a.base_ref,a.head_ref))
+    except ValueError as exc:
+        raise SystemExit(f"REGIONAL RENAME: {exc}") from None
+    c,d=changes(aligned,new,oldtree,newtree)
     failures=validate(c,d,policy)
     if failures:
         raise SystemExit("\n".join(failures))

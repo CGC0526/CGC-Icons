@@ -3,7 +3,7 @@ from pathlib import Path
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from check_artwork_changes import changes, slug, validate
+from check_artwork_changes import align_regional_names, changes, slug, validate
 
 
 class ArtworkChanges(unittest.TestCase):
@@ -78,6 +78,15 @@ class ArtworkChanges(unittest.TestCase):
         old={"stable:flag":{"fingerprint":"a","link":"old"}}
         new={"stable:flag":{"fingerprint":"b","link":"new"}}
         self.assertEqual(changes(old,new,{},{}),({"stable:flag":"b"},{"stable:flag":"a"}))
+
+    def test_regional_rename_keeps_release_identity_and_still_checks_new_artwork(self):
+        old={"flag:Old":{"fingerprint":"old","path":"a.png"}}
+        new={"flag:Corrected":{"fingerprint":"new","path":"b.png"}}
+        same=align_regional_names(old,new,{"flag:Old":"flag:Corrected"})
+        self.assertEqual(changes(same,new,{},{}),({"flag:Corrected":"new"},{}))
+        self.assertEqual(changes(old,{}, {}, {})[1],{"flag:Old":"old"})
+        with self.assertRaisesRegex(ValueError,"Ambiguous"):
+            align_regional_names(old,{**old,**new},{"flag:Old":"flag:Corrected"})
 
     def test_unsafe_evidence_rejected(self):
         for url in ("http://example.org/test","https://x.internal/doc","https://x.test/doc?token=secret","https://user:pass@x.test/doc"):
