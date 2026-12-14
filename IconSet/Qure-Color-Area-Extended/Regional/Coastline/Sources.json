@@ -1,0 +1,360 @@
+{
+  "SG": {
+    "source": "https://data.gov.sg/datasets/d_29f066d67df3eae91df8a42f443863c8/view",
+    "source_version": "Singapore Land Authority；National Map Polygon，图源时间 2025-06、2026-10-22 更新，2026-12-14 访问。",
+    "credit": "Singapore Land Authority；Singapore Open Data Licence 1.0",
+    "license": "https://data.gov.sg/open-data-licence",
+    "note": "从 Coastal_Outlines 图层保留新加坡本岛、德光岛、裕廊岛、乌敏岛及其他可见离岛。有意排除邻国柔佛海岸和连接道路面，不把图源的取景矩形当疆域。透明等比绘制。",
+    "references": [],
+    "source_sha256": "80791c1e271c378f26ab8c618eb019848c89d0c77306adbaf559f744c5c9048b",
+    "bounds": [
+      29,
+      69,
+      259,
+      219
+    ],
+    "nodes": 15514,
+    "features": 71
+  },
+  "CX": {
+    "source": "https://catalogue.data.wa.gov.au/dataset/christmas-island-coastline-2011update",
+    "source_version": "Geoscience Australia / Christmas Island Coastline – 2011update。",
+    "credit": "Geoscience Australia；CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "以官方 LiDAR 派生海岸线替换旧版粗线。保留东岸凸点、东北岸湾与南部半岛比例；不把测绘潮位差异解释为实际疆界变化。",
+    "references": [],
+    "source_sha256": "57befc155dcc6a26c12c59716d597e4e0bebd398a7936adb689a91809bf99f9a",
+    "bounds": [
+      43,
+      53,
+      245,
+      235
+    ],
+    "nodes": 10988,
+    "features": 60
+  },
+  "NR": {
+    "source": "https://www.openstreetmap.org/way/28558508/history",
+    "source_version": "OpenStreetMap 海岸自然边界要素快照 2026-12-14；版本列表见源数据。",
+    "credit": "© OpenStreetMap contributors",
+    "license": "https://www.openstreetmap.org/copyright",
+    "note": "拼合闭合的真实海岸边界，保留四周不规则外缘，避免八点式多边形。区域环境门户海岸数据编制于 2018 年，用于核对该来源。",
+    "references": [
+      "https://pacific-data.sprep.org/dataset/coastlinenauru"
+    ],
+    "source_sha256": "47cc45a76540a8a356b7c3eb1cb432dfac077da029a1713b4f53c90036c760d9",
+    "bounds": [
+      58,
+      55,
+      230,
+      233
+    ],
+    "nodes": 401,
+    "features": 1,
+    "osm_way_versions": [
+      [
+        "28558508",
+        "43"
+      ],
+      [
+        "503124464",
+        "1"
+      ],
+      [
+        "503124466",
+        "6"
+      ],
+      [
+        "503124469",
+        "5"
+      ],
+      [
+        "503124472",
+        "1"
+      ],
+      [
+        "503124474",
+        "4"
+      ],
+      [
+        "503124483",
+        "2"
+      ],
+      [
+        "503124485",
+        "3"
+      ],
+      [
+        "597832622",
+        "10"
+      ],
+      [
+        "597832624",
+        "5"
+      ],
+      [
+        "597844743",
+        "5"
+      ],
+      [
+        "598145539",
+        "6"
+      ],
+      [
+        "613728539",
+        "1"
+      ],
+      [
+        "613728549",
+        "2"
+      ],
+      [
+        "613728550",
+        "4"
+      ],
+      [
+        "613732387",
+        "6"
+      ],
+      [
+        "613732394",
+        "2"
+      ],
+      [
+        "613732395",
+        "2"
+      ],
+      [
+        "613732396",
+        "2"
+      ],
+      [
+        "613732397",
+        "3"
+      ],
+      [
+        "881987907",
+        "1"
+      ],
+      [
+        "881987908",
+        "1"
+      ],
+      [
+        "883150711",
+        "2"
+      ],
+      [
+        "883150712",
+        "2"
+      ],
+      [
+        "883150713",
+        "3"
+      ],
+      [
+        "883274732",
+        "2"
+      ],
+      [
+        "883274733",
+        "1"
+      ]
+    ]
+  },
+  "DG": {
+    "source": "https://www.openstreetmap.org/way/23047024/history",
+    "source_version": "OpenStreetMap 海岸要素快照 2026-12-14；版本列表见源数据。",
+    "credit": "© OpenStreetMap contributors",
+    "license": "https://www.openstreetmap.org/copyright",
+    "note": "用实地海岸线还原马蹄形环礁，中央水域保持透明，北端保留自然开口和陆地小岛；不采用旧图近似三角线段。",
+    "references": [
+      "https://pubs.usgs.gov/of/1996/0349/report.pdf"
+    ],
+    "source_sha256": "4978c1c3e081d0fef4318e48954ee8d59225d6603c7b161f2cf892a6981d3ccb",
+    "bounds": [
+      68,
+      27,
+      220,
+      261
+    ],
+    "nodes": 5460,
+    "features": 13,
+    "osm_way_versions": [
+      [
+        "132574175",
+        "2"
+      ],
+      [
+        "132574183",
+        "4"
+      ],
+      [
+        "132621379",
+        "6"
+      ],
+      [
+        "1491336039",
+        "1"
+      ],
+      [
+        "1491336052",
+        "1"
+      ],
+      [
+        "23047024",
+        "9"
+      ],
+      [
+        "23047026",
+        "10"
+      ],
+      [
+        "261349117",
+        "8"
+      ],
+      [
+        "315766162",
+        "24"
+      ],
+      [
+        "395683655",
+        "3"
+      ],
+      [
+        "395683656",
+        "4"
+      ],
+      [
+        "395683657",
+        "3"
+      ],
+      [
+        "395683658",
+        "2"
+      ],
+      [
+        "395683659",
+        "4"
+      ],
+      [
+        "773771897",
+        "2"
+      ],
+      [
+        "773813940",
+        "1"
+      ],
+      [
+        "774724300",
+        "4"
+      ],
+      [
+        "774724301",
+        "2"
+      ],
+      [
+        "774724302",
+        "2"
+      ],
+      [
+        "774724303",
+        "4"
+      ],
+      [
+        "774724304",
+        "5"
+      ],
+      [
+        "774724305",
+        "4"
+      ],
+      [
+        "774724306",
+        "5"
+      ],
+      [
+        "868413094",
+        "4"
+      ],
+      [
+        "885921448",
+        "1"
+      ],
+      [
+        "885921449",
+        "1"
+      ]
+    ]
+  },
+  "AW": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ABW/ADM0/geoBoundaries-ABW-ADM0.geojson",
+    "source_version": "geoBoundaries gbOpen ABW-ADM0-13396579；Sentinel-2 10 m Land Cover 2021，经海陆分离制成；不代表权属主张。",
+    "credit": "geoBoundaries / Sentinel-2；CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "补回西端和东南沿岸起伏，保留官方源可辨港湾与近岸小岛。",
+    "references": [],
+    "source_sha256": "c54d0c0767e433dd725f181e57f1e77e0db74bc9b759ecc638a7a1be71487afe",
+    "bounds": [
+      39,
+      29,
+      249,
+      259
+    ],
+    "nodes": 7668,
+    "features": 8
+  },
+  "CW": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CUW/ADM0/geoBoundaries-CUW-ADM0.geojson",
+    "source_version": "geoBoundaries gbOpen CUW-ADM0-78966013；Sentinel-2 10 m Land Cover 2021，经海陆分离制成；不代表权属主张。",
+    "credit": "geoBoundaries / Sentinel-2；CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "突出中段内湾和东南端海湾侵入，保留小库拉索岛；对湾口保留透明孔。",
+    "references": [],
+    "source_sha256": "175f6aaa2349a9ceefb9557fb8badc238520bb6375523f318c38beca95a3d187",
+    "bounds": [
+      29,
+      50,
+      259,
+      237
+    ],
+    "nodes": 21195,
+    "features": 22
+  },
+  "MS": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MSR/ADM0/geoBoundaries-MSR-ADM0.geojson",
+    "source_version": "geoBoundaries gbOpen MSR-ADM0-1980395；Sentinel-2 10 m Land Cover 2021，经海陆分离制成；不代表权属主张。",
+    "credit": "geoBoundaries / Sentinel-2；CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "按海岸辨识特征修正北岸和南端轮廓；不把陆地整块简化成几边形。",
+    "references": [],
+    "source_sha256": "1c542c13ee2c8d1f359ffcc77904860a44a9fc10eee46090d90ecdafb45eec41",
+    "bounds": [
+      76,
+      37,
+      212,
+      251
+    ],
+    "nodes": 1031,
+    "features": 3
+  },
+  "GI": {
+    "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GIB/ADM0/geoBoundaries-GIB-ADM0.geojson",
+    "source_version": "geoBoundaries gbOpen GIB-ADM0-6346334；Sentinel-2 10 m Land Cover 2021，经海陆分离制成；不代表权属主张。",
+    "credit": "geoBoundaries / Sentinel-2；CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "保留地峡、海港、半岛南尖；以当地地形图核对主要海岸形态，不表达领海。",
+    "references": [
+      "https://www.geoportal.gov.gi/index.php/downloads/publications/24-gibraltar-topographical-map-1-2000"
+    ],
+    "source_sha256": "a082a18cafbd2af3d0c0ca906a47d10e50724634bcb7bb4666605a33a05fec66",
+    "bounds": [
+      84,
+      30,
+      204,
+      259
+    ],
+    "nodes": 442,
+    "features": 6
+  }
+}
