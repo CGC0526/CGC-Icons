@@ -9216,11 +9216,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Anguilla · 地图.png": {
-      "fingerprint": "95df03f78a61c398caa04a88d6aa3882897ca909673729c681950c5e57268f28",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "f0d031f1b1c1b235410b377c18110ce112b88bafc14523d60d3435dc1eed6f4c",
+      "status": "upstream-terms",
+      "source": "https://doi.org/10.5281/zenodo.7254221",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留本岛西端海岬、东侧斯克鲁布岛与近岸小岛；西北远处的松布雷罗岛是独立分图，不按实际距离或同尺度绘制。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。"
     },
     "flag:Antarctica · 地图.png": {
       "fingerprint": "39e9ef47b277178a70df636dc602ebc03d644a14668fe109b2eca68fb777239c",
@@ -9230,11 +9231,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Antigua and Barbuda · 地图.png": {
-      "fingerprint": "72aceb0b985891ec46c336aefb790fab00ebaa2d1eebb6ec6f9b73af503d8879",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "bcd14bc3ada0132409838c5ba67a393f14fa86bc4627380c3fb4ef5c29797732",
+      "status": "upstream-terms",
+      "source": "https://doi.org/10.5281/zenodo.7254221",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留安提瓜岸线与海湾、巴布达西部科德林顿潟湖和西南远处雷东达岛。各分图不采用统一尺度，不推断潟湖开口的实时潮汐状态。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。"
     },
     "flag:Argentina · 地图.png": {
       "fingerprint": "ccaa6cf59e429718ebb9ed19701b4e4bad429484c91167f33b6ae77430d6aa80",
@@ -9372,11 +9374,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Bonaire Sint Eustatius and Saba · 地图.png": {
-      "fingerprint": "3dda57971b51f5b7117b875d263c914f65b96140ae547d73833c11b0281de844",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "fingerprint": "25e434a7c88acd53436f3d35ab1387464e948625d7d991da5ae0a9c925fc191f",
+      "status": "upstream-terms",
+      "source": "https://doi.org/10.5281/zenodo.7254221",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留博奈尔与西侧小博奈尔的相对位置；萨巴、圣尤斯特歇斯分开展示，不按共同尺度或实际距离排列。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。"
     },
     "flag:Bosnia and Herzegovina · 地图.png": {
       "fingerprint": "44c8f0a1302839ac7a78eb1b5bb9ccfb0c14903b27ba517e5282179bcf263cb3",
@@ -9485,11 +9488,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Cayman Islands · 地图.png": {
-      "fingerprint": "ee521874312a43ea0c9a89d287beed225abaac044ba8c013ae03b8d6213320d9",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "05a8c20edc1c2b93f2a4d059f027893677ad338972e5cf188622652910ee1ffe",
+      "status": "upstream-terms",
+      "source": "https://doi.org/10.5281/zenodo.7254221",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留大开曼北湾的水面、小开曼及开曼布拉克，双小岛同组等比绘制，不代表两组之间的实际距离或同一尺度。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。"
     },
     "flag:Central African Republic · 地图.png": {
       "fingerprint": "3a85943a7f11dccb4fc4f035016ed3debc3320c54a181d160953ea5301742889",
@@ -9750,11 +9754,12 @@
       "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
     },
     "flag:Finland · 地图.png": {
-      "fingerprint": "2d5bc16e8b24020e36909fdc05cea5239abd50a3bdbd2f1b833dbb9422a7adc1",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "423d3e668918ea7c1850fadc816196a3fc4029220a98de11b51cab73cc46a8f9",
+      "status": "upstream-terms",
+      "source": "https://geo.stat.fi/geoserver/wfs",
+      "evidence": "https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "合并 2026 年统计分区面，按发布比例尺保留西南群岛、奥兰和沿岸入海口。内陆湖面沿用数据的国土轮廓画法，不表示海域边界。"
     },
     "flag:France · 地图.png": {
       "fingerprint": "e597a18a73fb4d85acecc1c6c885d0cb64a82fd894e11b5d1ab3a1c7b723851d",
@@ -10615,11 +10620,12 @@
       "note": "保留东北侧凸缘、东南折角和西侧边界起伏，不用简化的近似椭圆。"
     },
     "flag:Sao Tome and Principe · 地图.png": {
-      "fingerprint": "1952d791b1dfe6cf0c87c3b869d8b1e71cb96bff32f3525d8818e08f3ae356d4",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "fingerprint": "2ca37afe896918b9f958bc22dfd12ebbec506b2f4de70aab88f7fe0b9387b072",
+      "status": "upstream-terms",
+      "source": "https://doi.org/10.5281/zenodo.7254221",
+      "evidence": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed_on": "2026-12-14",
-      "note": "按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。"
+      "note": "保留圣多美、普林西比，以及圣多美以南的罗拉斯岛等近岸岛屿；独立分图不代表统一尺度或实际间距。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。"
     },
     "flag:Saudi Arabia · 地图.png": {
       "fingerprint": "707e0d48b2fe2ab721d5a8bbc31a157ab61843915e6d2a574f9614eb01d2e152",

@@ -7773,7 +7773,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ai.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-ai.png",
       "name": "Anguilla · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -7784,36 +7784,35 @@
         "Anguilla map"
       ],
       "region_code": "AI",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "AIA"
-      ],
+      "source": "https://doi.org/10.5281/zenodo.7254221",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AI.png",
       "reference_color": "#021e77",
-      "silhouette_pixels_32": 90,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留本岛西端海岬、东侧斯克鲁布岛与近岸小岛；西北远处的松布雷罗岛是独立分图，不按实际距离或同尺度绘制。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ai.png",
-      "foreground_top": "#5c82fb",
-      "foreground_bottom": "#1d52f8",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-ai.png",
       "optical_fit": {
         "visible_bounds": [
-          21,
-          76,
-          259,
-          213
-        ],
-        "uniform_scale": 1.055
+          18,
+          39,
+          268,
+          206
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ai.png",
-      "gradient_stops": [
-        "#5980f9",
-        "#3961dd",
-        "#3459cc"
+      "source_version": "ESA WorldCover 10m 2021 v200 (20m resampling for this icon), tiles N18W063, N18W066. 输入校验：ai-home.tif:1e9843f1fca0bd052ed46c580b2310d0e71291ca43a869931c02fb045b3a7bf4, ai-sombrero.tif:98a1fb04480a69587fa03b65ced51c80ddeb9de44490410733a75ac88446951a。",
+      "artwork_credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ai.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://esa-worldcover.org/en/data-access",
+        "https://www.gov.ai/service/about-anguilla/anguilla-facts",
+        "https://www.gov.ai/document/fisheries/Management_Plan_for_Anguilla_Marine_Park_System_cond17v.pdf"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-aq.png",
@@ -7860,7 +7859,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ag.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-ag.png",
       "name": "Antigua and Barbuda · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -7871,36 +7870,35 @@
         "Antigua and Barbuda map"
       ],
       "region_code": "AG",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "ATG"
-      ],
+      "source": "https://doi.org/10.5281/zenodo.7254221",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AG.png",
       "reference_color": "#cf111e",
-      "silhouette_pixels_32": 21,
-      "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "island_inset": true,
+      "treatment": "保留安提瓜岸线与海湾、巴布达西部科德林顿潟湖和西南远处雷东达岛。各分图不采用统一尺度，不推断潟湖开口的实时潮汐状态。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ag.png",
-      "foreground_top": "#fd414e",
-      "foreground_bottom": "#ca111d",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-ag.png",
       "optical_fit": {
         "visible_bounds": [
-          43,
-          27,
-          230,
-          254
-        ],
-        "uniform_scale": 1.055
+          35,
+          29,
+          246,
+          257
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ag.png",
-      "gradient_stops": [
-        "#fb4752",
-        "#dc1d29",
-        "#c21924"
+      "source_version": "ESA WorldCover 10m 2021 v200 (20m resampling for this icon), tiles N15W063. 输入校验：ag-antigua.tif:eba9dbf310f43006023e6d520a0f7ab996c49a577589a19b37b0624f2cf5c475, ag-barbuda.tif:fc1d3a570c291867dde66d30af7d208181d14258335b281762e08c5fc3bc6884, ag-redonda.tif:a4fb67cda21c03994d4ffdfc39780f1a7ce83599c7cad8711e53868ad33be39a。",
+      "artwork_credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ag.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://esa-worldcover.org/en/data-access",
+        "https://iocaribe.ioc-unesco.org/en/member-countries/antigua-barbuda",
+        "https://rsis.ramsar.org/ris/1488"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ar.png",
@@ -8743,7 +8741,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bq.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-bq.png",
       "name": "Bonaire Sint Eustatius and Saba · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -8754,36 +8752,35 @@
         "Bonaire Sint Eustatius and Saba map"
       ],
       "region_code": "BQ",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "NLY"
-      ],
+      "source": "https://doi.org/10.5281/zenodo.7254221",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BQ.png",
       "reference_color": "#cf1920",
-      "silhouette_pixels_32": 78,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留博奈尔与西侧小博奈尔的相对位置；萨巴、圣尤斯特歇斯分开展示，不按共同尺度或实际距离排列。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bq.png",
-      "foreground_top": "#ff3f46",
-      "foreground_bottom": "#c8181f",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-bq.png",
       "optical_fit": {
         "visible_bounds": [
-          53,
-          35,
-          228,
-          262
-        ],
-        "uniform_scale": 1.055
+          42,
+          41,
+          270,
+          253
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bq.png",
-      "gradient_stops": [
-        "#ff4249",
-        "#d62c33",
-        "#bc272c"
+      "source_version": "ESA WorldCover 10m 2021 v200 (20m resampling for this icon), tiles N09W069, N12W069, N15W063, N15W066. 输入校验：bq-bonaire.tif:7c0224849223635307f983f292ea8d70fe68740f448f96639eacf3cc32ad0b73, bq-saba.tif:10c38c862589b58c167744a4f1a630e978e7034cd453df3f3c8958faa46d51d8, bq-eustatius.tif:1dec8f8bfd083ed29978964f9f9efc7fbc54380ce975beafe0cbef7dc0151cb4。",
+      "artwork_credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-bq.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_map_units.geojson",
+      "detail_references": [
+        "https://esa-worldcover.org/en/data-access",
+        "https://www.government.nl/themes/government-and-democracy/caribbean-parts-of-the-kingdom/question-and-answer/what-are-the-different-parts-of-the-kingdom-of-the-netherlands",
+        "https://bonairegov.com/en/products-and-services/nature-and-environment/ramsar-areas"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ba.png",
@@ -9439,7 +9436,7 @@
       "gradient_style": "分层渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ky.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-ky.png",
       "name": "Cayman Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -9450,36 +9447,35 @@
         "Cayman Islands map"
       ],
       "region_code": "KY",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "CYM"
-      ],
+      "source": "https://doi.org/10.5281/zenodo.7254221",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KY.png",
       "reference_color": "#0d196e",
-      "silhouette_pixels_32": 34,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留大开曼北湾的水面、小开曼及开曼布拉克，双小岛同组等比绘制，不代表两组之间的实际距离或同一尺度。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ky.png",
-      "foreground_top": "#6e7ff7",
-      "foreground_bottom": "#364ef8",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-ky.png",
       "optical_fit": {
         "visible_bounds": [
-          26,
-          126,
-          264,
-          162
-        ],
-        "uniform_scale": 1.055
+          19,
+          58,
+          268,
+          230
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ky.png",
-      "gradient_stops": [
-        "#6b7cf7",
-        "#4a5de0",
-        "#4555ce"
+      "source_version": "ESA WorldCover 10m 2021 v200 (20m resampling for this icon), tiles N18W081, N18W084. 输入校验：ky-grand.tif:bdccc5aec9c5b911a4137b980f7a6dd158180fd2fba2faaf419fb36f80d63663, ky-sister.tif:a9478505c0a17372cc7dd6414ffb416b13bb36390b6f0992dfaf5b7b80065e9c。",
+      "artwork_credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ky.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://esa-worldcover.org/en/data-access",
+        "https://otp.gov.ky/web/govky/ourislands",
+        "https://gov.ky/web/publiclands"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cf.png",
@@ -11029,7 +11025,7 @@
       "gradient_style": "柔和渐变"
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fi.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-fi.png",
       "name": "Finland · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -11042,39 +11038,37 @@
         "Finland map"
       ],
       "region_code": "FI",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "FIN"
-      ],
+      "source": "https://geo.stat.fi/geoserver/wfs",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FI.png",
       "reference_color": "#0080c1",
-      "silhouette_pixels_32": 72,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；最终色调：取白底蓝十字，缩写和地图统一为更接近旗面的蓝。 不改轮廓、字形、尺寸和透明边缘。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；分层渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "合并 2026 年统计分区面，按发布比例尺保留西南群岛、奥兰和沿岸入海口。内陆湖面沿用数据的国土轮廓画法，不表示海域边界。",
       "palette_previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-fi.png",
       "final_plate_top": "#17658d",
       "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/FI.png",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-fi.png",
-      "foreground_top": "#2192cc",
-      "foreground_bottom": "#186c96",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-fi.png",
       "optical_fit": {
         "visible_bounds": [
-          91,
-          26,
-          198,
-          254
-        ],
-        "uniform_scale": 1.055
+          83,
+          20,
+          206,
+          266
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-fi.png",
-      "gradient_stops": [
-        "#2299d4",
-        "#1b76a3",
-        "#125170"
+      "source_version": "Statistics Finland, tilastointialueet:maakunta1000k_2026. 输入校验：fin2026.json:bc0c99d1469fc7a584dc25b559700b11dd65a3ecc9b1cf8bb03c78ac0a769cf0。",
+      "artwork_credit": "Statistics Finland, Regional divisions 1:1,000,000 (2026); National Land Survey of Finland base geometry.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fi.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://stat.fi/en/services/statistical-data-services/open-data-and-interfaces/interface-use-of-geographic-data",
+        "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/division-administrative-areas-vector"
       ],
-      "gradient_style": "分层渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-fr.png",
@@ -16309,7 +16303,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-st.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/VerifiedLand/shape-st.png",
       "name": "Sao Tome and Principe · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16320,39 +16314,38 @@
         "Sao Tome and Principe map"
       ],
       "region_code": "ST",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
-      "source_features": [
-        "STP"
-      ],
+      "source": "https://doi.org/10.5281/zenodo.7254221",
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ST.png",
       "reference_color": "#25a947",
-      "silhouette_pixels_32": 136,
       "island_inset": true,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。采用主要岛屿分图，分图之间不按实际位置或统一比例尺排列。；最终色调：取旗面上下缘绿，减少旧底偏暗的青灰。 不改轮廓、字形、尺寸和透明边缘。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。",
+      "treatment": "保留圣多美、普林西比，以及圣多美以南的罗拉斯岛等近岸岛屿；独立分图不代表统一尺度或实际间距。 来自 2021 年土地覆盖卫星数据，非法律边界或最新海图。",
       "palette_previous": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-st.png",
       "final_plate_top": "#2b7744",
       "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ST.png",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/edc06bd4411c1542ef724a8c86d84f84e1ad7579/IconSet/Qure-Color-Area-Extended/Regional/Final/shape-st.png",
-      "foreground_top": "#389c59",
-      "foreground_bottom": "#297341",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-st.png",
       "optical_fit": {
         "visible_bounds": [
-          36,
-          78,
-          255,
-          212
-        ],
-        "uniform_scale": 1.055
+          44,
+          23,
+          257,
+          258
+        ]
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-st.png",
-      "gradient_stops": [
-        "#39a05b",
-        "#2f844b",
-        "#287241"
+      "source_version": "ESA WorldCover 10m 2021 v200 (20m resampling for this icon), tiles N00E006, S03E006. 输入校验：st-tome.tif:e416b2067003a0a59f86ff5a4ea9a0f714790938c901cb4e5ead065bc7466dcd, st-principe.tif:72cbee7105f453585086c2a16b649ac11e4807857e1cbde8e7f7cc8cb18636ed。",
+      "artwork_credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.",
+      "previous_detail_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-st.png",
+      "previous_geometry_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "detail_references": [
+        "https://esa-worldcover.org/en/data-access",
+        "https://www.unesco.org/en/mab/ilha-de-sao-tome",
+        "https://www.unesco.org/en/mab/island-principe"
       ],
-      "gradient_style": "柔和渐变"
+      "detail_features": [
+        "真实岸线",
+        "主岛及代表性近岸离岛"
+      ]
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-sa.png",
