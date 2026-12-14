@@ -1,0 +1,30 @@
+{
+  "MV": {
+    "source": "https://readme.onemap.mv/",
+    "source_version": "OneMap Islands、Reefs、Lagoons 三个原始图层（2026-12-14 下载；原文件校验值见 source_sha256）。",
+    "credit": "Contains information licensed under Data Usage License – Geomatics Department of Ministry of Infrastructure, Housing and Urban Development.",
+    "license": "https://readme.onemap.mv/pdf/Data%20Usage%20License.pdf",
+    "note": "左图保留完整南北岛链及其相对位置；右侧是 Haa Alifu、Seenu 两组环礁的放大分图，不共用比例尺，不表示与左图的方位或距离。以官方图层区分陆地、礁盘和潟湖，不加底板，不用于海洋划界或导航。",
+    "references": [
+      "https://readme.onemap.mv/Datashare/Islands.rar",
+      "https://readme.onemap.mv/Datashare/Reefs.rar",
+      "https://readme.onemap.mv/Datashare/Lagoons.rar"
+    ],
+    "source_sha256": {
+      "Islands": "87c7c52502e21a4fdb6716e59d2e1ea83e8912779f016d2caf102ac0d08dfe69",
+      "Reefs": "e4c65281565e2495f489082645800a60ced1439eb51ad02f20cdabe011682653",
+      "Lagoons": "b41dac5293f1bcf1f6e4b98ea6d0804f1f594d34b85f6bea0f32c222d35d4d8d"
+    },
+    "bounds": [
+      24,
+      12,
+      265,
+      276
+    ],
+    "features": {
+      "islands": 1560,
+      "reefs": 2573,
+      "lagoons": 1191
+    }
+  }
+}
