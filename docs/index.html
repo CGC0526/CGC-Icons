@@ -36,11 +36,6 @@
 .card .art.proof-dark{background:#f8f8f8;border-radius:14px}
 .card .art.proof-light{background:#24242d;border-radius:14px}
 .shelf-hint{flex-basis:100%;color:var(--muted);line-height:1.7}
-.shelf-hint button{margin-left:6px}
-.choice-note{padding:12px;background:var(--muted-plane);border-radius:14px;margin:12px 0}
-.choice-note .actions img{width:36px;height:36px;object-fit:contain}
-.choice-note .actions{align-items:center}
-.choice-note strong{font-size:14px}
 </style>
 </head>
 <body>
@@ -310,7 +305,7 @@ function grouped(list,q,category,ver){
   const domain=a.filter(r=>!category||r.category===category);
   if(!visible.length || !domain.some(r=>!qnorm||r.searchText.includes(qnorm)||terms.every(t=>r.searchText.includes(t))))continue;
   const score=qnorm?Math.max(...visible.map(r=>normal(r.name)===qnorm?4:normal(r.name).startsWith(qnorm)?3:r.aliasesAll.some(v=>normal(v)===qnorm)?2:1)):0;
-  const primary=visible.find(r=>normal(r.name)===qnorm)||visible.find(r=>r.kind==='primary')||visible[0];
+  const primary=visible.find(r=>preferredIds.has(r.icon_id))||visible.find(r=>normal(r.name)===qnorm)||visible.find(r=>r.kind==='primary')||visible[0];
   picked.push({primary,rows:visible,total:visible.length,score});
  }
  return picked.sort((a,b)=>b.score-a.score||a.rows[0].idx-b.rows[0].idx);
@@ -355,40 +350,22 @@ async function copy(link){
 }
 function copyButton(label,link,isPrimary){const b=el('button',isPrimary?'primary':'',label);b.type='button';b.onclick=()=>copy(link);return b;}
 // Studio stores only public pinned URLs, never configuration text or group names.
-// These are optional choices. A fixed URL must always export exactly what was selected.
-const reviewPairs=new Map(Object.entries({"app-amazon-original":["dark","app-amazon-store-tile"],"app-apple-tv-qure-apple-tv-plus":["light","app-apple-tv"],"app-cap-cut-original":["dark","app-cap-cut-tile"],"app-chat-gpt-original":["dark","app-chat-gpt-tile"],"app-cursor-original":["dark","app-cursor"],"app-git-hub-mobile-midnight-matte":["dark","app-git-hub-mobile-default"],"app-git-hub-original":["dark","app-git-hub-mobile-default"],"app-goat":["tiny",null],"app-good-rx":["light",null],"app-grok-original":["dark","app-grok-previous-frame"],"app-insta360":["light",null],"app-notion-original":["dark","app-notion"],"app-prime-video-original":["dark","app-prime-video"],"app-qure-color-apple-5f-fitness-2b-5f-letter":["light","app-apple-fitness-plus-qure-apple-fitness"],"app-qure-color-apple-5f-tv":["light","app-apple-tv"],"app-qure-color-i-qiyi":["light","app-i-qiyi"],"app-snapchat-original":["light","app-snapchat"],"app-steam-original":["dark","app-steam"],"app-threads-original":["dark","app-threads-store-tile"],"app-x-original":["dark","app-x-store-tile"]}));
+const preferredIds=new Set(["app-amazon-store-tile", "app-apple-fitness-plus-qure-apple-fitness", "app-apple-tv", "app-cap-cut-tile", "app-chat-gpt-tile", "app-cursor", "app-git-hub-mobile-default", "app-grok-previous-frame", "app-i-qiyi", "app-notion", "app-prime-video", "app-snapchat", "app-steam", "app-threads-store-tile", "app-x-store-tile"]);
+const reviewNotes=new Map([['app-goat','tiny'],['app-good-rx','light'],['app-insta360','light']]);
 let byIdentity=new Map();
 function advice(r){
- const pair=reviewPairs.get(r?.icon_id);
- if(!pair)return null;
- const [mode,id]=pair,alternative=byIdentity.get(id);
- const message={dark:'深色背景上轮廓较弱，浅底可保留原款。',light:'浅色背景上明暗对比较弱，建议对照深底。',tiny:'小尺寸字标较细，建议放大到 48 或 64 px 预览。'}[mode];
- return {message,alternative,mode};
+ const mode=reviewNotes.get(r?.icon_id);
+ if(!mode)return null;
+ return {mode,message:mode==='tiny'?'小尺寸字标较细，建议放大到 48 或 64 px 预览。':'浅底明暗接近，可对照深色背景。'};
 }
 function reviewedChoices(){
- return [...new Set([...reviewPairs.values()].map(([,id])=>byIdentity.get(id)).filter(Boolean))];
+ return [...preferredIds].map(id=>byIdentity.get(id)).filter(Boolean);
 }
 function reviewPanel(r){
- const note=advice(r);if(!note)return null;
- const section=el('div','choice-note');
- section.append(el('p','',note.message));
- const alt=note.alternative;
- if(alt){
-  const line=el('div','actions');
-  line.append(makeImg(alt.url,false),el('strong','',alt.name));
-  const add=el('button','subtle','加入建议款');
-  add.onclick=()=>{
-   if(!pins.includes(alt.url)){pins.push(alt.url);savePins()}
-   notify('自选已包含 '+alt.name);
-   for(const btn of document.querySelectorAll('#details [data-pin]')){
-    if(btn.dataset.pin===alt.url)btn.textContent='移出自选';
-   }
-  };
-  line.append(add,copyButton('复制建议款',alt.url,false));section.append(line);
- }
- return section;
+ const note=advice(r);
+ if(note)return el('p','region-note',note.message);
+ return preferredIds.has(r.icon_id)?el('p','region-note','深浅通用 · 首选'):null;
 }
-
 const shelfKey='cgc.pins.v2';
 let pins=[], available=new Map();
 function setupStudio(){
@@ -436,13 +413,6 @@ function renderShelf(){
   const note=advice(r);
   if(note){
    const label=el('small','shelf-hint',note.message);
-   if(note.alternative){
-    const alt=note.alternative;
-    const change=el('button','subtle','改选「'+alt.name+'」');
-    change.disabled=pins.includes(alt.url);
-    change.onclick=()=>{pins[i]=alt.url;savePins();notify('将导出 '+alt.name)};
-    label.append(change);
-   }
    row.append(label);
   }
   items.append(row);
@@ -524,7 +494,7 @@ $('#match-file').onchange=async e=>{
   if(!opts.length)row.append(el('span','','无精确匹配'));
   else{
    const select=el('select');select.setAttribute('aria-label',name);
-   opts.sort((a,b)=>Number(reviewPairs.has(a.icon_id))-Number(reviewPairs.has(b.icon_id)));
+   opts.sort((a,b)=>Number(preferredIds.has(b.icon_id))-Number(preferredIds.has(a.icon_id)));
    for(const r of opts)select.add(new Option(r.name,r.url));
    const add=el('button','subtle','加入'),copyParam=el('button','subtle','复制参数');
    add.onclick=()=>{if(!pins.includes(select.value))pins.push(select.value);savePins()};
