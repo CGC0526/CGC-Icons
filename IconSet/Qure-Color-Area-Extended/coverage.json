@@ -2858,6 +2858,27 @@
       "treatment": "按现行旗帜法核对高宽1:2，黑白绿三等带；红三角的底等于旗高，高等于旗长1/3。外交部现行图例印证。 旗制对照：https://mjr.ogb.gov.ps/MergedLegislations/Details/54。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定资料校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PS.png"
+    },
+    "ES-CT": {
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Catalonia.svg",
+      "color_basis": "旗帜视觉参考色。母稿 SHA-256 d3b5ce110cdf2642d4d74954818064f1c1c8723ff6a7720550dcd3061a5283de",
+      "treatment": "对照西班牙官方公报自治法第8条，黄底四道红条，各带等宽；高宽采用通行2:3，不将参考色宣称为法定唯一色。旗制对照：https://www.boe.es/diario_boe/txt.php?id=BOE-A-2006-13087。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Wikimedia Commons；西班牙官方公报校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES-CT.png"
+    },
+    "ES-GA": {
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Galicia.svg",
+      "color_basis": "旗帜视觉参考色。母稿 SHA-256 8469bf50f3cfbc3731a9e23d08a1e27128b953b96f3836864f7e04966e20d1d1",
+      "treatment": "采用 Pedro A. Gracia Fajardo 2005-11-25 原版矢量，依西班牙官方公报第5/1984号法核对 2:3 外框、白旗和蓝对角带、原目录采用的公务版居中盾徽。旗制对照：https://www.boe.es/eli/es-ga/l/1984/05/29/5。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Pedro A. Gracia Fajardo / Sodipodi Clipart / Wikimedia Commons；西班牙官方公报校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES-GA.png"
+    },
+    "SH-TA": {
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tristan_da_Cunha.svg",
+      "color_basis": "旗帜视觉参考色。母稿 SHA-256 135c05fa5e0fa35b8291c6bd91bb285037b75f6945ad3bb98989e78d785d9142",
+      "treatment": "对照特里斯坦-达库尼亚政府公开图例，修正旧图误用其他岛屿旗徽。维持1:2深蓝旗幅，保留左上联合王国旗及四只信天翁、两只龙虾、长艇和海军冠。采用 xrmap 矢量的 2019-09-22 修订；不主张王室旗徽本身版权已到期。旗制对照：https://www.tristandc.com/government.php。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "xrmap / Wikimedia Commons；特里斯坦-达库尼亚政府图示校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH-TA.png"
     }
   }
 }
