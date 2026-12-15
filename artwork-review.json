@@ -12153,6 +12153,55 @@
       "source": "https://flagcdn.com/es.svg",
       "reviewed_on": "2026-12-15",
       "note": "按西班牙旗帜条例核对高宽2:3、红黄红高1:2:1、离旗杆起半旗高的盾徽轴线；保留既有有徽图案。 旗制对照：https://www.boe.es/eli/es/rd/1977/01/21/1511/con。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Algeria.png": {
+      "fingerprint": "19153cde29a81e7c53aa1a9e1aa9074db869cc2b2f27b08a6b8fdfbf67236db9",
+      "status": "source-only",
+      "source": "https://flagcdn.com/dz.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "参照阿尔及利亚驻布鲁塞尔使馆示例，旗杆侧绿色、另一半白色、红色弯月与五芒星置于中间，保持2:3完整比例。 旗制对照：https://embbrussels.mfa.gov.dz/fr/discover-algeria-1/state-symbols-1。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Cabo_Verde.png": {
+      "fingerprint": "256f9128f3c399f1388204038c65303ea7e93f0af081bcf78507ffc98163d523",
+      "status": "source-only",
+      "source": "https://flagcdn.com/cv.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "据外交部说明核对上半幅蓝、下四分之一蓝，中间白红白各占十二分之一，左偏十枚黄星成环。采用母稿常用10:17，不称该外幅为唯一法定比例。 旗制对照：https://mne.gov.cv/web/guest/w/bandeira-nacional。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Curacao.png": {
+      "fingerprint": "b9550dbf69c3a87855891b80ef8d400c25261843c5cfb4712549a7d45f910ebb",
+      "status": "source-only",
+      "source": "https://flagcdn.com/cw.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "参照荷兰政府和库拉索旅游局旗例，保留两颗大小不同的白星以及深蓝底的偏下金黄横带，2:3。 旗制对照：https://www.government.nl/themes/government-and-democracy/caribbean-parts-of-the-kingdom/question-and-answer/what-are-the-different-parts-of-the-kingdom。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Dominican_Republic.png": {
+      "fingerprint": "da314ac5a436f752c804e673a4b75b6b165031eb038124b059fe701ebacb366f",
+      "status": "source-only",
+      "source": "https://flagcdn.com/do.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按外交部与第210-19号法对照左上和右下的群青、另外两角朱红、白十字及居中现行旗徽，采用高宽2:3整旗。 旗制对照：https://mirex.gob.do/simbolos-patrios-y-banda-presidencial/。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Ecuador.png": {
+      "fingerprint": "942fd40ca63f9aaf677c2d5be56d79ae7c5f5ed1893a429011f9e6469f9d4c77",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ec.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按海军技术中心手册核对中央含兀鹫与安第斯徽记、高宽2:3和黄蓝红2:1:1。 旗制对照：https://cetnav.armada.mil.ec/web/content/9671?download=true&unique=34619385cf52195867e20371bd1dffde8a227922#page=40。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Sint_Maarten.png": {
+      "fingerprint": "341d8ccc9e2eb76a146a2d350949854246b51fe800459489694a0b202ab9bc0c",
+      "status": "source-only",
+      "source": "https://flagcdn.com/sx.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "以荷兰政府展示的荷属圣马丁旗作对照，红上蓝下、靠旗杆白色三角及其中地区徽章保持完整。与法属圣马丁不混用。 旗制对照：https://www.government.nl/themes/government-and-democracy/caribbean-parts-of-the-kingdom/question-and-answer/what-are-the-different-parts-of-the-kingdom。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Yemen.png": {
+      "fingerprint": "9efd979c2f239a38e00cd42c3af9cfd508970fce414306283c43076edc9be55b",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ye.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "参照公开政府资料所示通行国家旗，保留红白黑三条等高横带，不额外添加地区图案，也不混用历史旗。 旗制对照：https://travel.state.gov/content/dam/NEWIPCAAssets/pdfs/AnnualReports/2016%20Annual%20Report.pdf#page=87。 仅添加 Q 风格明暗，不称成品为官方旗图。"
     }
   },
   "removals": {
