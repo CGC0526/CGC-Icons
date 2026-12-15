@@ -12202,6 +12202,41 @@
       "source": "https://flagcdn.com/ye.svg",
       "reviewed_on": "2026-12-15",
       "note": "参照公开政府资料所示通行国家旗，保留红白黑三条等高横带，不额外添加地区图案，也不混用历史旗。 旗制对照：https://travel.state.gov/content/dam/NEWIPCAAssets/pdfs/AnnualReports/2016%20Annual%20Report.pdf#page=87。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Aland_Islands.png": {
+      "fingerprint": "dcfca3de0dd08633ad6b5ebfac9b99c1de7564952cd4a153f9ee249055c90f55",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ax.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按当地旗法17:26和地区政府图形手册校对红十字、黄色饰边和蓝底，引用数字近似参考 #0064AD/#FFD300/#DA0E15。另见 https://www.regeringen.ax/sites/default/files/law/code/a_1-26.pdf 。 旗制对照：https://www.regeringen.ax/sites/default/files/attachments/page/grafisk_manual_13_oktober_-22.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Angola.png": {
+      "fingerprint": "e15896962ce7181e759912cd1b4951632bd25355f598b88749c50f26c3bfb909",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ao.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按宪法附录第一项核对红上黑下、金黄色半齿轮、长刀及五芒星。保持完整常用高宽2:3。 旗制对照：https://tribunalsupremo.ao/wp-content/uploads/2018/05/constituicao-da-republica-de-angola.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Eritrea.png": {
+      "fingerprint": "d48d5429f516b7534980143b117867243f4be11c84ead63ac48a09ad7d0143cf",
+      "status": "source-only",
+      "source": "https://flagcdn.com/er.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "参照第4条颜色与通行旗例，保留绿、红、蓝三角、旗杆红三角内的金橄榄枝环及中央枝，采用常用1:2。 旗制对照：https://peacemaker.un.org/sites/default/files/document/files/2022/07/ertheconstitutionoferitreaenglish1997.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Guyana.png": {
+      "fingerprint": "dacc56dd6c7aa096055e53abb83da2fb6ddf85a3181f5b7b5904140b918862f9",
+      "status": "source-only",
+      "source": "https://flagcdn.com/gy.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按宪法第二附表选3:5陆用版，不混用1:2海用版；绿底、白边金箭头及黑边红三角保留。 旗制对照：https://mlgrd.gov.gy/wp-content/uploads/2014/05/cap101.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Togo.png": {
+      "fingerprint": "55181363be7f0a81deed5f7519ed43efcf3bed2869f6c22b82dd3374627c59d1",
+      "status": "source-only",
+      "source": "https://flagcdn.com/tg.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按总统府现行图例核对绿黄共五道等宽横带、左上红色正方形和白五角星，完整幅宽采用数字母稿常见比例。 旗制对照：https://presidence.gouv.tg/symboles-de-la-republique/。 仅添加 Q 风格明暗，不称成品为官方旗图。"
     }
   },
   "removals": {
