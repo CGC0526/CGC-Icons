@@ -2277,6 +2277,132 @@
       "treatment": "2:3 高宽，按全幅保留左上五月太阳与脸部线条、四蓝五白九条横带。 旗形与要素核对：https://www.gub.uy/ministerio-relaciones-exteriores/sites/ministerio-relaciones-exteriores/files/documentos/publicaciones/Boleti%CC%81n%20Informativo%20DGCV%20-%20edicio%CC%81n%20especial%2025%20de%20agosto.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UY.png"
+    },
+    "AI": {
+      "source": "https://flagcdn.com/ai.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 45c2a6f26a00453c2efaeb31d053b163823f22e48371b2b137a64b41d2040020",
+      "treatment": "恢复 1:2，不将安圭拉三个海豚的盾徽与其独立海豚旗或米字旗混用。 旗制对照：https://flaginstitute.org/flags/anguilla-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AI.png"
+    },
+    "BB": {
+      "source": "https://flagcdn.com/bb.svg",
+      "color_basis": "公开全幅底稿的参考色，不作为官方 RGB。 底稿 SHA-256 b38fe14e1e967ea658331d386e8028c5a02d2de70c8376b06deda6ea77a4938b",
+      "treatment": "依国会法规，2:3，高度相同/宽度相等的蓝金蓝三竖条，正中央黑色三叉戟不增删、不倒置。参照 https://www.gov.bb/Visit-Barbados/flag-etiquette 。 核对来源：https://www.foreign.gov.bb/?jet_download=7d5089ce2784fe2f2e9ee50716f92a05e6a301ad。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府规范交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BB.png"
+    },
+    "CL": {
+      "source": "https://flagcdn.com/cl.svg",
+      "color_basis": "公开全幅底稿的参考色，不作为官方 RGB。 底稿 SHA-256 ca4d50dcf36926c82f02b895975f351a639b0aa1b91bb6ef776f4f07f225cc34",
+      "treatment": "核对司法文本和外交部说明中的白红横带、左上蓝色方区及唯一白星；恢复 2:3 适配，图案不重绘。另见 https://www.minrel.gob.cl/ceremonial-y-protocolo/emblemas-nacionales 。 核对来源：https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/7986394.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府规范交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CL.png"
+    },
+    "CX": {
+      "source": "https://flagcdn.com/cx.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 72bc59ee3b04cf605151213d5b40033d5d6ca3b3f6c6f0abeb8c337d6cda0824",
+      "treatment": "使用当地已经采用的区域旗图形：斜分蓝绿、澳式南十字星、金色鲣鸟、金圆中心岛图；尊重完整 1:2 区域用旗，不表示另有主权官方旗。 旗制对照：https://www.pmc.gov.au/resources/australian-symbols-booklet/state-and-territory-symbols/symbols-other-territories-australia。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CX.png"
+    },
+    "GB-ENG": {
+      "source": "https://flagcdn.com/gb-eng.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 cc76327923f60bb6c41ee484c3379921142c933e919e4108110f3689ab7f2c5a",
+      "treatment": "用英国旗帜登记簿英格兰常规高宽 3:5，保留红色圣乔治十字和白底，不替换联合王国旗。 旗制对照：https://flaginstitute.org/flags/england-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-ENG.png"
+    },
+    "FK": {
+      "source": "https://flagcdn.com/fk.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 3bb31afe510af3b8ad548e3f3f6ed746437d0598bcde5b66e542768572e19383",
+      "treatment": "高宽 1:2，维持蓝色旗地和旗帜右侧羊、帆船等盾徽，按英国旗帜登记图核对；仅代表现用地区条目。 旗制对照：https://flaginstitute.org/flags/falkland-islands-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FK.png"
+    },
+    "IT": {
+      "source": "https://flagcdn.com/it.svg",
+      "color_basis": "公开全幅底稿的参考色，不作为官方 RGB。 底稿 SHA-256 7f818fa8e36ca606a8cbd35106fd7d277f094f10f2aa1f7a0585421a20e37070",
+      "treatment": "政府礼宾部门确认惯用高宽 2:3、绿白红等宽及纺织 Pantone 17-6153 / 11-0601 / 18-1662；旗图保持三等竖带，数字颜色是近似。 核对来源：https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/bandiera.html。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府规范交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IT.png"
+    },
+    "JE": {
+      "source": "https://flagcdn.com/je.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 8bd0a0d80cc4e75eac8a3069be0baa9f5ac6a96813485c4f8dc65ae857c621fa",
+      "treatment": "使用高宽 3:5 的泽西旗，红斜十字与上方王冠和红盾保持完整。 旗制对照：https://flaginstitute.org/flags/jersey-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/JE.png"
+    },
+    "LB": {
+      "source": "https://flagcdn.com/lb.svg",
+      "color_basis": "公开全幅底稿的参考色，不作为官方 RGB。 底稿 SHA-256 2c69b33a241e21c003113bae58fda58a08113e265a94262f6d0de39277876462",
+      "treatment": "按宪法两红条夹双宽白带、居中绿雪松，恢复 2:3。有别于旧版统一方圆比例，保留雪松所有线条。 核对来源：https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府规范交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LB.png"
+    },
+    "MS": {
+      "source": "https://flagcdn.com/ms.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 a9c4f97f953a20d5441ba8003ec8496ab60ba70c11d865d30a9c2aa03bc1efa4",
+      "treatment": "恢复 1:2，保留徽记女性、竖琴及十字的完整轮廓。 旗制对照：https://flaginstitute.org/flags/montserrat-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MS.png"
+    },
+    "PN": {
+      "source": "https://flagcdn.com/pn.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 2affa299bd92330f8eaab9888193ca3802c47b4bbe4068c6f91eb198f7024625",
+      "treatment": "高宽 1:2，左上 Union Flag、右侧保留皮特凯恩完整盾徽。形制另参照美国国家地理空间情报局太平洋航路指南。 旗制对照：https://flaginstitute.org/flags/pitcairn-islands-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PN.png"
+    },
+    "GB-SCT": {
+      "source": "https://flagcdn.com/gb-sct.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 a60eb254024ac30243e1fd89340f75ccc01fc88a7c6c599489f93da2bebaf9df",
+      "treatment": "用英国旗帜登记簿高宽 3:5，保留蓝地白斜十字。 旗制对照：https://flaginstitute.org/flags/scotland-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-SCT.png"
+    },
+    "RS": {
+      "source": "https://flagcdn.com/rs.svg",
+      "color_basis": "一致采用政府图形规程所列的旗面 RGB 为基色。 底稿 SHA-256 5bc4c8297033b5b31ca9496dd1ad29232aa14389dc8c93db38f99faa707ebba3",
+      "treatment": "按塞尔维亚政府公开图形规程末页及政府国旗介绍，采用高宽 2:3 和当前图库已有带小国徽的旗式，中心向旗杆偏移旗长 1/7，取规程数字色红 #C6363C、蓝 #0C4076、金 #EDB92E、黑 #21231E。 核对来源：https://uap.gov.rs/wp-content/uploads/2023/04/pravilnik-o-izmenama-i-dopunama-pravilnika-m1-merged-1.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府规范交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RS.png"
+    },
+    "GS": {
+      "source": "https://flagcdn.com/gs.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 b961866c898447bb7fc060e4d18dc6080ccad384ff4bf849260fb5577221a841",
+      "treatment": "恢复 1:2，保留右方完整地区纹章、支撑动物和标带；不混用外框型其他版本。 旗制对照：https://flaginstitute.org/flags/south-georgia-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GS.png"
+    },
+    "TL": {
+      "source": "https://flagcdn.com/tl.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 1f25223cf5d05c32593ca66f0126a14bd728535a6678edb5ba84df13614c0312",
+      "treatment": "国旗条例第15条，两三角从旗杆伸出 1/3 与 1/2 旗宽，黑三角中白星的指定星尖朝旗杆。恢复高宽 1:2。 旗制对照：https://www.mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Constitution.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TL.png"
+    },
+    "TC": {
+      "source": "https://flagcdn.com/tc.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 d32ec58140866a2108647bc648fff338819fa2478874c2b6af4340e322e7216b",
+      "treatment": "恢复 1:2，保留左上米字旗和带螺、龙虾、仙人掌的右盾。 旗制对照：https://www.flaginstitute.org/wp/flags/turks-and-caicos-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TC.png"
+    },
+    "VG": {
+      "source": "https://flagcdn.com/vg.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 da78c74f47384b9a1a2c88dcda7dd2d615428b850c3a30f74dddba0724213559",
+      "treatment": "恢复 1:2，保留右方圣乌尔苏拉和四周灯盏、底部标带，不与美属维尔京群岛旗混用。 旗制对照：https://flaginstitute.org/flags/british-virgin-islands-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VG.png"
+    },
+    "GB-WLS": {
+      "source": "https://flagcdn.com/gb-wls.svg",
+      "color_basis": "取可靠全幅数字母稿的参考色，不把成图宣传为官方 RGB。底稿 SHA-256 cfea4e772f34608ef3e7022a0ddcf897520e9030064738763b428cd1a290657a",
+      "treatment": "用英国旗帜登记簿常规高宽 3:5，白上绿下与红龙保留；采用与登记图一致的现行国旗类别。 旗制对照：https://flaginstitute.org/flags/wales-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-WLS.png"
     }
   }
 }
