@@ -11413,11 +11413,11 @@
       "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
     },
     "flag:Sri_Lanka.png": {
-      "fingerprint": "1f6b262809b884a59898e8c45e53c86fb0e9fb51bf86fef3aee1f3998e96a023",
+      "fingerprint": "0140a0d05fd958a32aee3ce18ab34cb04d1e39b8e74655af85cd62e9f038bf8a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/LK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2bdc6b0e6a4814f69b19a253fbdf7209924923ab/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/LK.png",
       "reviewed_on": "2026-12-16",
-      "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
+      "note": "仅重整斯里兰卡最外围金边，使内弧与外弧平行；保留狮剑、四菩提叶、条带分界和旗面光影。"
     },
     "flag:Syria.png": {
       "fingerprint": "4c2bea112590ec85a3e38f09662616881f59a2c82651fedb01d14593b15871a9",
@@ -11770,11 +11770,11 @@
       "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
     },
     "flag:Guam.png": {
-      "fingerprint": "6b0ec661a02175e8de2584bc14ce97e793bcf084ed5aaf1b19a17584e82e0172",
+      "fingerprint": "5796e5d0bc35a85805c9aac9c7ab4a73d1aed4851bba1a3f0c5660ecd5ac4a25",
       "status": "source-only",
       "source": "https://guamlegislature.gov/Protocol-Guide-of-the-Island-of-Guam.pdf",
       "reviewed_on": "2026-12-16",
-      "note": "关岛旗的红边按原 Qure 外轮廓向内等距重绘，四条直边及转角连续等宽；中央徽标、画布、外轮廓及渐变风格保留。"
+      "note": "关岛红边沿相同透明轮廓精修，平滑转角像素和旗面衔接；不改徽记和旗面主色。"
     },
     "flag:Myanmar.png": {
       "fingerprint": "d23bd856b01abf287930d3e250ddf9d3e79b875800ee55785890a367a9e50558",
@@ -12757,11 +12757,11 @@
       "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
     },
     "flag:Montenegro.png": {
-      "fingerprint": "8d6e3179bd164222d4b86b6862895454ad3c7bad58dd37be80c80bc7ffe14fbf",
+      "fingerprint": "ba962ad87fefa74a7959548ef562d20397fa2b9c0f991f30d84b03a2773cc0b3",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/ME.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2bdc6b0e6a4814f69b19a253fbdf7209924923ab/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/ME.png",
       "reviewed_on": "2026-12-16",
-      "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
+      "note": "黑山金边沿 Qure 外轮廓等距内缩，补齐先前被圆角裁薄的四角；原徽标和旗面光影保留。"
     },
     "flag:Namibia.png": {
       "fingerprint": "c67411b1a8589bf723d8025a7cd108528e9553063077a9eb1ab140f18f4c2de3",
