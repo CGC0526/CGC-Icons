@@ -26,8 +26,7 @@ class SitePreviewTests(unittest.TestCase):
             docs, objects = checkout / "docs", release / "objects"
             docs.mkdir(parents=True)
             objects.mkdir(parents=True)
-            for file in build_site.STATIC_FILES:
-                (docs / file).write_text("{}")
+            (docs / "gallery-release.js").write_text("// loader")
             (docs / "index.html").write_text(build_site.MARKER)
             rows = {}
             for letter, color in [("a", "red"), ("b", "blue")]:
@@ -44,8 +43,16 @@ class SitePreviewTests(unittest.TestCase):
             (release / "registry.json").write_text(json.dumps(rows))
             with patch.object(build_site, "ROOT", checkout), patch.object(
                 build_site, "registry", return_value=rows
-            ) as latest:
-                build_site.build(release, dist)
+            ) as latest, patch.object(build_site, "bundle"):
+                cache = root / "derivatives"
+                build_site.build(release, dist, cache)
+                warm = root / "warm"
+                with patch.object(build_site, "thumbnail", side_effect=AssertionError("warm cache rerendered")):
+                    build_site.build(release, warm, cache)
+                self.assertEqual(
+                    sorted((p.relative_to(dist), p.read_bytes()) for p in dist.rglob("*.webp")),
+                    sorted((p.relative_to(warm), p.read_bytes()) for p in warm.rglob("*.webp")),
+                )
                 a, b = (
                     (dist / "previews" / (letter * 40) / "IconSet/Same.webp").read_bytes()
                     for letter in ("a", "b")

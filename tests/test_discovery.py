@@ -22,7 +22,7 @@ class DiscoveryTests(unittest.TestCase):
         for i, (id_, pins, hints, near) in enumerate(
             zip(d["ids"], d["pins"], d["py"], d["near"], strict=True)
         ):
-            self.assertRegex(pins, r"^[0-9a-f]{12}$")
+            self.assertRegex(pins, r"^[0-9a-f]{40}/IconSet/.+\.png$")
             self.assertTrue(id_)
             self.assertEqual(len(set(near)), len(near))
             self.assertTrue(all(0 <= j < n and j != i for j in near))

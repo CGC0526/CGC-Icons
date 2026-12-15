@@ -3,22 +3,21 @@
 import argparse
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 import tempfile
 
-from PIL import Image
+from PIL import Image, features, __version__ as PIL_VERSION
 
 if __package__:
     from .cgc.registry import ROOT, digest, registry, source
+    from .cgc.derivative_cache import DerivativeCache
+    from .gallery_release import bundle
 else:
     from cgc.registry import ROOT, digest, registry, source
+    from cgc.derivative_cache import DerivativeCache
+    from gallery_release import bundle
 
-STATIC_FILES = (
-    "catalog.json",
-    "catalog-snapshots.json",
-    "discovery.json",
-    "regional-gallery.json",
-)
 MARKER = '<meta name="cgc-thumbnails" content="off">'
 EDGE = 128
 
@@ -32,7 +31,7 @@ def thumbnail(raw):
     return output.getvalue()
 
 
-def build(release, dist):
+def build(release, dist, cache_dir=None, commit=None):
     if dist.exists() or dist.is_relative_to(ROOT):
         raise ValueError("Use a new output directory outside the repository.")
     rows = json.loads((release / "registry.json").read_bytes())
@@ -47,14 +46,15 @@ def build(release, dist):
     if index.count(MARKER) != 1:
         raise ValueError("Missing or repeated gallery thumbnails marker.")
 
+    cache = DerivativeCache(cache_dir, f"cgc-webp-v1:{EDGE}:lanczos:q88:alpha100:method4:{PIL_VERSION}:{features.version('webp')}")
     thumbs = {}
     written = set()
     total = source_total = 0
     with tempfile.TemporaryDirectory(dir=dist.parent) as temp:
         stage = Path(temp) / "dist"
         stage.mkdir()
-        for name in STATIC_FILES:
-            (stage / name).write_bytes((docs / name).read_bytes())
+        bundle(ROOT, stage, commit)
+        (stage / "gallery-release.js").write_bytes((docs / "gallery-release.js").read_bytes())
         (stage / "index.html").write_text(
             index.replace(MARKER, MARKER.replace('"off"', '"on"')), encoding="utf8"
         )
@@ -71,7 +71,7 @@ def build(release, dist):
                 raw = (release / "objects" / (h + ".png")).read_bytes()
                 if digest(raw) != h:
                     raise ValueError(f"Published PNG checksum disagrees with registry: {uid}")
-                thumbs[h] = (thumbnail(raw), len(raw))
+                thumbs[h] = (cache.get(h, lambda: thumbnail(raw)), len(raw))
 
             preview, original_size = thumbs[h]
             target = stage / relative
@@ -82,12 +82,14 @@ def build(release, dist):
             source_total += original_size
 
         stage.rename(dist)
-    print(f"{len(written)} previews: {source_total:,} original bytes → {total:,} bytes")
+    print(f"{len(written)} previews: {source_total:,} original bytes → {total:,} bytes; derivatives: {cache.hits} reused, {cache.misses} built")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("release", type=Path, help="existing cgc release build")
     parser.add_argument("dist", type=Path, help="new published site directory")
+    parser.add_argument("--cache", type=Path, default=os.getenv("CGC_DERIVATIVE_CACHE"))
+    parser.add_argument("--commit", help="fixed public commit for the fallback bundle")
     args = parser.parse_args()
-    build(args.release.resolve(), args.dist.resolve())
+    build(args.release.resolve(), args.dist.resolve(), args.cache, args.commit)

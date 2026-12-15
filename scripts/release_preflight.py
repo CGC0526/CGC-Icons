@@ -34,12 +34,14 @@ CHECKS = (
     ("refresh_overview.py", "--check"),
     ("build_rights_register.py", "--check"),
     ("build_gallery.py", "--check"),
+    ("gallery_release.py", "--check"),
 )
 GENERATORS = (
     "generate_catalog.py",
     "refresh_overview.py",
     "build_rights_register.py",
     "build_gallery.py",
+    "gallery_release.py",
 )
 
 
@@ -193,10 +195,12 @@ def main():
                     flags, load(ROOT, POLICY),
                 )
                 print(f"Regional identity continuity verified for {len(flags)} entries.", flush=True)
+                call("check_flag_editions.py", "--base-ref", args.base_ref)
                 call("check_artwork_changes.py", "--base-ref", args.base_ref, "--offline")
                 call("check_stable_release.py", "--base-ref", args.base_ref, "--offline")
                 call("stable_provenance.py", "--base-ref", args.base_ref)
             else:
+                call("check_flag_editions.py")
                 call("stable_provenance.py")
             call("unittest", "discover", "-s", "tests", module=True)
             if args.preview:

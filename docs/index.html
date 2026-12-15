@@ -214,13 +214,14 @@ footer{padding-bottom:max(2rem,env(safe-area-inset-bottom))}
 </div>
 </section>
 </main>
-<footer>固定图片链接锁定选中的图案；地区导入索引更新整个目录，配置跟随链接只更新已明确绑定的一枚图标。资料来自 <a href="https://github.com/CGC0526/CGC-Icons">CGC-Icons 仓库</a>。</footer>
+<footer>固定图片链接锁定选中的图案；地区导入索引更新整个目录，配置跟随链接只更新已明确绑定的一枚图标。资料来自 <a href="https://github.com/CGC0526/CGC-Icons">CGC-Icons 仓库</a>。<span id="release-version" hidden></span></footer>
 </div>
 <dialog class="dialog" id="dialog" aria-labelledby="dialog-title">
 <div class="dlg-head"><div><h2 id="dialog-title"></h2><p id="dialog-meta"></p></div><form method="dialog"><button class="subtle">关闭</button></form></div>
 <div class="details" id="details" tabindex="0" aria-label="图标版本和操作"></div>
 </dialog>
 <div id="toast" class="toast" role="status" hidden></div>
+<script src="./gallery-release.js"></script>
 <script>
 'use strict';
 const REPO='https://raw.githubusercontent.com/CGC0526/CGC-Icons/';
@@ -291,27 +292,8 @@ function sourceLabel(r){
  return '';
 }
 function asArray(x){return Array.isArray(x?.icons)?x.icons:Array.isArray(x)?x:null;}
-async function data(name){
- const localSnapshots=new URL('catalog-snapshots.json',location.href).href, currentSnapshots=new URL(FILES.snapshots,ROOT).href;
- const localRegions=new URL('regional-gallery.json',location.href).href, currentRegions=new URL(FILES.regions,ROOT).href;
- const candidates=name==='regions' ? ((location.hostname||'').endsWith('.chatgpt.site')?[currentRegions,localRegions]:[localRegions,currentRegions])
-  :name==='stable'&&(location.hostname||'').endsWith('.chatgpt.site') ? [new URL(FILES[name],ROOT).href] :name==='snapshots' ? ((location.hostname||'').endsWith('.chatgpt.site')?[currentSnapshots,localSnapshots]:[localSnapshots,currentSnapshots])
-  :name==='compact'
-  ?((location.hostname||'').endsWith('.chatgpt.site') ? [new URL(FILES[name],ROOT).href,new URL('catalog.json',location.href).href] : [new URL('catalog.json',location.href).href,new URL(FILES[name],ROOT).href])
-  :[new URL('../'+FILES[name],location.href).href,new URL(FILES[name],location.href).href,new URL(FILES[name],ROOT).href];
- const urls=[...new Set(candidates)].filter(x=>/^https?:/i.test(x));let reason;
- for(const u of urls){
-  const c=new AbortController(),timer=setTimeout(()=>c.abort(),4500);
-  try{
-   const r=await fetch(u,{signal:c.signal,cache:'default',credentials:'omit'});if(!r.ok)throw Error(r.status);
-   const z=await r.json();if(name==='compact')return unpack(z);
-   if(name==='regions'){if(z?.version!==1||!z.byId||!z.regions)throw Error('地区资料格式不正确');return z;}
-   if(name==='snapshots'){if(z?.version!==1||!Array.isArray(z.snapshots))throw Error('快照格式不正确');return z;}
-   if(name==='policy'?!(z?.search_aliases&&typeof z.search_aliases==='object'||z?.search_aliases_by_id&&typeof z.search_aliases_by_id==='object'):!asArray(z))throw Error('索引格式不正确');return z;
-  }catch(e){reason=e;}finally{clearTimeout(timer);}
- }
- throw reason||Error('无法读取索引');
-}
+const releaseLoader=globalThis.CGCGalleryRelease?.create();
+function data(name){return releaseLoader.file(name);}
 function unpack(z){
  if(z?.v!==1||!Array.isArray(z.prefixes)||!Array.isArray(z.urls)||!z.collections||
     !z.stable||typeof z.stable!=='object'||!z.aliases||typeof z.aliases!=='object')throw Error('图标目录格式不正确');
@@ -415,31 +397,17 @@ function pyScore(r,q){
  if(!hint)return 0;
  return q===hint[0]?3:q===hint[1]?2:q.length>=3&&hint[0].startsWith(q)?1:0;
 }
-async function loadDiscovery(){
- const local=new URL('discovery.json',location.href).href;
- const remote=ROOT+'docs/discovery.json';
- const sources=location.hostname.endsWith('.chatgpt.site')?[remote,local]:[local,remote];
- for(const url of sources){
-  try{
-   const response=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(8000)});
-   if(!response.ok)continue;
-   const data=await response.json();
-   if(data.version!==1||!Array.isArray(data.ids)||data.ids.length!==data.near.length)continue;
-   const linked=data.ids.map((id,i)=>{
-    const row=byIdentity.get(id);
-    return row&&row.url.startsWith(REPO+data.pins[i])?row:null;
-   });
-   if(!linked.some(Boolean))continue;
-   linked.forEach((row,i)=>{
-    if(!row)return;
-    if(data.py[i])phonetics.set(row.icon_id,data.py[i]);
-    neighbours.set(row.icon_id,data.near[i].map(j=>linked[j]).filter(Boolean));
-   });
-   if(state.query)render();
-   document.querySelectorAll('.similar-panel').forEach(x=>{if(x.open)x.dispatchEvent(new Event('toggle'))});
-   return;
-  }catch{}
- }
+function loadDiscovery(data){
+ const linked=data.ids.map((id,i)=>{
+  const row=byIdentity.get(id);
+  const pin=data.pins[i];
+  return row&&(row.url===REPO+pin||(pin.length<=40&&row.url.startsWith(REPO+pin)))?row:null;
+ });
+ linked.forEach((row,i)=>{
+  if(!row)return;
+  if(data.py[i])phonetics.set(row.icon_id,data.py[i]);
+  neighbours.set(row.icon_id,data.near[i].map(j=>linked[j]).filter(Boolean));
+ });
 }
 function visualPanel(r){
  const host=el('details','similar-panel');
@@ -893,22 +861,29 @@ snapshotBox.addEventListener('toggle',async()=>{
 });
 stateHash();refreshFilters();
 (async()=>{
- let got;
- const regionalSetup=Promise.all(['regions','stable'].map(k=>data(k).catch(()=>null)));
- try{got=await data('compact');}
- catch{
-  got={};
-  await Promise.all(['apps','vpn','flags','stable','policy'].map(async k=>{
-   try{got[k]=await data(k);}catch{if(k in state.data)state.errors[k]=true;}
-  }));
-  if(got.apps){$('#notice').hidden=false;$('#notice').textContent='已用备用目录加载；部分分类和版本信息暂不可用。';}
+ try{
+  if(!releaseLoader)throw Error('图册校验程序未加载');
+  const active=await releaseLoader.load(), got=unpack(active.data.compact);
+  const notice=$('#notice');
+  document.documentElement.dataset.galleryVersion=active.manifest.release;
+  document.documentElement.dataset.gallerySource=active.mode;
+  const releaseVersion=$('#release-version');
+  releaseVersion.textContent=' 图册版本 '+(active.commit||active.manifest.release).slice(0,8)+'。';
+  releaseVersion.hidden=false;
+  if(active.mode==='previous'||active.mode==='local'&&releaseLoader.preferred==='remote'){
+   notice.hidden=false;
+   notice.textContent=active.mode==='previous'?'已回退到此浏览器上次完整加载的图册；原导入链接不受影响。'
+    :'在线索引未完整载入，已使用本站备用版；原导入链接不受影响。';
+  }
+  for(const [name,hints] of Object.entries(got.policy?.search_aliases??{})){if(Array.isArray(hints))ALIASES.push([name,...hints.filter(x=>typeof x==='string')]);}
+  configureRegions(active.data.regions,active.data.stable);
+  install(got);applyAliases(got.stable,got.stableLinks);loadDiscovery(active.data.discovery);
+  state.ready=true;
+  setupStudio();refreshFilters();hero();render();
+ }catch{
+  $('#notice').hidden=false;$('#notice').textContent='暂时无法读取完整图册。请刷新重试；也可使用原来的导入链接。';
+  status.textContent='图册未载入';
  }
- for(const [name,hints] of Object.entries(got.policy?.search_aliases??{})){if(Array.isArray(hints))ALIASES.push([name,...hints.filter(x=>typeof x==='string')]);}
- const [regionMeta,regionLinks]=await regionalSetup;
- configureRegions(regionMeta,regionLinks);
- if(!regionMeta&&got.flags){$('#notice').hidden=false;$('#notice').textContent='地区别名暂不可用，可用文件名搜索，导入链接不受影响。';}
- install(got);applyAliases(got.stable,got.stableLinks);state.ready=true;
- setupStudio();refreshFilters();hero();render();loadDiscovery();
 })();
 </script>
 </body>
