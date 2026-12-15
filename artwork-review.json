@@ -11770,11 +11770,11 @@
       "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
     },
     "flag:Guam.png": {
-      "fingerprint": "bdcc5be77b781d1ca666d360a427971b2e222e3dc0dd3d420e82883ec3226307",
+      "fingerprint": "6b0ec661a02175e8de2584bc14ce97e793bcf084ed5aaf1b19a17584e82e0172",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/GU.png",
+      "source": "https://guamlegislature.gov/Protocol-Guide-of-the-Island-of-Guam.pdf",
       "reviewed_on": "2026-12-16",
-      "note": "以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。"
+      "note": "关岛旗的红边按原 Qure 外轮廓向内等距重绘，四条直边及转角连续等宽；中央徽标、画布、外轮廓及渐变风格保留。"
     },
     "flag:Myanmar.png": {
       "fingerprint": "d23bd856b01abf287930d3e250ddf9d3e79b875800ee55785890a367a9e50558",

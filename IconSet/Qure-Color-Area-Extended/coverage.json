@@ -2601,15 +2601,17 @@
     "GU": {
       "source": "https://flagcdn.com/gu.svg",
       "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 a5d07ad0e3b8fa236f24208d395a8d38b740f92e8d81e6856dcc3104d661a9eb",
-      "treatment": "关岛法 §407：蓝场 78×40 英寸，周围红边各 2 英寸，中央徽高 24、宽 16 英寸；恢复含红边的 82×44 外轮廓，保留徽记位置及细节。 旗形与要素核对：https://kumisionchamoru.guam.gov/wp-content/uploads/2024/07/ch_4_kumision_i_fino_chamoru_-_gca_municipal_boundaries.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。；现用图标去掉展示衬边，基于原旗面拉伸至 Qure 282 × 202 px 的图标比例；不作为官方旗制尺寸参考。原版和上一版固定链接继续可用。；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。",
+      "treatment": "关岛法 §407：蓝场 78×40 英寸，周围红边各 2 英寸，中央徽高 24、宽 16 英寸；恢复含红边的 82×44 外轮廓，保留徽记位置及细节。 旗形与要素核对：https://kumisionchamoru.guam.gov/wp-content/uploads/2024/07/ch_4_kumision_i_fino_chamoru_-_gca_municipal_boundaries.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。；现用图标去掉展示衬边，基于原旗面拉伸至 Qure 282 × 202 px 的图标比例；不作为官方旗制尺寸参考。原版和上一版固定链接继续可用。；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。；关岛旗的红边按原 Qure 外轮廓向内等距重绘，四条直边及转角连续等宽；中央徽标、画布、外轮廓及渐变风格保留。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
-      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/GU.png",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/ParallelBorder/GU.png",
       "previous_visual_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GU.png",
       "previous_display_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/194a9833bb4024285425909b800e5b7cfd2ad073/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/OpticalFit/GU.png",
       "pre_corner_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GU.png",
       "corner_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
       "pre_lighting_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/GU.png",
-      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png"
+      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
+      "pre_parallel_border_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2bdc6b0e6a4814f69b19a253fbdf7209924923ab/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/GU.png",
+      "border_reference": "https://guamlegislature.gov/Protocol-Guide-of-the-Island-of-Guam.pdf"
     },
     "MM": {
       "source": "https://flagcdn.com/mm.svg",
