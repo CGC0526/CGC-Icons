@@ -13007,6 +13007,34 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZW.png",
       "reviewed_on": "2026-12-15",
       "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+    },
+    "app:Invoke Ai": {
+      "fingerprint": "6ab618663fae5632346e02d4730aaad493fb62466236be0dc9f629dddb8bc11b",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/invoke-ai/InvokeAI/42d523475f50df6ea210338ab9cbb8a21ffcfa3b/docs/public/favicon.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "采用项目文档的黄底黑色官方矢量图标，保留字形、线宽与原配色，统一画布和外缘。"
+    },
+    "app:Cal.com": {
+      "fingerprint": "d7fbf3abadbb1fc153ac50e0016fd9ab9edeaf1e306dd1c9335c144403933a58",
+      "status": "source-only",
+      "source": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+      "reviewed_on": "2026-12-15",
+      "note": "以品牌包的深灰底白字方形图标替代细小的长字标，保留原字形和间距，只适配库内画布及连续圆角。"
+    },
+    "app:n8n": {
+      "fingerprint": "70679e94d8f64e7a9c0b7395f6c803c5002b64d60b321ecaafd7384e839753e5",
+      "status": "source-only",
+      "source": "https://guidelines.n8n.design/downloads/logo/symbol/n8n-symbol-accent.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "使用品牌指南中的粉色 SVG，保留矢量轮廓与官方原色。透明画布居中，改善深底下灰色标志不清的问题。"
+    },
+    "app:Grab": {
+      "fingerprint": "26c9d81a6440d8bd62269ff14e5bfda8af655071cb93d5b3bdb40f832aa22f4a",
+      "status": "source-only",
+      "source": "https://ap-northeast-1.graphassets.com/AcIVEaAzgR8qrk1PFXBadz/q3nT8j5nQfqLqkpQn4Jq",
+      "reviewed_on": "2026-12-15",
+      "note": "取自品牌中心横式绿色 SVG，保留双线字形与原色。采用浅色连续圆角底，改善暗底时细线难辨。"
     }
   },
   "removals": {

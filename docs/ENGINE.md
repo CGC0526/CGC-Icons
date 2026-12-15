@@ -74,3 +74,7 @@ OPENBLAS_NUM_THREADS=1 python scripts/build_discovery.py ../cgc-release /tmp/m.t
 运行 `python scripts/store_watch.py /tmp/store-report.json`。按商店和数字 ID 批量匹配，有 Bundle ID 时再校验它。比较去掉缩略图尺寸后的路径。路径变化可能只是重新发布，需复核图案；路径相同也不保证像素相同。报告只做提示，不下载替换素材、不修改订阅。每周三北京时间 09:31 的 GitHub Actions 任务保存 14 天报告。
 
 每周任务默认启用 `--pixels`。本地追加该参数需安装 requirements-release.txt。仅对路径变化项下载新旧 100×100 缩略图，相同 URL 对只测一次。报告中 visual.result 依次区分文件相同、解码 RGB 相同、轻微差异、需复核及无法核验。轻微差异要求每通道平均绝对误差低于 2，且任一通道差值超过 24 的像素占比低于 1%。缩略图不能证明原图完全一致。复核时须对照库内版本，避免引入限时角标或覆盖定制图。
+
+## 图册部署和缩略图
+
+构建完整资源表和视觉索引后，运行 `python scripts/build_site.py ../cgc-release ../cgc-dist`。输出目录需为仓库外的新目录。脚本核对资源表中的每个固定地址和原图摘要，再生成透明通道完整的 128 px WebP 预览。将输出目录用作图册站点的 dist。预览路径含完整提交号和素材路径，后续主分支换图时，本站未提供的新预览会请求该条原 PNG。校样、原尺寸视图、订阅及复制链接继续使用固定 PNG。每次部署重新构建预览，GitHub 仓库无需提交缩略图。

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="按名称与分类查找 CGC Icons 的应用、VPN 和地区旗帜，预览不同版本并复制图标链接。">
 <meta name="color-scheme" content="light dark">
+<meta name="cgc-thumbnails" content="off">
 <title>CGC Icons · 图标库</title>
 <style>
 :root{color-scheme:light dark;--bg:#f3f3f9;--plane:#fff;--muted-plane:#f1f1f9;--ink:#18182b;--muted:#545570;--border:#dbdced;--accent:#4d3ac6;--accent-soft:#ebe8ff;--purple:#b9aafa;--hero:#1b1740;--heroText:#e7e1ff;--teal:#8ee8dc;--tile:#f2f2ff;--load:#ececf7;--shadow:0 7px 24px #2517530c}
@@ -321,7 +322,7 @@ function visualPanel(r){
   const area=el('div','similar-grid'),rows=neighbours.get(r.icon_id)||[];
   if(!rows.length)area.append(el('small','','此款的视觉索引暂不可用'));
   for(const alt of rows){
-   const tile=el('div','similar-choice'),pic=makeImg(alt.url,false);
+   const tile=el('div','similar-choice'),pic=makeImg(alt.url,false,true);
    pic.alt=alt.name;pic.width=pic.height=48;
    const copyAlt=copyButton('复制',alt.url,false);
    copyAlt.setAttribute('aria-label','复制 '+alt.name);
@@ -381,19 +382,26 @@ function grouped(list,q,category,ver){
  }
  return picked.sort((a,b)=>b.score-a.score||a.rows[0].idx-b.rows[0].idx);
 }
-function makeImg(url,eager){
- const i=el('img');i.alt='';i.src=url;i.decoding='async';i.loading=eager?'eager':'lazy';i.referrerPolicy='no-referrer';
- i.onerror=()=>{i.hidden=true;i.parentElement?.setAttribute('data-image-error','true');};
+const HAS_THUMBNAILS=document.querySelector('meta[name="cgc-thumbnails"]')?.content==='on';
+function makeImg(url,eager,small=false){
+ const i=el('img');i.alt='';i.decoding='async';i.loading=eager?'eager':'lazy';i.referrerPolicy='no-referrer';
+ const pin=small&&HAS_THUMBNAILS?pinnedURL(url,'.png'):'';
+ let preview=Boolean(pin);
+ i.onerror=()=>{
+  if(preview){preview=false;i.src=url;return;}
+  i.hidden=true;i.parentElement?.setAttribute('data-image-error','true');
+ };
+ i.src=preview?new URL('previews/'+pin.slice(REPO.length,-4)+'.webp',location.href).href:url;
  return i;
 }
 function card(g){
  const b=el('button','card');b.type='button';b.setAttribute('aria-label',g.primary.name+', '+g.total+' 个图标');
  const a=el('div','art');
- if(g.geo&&g.total>1){const trio=el('div','region-motif');for(const r of g.rows)trio.append(makeImg(r.url,false));a.append(trio);}
+ if(g.geo&&g.total>1){const trio=el('div','region-motif');for(const r of g.rows)trio.append(makeImg(r.url,false,true));a.append(trio);}
  else {
   const note=advice(g.primary);
   if(note&&note.mode!=='tiny')a.classList.add('proof-'+note.mode);
-  a.append(makeImg(g.primary.url,false));
+  a.append(makeImg(g.primary.url,false,true));
  }
  if(g.total>1)a.append(el('span','count',g.total+' 款'));
  const name=g.geo?.title||g.primary.name;
@@ -706,7 +714,7 @@ function hero(){
  h.replaceChildren(...names.flatMap((n,i)=>{
   const a=all.find(x=>normal(x.name)===normal(n))||all[i*25];
   if(!a)return [];
-  const b=el('span');b.append(makeImg(a.url,true));return [b];
+  const b=el('span');b.append(makeImg(a.url,true,true));return [b];
  }));
 }
 function theme(t){
