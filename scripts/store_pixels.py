@@ -6,9 +6,15 @@ from hashlib import sha256
 from io import BytesIO
 from http.client import HTTPException
 import re
+import ssl
+import time
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, build_opener
 from PIL import Image, ImageChops
+
+RETRY_HTTP = {408, 429, 500, 502, 503, 504}
+RETRY_DELAYS = (1, 2)
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -30,12 +36,28 @@ def thumbnail(url):
     return url.rsplit("/", 1)[0] + "/100x100bb.jpg"
 
 
-def fetch(url):
-    with build_opener(NoRedirect()).open(thumbnail(url), timeout=8) as resp:
-        raw = resp.read(512001)
-    if len(raw) > 512000:
-        raise ValueError("oversized thumbnail")
-    return raw
+def fetch(url, *, opener=None, sleep=time.sleep):
+    url = thumbnail(url)
+    opener = opener or build_opener(NoRedirect())
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        final = attempt == len(RETRY_DELAYS)
+        try:
+            with opener.open(url, timeout=8) as resp:
+                raw = resp.read(512001)
+            if len(raw) > 512000:
+                raise ValueError("oversized thumbnail")
+            return raw
+        except HTTPError as exc:
+            exc.close()
+            if final or exc.code not in RETRY_HTTP:
+                raise
+        except URLError as exc:
+            if final or isinstance(exc.reason, ssl.SSLError):
+                raise
+        except (TimeoutError, ConnectionError, HTTPException):
+            if final:
+                raise
+        sleep(RETRY_DELAYS[attempt])
 
 
 def rgb(raw):
