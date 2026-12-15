@@ -11077,11 +11077,11 @@
       "note": "按白底与正中圆日制图，圆直径为旗高六成；不复制网页外框。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。"
     },
     "flag:Laos.png": {
-      "fingerprint": "6dfeaa0e14fed10358deaa3ef2b0a790dfdac811926825350820fde10e22c673",
+      "fingerprint": "876eef3f65ededfcb32b913ba2dfe8499407d7b7389ceac28fe531b6cb20bc42",
       "status": "source-only",
-      "source": "https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf",
-      "reviewed_on": "2026-12-15",
-      "note": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。；色证为底稿，不称成品为官方版本。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LA.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Canada · Qure 原图.png": {
       "fingerprint": "94708edf599bc3f2c43ce14ab455a8f6e4638cf2d3ecceb9740a53ca3335bc6c",
@@ -11245,25 +11245,25 @@
       "note": "Qure 原文件逐字节保留，144 像素；与地区库的官方参考版并列，不作为正式旗色证明。"
     },
     "flag:Czech_Republic.png": {
-      "fingerprint": "1e2aeb5c7d76d272afd4735a189a56e1621bb8248502700dfcf5fb498377f241",
+      "fingerprint": "73d458988a01f3d1afd0882aa5407715a86839f721a8e01965c959a5c9817b1b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Estonia.png": {
-      "fingerprint": "0ad4fe225814e914ba47bc244f7ecd870b9cb1440e1ca7455bf553f1e0272c55",
+      "fingerprint": "5250d04e218993030071897fbdadc7cbb92ef5f34f4d8945770e313c6a042f0f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/EE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/EE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Lithuania.png": {
-      "fingerprint": "58f93b4bec0cb24ef14e24935d7dfea76087404ab31b4cb18aaf295bdf7ead54",
+      "fingerprint": "70df471d19de267fb732d0ffaa43f6de21cbb75f6e149ab683446fcf0fec1a88",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LT.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Macao.png": {
       "fingerprint": "ab3442d3d5f194c12748352a547372aecb971a66053a0bf6edf5ea58ce8947fe",
@@ -11273,11 +11273,11 @@
       "note": "澳门新闻局《澳门年鉴2026》电子矢量图取色 #006047 / #FFEF00 / #FFFFFF，并非唯一法定 RGB。保留五颗星、三瓣莲花、桥、海水；按官方矢量整图输出。 保持旗面比例与库内透明圆角，不加渐变。"
     },
     "flag:Portugal.png": {
-      "fingerprint": "499dc6bcc56bd12386c4be9e3db7f877f150c110fc6d982dca63328a18517c7c",
+      "fingerprint": "ab26c5a8f18981b00e23f1f43a1babef212d5f5a7e7da1a7def7f36fd271a162",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Thailand.png": {
       "fingerprint": "72e79e2da30b466ea0c6fb0c88bedbfddc196f5e6398494c4e28a018bba49a14",
@@ -11287,18 +11287,18 @@
       "note": "总理办公室数字显示指南第8页 #A51931 / #F4F5F8 / #2D2A4A。按 1:1:2:1:1 的五条横带重制。 保持旗面比例与库内透明圆角，不加渐变。"
     },
     "flag:Ukraine.png": {
-      "fingerprint": "329e1e9638047d61b57dcce22217f0153f5bddfaaad5fcb81390ae9755fac3d5",
+      "fingerprint": "81369a180be0a72411656e531b58fbb99cb5bb02653daa7745fb96b93cb32777",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/UA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Oman.png": {
-      "fingerprint": "aac880a4c97a06208abffbd0f632cff8dc10aeb369f81cc83543900df0f744c5",
+      "fingerprint": "47d5bcadb056c9853e80dbe489c5572b5bc43032bd2d0d0f750c04918dd6ec6e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/OM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/OM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Singapore.png": {
       "fingerprint": "49e13f800d879b737a95e84005cb6d888758652a4ae161efc5eb93dbc722ebf6",
@@ -11308,25 +11308,25 @@
       "note": "新加坡国家文物局 4780×3188 数字原件旗面平涂 #E62625 / #FFFFFF；非唯一法定 RGB。保留官方图里上红下白、月牙和五角星，原样等比缩放。 不加渐变，保持透明圆角。"
     },
     "flag:Slovenia.png": {
-      "fingerprint": "c50db1231870dd86804e2bb7a0655f1e7bcfa25109a88de03ef385e2bd803db3",
+      "fingerprint": "7923aa73afcf013e260e2b553719976af20e2416a2beb661f21de7e2ae78442e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SI.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Switzerland.png": {
-      "fingerprint": "e7638ad7b4e35f675180c3065a7b638fcf8985089594032df01ce4eb6c5f23ba",
+      "fingerprint": "57fff0600eebd69cbaff2b11d65fcee70021f486063d00661b34507d290d580c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CH.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CH.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Uzbekistan.png": {
-      "fingerprint": "e2cf22bafb037fa54e79450c8c9c7608671500100a20276679b951e7c09eacb6",
+      "fingerprint": "a0e52219303af5f4c487ded3ff0017bdcbefa8743f449e4c89bc5eb8a955d408",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/UZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Brazil.png": {
       "fingerprint": "8480b28febb4d306817941cd641e96d41bec5bfa0934b2412864e190e7ebeda4",
@@ -11343,11 +11343,11 @@
       "note": "芬兰公共传播官方数字双色旗 PNG 的白 #FFFFFF、蓝 #002EA2。与布旗法定 CIE 标准分开。。按旗面 18:11 及偏旗杆侧蓝十字精确重制，不加指引中可选外描边。 不加渐变。"
     },
     "flag:Morocco.png": {
-      "fingerprint": "58e83f251978aea908473a64a19d20d0fd37be747ecdbc2ac6121c0cfb42afaf",
+      "fingerprint": "c65edc1cd74db95e362b1d4ebaea9bf36b4ebd5157acfc407c6b6ca6da045efb",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Turkey.png": {
       "fingerprint": "ac1d77ff790f916bcfc9fc8ea11732b62d556052017e8079697718db9443ce1d",
@@ -11357,1425 +11357,1425 @@
       "note": "土耳其总统府数字示意图背景 #E30A17 与白 #FFFFFF，非唯一法定 RGB。按总统府附图圆弧、星径与月星间距重绘 3:2 旗面，不把织物旗杆套画到图标。 不加渐变。"
     },
     "flag:Malta.png": {
-      "fingerprint": "5b2c87cb428870b6db952c0ccc9267ecb775e922317e4db5f6d0a37e816dcadd",
+      "fingerprint": "1ed8b58b584af545c8efaddd3bdbf1622dc5e4b435e0b3419886d3e5882b31d0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Panama.png": {
-      "fingerprint": "101fc629945bf775c4d9771c8312985888d766b1079de65c6909abc9f72aa8c8",
+      "fingerprint": "e6b4e9b26129137878dfdc3ce8ff45439945306739eb8d6cd18a2c66554da6a5",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Slovakia.png": {
-      "fingerprint": "ddf2588868ea96ff83289317508d9a4eb36db90f7ac510dd3395859577962d72",
+      "fingerprint": "bd8dc6cae942146e4416771b9ee446e9da78584c0a26cd03234fc18ce6813073",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SK.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Trinidad_and_Tobago.png": {
-      "fingerprint": "3cfa4cd78529196cc35e087c1309a07bee1ddf3c94046d12fd56dc2bdea57ed7",
+      "fingerprint": "7e4b9b04fed73e28ebdae0e1fe7912d32fa27842c271766010999a1a04a3b117",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7d4ccdefa34defa20d904da58fe688a78930ecf8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/TT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Burundi.png": {
-      "fingerprint": "6795c0952fbc35c53e99b65e62b8dbd42afa78fd50aae1165cf6748f196f62cb",
+      "fingerprint": "2d5e8b801e21c8e1f7896513bd1f3c98a6545a500fec755c379e1edae3422857",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6eb07d8e7d443459ed5d620fefb45b2d41552833/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BI.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Chad.png": {
-      "fingerprint": "66462525ddefac9a54edd52f1fcd4b6bc2e865af0a098662b85ad168966e1aa4",
+      "fingerprint": "75d4d1ec7f499fdc7f6ca72ea4aad44d131d0ab95d10210884c25bf7b67e683f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6eb07d8e7d443459ed5d620fefb45b2d41552833/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TD.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/TD.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Gabon.png": {
-      "fingerprint": "3d81cb6aecc63cc457c091d346a78a7b85180fa160e2b5d0fb8677231d53089d",
+      "fingerprint": "f9b15f63e025d85f1aa339dd02b85f64edcc635a5c7db1f696b579ad828b0519",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6eb07d8e7d443459ed5d620fefb45b2d41552833/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mozambique.png": {
-      "fingerprint": "e567b10b4143a0313ad9ef7b93e05163e9c8af9454aa5f0593bb1f33174ec33c",
+      "fingerprint": "4fa3d9f6032d91b5734c1d654858679ff07cc8ff84fe8ad3101859bba90c1b7f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/6eb07d8e7d443459ed5d620fefb45b2d41552833/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Sri_Lanka.png": {
-      "fingerprint": "b54403b6ad68d0d7fdb4c137c4178c31fff3cefa7fc00bf005bd574ba1c8ef73",
+      "fingerprint": "14705b5b47077453888a83a11b52685d8bf8cd2c569d4205b6f8117e4808ae11",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4fa65986d38294a46f0429e8daa786d501592dda/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LK.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Syria.png": {
-      "fingerprint": "e6f5b2dc51b5c7770332603d53776f57fe3cb185e073064ad51f92e615dd6cb1",
+      "fingerprint": "547e674adfa28ea10aedea0b295ab45884ebee0c02e3ab80fea501e2d929c8d7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4fa65986d38294a46f0429e8daa786d501592dda/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SY.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SY.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Armenia.png": {
-      "fingerprint": "baa89091c31b00e4b569bb6ede413dd51e292f9af6188bd47624ee1fe871360e",
+      "fingerprint": "a0e16616701049ecb81b9c94242b83e0c757efc6566dbf4b879c3fcd2888a762",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/AM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Azerbaijan.png": {
-      "fingerprint": "8b554baaa9e465a6813eb5877a32e5c2fd7b2c6fc6ff323852383f7462c46f94",
+      "fingerprint": "ad4a67ef105fad14a6c223a3a874165ed66c692c97f424c9410ebb0f7078b00f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/AZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bulgaria.png": {
-      "fingerprint": "17c7cb5c1f176737ac5c425d289907beeb6fe6c4d73d671e7e96767985db62c3",
+      "fingerprint": "650319e4de9de23896e60870f14e6d380a0be1acb0ba7cd6b753079839e411ec",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BG.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guinea_Bissau.png": {
-      "fingerprint": "bb7cba8a0515ede919f2ae7e0660a1fb3cfa57dd199f0bb8796f814ccb983816",
+      "fingerprint": "35c7f503bc5dbc91b9bda00c9868683d9162a23d2e78bca4ade9e088c3f9429e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GW.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Iceland.png": {
-      "fingerprint": "01fe1f3b4da9db0bb8c6b74c7e2745a42c93576e9dd5576064b14a6d7366b9a7",
+      "fingerprint": "98f0ddf0634b9aa5cf18946eecd80f51aba00bd2aa8fc5f7d7019b2b83fda8e6",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/IS.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Ireland.png": {
-      "fingerprint": "1d1fe3aacbb6c95ea88a09f34eb13de9f89856881e282c28c46baf550d256275",
+      "fingerprint": "c468533b96b990d42876886743782af205f2b4984de82e55baa1ad973d60e2a7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/IE.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Kiribati.png": {
-      "fingerprint": "b95d034cd1313112311e6b88a1eb4303046e6c541de54ecc444e76d8ce487ad2",
+      "fingerprint": "2709fa1373a5b82048c2f1c1374d5b01c7276e7b288dd777bd4297a186db8b5f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/KI.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Latvia.png": {
-      "fingerprint": "b6ddd28410f44c8c11bb87c599302c3e9ba32e90d58b22309e61e7a08379d9ec",
+      "fingerprint": "607ed47641e1bacb4fdd4777f32d5a9a8709884fbd51ae3aadf964d2d3c6f7e9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LV.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LV.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Liberia.png": {
-      "fingerprint": "879ec81da710447315780d6bf09efd37b689ec6c36a0ad2ded31745efa982d7b",
+      "fingerprint": "3c65715d0c4d7306d836c62c8596a54fbe6069811d27a741cf847ccef7aefb4b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LR.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Libya.png": {
-      "fingerprint": "4338d508494d20815bc6486806beb1b63141ac20e0ad98019d499677969408f4",
+      "fingerprint": "4fa015edb25e3d2c30402e55ac73b2a46d5197950bd387dc9b28aff2004bb9cb",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LY.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LY.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Monaco.png": {
-      "fingerprint": "05319d131eb04593d01bc1e296f4daa8cee7d6677609f673c8714222905a7199",
+      "fingerprint": "60183f95a14977d8528a3166004764e567a77d525cda16b9445e9e796db557b9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MC.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mongolia.png": {
-      "fingerprint": "96d838e48b6cd2a7169e3228b610b90ad0403356fabc6eca60d556b78e4ebf93",
+      "fingerprint": "c01ffa3c08d493e4fe7ba829cb84845ae920907a961141e5160f49bfc5214d6a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/MN.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:New_Zealand.png": {
-      "fingerprint": "99b29927b84a5965d0b1c7053a7f0923b15c4f3abd928239088936ddaad4e48c",
+      "fingerprint": "a77dd69f1f53a258ed2c38fb88cdd35c402a3aa427617468a020fd219d9b8324",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/NZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Nigeria.png": {
-      "fingerprint": "ddf8097f6a8644c2e20eb0bd48b0baa49a94dcc29b23fdee89c5e70491ca76c0",
+      "fingerprint": "153c4ec3b122ff073c90b98f5cf56a73390daf2e6786c2dad72b12c782ba077f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/NG.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:North_Macedonia.png": {
-      "fingerprint": "b0575d394ca9716681dc9b298107475ac3307c040736954f2019a0012c2a7c1f",
+      "fingerprint": "573dddfef599425f7935e3fb04c90c4c99b64fabae4c0a49fd9aedca48c4d350",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/MK.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Poland.png": {
-      "fingerprint": "85f0c9c14f46aea99f2bac813cec0616569c92f8235dfe93ac856f860bfd0aff",
+      "fingerprint": "ef49dfd7ac04ab0b27a64c747492e8b6f875a480d7a4c35d98433d894d7e4c6c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PL.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Samoa.png": {
-      "fingerprint": "be66d534722698ece0626794773c4e25cc0161816830a3f10c9b3227202d99ed",
+      "fingerprint": "9202928a9a95f0cc7ba0abe53fbc003dbbed0a8addf783ec0c1de6498bc8e018",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/WS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/WS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Seychelles.png": {
-      "fingerprint": "6e3d0894eb2b136a6f01e470fa1c50096728f2a52020d4f88eb38e68dc30140f",
+      "fingerprint": "0c764472a8a8179d840b425dd2f20b0ac0e0ef8be4b34633eb0145f9ec45e962",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a0053debbfc4a9baf844edae39d8c059733ce5f0/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SC.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Austria.png": {
-      "fingerprint": "1e1511a75783427e548faf420d58fb87689918ab02c37f8cfa1b02df98f5b589",
+      "fingerprint": "837009c70a7ba3e1e5bcc8fd64ddd32443e852c22c2dcd251452441d96988ac0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/AT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Basque_Country.png": {
-      "fingerprint": "6411b07deb6894622c529bd7178b0c428909384a4ef38c7632c29abe23384459",
+      "fingerprint": "1d9992baa189cf1329c7cd8c7a9c4d9ceea39a18837f7d6ae6c1621e0f3d189b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES-PV.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/ES-PV.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Benin.png": {
-      "fingerprint": "3a02a596db1b244e87ff1ddcfea90ddc41f454c051694ea2ce96569289579403",
+      "fingerprint": "089e58ca48009d7d3388200a27a4b0ceada9939675ccf714e27ab228572237ee",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BJ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/BJ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cameroon.png": {
-      "fingerprint": "1bd2a210d2b3572d3e46d32fbdc630ec0fa99980ca201078374832b57ef93f3a",
+      "fingerprint": "570106c86244601efbde2cbe26309f504b60345f8b81a3ac97aee0aa4286a5d5",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CM.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Canary_Islands.png": {
-      "fingerprint": "6a7eaa19b9398bae6596fbe9b1b63c2806ee11ad6d5dd22aae7c044ec4889471",
+      "fingerprint": "deaf77820d550ef2e83c11f1aefce07879619e6bde1d3170c07ccd35c7d6a028",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/IC.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Comoros.png": {
-      "fingerprint": "382d75dddb3e2b46e3b3a4add185f8c82d8cb2c7160095d856f882612cb5f471",
+      "fingerprint": "0323d99c49811e81f01b7fd892e47ecb292b40413d3f837b26ab8e512994a097",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/KM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cote_d_Ivoire.png": {
-      "fingerprint": "ad6f35ab86c2f09e796558540beb74fb79d573ef92e071adf2194e592e25a47a",
+      "fingerprint": "95db436bad50b910ff44d2cc0f7617f6dc04ec113456bf32adbcef6ea3f0694a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CI.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Croatia.png": {
-      "fingerprint": "69b59658df9f332b93a760ed4514a107f0fc779c8f5dcf536df8b8de84083877",
+      "fingerprint": "4ebdccdc4231852f59581ca2ca8c57650d3032e75e10e5559f8eecf85314fc6f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/HR.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Denmark.png": {
-      "fingerprint": "d9c2c1a8c6020154ce912484de0e7d3301d1f8000462dc3c5a68477db3d5dbc9",
+      "fingerprint": "bd51507b429c8767c6f7f26af1aaf214c628f99e2f8e4d5ef76a469e9b06359a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/DK.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Djibouti.png": {
-      "fingerprint": "6122cc83c204c5ffbdd70b2d0746c9a78ad9be303bf9bbf2faabbc145eebafd7",
+      "fingerprint": "e1c6c784e59b01bbd965edac4a9bd2d06e76abe63866c9e756197a2da0cc9924",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DJ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/DJ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Fiji.png": {
-      "fingerprint": "a620cbd627caf68e91ad8fa5cf5e7583913f57d7e70d09a0a49bdd4604ebd97c",
+      "fingerprint": "30106c9548bbcd1945534494f72d7861781fbfd9bca916482f8144bd0c2e79a4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FJ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/FJ.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Georgia.png": {
-      "fingerprint": "0a5b3e746fafda6287096c98c7294bf88974ac37b4571dbb7994719a36069c4e",
+      "fingerprint": "a67bdfe5bffc3de0506238e87c3b27e69890eec250df0d1008fff03af6f9def2",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Ghana.png": {
-      "fingerprint": "0cfe6471db000c8dc7586700729ad4b44de8fcd7d156d0a4d82c496657ae0544",
+      "fingerprint": "e3126b8ccc40a778da2dadc7a8a45ae4124cdfae404271cd2ab53dd4ff3500f5",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GH.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GH.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guatemala.png": {
-      "fingerprint": "33ae818843a457de2a3d564bd99d001abfe59e926284b756efbb3c7ef2e8bc32",
+      "fingerprint": "85f07724d6eaf99bd32a26f26ea96b5b2f98fb5db86e6cd7638583484ddafde1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guinea.png": {
-      "fingerprint": "97261b6df82b458b8ec12b7d912f453b99b5160775b6180b0e668cfb151f51f6",
+      "fingerprint": "dafc2f04c7159b0797016b9fbfa54d665e3ac80acf9f908eaaadcf1853c6e314",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GN.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Madagascar.png": {
-      "fingerprint": "633e5bdff38737f7a0f493ebe432fae609b6e310b80431dbe3409769da012007",
+      "fingerprint": "153858faec544c2b316ce2fd41314f88180713408f5588a6aa4ca12d3029c413",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MG.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mali.png": {
-      "fingerprint": "6f32d6ac105e89f448a139ddecedf031b30a669c80148e7429f2b9d636b73295",
+      "fingerprint": "12d750bde2f7091b63ef59db3e457680a6edbaf73a7cdb75888231cb2e293fae",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ML.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/ML.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Moldova.png": {
-      "fingerprint": "3665325f4b19ad2e1bcc3a240fd129ff2a228ddc34d3c89440bca528203990c3",
+      "fingerprint": "d2f21e6dc575388246b04787eb08511425f19a08d90a271f8bcf2c9c18007b01",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MD.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/MD.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Niger.png": {
-      "fingerprint": "653d734963978ceb8a156a179df35311297f7e94772af0d6ae3ba88e8563a530",
+      "fingerprint": "4d39f07a0516eaf24930ce1c277a003d9fd37f734d58da0cfc7130c841def56f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/NE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Republic_of_the_Congo.png": {
-      "fingerprint": "686f6155b540f8e6a538aee4bad7d88a5f68889214eb5a985e9025efaa12e314",
+      "fingerprint": "7c18d079934c0eba9bb43d0bb5e062f26e58d231abdc5df85a36479528e8afa7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CG.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Romania.png": {
-      "fingerprint": "28d218d9a1d7a096135110c42db7624bfc014183a0211c9a3057e47d1afa584f",
+      "fingerprint": "4dc91eb700fb6f6322778896a5839d035a0938d505343464067a24c8b95c83df",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/RO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Rwanda.png": {
-      "fingerprint": "d4f1385aca269287291546efa6ae117d2e9821a89583f1d948f1e2e924cdcb66",
+      "fingerprint": "c6f776004c7212d9988688309964420f2623008cfd0e5b6b6725231e8cce2679",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/RW.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Senegal.png": {
-      "fingerprint": "453ef0cd7fd8ddb449c09afd1fc03bb6f2ccb2ad7fa52796f4d1b176ac548e01",
+      "fingerprint": "d463e9db9717045dc18189d6559b7f5d9e4bcbd726dce33bc99878abfe084689",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SN.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Sierra_Leone.png": {
-      "fingerprint": "ccc4cd7b75228f62dea26a33ab8dec654852786978e2dd314fd864d415ffdda4",
+      "fingerprint": "b0c1633da963bc79dd4029322e5591e34d2ef3a18cc3694d79c4b9b71bcb9e90",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SL.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Suriname.png": {
-      "fingerprint": "737637e749bcac7d58f6e8936d7d7d07b4d4be9032ceec6144d867ed3d9696cd",
+      "fingerprint": "05157f42b62ea70971da297b8d47a51a3e52996d1222c14946d74aaa96953601",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SR.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tunisia.png": {
-      "fingerprint": "ddc90fd5dc36cb85723dc4a6bba337dfa45a6a7a7b0a3cf182630b4c43aef9ff",
+      "fingerprint": "11f4ac5fb08e6319aa12f216919f61283003f81dd3e845c95853001cfdbf20fb",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/TN.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Vietnam.png": {
-      "fingerprint": "ad56e03fca5a272909bebc7519b3dce60658432842dee9c1932b192014ae9f47",
+      "fingerprint": "5b8533ed1b094abe65826a4d538539ea44de6721c9df681fce2d0f6aa583aa47",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b772257c7baf41c7017667bfc971e9a62dcfa898/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/VN.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Antigua_and_Barbuda.png": {
-      "fingerprint": "afeb88a79d554145f85614cbfec057032b6f1de10241ba197f40c2c6e0c7859e",
+      "fingerprint": "41aa134c1711b71352637e484532f79be1b979afaf5efbc49e9612057f1fd05e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/AG.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Colombia.png": {
-      "fingerprint": "262b5d4340ec19aab036ebffbf4e23633b376ff313bb1f324043d38c09d4de38",
+      "fingerprint": "151e91d694ee94d137816fe00a2c5edd6d5e6a66fb4ea5056a6c8e95770857d9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cyprus.png": {
-      "fingerprint": "690bdc59f1e60c3f07629c992e1ccd713c42966877d28eb0ae2f4c0c64606bcd",
+      "fingerprint": "0056725aa9209bfa22853e37e8e95b1f721b2cb4ca669529dbf53daceb49f085",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CY.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CY.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Dominica.png": {
-      "fingerprint": "61a77cd9a2b0781877525642e269d8fdc32f07067972103d86e634534e9b24da",
+      "fingerprint": "b08bebb36d5bcd30c48e84d106ade713059286e451b559c84a8f497368b3fdb6",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/DM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guam.png": {
-      "fingerprint": "a35dcd52b0725288ca8b031db916276a0f1fe501e8d5d2763b66b108e354693b",
+      "fingerprint": "4ec1075af2e6cb63ba54235a96dacc2efd19972e7e719a9f9282c9910e77530c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GU.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GU.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Myanmar.png": {
-      "fingerprint": "d8403d37b4fd952131dd1f9287a4821ed12b9acfccc4ae0dbc52a443bdb508a2",
+      "fingerprint": "10acb58ce8473b22aebbf16fe8d175262b88c2d923b146042d7ed907acb1c2f1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MM.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Norfolk_Island.png": {
-      "fingerprint": "632d47468705895ce9147d1a762c7442ce0f2232247f090b59310a4a50019e6c",
+      "fingerprint": "2a66481fde019f1620fa20735c8fb6905706bcf11fbedff35545ad43f7873f9c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NF.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/NF.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Peru.png": {
-      "fingerprint": "f2a242418da1eec19f036f22f5e9a05a4bacb4dc79bf9edd27d96bc47e5f06a3",
+      "fingerprint": "664872b742d23450123abf1368ef83c91043b4c5f4b3d6f40983fdda761c222d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Lucia.png": {
-      "fingerprint": "5c4ea0daccf4b36823ea69f5917e2458da31f26e8a88682078da30852105cf4c",
+      "fingerprint": "7acfdca01bb0b402791ee8aa67e13809414f04ecdaec0ce5b94e6182250ee119",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LC.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:South_Sudan.png": {
-      "fingerprint": "772d89fd2df9f9e9f1f80ca156337f03ebdd0a90fe36c654a5609f04dd457c58",
+      "fingerprint": "f60a4f94ccec0419b9d1632ca8c7f6348f2153a5cd752c39f2f4818bc1c2e9f3",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tokelau.png": {
-      "fingerprint": "622388321bc3b59335973bc2272c44f19a6499e14b3bd688ec676be871e19bd0",
+      "fingerprint": "f17e2b773fd16db1584f25b8b76d953541140052b5631c461d99704be7c25cf6",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/TK.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Uruguay.png": {
-      "fingerprint": "4d89d1527ba79661d0291ed0312c687fd3be88d75a5834c854702179ffd15166",
+      "fingerprint": "dbda972c52a8bd7dce1fbc0262928fc07a5c2556e86a208ee8fa9b31c07d28fd",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UY.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/UY.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Anguilla.png": {
-      "fingerprint": "dbabecb1e8fa8db307b3e312181182a7b9d45ba150e2915845860e64cbd51f70",
+      "fingerprint": "0976d260a237a8cfe384ed90c25656400eeee0b584b7bdebc075fa1092525917",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/AI.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Barbados.png": {
-      "fingerprint": "d336ca54a95a08cf762e845ad49f9b39ebd2da94d3bab0a7202aa29fe8e9a21e",
+      "fingerprint": "7283e71069d7d7addd21d51df9f53e5e9f36095d6d87a9134b8c27aea0f75049",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BB.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/BB.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Chile.png": {
-      "fingerprint": "9fb8c83e1d40d4ac4b45691792163b8b00e69c35a26fa4f1bbe4b354df30839c",
+      "fingerprint": "51cf64340425e3a5eefa4edc5b7b5b73a8ec26ffdb33058b8855f262ba815430",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CL.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Christmas_Island.png": {
-      "fingerprint": "40deefca7ddff69b1f2746c144bb011d7ad9744d5612a7ba1a8eb202bffb0ff7",
+      "fingerprint": "6200b09fdcd10dab6a016cda047d086fcddc4717ff82801c30ea64129fa174bc",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CX.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/CX.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:England.png": {
-      "fingerprint": "87661ce10cad658bf9bba4ad2813456effcf17e330734f75f1f6466000be1e45",
+      "fingerprint": "dd89c10a94151f8d7d260a9d17b51bafaab032b31c5d4799e6861553531cd2a0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-ENG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GB-ENG.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Falkland_Islands.png": {
-      "fingerprint": "aba198ffaf5d97ae6f2f983bd2e839be9c70d64b35c7a9db744c4ed6c253598c",
+      "fingerprint": "1048f074ad44687662531e8eec92308ff17e27ddb9671c14351ddee682c3a2fc",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/FK.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Italy.png": {
-      "fingerprint": "225149cb9c61444938fcc84c1d3ef5ece5ac7f73e785d480a6ee87abc26e6995",
+      "fingerprint": "e94ddc6300d34971292c0a6b173bfde1a998afd992532318a9732e5b94eff246",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/IT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Jersey.png": {
-      "fingerprint": "092487250452f0f429c9a400e7019149b5876812bf09ed385ea1d8511e4fc9ce",
+      "fingerprint": "fde3d119bc3c8281ef6e6bcbf4295e8dbca2e7d695570655d16dbe146678a1a1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/JE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/JE.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Lebanon.png": {
-      "fingerprint": "bbf61b3687a062d073896b95d403204a163180573fadbf4c49a6f0975617c84e",
+      "fingerprint": "afe6aa84b1d42c423c266768797b51d3597daae8501deb4d04dde12726c8151f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LB.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/LB.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Montserrat.png": {
-      "fingerprint": "b9c029173447def1d5f7341b0f5290e6c8b569202febb380cde1a469eb1f15b4",
+      "fingerprint": "0906da2bd30ab8dd8bc37ae7fbbd0e65ad6fbd2dfa90689ab00eaef2102a91a4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/MS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Pitcairn.png": {
-      "fingerprint": "68b319039f2aef0212e87a688692d45090e97575c3ec22caecc3078b408b8fb2",
+      "fingerprint": "90ce8efc4e3b087dc63b5ba62ed8f76663cff8063d24c75027d49864dede0417",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/PN.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Scotland.png": {
-      "fingerprint": "dbffc636cb73880198081fda508ed08c54a6550dd6e474c4c0a87a1f14e6731e",
+      "fingerprint": "d3dac7c676f19041e86ed217fbdcc1f68267b3422d18258f364621329f06f728",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-SCT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GB-SCT.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Serbia.png": {
-      "fingerprint": "69f73ca06e582c84f5bc6b2448e9ef35a01d58869ad16d5b601fd22cf1b70e8a",
+      "fingerprint": "3790ad517e2d0fb1fcb1e6dcc472d03081e8b9bfba18c1ed110ce39ed92032c7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/RS.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:South_Georgia_and_the_South_Sandwich_Islands.png": {
-      "fingerprint": "cf04c4696e36e4338f7e398ba38eac59c0800762f06e56407c3ef89f30a85ca5",
+      "fingerprint": "01cb087b8222bd35409e439648b5d6a345c2aca42702a0fba2b41cd0f30bd784",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Timor_Leste.png": {
-      "fingerprint": "ac50d2402f1b01478c787e66fcbc2ea22daba75773d55242dff60f7d43ebf4cf",
+      "fingerprint": "456a67c87ee43a87a595f3e3a14486c420a62938e1179dfdad9f945840f8dfd4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/TL.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Turks_and_Caicos_Islands.png": {
-      "fingerprint": "85e544b8b62a6231288d022b522a8fd2c5a41f901f85d716461ae7ce35ae438e",
+      "fingerprint": "b06d7a6b6f541559a2edf8f808f88a13f2b115bdf467058d1906c4f79f3127ff",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/TC.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Virgin_Islands_British.png": {
-      "fingerprint": "fa71bde97c83188b7de93dd0f99b5e753a18512945d5b209ee14df43feeaf35a",
+      "fingerprint": "76cbe05ef36a443a938f0d3597fa5a0f9ba08bc355ce9045db61f4c23ad7f603",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/VG.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Wales.png": {
-      "fingerprint": "af91f9a3a5630a68fe535e7533b79d5af102e63803016142c559b3e0d3e0014e",
+      "fingerprint": "1ffe5c24acbf3d9f93120502c56c41175546e385ef5bb8a232e305fa42b9ee0e",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cc60034e6c15eec7fce916abd70669d106bede68/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-WLS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GB-WLS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bangladesh.png": {
-      "fingerprint": "eba1c404b568af43546acdd7d1bb2ba0a3a0e7335f6dec18624e475c274497f8",
+      "fingerprint": "4bf4501af9482ddbef2e00ce5234be7849d378cdaaf9ff8ed464169663764d19",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1717dcdd7e9e3a515660060933de11d86a9ac0b/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BD.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BD.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Faroe_Islands.png": {
-      "fingerprint": "33ad82c9adffe751c396e4f39bd7d05f2e5a156b6a1e229d77e2b3347b5a84c1",
+      "fingerprint": "356c43ebceccf9ae2e3595dabb68b6fbd7b5a012f7044888247cda522df5fbdf",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1717dcdd7e9e3a515660060933de11d86a9ac0b/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/FO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Greenland.png": {
-      "fingerprint": "f316170905fbdeb774c377a31487661474d6146f3e47d1b441620c6b0c5c0ca1",
+      "fingerprint": "42034fd09c84eb84680002047ec17690029e4a0b36adea4aee5b085ed4856a28",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1717dcdd7e9e3a515660060933de11d86a9ac0b/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GL.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Jordan.png": {
-      "fingerprint": "5849eaea05c53ebc25c75054a704e093d72ea3b513ae66babb2769b17ad0a429",
+      "fingerprint": "441fa143bce617a4d68a357601148188ff73680c56c8c1f95ea76d734015aa67",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1717dcdd7e9e3a515660060933de11d86a9ac0b/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/JO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/JO.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Lesotho.png": {
-      "fingerprint": "d1e420a74a0cc99f2d070830e1c8da11ffdc0357f743b334fa360736597b5572",
+      "fingerprint": "4a0de0cea9899002e9a962a37c3942df2af273588138070d85bfd9b5320242d5",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1717dcdd7e9e3a515660060933de11d86a9ac0b/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/LS.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Netherlands.png": {
-      "fingerprint": "8d4433493a94cd62b580d8b2447b5c725a55d200eeab25cdf0cf717b9e1e97e9",
+      "fingerprint": "53170664521fdc654d3f265582c31e42ea98e61c1072bdf15b3a785d973a1f2b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a1717dcdd7e9e3a515660060933de11d86a9ac0b/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/NL.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cook_Islands.png": {
-      "fingerprint": "0f8af03e8130e47ee6465d81d00d15ba17ae252fb28d97e5db5a2ffc87803aea",
+      "fingerprint": "28303194794e16dcb38bb3a390bd3440d807ce30b09bdd8e76991d72d1f22e88",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8d75338b1d7bba6f23749ba134c18b061e4d212/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CK.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/CK.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Eswatini.png": {
-      "fingerprint": "2f3f7122a7b777200ba77b76a437b40b74cb02b914e0453e275a031845e234dc",
+      "fingerprint": "2d7ddb2a8772ae1ce8a060607b11610001ace6beace18d8f9037f4061e24c6f6",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8d75338b1d7bba6f23749ba134c18b061e4d212/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Gambia.png": {
-      "fingerprint": "254bfbea5b70c6f4f8ff38bdac7dbd0192da653e1ffc99c22aba01a200e4aefb",
+      "fingerprint": "5bf24ea1a4c79c2747d9e004a5cc77ce18103bb54c2bb65d5ff3560d1bd27b05",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8d75338b1d7bba6f23749ba134c18b061e4d212/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GM.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Palau.png": {
-      "fingerprint": "f4597e67323ee3a54a0231dcac9f47c4fd7b13228b0b36c67d53b44e1e4764b1",
+      "fingerprint": "cde2dba88b957716763c737c433356920dba431a600b98a6e0479380300abe11",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8d75338b1d7bba6f23749ba134c18b061e4d212/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PW.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Vincent_and_the_Grenadines.png": {
-      "fingerprint": "4d0c28f4590b9a1a3e7a73c0ec7f1d633f74930fb44289cea2d174348422e334",
+      "fingerprint": "38c16a4a8f15e48b5c1364ff712bb26a1a6856b9a5bbee8fab8038f5a3e03660",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8d75338b1d7bba6f23749ba134c18b061e4d212/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/VC.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Sweden.png": {
-      "fingerprint": "2148d2baf2f9b7574971cf2c299654d0a46af4705a6f38553d66c6b9a9aded2d",
+      "fingerprint": "bc8bb276c6fab5f832e97e2e873065637745ad17c30061dc1ca077ba51345492",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e8d75338b1d7bba6f23749ba134c18b061e4d212/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Argentina.png": {
-      "fingerprint": "59305d89a8edda3944588572f69d3978c173719a36fe006e11237c3b4ab8d345",
+      "fingerprint": "bc4265b767e98632d6c1e4d9206b3a2c3eb512ed7ea23b501f25ec050d160f62",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/AR.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Aruba.png": {
-      "fingerprint": "65796f5035b3670927573edd634061afb8892abb5d94094fc0a55917802e9925",
+      "fingerprint": "8bc404e566ea2406850bb5506869a01d46211adfa37456db508b7ee7b6c22ebf",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/AW.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bermuda.png": {
-      "fingerprint": "988f93ada2953db4fa663348621b06818f3c4ebd399eef34da4cc5a71294ff66",
+      "fingerprint": "d2019376fdecc5654471cf687b1097d4382e891c93ad5eb0b9357859b725bcb9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Federated_States_of_Micronesia.png": {
-      "fingerprint": "3de353858437d211c39fd0489512a6da57d71dac0ebccf1e6cf710d250e72364",
+      "fingerprint": "012f64e11bba220786d0f6cc18a00c254de2c563dc38104201aa82183ff8fb32",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/FM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Marshall_Islands.png": {
-      "fingerprint": "c13d7b54177367c1e52d466ec3199ad3018f35007b8728e09f8ba956f969e636",
+      "fingerprint": "d74ef57ed518e8fa655ea8ac058f7a628db49078c5a1c66dd802277adbed1c7b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MH.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/MH.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Helena.png": {
-      "fingerprint": "dc11e2a005bfa735bdf59cb3ea6c23e8dc4cb244c49a512245f8b78adef8c92c",
+      "fingerprint": "33db998714d60ea22b961489e5d3aa4dd9b4bf2e9ead1c623b45e07028da6bd5",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH-HL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SH-HL.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Solomon_Islands.png": {
-      "fingerprint": "be669d0fd1db0d53cb992674cef3731c7e55ce3bcbad6a3caa04d5b19343f8e5",
+      "fingerprint": "ef0e4d57d2e12ac6dd162bde3a966e650a798be989fd03b929c1c08a0a9af093",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SB.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SB.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Vanuatu.png": {
-      "fingerprint": "18480c37e44db1198c018dbd8a791bd1dc96f13044f3d1bd91e547ab0e5979f4",
+      "fingerprint": "7e68603ebffea7bc1de058c977e70b29b7eccc14a6c962341269b9df92182efa",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VU.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/VU.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Virgin_Islands_U_S.png": {
-      "fingerprint": "aa5d46a06a2cfeb76035a6a68069dccd63967dc973ba3085a1334ca5d8d51b47",
+      "fingerprint": "d015f511f46de2369c48216a1542aeb263d5b6b8104ec525f7aa68f044b701c8",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/591767fc2a7a050641d4ac6aae2709fa0492e015/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/VI.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bosnia_and_Herzegovina.png": {
-      "fingerprint": "106abeec142272ad1115a7e6a5c83508d1a289e70529676ad659ead9a6776b85",
+      "fingerprint": "a04c8de0408bd1a14a475285ff4934afb0eb1c633b23e484353c36b6b26db45a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BA.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Brunei_Darussalam.png": {
-      "fingerprint": "afb25ce46f2cc150c5b0125b295e2a38db3ab58886a0d81a17b6b56a4ebf34e0",
+      "fingerprint": "3cca6f64794ad8ea2ff2ccb6e928340fbba46c42557750149bb46dbf5e7ab13b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BN.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Burkina_Faso.png": {
-      "fingerprint": "79d40ee9ce4bd5ff3c82912bb31e6e3f2c08eae140301be4391b355a00d72717",
+      "fingerprint": "80c1551b1d24c2aef64f6d574dea8cc307c34099e8e672f759a2c0095601d63a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BF.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/BF.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Equatorial_Guinea.png": {
-      "fingerprint": "4d4e2b732c9bb0326cb1f0a702ce391a96ae5dac571c19b9eafc811e573ce8a4",
+      "fingerprint": "66e25f793f0e961b950d2f1780ad29b486966edef75a22915c3092f7445766fd",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GQ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GQ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Greece.png": {
-      "fingerprint": "57dc9d8103ddc47b6d2c4de69609afbd8cb2ba9017d42dc3c4deccc231db4866",
+      "fingerprint": "b96431f7c12260013209343d3e78d76e6c8d3107416369e6108177a43851b068",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/GR.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Sao_Tome_and_Principe.png": {
-      "fingerprint": "bb24f3ba25568317a5125f1b67a2e1774deabe9a252f1f1f6f25e66aadcbf864",
+      "fingerprint": "48a518a45e3fde66d21b2e30aedcb79c6141fd52341ef38deba3d6d5c2f914ef",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ST.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/ST.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:South_Africa.png": {
-      "fingerprint": "3c5ee66b41d544cdbd039b78516296e714298d7aa67ef542b8208aa7671fd22a",
+      "fingerprint": "b42696945bbb9eed4e0844e2b0f73d952ff6447492a0bf1b21a7902d34dae199",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ZA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/ZA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Spain.png": {
-      "fingerprint": "e040fef4ade5d1cf1e3116e4bad1f9cfc338d07538c5a8ad70e549219eac8fcd",
+      "fingerprint": "9a0681f7c35420b3edc31e75412f07f472be42777039c8328610ab05038f7b0b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3cd48a7ab18ef8de4d1cd51a87eb3dd3423ca3d8/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/ES.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Algeria.png": {
-      "fingerprint": "848bc27a609a2ba2f77d5b7b9cd6ed87b5843fff6a0b9e9e5304c00d25b706a4",
+      "fingerprint": "ccdfb35867d01145f89b51daafcc5e8d069e0a5eea7f818f29b0a0aa539d2384",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DZ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/DZ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cabo_Verde.png": {
-      "fingerprint": "a4f5ed438416127d2b1f6be2f23c6dfffdd57ad38401f172a776554430994e2d",
+      "fingerprint": "3cb61a9480b6a09466fffa4d0e9eca4fb264da269fbc0517a9332feaee091ce6",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CV.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/CV.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Curacao.png": {
-      "fingerprint": "48a8912913324b5a3b04bd1f94fd979f65c337576f614993954a2684af0eee23",
+      "fingerprint": "28a731bb48a357cc8e04f9ed4075be74472e7b30bb748bb8fa0bf1da2dbe8cc0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CW.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Dominican_Republic.png": {
-      "fingerprint": "b3649539ab717ab4c8d4bf84e37c03c44cd1b8d3d27cbdc9eed63b264cacac30",
+      "fingerprint": "e937d0a5d68a29a5b768e1e9d228b153466d5e618d0e7689ba941fab7ad994a2",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/DO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Ecuador.png": {
-      "fingerprint": "fb0757e21a74ac6d839cc5e362fe4b226f0761f38be3e40158639640c8377a19",
+      "fingerprint": "4265aa3967afec7ec64edee45b661cbefceb5bafa872ac8a042b75b226efa8ff",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/EC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/EC.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Sint_Maarten.png": {
-      "fingerprint": "4680397b93d298d0632c0a41706ee24a363455653dd141344d48cde20cb6442c",
+      "fingerprint": "8b827ead5ed4fa0b5131f6b3c3c73ac8cc72aca610e1cd20cd0839ab730462f7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SX.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SX.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Yemen.png": {
-      "fingerprint": "e732bd06fc5622ba9eae4c4427c48c8235eb1d3b2fa047a4751f2ebf1c1962f6",
+      "fingerprint": "a6122b29b700d139311fef258fd0ad10a2bc207ed5f6970c6085c67cef38368b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7acd0cdb581c2274e256e6cfb3bf639822a16670/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/YE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/YE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Aland_Islands.png": {
-      "fingerprint": "972c7e06ca1a3431392ec34e64ce159c05d7af71865fd02a838419a88cae19da",
+      "fingerprint": "1d6e699b2a04eaa2e3cf942e815038f08fc68523300f5f760f8888fa90ef6bca",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/299bee8ea957e34a680e8460e1c674a1011c0e21/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AX.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/AX.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Angola.png": {
-      "fingerprint": "e3b45fe4e9a64e5d08c9c49d21af6b0d1284de3ca28f415d05b347814aede9ee",
+      "fingerprint": "cfba5cfb23d8157e8c8ae9d610003aa322595f06aa95f4c0b75cbe1dfdfdddd9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/299bee8ea957e34a680e8460e1c674a1011c0e21/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/AO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Eritrea.png": {
-      "fingerprint": "ce151ae6b7b8165d623a5bb15500c00cc28fa9b162510b15c2887ca884f0878d",
+      "fingerprint": "48eaa3bb4f7a9924f3e71676ba1b681ba9e82ec6f1c49b4708d586f79cab4847",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/299bee8ea957e34a680e8460e1c674a1011c0e21/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ER.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/ER.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guyana.png": {
-      "fingerprint": "cab4e79424699c014856583a8eb660bfca3df2d325087e91ea684b23599b4179",
+      "fingerprint": "22a8e45328fa70d912734c06fd5c3e62cda861bdb18b3af786e8d3d31c24ce6a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/299bee8ea957e34a680e8460e1c674a1011c0e21/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GY.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GY.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Togo.png": {
-      "fingerprint": "f9c07beb3741fc837ec859bce908dad67750e4c80ac30365efae1875daf0d52c",
+      "fingerprint": "3080de3e4da57f3739161122c53e6ef787e79e7fe203e3bc4f1cbd5472b8acc7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/299bee8ea957e34a680e8460e1c674a1011c0e21/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/TG.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:American_Samoa.png": {
-      "fingerprint": "1d60db0aa171e4262b718d0f1985d87bc594db4a144878966b79b3576b19f5fa",
+      "fingerprint": "f1532103a7ec88abae45a3cd5c6851b76050c08b20ca3cf1fd34f2b11413738f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/AS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bahrain.png": {
-      "fingerprint": "17d1a00707a08e9569bc106c0397c10013756b582dc75d7f2fa3d1494a64d924",
+      "fingerprint": "407bbc8547ebd4a27d7fff3240b1525a5cf69a89d2d2d896033afb56008673b8",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BH.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/BH.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Belgium.png": {
-      "fingerprint": "97a2cb057b1c99b072ea8eb640bf047baa9bf7164c148e132998e94525f52db9",
+      "fingerprint": "3c899073c16fc8ba37197a8666f94acc04c8f1b521ef9a6d9525fd34833afcdf",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/BE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Ethiopia.png": {
-      "fingerprint": "0e8678600278688dc7fdd6aaf53bd9bd7b958a0aa3d05bd5cbe9856c5bc9950a",
+      "fingerprint": "3f543cf313c75821c9fcaea58d12f4012869c8bfbe268b25c38485bcaa319e73",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ET.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/ET.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Israel.png": {
-      "fingerprint": "d9478bcb0a9cd1faf5fc425423a50c9021e1d5e18a2ffe84b6fb9548e6df6a38",
+      "fingerprint": "daeca2d7243ead658d92ba2be46826177ed2112380a9bfb55c4820ce2a59cc9f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IL.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/IL.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Kuwait.png": {
-      "fingerprint": "b87bca1b7d313d4f37a17cd6da89ad618be894532382ecabf2bfbc1f9df1d0f2",
+      "fingerprint": "486b961859fb6207bc5764e1972984e78aaf96b620a9c3641f6d3c9cffdfc90d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/KW.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Liechtenstein.png": {
-      "fingerprint": "50ce70565405b3305efb1086fe89bd62933779e4dbf0ed04044bb65247a3a581",
+      "fingerprint": "fe0cdeb76665d53d070dafd8fe38b98b8dd9a55e6c2209ca0938d9e3094f3712",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/586c26cb9fbd7c08700a35cec4eb789f26412df5/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LI.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:French_Polynesia.png": {
-      "fingerprint": "6a94dc1717c632953e01da9906118be8470dd05c99ac188cff6977b0204907cd",
+      "fingerprint": "de98e7d4365664307efe034b549d1d6d45483041dd122343e676beaba8a228e0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7e0185b74f8c3f43d05e07ca8d168d7dbf1187c2/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PF.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PF.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:French_Southern_Territories.png": {
-      "fingerprint": "2a52d7f7dc55698d240ad4c0fd1ea6f8377f073c198504e304b20c2f8a3167f7",
+      "fingerprint": "f944973a571132165acf03215e42ab8d76684f806093440acce42c1e03590c3a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7e0185b74f8c3f43d05e07ca8d168d7dbf1187c2/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TF.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/TF.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Gibraltar.png": {
-      "fingerprint": "3ae7ce8f5690f17ee57bee6394eff74353bfff96e17ce991414d6d7de9dccd19",
+      "fingerprint": "a1e0ee43ac80877b83aa095432b3e3b1bbe6d3657705a22f642c08615b74e54a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7e0185b74f8c3f43d05e07ca8d168d7dbf1187c2/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GI.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GI.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guernsey.png": {
-      "fingerprint": "04222d38fba591a35c322abaff87534a8216b819accb16f4815a31e421f94aa9",
+      "fingerprint": "7cdeb591a21ab40d6626ef914d2ffb4f080b2153062284ad52a6d80b6e7c0662",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7e0185b74f8c3f43d05e07ca8d168d7dbf1187c2/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GG.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Isle_of_Man.png": {
-      "fingerprint": "0ced78fe68b3fdca898b5f45c7c8a8087a7fb5c7003eeb53ede57e0cd005522a",
+      "fingerprint": "3c078c7797e4984157bfbdf4e7533d221dbbcf10f21d4ddbabe741442b4cc082",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7e0185b74f8c3f43d05e07ca8d168d7dbf1187c2/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IM.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/IM.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Niue.png": {
-      "fingerprint": "2a1d54d16dc0c90de53e7736ebc10602800e65548748b997902bca28327e7912",
+      "fingerprint": "d138b761ae0d3e24dd8e25df80d7e3e4399bffb0e1aafa6368e12d0522d489b4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7e0185b74f8c3f43d05e07ca8d168d7dbf1187c2/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NU.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/NU.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Central_African_Republic.png": {
-      "fingerprint": "8743325bf54f9130731db7d1058061754a6cc53f38804c8bd35ece50fe87981a",
+      "fingerprint": "143d8a6cccf731cffa44c9f2eb262a7d641c54e8006637cf629a629cfd9d6702",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b825a7ef2775f350c2e84083fca03b569a106005/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CF.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CF.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Democratic_Republic_of_the_Congo.png": {
-      "fingerprint": "449c614f5ed4c007a70245b9b1cae6477d9d7198bc1998b8572a2f1515ef193a",
+      "fingerprint": "024d1f95cc8bed3b1ed183c2734b2e24706a235ab049ed925147c22a43994c80",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b825a7ef2775f350c2e84083fca03b569a106005/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CD.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/CD.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Honduras.png": {
-      "fingerprint": "3ab39831c3c177e651a9c06032328dbe74ef546f239d0a3a95e81158d4b339ab",
+      "fingerprint": "13906d49512aeb29c4bbae2b2f144bdd7bc5f0a148b2d3ec10df44a2a6355c34",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b825a7ef2775f350c2e84083fca03b569a106005/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HN.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/HN.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Hungary.png": {
-      "fingerprint": "87831b73d10334e710eb7b1cb6bd0bd6f767f68ac0c82f8c01888eb8ac8aa91c",
+      "fingerprint": "377926e4037f5e8a07d9be41398cbbb0e5471c474043e765b254b36f8b8d3c4f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b825a7ef2775f350c2e84083fca03b569a106005/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HU.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/HU.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Iraq.png": {
-      "fingerprint": "614085b30ef4d264a3acb009b60fa71a2c2b27f849a3cea69748325a74f07f21",
+      "fingerprint": "657f42538668a207fa5f1706bfa9232c969455f4fd474b0eebda6e118f34152d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b825a7ef2775f350c2e84083fca03b569a106005/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IQ.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/IQ.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cambodia.png": {
-      "fingerprint": "78804ffeaba40334d9d3ddefe84f4f28854414bef52e44a374d0f34faf5edb18",
+      "fingerprint": "2eb00f71557da9ce5d216bc7082468fef5bec87e9465155d48462e9544428525",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/34b2fc79605e31cba61a021398c58fa145450379/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KH.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/KH.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Costa_Rica.png": {
-      "fingerprint": "5648ae1ec1e48a26872e4f90cbe8eb44b2cbef465d9e112f9825c0f1f24f10c8",
+      "fingerprint": "033573de6a4e797508fa842835a386bd9eb46a3685afa065c7cedbdd244ff738",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/34b2fc79605e31cba61a021398c58fa145450379/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/CR.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Maldives.png": {
-      "fingerprint": "e8fd8861ccd5672cd25bdb95b0d85f7465ce4f6957f254c40c11f79ff02184cb",
+      "fingerprint": "f1ef53cb2a9edb476271b49073b83ac3b661de7ff47f2b4ab023f50f89549667",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/34b2fc79605e31cba61a021398c58fa145450379/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MV.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/MV.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Puerto_Rico.png": {
-      "fingerprint": "abc7e3a26fff4e1da056f304e1410df18045cc8d4de8eb255969ade1671341c7",
+      "fingerprint": "c213f99e3dfc50a38706d6d0028514471114c3c2d867647706f9ce34f8ea1e52",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/34b2fc79605e31cba61a021398c58fa145450379/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/PR.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Somalia.png": {
-      "fingerprint": "0571a59c88c2bb80ad0e8c64d04fc1333b300c0f3563e0afb492f5c323575699",
+      "fingerprint": "4657e1963d55a2d33705cce92a8fb01fe6c03378d2bef336793bc81e73df68ca",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/34b2fc79605e31cba61a021398c58fa145450379/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/SO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:State_of_Palestine.png": {
-      "fingerprint": "9302af842e51b33448916d3e13658fcb9da556ca5e5015e9f92469ecca93e305",
+      "fingerprint": "76856a5ddcef190f984742132235d25f52a692df0073a3fa60ed8204eb14d80f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/34b2fc79605e31cba61a021398c58fa145450379/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PS.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/PS.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Catalonia.png": {
-      "fingerprint": "8958c998d38961881d76f1beb76ace7d7c9d4ab2b6dc16e4856ee031324c9f20",
+      "fingerprint": "0e9a6facca76e6e8ca4f0bd539dff4dcbff7a1e1d0f0648abb3f0bb7e8e90768",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c076422ac6ef33b0e12245ad9413ea406608f5ca/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES-CT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/ES-CT.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Galicia.png": {
-      "fingerprint": "59533c48513519c0fed4f406f5e73fbeecbc907dffbffe0854e40b33b32d0804",
+      "fingerprint": "ecd82238ac5b2473665abbe41b388d07f498b94644e7575f4e55a813a7bfd920",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c076422ac6ef33b0e12245ad9413ea406608f5ca/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES-GA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/ES-GA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tristan_da_Cunha.png": {
-      "fingerprint": "9fd8b65eb5c82b5037ae3a2b6e3f2b171b60be5626930c767c17ce692929e54e",
+      "fingerprint": "afa309aa18615e47ad58cc2892419c659e0b587d9c2bb71e7ae4c9904463e5cf",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c076422ac6ef33b0e12245ad9413ea406608f5ca/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH-TA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SH-TA.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bolivia.png": {
-      "fingerprint": "77eb3bc9fa0efcf2c33c5406a3439e02dbac742b62348574d04e0a665914066a",
+      "fingerprint": "7c784d31a6579d86396325038969ae408d705378249eb2d7d03361822e910568",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8bff5072daa693bb9f5c2a5fc3474d1eca208e49/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BO.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/BO.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Paraguay.png": {
-      "fingerprint": "848c599e5499f8ecb5aa8e727ad476f12c8a1bbd0f3d6816b6453e553cccdaf2",
+      "fingerprint": "69a69307498b22abb33f8bde191c3aabb895fa0e272e7449b7b857ec79b7e03c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8bff5072daa693bb9f5c2a5fc3474d1eca208e49/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PY.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/PY.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cuba.png": {
-      "fingerprint": "120cdb96c2f243ce9e45012535ac618aedf718892778c8e6ae0ae46b478190f6",
+      "fingerprint": "e298a7ac23291bd9d0e8cc9bf1fe674d08405452c5aaaaad9edfbc2dd3d9b680",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5ca35d45110e51d4fd29cc7025e27dc4bb61ab73/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CU.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/CU.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:El_Salvador.png": {
-      "fingerprint": "bb4c2c90cddafae61aecae1ba21c78c78620cdc043f2bb614a662dc736030e8a",
+      "fingerprint": "ed34c414c9f08d0b799fce123bae2552f7a81cd37de85fd30e0cdbe7e8f268d8",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5ca35d45110e51d4fd29cc7025e27dc4bb61ab73/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SV.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SV.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Iran.png": {
-      "fingerprint": "b110e548d8db7a03c92ac41f13b5132e550c7ab2082ab0ff1c507074cdb5b1bc",
+      "fingerprint": "d93e201013758be91ef15a223e81ed5bcc03e2e2ad757ac0119de7edb73ddcf1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5ca35d45110e51d4fd29cc7025e27dc4bb61ab73/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IR.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/IR.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Kenya.png": {
-      "fingerprint": "0a0f6004d2e9dfda19c9d197cf96197bc9c3e5c3956d57b89b212a65d77d425c",
+      "fingerprint": "10e8f54de65ac5d77c3e53dd4f0e7157335a2cc473da754ae1620f3264866db4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5ca35d45110e51d4fd29cc7025e27dc4bb61ab73/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KE.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/KE.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Taiwan.png": {
-      "fingerprint": "0dc5a63f2c1cf3020db25c1cd5a9bd52e2ad849e2e98a93f123e88d460c6e152",
+      "fingerprint": "aeab845868e4ab301f198d29291efe073aa46186b02bc9196ac01b10396861ea",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5ca35d45110e51d4fd29cc7025e27dc4bb61ab73/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TW.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/TW.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Uganda.png": {
-      "fingerprint": "2e92286bc27b8c09d58ea120bc2653c7bbf0e98404d06e54fe4cd7e8df1d55eb",
+      "fingerprint": "f46679ad404386936ec2d25492e79fe0b46f3787825d9f0ff5245fc6b3a222f1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/5ca35d45110e51d4fd29cc7025e27dc4bb61ab73/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UG.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/UG.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Ascension_Island.png": {
-      "fingerprint": "4031f5a877fed5d859359a507b09b33bc71d7f8f06a8154783b8deb38024a9fc",
+      "fingerprint": "c48edf6e58914bc23eca83f87ac74372b8ebed47b966fc9d6eeb53ba4d80e792",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c63049e7d246be9362f417b223a974b424d89ccc/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH-AC.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/SH-AC.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Haiti.png": {
-      "fingerprint": "e2587a9cc3a0cc5a217e2b95704643baf2daf188f02546d66c52bdba84b90c66",
+      "fingerprint": "6cb8897251919b386578d6dd7972436c1fda7b17e43e7476f7566d8df866607b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c63049e7d246be9362f417b223a974b424d89ccc/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HT.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/HT.png",
       "reviewed_on": "2026-12-16",
-      "note": "以无衬边原图为底稿，按 Qure 可见旗面尺寸直接拉伸并保持透明外缘。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Holy_See.png": {
-      "fingerprint": "beaeef40c0f359d63d31ad191c7e0f58d46ba7c4e348dd6baf4e8b128fd22042",
+      "fingerprint": "3666936727e8105952fc19ff3fbe794f880922f8f2252da07fd68eec25f4f323",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c63049e7d246be9362f417b223a974b424d89ccc/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VA.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a293f7f4768a545cb58b5ad5d431afdcc14739a9/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UniformFace/VA.png",
       "reviewed_on": "2026-12-16",
-      "note": "基于上一版同款图标直接调整旗面比例；不加衬边、不做重新配色。"
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Afghanistan.png": {
-      "fingerprint": "8e44c953fe0c4ba5af38a33afe00728ce1783191538161494d9e0eb07fd09d1a",
+      "fingerprint": "c54e00dd0948f8059a20ccde7ab8a8b572a1a6f7a570daaedc6f0c616bbeca8a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AF.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AF.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Albania.png": {
-      "fingerprint": "ac9c073baea8c54d57967b371ae573a503b7488f410b4464735c14c00f5bffd9",
+      "fingerprint": "1f59a05fbfc8c89ebf3fe44ccefbb20459102c755b7b2ad0c79b2318d927f8a3",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AL.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AL.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Andorra.png": {
-      "fingerprint": "80a1fb03baccccfcadbcddbcac6b0f0ddac1bb488f1d6f3ec9c6be7d7a4903c4",
+      "fingerprint": "2887f2619284a93ff95b0bccdd85a47006fa9c8a000d446f650685628ba6d615",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AD.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AD.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Antarctica.png": {
-      "fingerprint": "84366e533464912cd93dc8c0d45004224f3131ac47edca0d1051a11adf2e20f4",
+      "fingerprint": "8dfaa88b838eb0b005b5e38c668a948b77b32e5fba91ca1a62e76a3b9bb09a71",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AQ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AQ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Association_of_Southeast_Asian_Nations.png": {
-      "fingerprint": "c5c7e190d25a96d73b3649f32003844c86dea99bd87d6778b04f8fa33c4a3f16",
+      "fingerprint": "55baa77076460e011a121abfd871e42ef99f01ebcae4a8979605b3348e20e4ba",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ASEAN.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ASEAN.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bahamas.png": {
-      "fingerprint": "57836f4514694a80b01fac4bc520ee52378f9f395e3b02d01cd1f13f3c65a69b",
+      "fingerprint": "8b6c9955c870c99b0d4794fc6c4a7c50e218481ecad88561b7ace6a57a4d8aa4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BS.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BS.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Belarus.png": {
-      "fingerprint": "8c8975aaf660357e9f5beefb400036c6986d39f66ea69ba274fbb23e0afbf22e",
+      "fingerprint": "d1aa7d32d14af8cbeacfd4954fc6f46cc0f66a5b63826ae468a694e12cfdec01",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BY.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BY.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Belize.png": {
-      "fingerprint": "f35558240a5e13fa8e21d7bf33f1cea5bbc3f93d717ee23cfb041c80ca2a7119",
+      "fingerprint": "1ad7ccc93ab6dd771a916cdf676344bdbc46cd74b9e913f3a8b3288ca644c0b9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BZ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BZ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bhutan.png": {
-      "fingerprint": "97d72aac07bc7bdc1c25bee10ec6437bed1141f0d2936fcd187d0346567409a0",
+      "fingerprint": "2ff41990935471d8ec1b4e0e95f31a1d3f187f02b86489d1c130214a73d78110",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BT.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BT.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bonaire_Sint_Eustatius_and_Saba.png": {
-      "fingerprint": "7dfbf50cb63668e069cb1ae35977bb754d42f76771be81c502b2d91745803248",
+      "fingerprint": "a458c1bb892b004d37b4f4e16ad10eabdbe9cf2d2baf9a6ac5ed6471f4ee24ea",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BQ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BQ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Botswana.png": {
-      "fingerprint": "454ffa43bccb724be2301f8c06be034c025a4de28565e97d7afb8fcba0698aa6",
+      "fingerprint": "397018dd8bfe8baee97c49d478f21773ca930950585e0fb3b3e15cf4e079070f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BW.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BW.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Bouvet_Island.png": {
-      "fingerprint": "8f3192d8b02a4f88176ebe8446c798e9fb529cc08655a8e2b2f36c4dcf474268",
+      "fingerprint": "d13f53b699b68c9c339744fc80fdd65cb37b82ad44a01c29d0dca7552ec11436",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BV.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BV.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:British_Indian_Ocean_Territory.png": {
-      "fingerprint": "88132ed986901fb2070b88c23f09bc9a00d36ffe955cf10ccdc0db21a58c7858",
+      "fingerprint": "5f92f4cc5f5004bbd54b867dd84da4cc29a5fb6f64a57c7bed45f04a89274dc9",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/IO.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IO.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cayman_Islands.png": {
-      "fingerprint": "82abae5cc7cd57fbcc7a2b2a012a84eb485677233f801295f5e03e375159b0ee",
+      "fingerprint": "fb603662b0cb9f595154fd8ccfc4e8dee81a7d2a6c0b9ad87722bca126d4ec53",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KY.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KY.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Central_European_Free_Trade_Agreement.png": {
-      "fingerprint": "1a7650fffb8e421b55c6d9c15e2a23f85bfe29151286eec4f50d71b20532e4c6",
+      "fingerprint": "6f1643e110923d73c858f6e5544d8a7ff28b04813b599bed8d109113ade84800",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CEFTA.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CEFTA.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Clipperton_Island.png": {
-      "fingerprint": "97f29595b72534790ad583f5340c24dc116978299a8ca0942cc9a73d723b13d1",
+      "fingerprint": "cd0c55132e138a6c59c0129faa5087dc22cd0b58e46c0967f97b9e508a5d9987",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CP.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CP.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Cocos_Keeling_Islands.png": {
-      "fingerprint": "c6c8be49652a9d58cd2bef52ad8a51679fad522e7878c2504cf18ae5fd4d6adc",
+      "fingerprint": "6c0ac5b234c0db3f10d7bbff80f0fc7f9b7052ca592eca17c7ddb7d7c4ee6be4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CC.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CC.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Diego_Garcia.png": {
-      "fingerprint": "1929bdc6b1981976cf23f927ffff87d98e19aeb9da70c6660e33091e3ec9194d",
+      "fingerprint": "f309984d7db6861069822b2d7e61987b2171abe12d035dfe7f27bffde57ca513",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/DG.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DG.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:East_African_Community.png": {
-      "fingerprint": "949b117c56a44c91d9f1c0bf5c88e152fbb9648479099a4920b91f436aacac66",
+      "fingerprint": "0cf1744383861170ad1e0fc254896a7ef21b1a108726d5263ae929f63f98a65a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EAC.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/EAC.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:French_Guiana.png": {
-      "fingerprint": "6acca302a44a011ce422a6d119fe3ca90b226dd3cdbb40729b85a174631e83ad",
+      "fingerprint": "6e1ccc2637bb243943826c71fa6fd63b41749f32be102fc25c1114435752a40c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GF.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GF.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Grenada.png": {
-      "fingerprint": "f5457e93066194ba317ebeb99126499c9e9cc54f09006ace636b068a32492060",
+      "fingerprint": "dcf1d90af0bbee5df38e8b3afc17243f8c573bba6b7dbbd6dbe77e15e94f35fd",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GD.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GD.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Guadeloupe.png": {
-      "fingerprint": "91afe8c33f215e0b8e88d09388016de76f2dfa20de06dacba3a6db4c3ce722cd",
+      "fingerprint": "5794f0867da38892efc131ae59f4d3b43b2b9149f5dffdd582d727fa49a75cad",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GP.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GP.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Heard_Island_and_McDonald_Islands.png": {
-      "fingerprint": "f5682df2624e8b7720e47ba8fee1bf3c5212a07e83949168aaeedaf7eccccf27",
+      "fingerprint": "d0e3ef684f6f427c5aa3333343db28336f4116943314b3da86b60be13b7a6ea8",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/HM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Indonesia.png": {
-      "fingerprint": "75396a6c394f667a2f78517818aba2c8b5b680600efe59c422dfb3e37342c832",
+      "fingerprint": "f0e41630c26dc3f78a23782c6ae5826c295643ea852405d13231102a82494231",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ID.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ID.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Jamaica.png": {
-      "fingerprint": "88f907f46003c49c15e7dd1eb1f7add480f472b1ef5892fb8f44052218f1ac67",
+      "fingerprint": "aeb67d95a6ca1b3bbfbdac9f4041acf0522a731745b04b1f24a8b343762e4ae1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/JM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Kazakhstan.png": {
-      "fingerprint": "fb67d73ae9b6eac6d1c7858d5647968b8e16e633f905dd857618e9dfcbecf4f4",
+      "fingerprint": "99eb24fbc554fec2b9545c4c70b6f67ca244ec7c82532c1bd476db86a07f0d4b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KZ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KZ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Kosovo.png": {
-      "fingerprint": "15eb6dbd612b55418fad7dfdb36587e4dadb17551b69407ebf9a36f8df7bcd1b",
+      "fingerprint": "954168d757c8b5ef2d073dc13b4eef68d88415ad11a413a3edeb26a3891a2ae8",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/XK.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/XK.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Kyrgyzstan.png": {
-      "fingerprint": "5671961fa279a2c0177a0bda4be757b67cd0739520fefaf49a557ac0086bb34d",
+      "fingerprint": "75135111823f013dadb84f781c7f59f72fc3ec9cc26789960a11de09a778fc5d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KG.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KG.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:League_of_Arab_States.png": {
-      "fingerprint": "b31384b77519d83b613b6ab18b1ff48e9d9b45ee0a471a8e444764586b8c011e",
+      "fingerprint": "6ddb7eab90f43c027eba525b415f00fa9844e522192a2ec3ecf48305b5b6b8a2",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ARAB.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ARAB.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Luxembourg.png": {
-      "fingerprint": "120de0a23083b1f2a1584fabbef8a8272d268f77c64533377e9758b873558845",
+      "fingerprint": "f765777ef16611504337483d1573d6ae43e3f28a4a5985530fdb119d0b9d1f71",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/LU.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LU.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Malawi.png": {
-      "fingerprint": "2bf9ae52161c28c4959997b23ea10079b76b693772f9d429e41c0a4a04f8bbcc",
+      "fingerprint": "da28ad3135cf0c1982f0d6421a7f393ffd9acecd4acabc0be71e8765a3e10185",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MW.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MW.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Martinique.png": {
-      "fingerprint": "f62f4c55ed8715a59a47e86110ce3bbdc29885065aecddd5ddef808d7859e064",
+      "fingerprint": "d6286ba842dc9d8b8bbca04eb1064969d95f671918e3f89254e0d54b08cc614c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MQ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MQ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mauritania.png": {
-      "fingerprint": "c99187762443cb1840467c8f2072d0320cd59d9ec7c0e4743d7b283f3ec6f75d",
+      "fingerprint": "c5b3f6bfbd9e5cd38795dc502eccd3481399819a7ac836c35a2e8c221e65f326",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MR.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MR.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mauritius.png": {
-      "fingerprint": "26c3f1cfb0d2e0b5ad5fd6bda269895d064c9ff16879b27da2bff966c2261526",
+      "fingerprint": "9c8781bee2afe1fcd48001b7e2da82fb0498f94f55561792d7089a3f6a9e0734",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MU.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MU.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mayotte.png": {
-      "fingerprint": "e53bc17dae5c52cb408cb83a0ea5b654c3971c6db893c6f2eb4a4af01ab02a38",
+      "fingerprint": "f3bf595d4d5e671e656c14beb213002c4f07a464552b989051f3013b905658cf",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/YT.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/YT.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Mexico.png": {
-      "fingerprint": "dcc3fbb8fd096f9f2e1c9d9685b07bcebf5110b82e0a282380749c79ea3351a8",
+      "fingerprint": "030448e09fff1d7844a7a09786b4ff2a8029d6e38b9c5e56267d3e95ccc8e4b4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MX.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MX.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Montenegro.png": {
-      "fingerprint": "709d17d3bf7aa63f9e67c6b87fbbc4958f55873247444fd10c4a5ee79b837adf",
+      "fingerprint": "bf17ab2eb295afdd44301a11b54c3069cc2542d7fbb1585beafe4551a7a553e2",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ME.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ME.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Namibia.png": {
-      "fingerprint": "9001de279b05ad7cc38494e249b08e9ab2b4550ce880ec7b9f730c35f175d3ef",
+      "fingerprint": "c10119402fe3dcec21d877872de162a7941a4021d6b3b575357caa510eac0bb7",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NA.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NA.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Nauru.png": {
-      "fingerprint": "e909b2ac618d35ee50141a1659440cf40fcd678c6dc0e91f33344b6efd8dc233",
+      "fingerprint": "ebdce14bdff832d2301a333a6749d9e176b9dd3403d23f30a937e4563f51547a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NR.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NR.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Nepal.png": {
       "fingerprint": "93f28b0292c5bf3c6e2ff5b1f3c529adb2aa50f369ce485fbc4fde1ab348099e",
@@ -12785,228 +12785,228 @@
       "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
     },
     "flag:New_Caledonia.png": {
-      "fingerprint": "05846b21a791bad65967f3138136741ee6568a8e3daa51ac235e15a168676dc2",
+      "fingerprint": "1443478bb2924540cc1be5fdb1b0474f72b455cf298433f7c0b0754baecb3b70",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NC.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NC.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Nicaragua.png": {
-      "fingerprint": "cfe08652e884222f3037cbddd9ed57d1a3c66fdf86ccd48ae13b391dae3b7054",
+      "fingerprint": "fba63b8a0ad1c7f36aaffa975be603bcff652c01e4a29dc80df851c661b4ec03",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NI.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NI.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:North_Korea.png": {
-      "fingerprint": "dfa2980f324d6a3b71aada1ccc0cac13344581cbf5fbf5e583411eee81e701ed",
+      "fingerprint": "8b1a7aa209d48cb8864cf10d960302df4dbc539bd0a6a7e2c9c57e6da9f0b892",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KP.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KP.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Northern_Ireland.png": {
-      "fingerprint": "45b1e45a1bacd3b7a56bda543db0170005b5ae7f3b39b63d082b3ee1af69ea37",
+      "fingerprint": "4c672c4a4e5e4ce0e929a16a69c3a595b579d83778eff512349c80e72226354d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/GB-NIR.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-NIR.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Northern_Mariana_Islands.png": {
-      "fingerprint": "2f0754dac7dba3c803240d43781d0c443ce7129115164a10a83845372c18b4cb",
+      "fingerprint": "5e688de1f078a70e2892466bc4f75eb99146ab96e962b24d4b053a892b2ff73d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MP.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MP.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Norway.png": {
-      "fingerprint": "30b3831786710d40610f0197e4453cb8f399c8ef0b01db6feaf3e999b2e82185",
+      "fingerprint": "9eeeee516836183468c63652c0db51a6dbef5cf2f6315d1116ddc0c6302785ef",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NO.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NO.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Pacific_Community.png": {
-      "fingerprint": "d87b3816a1ae4c4e0893299f268707f5ab0104bb8079edb08b69ebb3850e9ba2",
+      "fingerprint": "81494bcdbb0f7cb3c6e5192d1582b75192f6d8bd021d1e31d36d7d209073476f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PC.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PC.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Pakistan.png": {
-      "fingerprint": "70ddbb08aa990d52a54d401da48ed2e1258f2d493d0ff95d70773ad4dde3cf4d",
+      "fingerprint": "0f4beae064d476329e74723e3467139940db63b0ea14a5231ee0391334fe939c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PK.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PK.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Papua_New_Guinea.png": {
-      "fingerprint": "5ff2b750de2d6c3baee33cd0331db74770aab06b762093cf7f7003ecb2a164d1",
+      "fingerprint": "9f8821b1044c95a1ac6255c92951a43105ef07e64f628824485b3e683667d792",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PG.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PG.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Qatar.png": {
-      "fingerprint": "a576fd1b5b5fbb3d32d9d379813151fbcf729ec4765279d7b128dc7393e2c074",
+      "fingerprint": "a6cbb0a1a9093a7fe38e8067d231cd4efb2f9d30b5da72449b2394534b94b18c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/QA.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QA.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Reunion.png": {
-      "fingerprint": "aaa3f482f4fa2c443a7116c5b1505bf2146dba6f1d567cf06d2ac11dd73077fc",
+      "fingerprint": "e38fc6ab78ef8f0b28fc27d0315dc123eeff0d20492c01986e5ef0474b98db3b",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/RE.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RE.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Barthelemy.png": {
-      "fingerprint": "a5bc0774abfd9a5daeead6f5a863ff3f221c978c933eecc71d850fd9cfbe16a8",
+      "fingerprint": "a8efe368f1c4b7835c2bb034f990e0519ab5dc7a9dcabff4519ba5a0d2b71d4d",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BL.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BL.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Helena_Ascension_and_Tristan_da_Cunha.png": {
-      "fingerprint": "58f24aeeb641e9d1d4554359b7ec6e3efa9f6fd8d535b594f054d38d4e6da73c",
+      "fingerprint": "18aac23caee519bf015f39049408ec0cb0b57617654daba44d082c4e554b8ccc",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SH.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Kitts_and_Nevis.png": {
-      "fingerprint": "d18c835ccd99bc206901f5c694ec852a930a60bdc7d33e33a3f3989ea1bbc0e1",
+      "fingerprint": "a106bc58bb95f43a29e1610c409dd0e67b3a674b6918c1d4e8112295ca3f18ab",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/KN.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KN.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Martin.png": {
-      "fingerprint": "21a01522d8634f41cf54535054c69a0624f329b61c8c08c4b74060eb3169ec64",
+      "fingerprint": "92e8a1a122a3b819b9ee0deaee4bbb2e330bd3de3d583f1843c7bb1a2635250f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/MF.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MF.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saint_Pierre_and_Miquelon.png": {
-      "fingerprint": "3d19b6d27ab50816b335654424b9e76a3a91b48a3067b9cd114135e77ea1e68c",
+      "fingerprint": "138120efb0ad74fa54383b87052445d05439dd8026084aeab2d7e7d1db2b4a24",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:San_Marino.png": {
-      "fingerprint": "61099e9b7b1c3785d9af11800c9b7d1db902ef0609d6138739c233e803e63a27",
+      "fingerprint": "58116697b3dc1bb7a2089834f0433c21b2b6f6227132a5903077ca96a665e69c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Saudi_Arabia.png": {
-      "fingerprint": "76bc2399bc31c37cb518e3c916c6af27139ea128c05b40cde83d0720ca337fa0",
+      "fingerprint": "526cc28f4140cf56c5ab841a38d19ae67b366728fe8d0dfdbe9e8e5ddd220a8f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SA.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SA.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Sudan.png": {
-      "fingerprint": "23c525d633b26e62d0e1b9cf225951cbcf6419f7039df88d1c7a83ea88e42872",
+      "fingerprint": "9e01710d76eec22f0d641cfa16229fc28f83e22ae6d9a8630538cb6d4932cff3",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SD.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SD.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Svalbard_and_Jan_Mayen.png": {
-      "fingerprint": "775fbbfe057f159ee064c1b017d6a4c81ef03106da0c868800bba71337aa2604",
+      "fingerprint": "81b757fa62ae1331a63d7d825a49368dd180e8c805902bd94d5dc3e191201f7a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/SJ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SJ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tajikistan.png": {
-      "fingerprint": "1f6224711dbc5bef1c8c5f6e6434fa7a33c6fb9cedde57370f3963cc15106bc3",
+      "fingerprint": "defca5dcac50ea5a56deccad12b069358015a1fe494e56cbf092375444a90f35",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TJ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TJ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tanzania.png": {
-      "fingerprint": "4a1dc0e7c34f169ccb58257ecd735ed9263a45c98fb956608367c14ade50b60c",
+      "fingerprint": "bda0bdf61d1e2308a186da8ab894bd83b08881ff1e468a8d74f0875d42fba196",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TZ.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TZ.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tonga.png": {
-      "fingerprint": "9fa814208018270f35440f718e6d8e1ee4fa0ce3fe958320190865ab5ad4da07",
+      "fingerprint": "21278b7edad5258872cbcf989c759bc9505bf378b4104ecb857cab6c1d9a609f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TO.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TO.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Turkmenistan.png": {
-      "fingerprint": "2df1fa7b4e6e476be6169936efa97bba8eeaf65dd404dd0add65388da6bf9a49",
+      "fingerprint": "4ef7f53aa35de1a02c61d55fbf9cb3ab6a5d5a3622bb35a683dc007483fc8d2c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Tuvalu.png": {
-      "fingerprint": "bca4babab0b53411527e21c8e595c6fe699f3cedeb807bc3f16d343cc3bbf572",
+      "fingerprint": "5e68e6f4ba3983db4979d76e50db9a69afa24b344278dc651b6e4c4e37e6fc4c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/TV.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TV.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:United_Arab_Emirates.png": {
-      "fingerprint": "33292c038193974549cac9a880b03812cd131911b2f95bccc03b1da8275105ac",
+      "fingerprint": "adfeac15af8a5474140c921b6b45604e1a59c4a7590a9659b67cd06aa720fd19",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AE.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AE.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:United_States_Minor_Outlying_Islands.png": {
-      "fingerprint": "3cafa89fc2ed47563319d64b3f006b12b68a6925943eac672a81c4197821b122",
+      "fingerprint": "d9c43458467be842bd3a5ae0ac1cac55d49715eade6dc1c3a55a90ada6c57da4",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Venezuela.png": {
-      "fingerprint": "6f1e9e52fc30632aa9bf4439d1a512c73d06a0a2d3d75d208456dbd514608da7",
+      "fingerprint": "3a7b69fe5a5c34729766e04a17aef86506873fa2da68ce98aa3288b7d1ebfc1c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/VE.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VE.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Wallis_and_Futuna.png": {
-      "fingerprint": "32f20f6d5fe8150648eae4651bb454a5f3b825c66d1bb0a67adc2fb616a7cd45",
+      "fingerprint": "2628c6e20e6eb1ebb9d232c55f515c9e31f49c48ff2d4613b4c530b2210d04b1",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/WF.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/WF.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Western_Sahara.png": {
-      "fingerprint": "c1e7a16219298f1e71990b659371102d3d7e969944bb3546205d026d79d4991d",
+      "fingerprint": "7c44b92b97431538ba940d50fc8b43543c4f72467df86ab289a65678ef8cf4e0",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/EH.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/EH.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Zambia.png": {
-      "fingerprint": "e1044d9fb449f61a6cdc8a0b67739c24509b69a49c791e81316b915f1de5ced9",
+      "fingerprint": "1746a9a3ed17265b403caececb0f8789e16c4e21c9d0b29abfba84a8c29a079f",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZM.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ZM.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "flag:Zimbabwe.png": {
-      "fingerprint": "2a356ead3e7f80bccb1ef6ca7c6d3ac8544173232872bc95a89d0d450692dd8d",
+      "fingerprint": "2b89d16f64aa110a573a2326ed99cda2cbcf65535776e9a82fae75ca41195d73",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ZW.png",
-      "reviewed_on": "2026-12-15",
-      "note": "按旧版固定图进行 Qure 风格修饰；对照记录和未确认的细节列在对应旗样的来源登记中。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ZW.png",
+      "reviewed_on": "2026-12-16",
+      "note": "以加拿大 Qure 原图为圆角轮廓参照，只校准透明度边缘；保持旗面外廓尺寸和旗面配色。"
     },
     "app:Invoke Ai": {
       "fingerprint": "6ab618663fae5632346e02d4730aaad493fb62466236be0dc9f629dddb8bc11b",
