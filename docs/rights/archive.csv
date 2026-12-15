@@ -1,4 +1,36 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+CN.png,IconSet/Qure-Color-Area-Extended/Flags/Official/CN.png,公开图源,https://www.sac.gov.cn/jdbnhbz/bzgs/art/2021/art_f4bbe011c1e94650bc6e30c11aee541a.html,,兼容存档，非现用入口；按国旗制法重建五颗星的比例、位置和朝向。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；官方网络标准图纯色 #EE1C25、#FFFF00,
+EU.png,IconSet/Qure-Color-Area-Extended/Flags/Official/EU.png,公开图源,https://eur-lex.europa.eu/eli/reg_impl/2022/129/oj/eng,,兼容存档，非现用入口；12 颗正向星按规定在圆周等距排布，纠正原样星径。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；欧盟网页规范 RGB #003399 / #FFCC00,
+US.png,IconSet/Qure-Color-Area-Extended/Flags/Official/US.png,公开图源,https://upload.wikimedia.org/wikipedia/commons/f/fd/Eca_design_guide%281%29.pdf,,兼容存档，非现用入口；按 Executive Order 10834 重建 50 星、13 条，星位为 6/5 交错九行。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；美国国务院 ECA 数字发布指南 #B31942 / #0A3161 / #FFFFFF，不等同于织物色样,
+MY.png,IconSet/Qure-Color-Area-Extended/Flags/Official/MY.png,公开图源,https://dbook.penerangan.gov.my/dbook/dmdocuments/risalah_tip_kibar_jalur_gemilang.pdf,,兼容存档，非现用入口；按新闻局制图资料恢复 14 条并保留十四芒星与月牙，末条为白。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；马来西亚新闻局数字指南 #FF0D00 / #0040FF / #FFE800；白 #FFFFFF,flag-icons 矢量轮廓，按官方资料核对
+KR.png,IconSet/Qure-Color-Area-Extended/Flags/Official/KR.png,公开图源,https://mois.go.kr/eng/sub/a03/nationalSymbol/screen.do,,兼容存档，非现用入口；依据官方下载矢量恢复完整四卦、红蓝太极；无装饰高光。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；行政安全部官方 AI 矢量的屏幕 RGB 转换 #CD313A / #124A9C / #231F20 / #FFFFFF，非 CIE 色值的唯一换算,
+EG.png,IconSet/Qure-Color-Area-Extended/Flags/Official/EG.png,公开图源,https://www.presidency.eg/media/49814/%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%89jpg.jpg,,兼容存档，非现用入口；恢复完整萨拉丁金鹰及阿拉伯文绶带。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；总统府发布示意图取红 #CE1127、白 #FFFFFF、黑 #000000；徽章金色保留参考绘图近似值，未认证唯一 RGB,flag-icons 矢量轮廓，按官方资料核对
+GB.png,IconSet/Qure-Color-Area-Extended/Flags/Official/GB.png,公开图源,https://www.college-of-arms.gov.uk/resources/union-flag-approved-designs,,兼容存档，非现用入口；按正式图样保留非对称红色斜条及正向构图。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；纹章院批准 5:3 陆用图示的建议屏幕 RGB #012169 / #C8102E / #FFFFFF，并非唯一法定颜色,
+CA.png,IconSet/Qure-Color-Area-Extended/Flags/Official/CA.png,公开图源,https://www.canada.ca/en/canadian-heritage/services/commercial-use-symbols-canada.html,,兼容存档，非现用入口；保留国家旗帜原始枫叶轮廓。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；加拿大政府原始 4800 像素 PNG 的 sRGB 平涂 #EE1C25 / #FFFFFF,
+AU.png,IconSet/Qure-Color-Area-Extended/Flags/Official/AU.png,公开图源,https://www.pmc.gov.au/resources/flag-images-and-template-files-download,,兼容存档，非现用入口；保留联邦星和南十字星整体布局。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；总理与内阁部网页模板主体 RGB #232C65 / #E31E2D / #FFFFFF，不等同于旗布 Pantone,flag-icons 矢量轮廓，按官方资料核对
+HK.png,IconSet/Qure-Color-Area-Extended/Flags/Official/HK.png,公开图源,https://www.protocol.gov.hk/en/flags-emblems-anthem.html,,兼容存档，非现用入口；按官方示意核对五瓣紫荆及瓣内图案，保留圆角图标版式。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；礼宾处规定区旗红与中国国旗同色；用中国官方网络标准图 #EE1C25 与白 #FFFFFF,flag-icons 矢量轮廓，按官方资料核对
+JP.png,IconSet/Qure-Color-Area-Extended/Flags/Official/JP.png,公开图源,https://www8.cao.go.jp/chosei/kokkikokka/,,兼容存档，非现用入口；按白底与正中圆日制图，圆直径为旗高六成；不复制网页外框。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；内阁府官方网页示意图 #FF0000 / #FFFFFF，并非法律公布的唯一 RGB,
+LA.png,IconSet/Qure-Color-Area-Extended/Flags/Official/LA.png,公开图源,https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf,,兼容存档，非现用入口；按礼宾图样绘制 1:2:1 横带与中央圆盘。 采用平涂，不套 Qure 渐变；保留库内统一圆角显示边界。；东盟礼宾示意图取色红 #CE1127、深蓝 #002768、白 #FFFFFF，示意取样而非老挝法定数字,
+CZ.png,IconSet/Qure-Color-Area-Extended/Flags/Official/CZ.png,公开图源,https://mzv.gov.cz/public/8a/34/d9/13912_14945_vlajka_original.ai,,兼容存档，非现用入口；保留左边及中点间的蓝楔，上白下红。 保持旗面比例与库内透明圆角，不加渐变。；外交部原制图文件转 sRGB，平涂中心 #FFFFFF / #BF2E37 / #054EA2；非法律唯一色值,捷克外交部
+EE.png,IconSet/Qure-Color-Area-Extended/Flags/Official/EE.png,公开图源,https://riigikantselei.ee/sites/default/files/2022-04/Eesti%20lipp_06.04.2022.svg,,兼容存档，非现用入口；三条等高横带，旗面高宽 7:11；不渲染指南注释或外框。 保持旗面比例与库内透明圆角，不加渐变。；爱沙尼亚总理府数字图 #0072CE / #000000 / #FFFFFF，与布旗标准分开,
+LT.png,IconSet/Qure-Color-Area-Extended/Flags/Official/LT.png,公开图源,https://lrv.lt/uploads/main/documents/files/Naudinga_informacija/Valstybes_ir_vyriausybes_simboliai/LR_veliava_ir_herbas.pdf,,兼容存档，非现用入口；三条等高横带，旗面高宽 3:5。 保持旗面比例与库内透明圆角，不加渐变。；立陶宛政府总理府数字规范 #FDB913 / #006A44 / #C1272D,
+MO.png,IconSet/Qure-Color-Area-Extended/Flags/Official/MO.png,公开图源,https://yearbook.gcs.gov.mo/yearbook_pdf/2026/myb2026ePA01CH09.pdf,,兼容存档，非现用入口；保留五颗星、三瓣莲花、桥、海水；按官方矢量整图输出。 保持旗面比例与库内透明圆角，不加渐变。；澳门新闻局《澳门年鉴2026》电子矢量图取色 #006047 / #FFEF00 / #FFFFFF，并非唯一法定 RGB,澳门特别行政区政府新闻局
+PT.png,IconSet/Qure-Color-Area-Extended/Flags/Official/PT.png,公开图源,https://www.presidencia.pt/media/povd31yj/bandeiranacional.svg,,兼容存档，非现用入口；总统府原旗矢量，保留浑天仪与完整盾徽。 保持旗面比例与库内透明圆角，不加渐变。；葡萄牙总统府 SVG 色板，旗面 #006035 / #ED1C24；数字原件而非唯一法定 RGB,葡萄牙共和国总统府
+TH.png,IconSet/Qure-Color-Area-Extended/Flags/Official/TH.png,公开图源,https://www.mairiang.go.th/storage/uploads/a_301121_143351.pdf,,兼容存档，非现用入口；按 1:1:2:1:1 的五条横带重制。 保持旗面比例与库内透明圆角，不加渐变。；总理办公室数字显示指南第8页 #A51931 / #F4F5F8 / #2D2A4A,
+UA.png,IconSet/Qure-Color-Area-Extended/Flags/Official/UA.png,公开图源,https://uinp.gov.ua/informaciyni-materialy/rekomendaciyi-ukrayinskogo-instytutu-nacionalnoyi-pamyati-shchodo-vykorystannya-derzhavnogo-prapora-ukrayiny,,兼容存档，非现用入口；蓝上黄下等宽，旗面高宽 2:3。 保持旗面比例与库内透明圆角，不加渐变。；乌克兰国家记忆研究所数字使用指南 #005BBB / #FFD500,
+OM.png,IconSet/Qure-Color-Area-Extended/Flags/Official/OM.png,公开图源,https://www.fm.gov.om/wp-content/uploads/Flag_of_OmanMin-of-Info.jpg,,兼容存档，非现用入口；按外交部下载图比例，保留白色国徽、旗杆侧竖带及三横带。 不加渐变，保持透明圆角。；阿曼外交部供下载原件的平涂参考 #DB171B / #028002 / #FFFFFF；非唯一法定 RGB,阿曼外交部
+SG.png,IconSet/Qure-Color-Area-Extended/Flags/Official/SG.png,公开图源,https://www.nhb.gov.sg/what-we-do/our-work/community-engagement/education/resources/national-symbols/national-flag,,兼容存档，非现用入口；保留官方图里上红下白、月牙和五角星，原样等比缩放。 不加渐变，保持透明圆角。；新加坡国家文物局 4780×3188 数字原件旗面平涂 #E62625 / #FFFFFF；非唯一法定 RGB,新加坡国家文物局
+SI.png,IconSet/Qure-Color-Area-Extended/Flags/Official/SI.png,公开图源,https://www.gov.si/assets/vladne-sluzbe/PROTOKOL/Dokumenti/angleski-dokumenti/The-flag.png,,兼容存档，非现用入口；高宽 1:2，保留旗徽、三颗星、三峰和水纹。 不加渐变，保持透明圆角。；斯洛文尼亚礼宾原件平涂色 #FFFFFF / #0000FF / #FF0000；非唯一法定 RGB,斯洛文尼亚政府礼宾处
+CH.png,IconSet/Qure-Color-Area-Extended/Flags/Official/CH.png,公开图源,https://www.vtg.admin.ch/dam/de/sd-web/gCN93U9irCnR/250101%20Der%20Umgang%20mit%20Fahnen%2C%20Standarten%20und%20Fanions%20%28Fahnenreglement%29%2C%2051.340_d.pdf,,兼容存档，非现用入口；正方旗面；白十字全宽为 20/32，中央及各臂依 6:7 设置。 不加渐变，保持透明圆角。；瑞士官方用旗规程附录4，数字红 #FF0000 与白色,
+UZ.png,IconSet/Qure-Color-Area-Extended/Flags/Official/UZ.png,公开图源,https://gov.uz/img/flag.jpg,,兼容存档，非现用入口；按政府原图等比输出、保留月牙、十二星和两条细红边。 不加渐变，保持透明圆角。；乌兹别克斯坦政府图样取色，主要场色 #0099B5 / #FFFFFF / #1FB53A；JPEG 样色，非唯一法定 RGB,乌兹别克斯坦政府
+BR.png,IconSet/Qure-Color-Area-Extended/Flags/Official/BR.png,公开图源,https://www.gov.br/ancine/pt-br/centrais-de-conteudo/publicacoes/manuais/OrientacoesparaInsercaodaBandeiraNacionalnosmateriaisdedivulgacaoem3marc.pdf/@@download/file,,兼容存档，非现用入口；保留原图黄菱形、星群与格言带，按官方数字图等比输出。 不加渐变。；巴西国家电影机构旗帜使用指引第2页内嵌旗图取样，平场约 #019541 / #FFCA00 / #312682，非唯一法定 RGB,巴西国家电影机构
+FI.png,IconSet/Qure-Color-Area-Extended/Flags/Official/FI.png,公开图源,https://toolbox.finland.fi/brand-identity-and-guidelines/flag/,,兼容存档，非现用入口；按旗面 18:11 及偏旗杆侧蓝十字精确重制，不加指引中可选外描边。 不加渐变。；芬兰公共传播官方数字双色旗 PNG 的白 #FFFFFF、蓝 #002EA2。与布旗法定 CIE 标准分开。,芬兰外交部 Toolbox
+MA.png,IconSet/Qure-Color-Area-Extended/Flags/Official/MA.png,公开图源,https://maroc.ma/sites/default/files/2024-11/Drapeau%20du%20Maroc.svg,,兼容存档，非现用入口；保留门户发布图的 20:13 与中央完整交织五芒星。 不加渐变。；摩洛哥国家门户旗图 SVG 的红 #C1272D、绿 #006233；取自其数字发行图。,摩洛哥国家门户
+TR.png,IconSet/Qure-Color-Area-Extended/Flags/Official/TR.png,公开图源,https://www.tccb.gov.tr/cumhurbaskanligi/resmi-simgeler/bayrak/,,兼容存档，非现用入口；按总统府附图圆弧、星径与月星间距重绘 3:2 旗面，不把织物旗杆套画到图标。 不加渐变。；土耳其总统府数字示意图背景 #E30A17 与白 #FFFFFF，非唯一法定 RGB,
+MT.png,IconSet/Qure-Color-Area-Extended/Flags/Official/MT.png,公开图源,https://www.gov.mt/en/About%20Malta/Documents/Maltese%20Islands/National%20Flag%20Graphical%20Specifications.pdf,,兼容存档，非现用入口；按官方图等比缩放，移除页面印刷框，不删乔治十字红边和雕纹。；马耳他总理办公室规范第2页官方旗图；数字样图白 #FFFFFF、红约 #CC0202，非法定唯一 RGB,马耳他总理办公室
+PA.png,IconSet/Qure-Color-Area-Extended/Flags/Official/PA.png,公开图源,https://www.mingob.gob.pa/conasina/wp-content/uploads/sites/24/2020/12/ANEXO_MANUAL_SIMBOLOS.pdf,,兼容存档，非现用入口；保留四格、左上蓝星与右下红星，等比输出横式旗图。；巴拿马政府国家象征手册第22页横挂原图，主体白 #FFFFFF、红约 #DA121A、蓝约 #072357；为打印样图转数字参考,巴拿马国家象征委员会
+SK.png,IconSet/Qure-Color-Area-Extended/Flags/Official/SK.png,公开图源,https://www.vlada.gov.sk/site/assets/files/4166/vlajka.pdf,,兼容存档，非现用入口；裁切矢量旗面，不带无关页边；保留双十字、三峰与盾轮廓。；斯洛伐克政府机关 PDF 矢量转 RGB，白 #FFFFFF、蓝 #074DA1、红 #ED1C24；非唯一法定数字色,斯洛伐克共和国政府办公室
+TT.png,IconSet/Qure-Color-Area-Extended/Flags/Official/TT.png,公开图源,https://natt.gov.tt/sites/default/files/pdfs/National%20Identity%20Guidelines_FINALReduced%20Size.pdf,,兼容存档，非现用入口；保留原发布图白边黑斜带，用其完整等比旗面。；政府国家形象规范第46页旗图原照片式数字插图，红约 #C12326、黑近 #030405、白 #FFFFFF，非唯一法定 RGB,特立尼达和多巴哥政府
 AAEX.png,IconSet/Original-Compatibility/Orz3-Mini/AAEX.png,第三方图标库,https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/AAEX.png,固定提交 0e2bab71d8db,兼容存档；第三方图集,
 SWCloud.png,IconSet/Original-Compatibility/Orz3-Mini/SWCloud.png,第三方图标库,https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/SWCloud.png,固定提交 0e2bab71d8db,兼容存档；第三方图集,
 Australia.png,IconSet/Original-Compatibility/Qure-Color/Australia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Australia.png,固定提交 b16b260625f8,兼容存档；第三方图集,
@@ -1523,12 +1555,15 @@ CA.png,IconSet/Qure-Color-Area-Extended/Flags/CA.png,第三方图标库,https://
 CH.png,IconSet/Qure-Color-Area-Extended/Flags/CH.png,历史线索,暂无独立来源记录,,历史存档,
 CN.png,IconSet/Qure-Color-Area-Extended/Flags/CN.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/China.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 CZ.png,IconSet/Qure-Color-Area-Extended/Flags/CZ.png,历史线索,暂无独立来源记录,,历史存档,
+DE.png,IconSet/Qure-Color-Area-Extended/Flags/DE.png,历史线索,暂无独立来源记录,,历史存档,
 EE.png,IconSet/Qure-Color-Area-Extended/Flags/EE.png,历史线索,暂无独立来源记录,,历史存档,
 EG.png,IconSet/Qure-Color-Area-Extended/Flags/EG.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Egypt.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 EU.png,IconSet/Qure-Color-Area-Extended/Flags/EU.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/European_Union.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 FI.png,IconSet/Qure-Color-Area-Extended/Flags/FI.png,历史线索,暂无独立来源记录,,历史存档,
+FR.png,IconSet/Qure-Color-Area-Extended/Flags/FR.png,历史线索,暂无独立来源记录,,历史存档,
 GB.png,IconSet/Qure-Color-Area-Extended/Flags/GB.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_Kingdom.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 HK.png,IconSet/Qure-Color-Area-Extended/Flags/HK.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Hong_Kong.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
+IN.png,IconSet/Qure-Color-Area-Extended/Flags/IN.png,历史线索,暂无独立来源记录,,历史存档,
 JP.png,IconSet/Qure-Color-Area-Extended/Flags/JP.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Japan.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 KR.png,IconSet/Qure-Color-Area-Extended/Flags/KR.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Korea.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 LA.png,IconSet/Qure-Color-Area-Extended/Flags/LA.png,第三方图标库,https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/la.svg,固定提交 4612960fd030,历史固定版本与现有存档字节一致,
@@ -1539,7 +1574,9 @@ MT.png,IconSet/Qure-Color-Area-Extended/Flags/MT.png,历史线索,暂无独立�
 MY.png,IconSet/Qure-Color-Area-Extended/Flags/MY.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Malaysia.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 OM.png,IconSet/Qure-Color-Area-Extended/Flags/OM.png,历史线索,暂无独立来源记录,,历史存档,
 PA.png,IconSet/Qure-Color-Area-Extended/Flags/PA.png,历史线索,暂无独立来源记录,,历史存档,
+PH.png,IconSet/Qure-Color-Area-Extended/Flags/PH.png,历史线索,暂无独立来源记录,,历史存档,
 PT.png,IconSet/Qure-Color-Area-Extended/Flags/PT.png,历史线索,暂无独立来源记录,,历史存档,
+RU.png,IconSet/Qure-Color-Area-Extended/Flags/RU.png,历史线索,暂无独立来源记录,,历史存档,
 SG.png,IconSet/Qure-Color-Area-Extended/Flags/SG.png,历史线索,暂无独立来源记录,,历史存档,
 SI.png,IconSet/Qure-Color-Area-Extended/Flags/SI.png,历史线索,暂无独立来源记录,,历史存档,
 SK.png,IconSet/Qure-Color-Area-Extended/Flags/SK.png,历史线索,暂无独立来源记录,,历史存档,
@@ -1547,6 +1584,7 @@ TH.png,IconSet/Qure-Color-Area-Extended/Flags/TH.png,历史线索,暂无独立�
 TR.png,IconSet/Qure-Color-Area-Extended/Flags/TR.png,历史线索,暂无独立来源记录,,历史存档,
 TT.png,IconSet/Qure-Color-Area-Extended/Flags/TT.png,历史线索,暂无独立来源记录,,历史存档,
 UA.png,IconSet/Qure-Color-Area-Extended/Flags/UA.png,历史线索,暂无独立来源记录,,历史存档,
+UN.png,IconSet/Qure-Color-Area-Extended/Flags/UN.png,历史线索,暂无独立来源记录,,历史存档,
 US.png,IconSet/Qure-Color-Area-Extended/Flags/US.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/United_States.png,固定提交 b16b260625f8,历史固定版本与现有存档字节一致；第三方图集,
 UZ.png,IconSet/Qure-Color-Area-Extended/Flags/UZ.png,历史线索,暂无独立来源记录,,历史存档,
 Preview.jpg,IconSet/Qure-Color-Area-Extended/Preview.jpg,历史线索,暂无独立来源记录,,历史存档,
