@@ -65731,7 +65731,7 @@
       "name": "GOAT",
       "group": "电商购物",
       "region": "海外",
-      "source": "https://apps.apple.com/us/app/id966758561",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/38951fa2ff8b762d3e08b238d16351e43c21437c/IconSet/Qure-Color-Apps/Optical/app-goat.png",
       "store_reference": {
         "name": "GOAT – Sneakers & Apparel",
         "developer": "1661, Inc.",
@@ -65742,10 +65742,10 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/6c/a6/986ca65a-cf3e-1e60-cd4e-96f190f7e653/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
         "store": "us"
       },
-      "method": "official-app-store-artwork",
+      "method": "cgc-display-lettering",
       "size": 512,
-      "treatment": "基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/38951fa2ff8b762d3e08b238d16351e43c21437c/IconSet/Qure-Color-Apps/Optical/app-goat.png",
+      "treatment": "以原版白色 GOAT 字标为参照，使用生成式辅助重制字标；保留原黑底与连续圆角蒙版，字标宽度由 176 px 增至 328 px。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/eccb437747aa9e91673318715c3ff4381aa3fbc6/IconSet/Qure-Color-Apps/Scale/app-goat.png",
       "style": "primary",
       "catalog_section": "购物与零售",
       "icon_id": "app-goat",
@@ -65757,18 +65757,11 @@
         496
       ],
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/GOAT.png",
-      "motif_fit": {
-        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-goat.png",
-        "scale": 1.1,
-        "dx": 0,
-        "dy": 0,
-        "motif_box": [
-          0.33333,
-          0.45833,
-          0.66667,
-          0.54167
-        ],
-        "reason": "实际小尺寸对照，稀疏或细笔画主体略提辨识度。"
+      "display_revision": {
+        "prior": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/38951fa2ff8b762d3e08b238d16351e43c21437c/IconSet/Qure-Color-Apps/Optical/app-goat.png",
+        "publisher": "https://apps.apple.com/us/app/id966758561",
+        "canvas": 512,
+        "letter_width": 328
       }
     },
     {

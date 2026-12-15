@@ -29,6 +29,17 @@ with sync_playwright() as p:
         )
         page.set_default_timeout(3000)
         page.locator("#grid .card").first.click()
+        preview = page.locator(".scale-proof").first
+        preview.locator("summary").click()
+        page.wait_for_function(
+            "document.querySelectorAll('.scale-proof img').length===10"
+        )
+        assert preview.locator("img").evaluate_all(
+            "images => images.map(i => i.width)"
+        ) == [16, 16, 24, 24, 32, 32, 48, 48, 64, 64]
+        assert page.evaluate(
+            "document.querySelector('dialog').scrollWidth<=document.querySelector('dialog').clientWidth+1"
+        )
         page.get_by_text("加入自选", exact=True).first.click()
         page.keyboard.press("Escape")
         page.reload()

@@ -36,6 +36,17 @@
 .card .art.proof-dark{background:#f8f8f8;border-radius:14px}
 .card .art.proof-light{background:#24242d;border-radius:14px}
 .shelf-hint{flex-basis:100%;color:var(--muted);line-height:1.7}
+details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size}
+.scale-proof summary{font-size:14px;color:var(--accent);cursor:pointer}
+.scale-table{display:grid;align-items:end;gap:3px;margin-top:10px}
+.scale-sample{text-align:center;font:12px system-ui;color:var(--muted)}
+.scale-sample div{height:74px;display:grid;place-items:center}
+.scale-sample div:first-of-type{background:#f8f8f8;border-radius:10px 10px 0 0;margin-top:6px}
+.scale-sample div:last-of-type{background:#1c1c1c;border-radius:0 0 10px 10px}
+.scale-sample div[data-image-error]:after{content:'—';color:#888}
+.scale-sample img{object-fit:contain;max-width:none}
+.scale-scroll{max-width:100%;overflow-x:auto}
+.scale-table{min-width:230px;grid-template-columns:repeat(3,minmax(34px,1fr)) minmax(52px,1fr) minmax(68px,1fr)}
 </style>
 </head>
 <body>
@@ -351,12 +362,12 @@ async function copy(link){
 function copyButton(label,link,isPrimary){const b=el('button',isPrimary?'primary':'',label);b.type='button';b.onclick=()=>copy(link);return b;}
 // Studio stores only public pinned URLs, never configuration text or group names.
 const preferredIds=new Set(["app-amazon-store-tile", "app-apple-fitness-plus-qure-apple-fitness", "app-apple-tv", "app-cap-cut-tile", "app-chat-gpt-tile", "app-cursor", "app-git-hub-mobile-default", "app-grok-previous-frame", "app-i-qiyi", "app-notion", "app-prime-video", "app-snapchat", "app-steam", "app-threads-store-tile", "app-x-store-tile"]);
-const reviewNotes=new Map([['app-goat','tiny'],['app-good-rx','light'],['app-insta360','light']]);
+const reviewNotes=new Map([['app-good-rx','light'],['app-insta360','light']]);
 let byIdentity=new Map();
 function advice(r){
  const mode=reviewNotes.get(r?.icon_id);
  if(!mode)return null;
- return {mode,message:mode==='tiny'?'小尺寸字标较细，建议放大到 48 或 64 px 预览。':'浅底明暗接近，可对照深色背景。'};
+ return {mode,message:'浅底明暗接近，可对照深色背景。'};
 }
 function reviewedChoices(){
  return [...preferredIds].map(id=>byIdentity.get(id)).filter(Boolean);
@@ -563,20 +574,6 @@ function regionVersion(r){
  if(r.geo.kind==='code')return '地区缩写';
  return r.style==='regional-map'?'Qure 地图款':'地区地图';
 }
-function regionPreview(r){
- const show=el('details','link-compare');
- show.append(el('summary','','小尺寸预览：32 / 48 px · 深浅底'));
- const box=el('div','region-mini');
- show.addEventListener('toggle',()=>{
-  if(!show.open||box.childElementCount)return;
-  for(const px of [32,48])for(const t of ['light','dark']){
-   const frame=el('div','frame '+t),name=px+' px · '+(t==='dark'?'深色底':'浅色底');
-   frame.title=name;const im=makeImg(r.url,true);im.alt=name;
-   frame.style.setProperty('--mini',px+'px');frame.append(im);box.append(frame);
-  }
- });
- show.append(box);return show;
-}
 function regionConfig(g){
  const r=g.allRows.find(x=>x.geo.kind==='flag');
  const code=r?.geo.z?.code;
@@ -590,6 +587,26 @@ function regionConfig(g){
   elBox.append(el('p','','这是该地区另行维护的配置旗帜，不是上面选中的固定图片。'),compareStable(r,stable));
  }
  return elBox;
+}
+function scaleProof(r){
+ const host=el('details','scale-proof');
+ host.append(el('summary','','多尺寸校样 · 浅底与深底'));
+ host.ontoggle=()=>{
+  if(!host.open||host.childElementCount>1)return;
+  const scroll=el('div','scale-scroll'),grid=el('div','scale-table');
+  for(const n of [16,24,32,48,64]){
+   const column=el('div','scale-sample',n+' px');
+   for(const theme of ['浅底','深底']){
+    const cell=el('div'),image=makeImg(r.url,true);
+    image.width=image.height=n;
+    image.alt=r.name+' '+n+' px '+theme;
+    cell.append(image);column.append(cell);
+   }
+   grid.append(column);
+  }
+  scroll.append(grid);host.append(scroll);
+ };
+ return host;
 }
 function detail(g,trigger){
  $('#dialog-title').textContent=g.geo?.title||g.primary.name;$('#dialog-meta').textContent=(g.geo?.z?.en||g.primary.category)+' · '+g.total+' 款';
@@ -609,7 +626,7 @@ function detail(g,trigger){
   const details=showSources(r,buttons);
   body.append(buttons);
   const suggestion=reviewPanel(r);if(suggestion)body.append(suggestion);
-  if(stable&&stable.pinned!==r.url)body.append(compareStable(r,stable));if(r.geo)body.append(regionPreview(r));if(details)body.append(details);item.append(sw,body);d.append(item);
+  if(stable&&stable.pinned!==r.url)body.append(compareStable(r,stable));body.append(scaleProof(r));if(details)body.append(details);item.append(sw,body);d.append(item);
  }
  if(g.geo){const box=regionConfig(g);if(box)d.append(box);else d.append(el('p','region-note','此地区没有单独登记配置跟随版；可复制选定图片的固定地址。'));}
  if(typeof dialog.showModal==='function'){dialog.showModal();dialog.onclose=()=>trigger.focus();}

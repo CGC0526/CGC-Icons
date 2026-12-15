@@ -5715,11 +5715,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:GOAT": {
-      "fingerprint": "ca6a0d15a0143316b92b596b9ba39635e36fa0cb39e87c7a4eb71dcf14915ed6",
+      "fingerprint": "b9f814033662982267865671411b3d2cf85bfb98831c3629ddb0f16fcb7fd500",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-goat.png",
-      "reviewed_on": "2026-12-13",
-      "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/38951fa2ff8b762d3e08b238d16351e43c21437c/IconSet/Qure-Color-Apps/Optical/app-goat.png",
+      "reviewed_on": "2026-12-15",
+      "note": "以原版白色 GOAT 字标为参照，使用生成式辅助重制字标；保留原黑底与连续圆角蒙版，字标宽度由 176 px 增至 328 px。"
     },
     "app:Instacart": {
       "fingerprint": "994a47cac254377b98673947d5857c642eab02fa89ef218ba221825035b269ad",

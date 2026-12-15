@@ -15,6 +15,7 @@ def gallery(out, rows, report):
         return (
             f"<article><b>{name}</b><br><small>{escape(uid)}</small>"
             f'<a href="objects/{h}.png"><img width="368" height="64" loading="lazy" src="proof/{h}.png" alt="{name}"></a>'
+            f'<details><summary>线性光对照</summary><img width="368" height="64" loading="lazy" src="linear/{h}.png" alt="{name}"></details>'
             f"<small>{r['size'][0]} × {r['size'][1]} · {cues}</small></article>"
         )
 
@@ -46,6 +47,14 @@ small{color:#adbddd}img{display:block;margin:12px 0;max-width:100%;height:auto}
         page += f"<details><summary>{label} · {len(ids)}</summary><section>"
         page += "".join(card(i) for i in ids) + "</section></details>"
     page += "<details><summary>近似图案候选对</summary>"
-    for a, b, d in report["similar"]:
-        page += f"<p>dHash 距离 {d}</p><section>{card(a)}{card(b)}</section>"
+    for pair in report["pairReview"]["ranked"]:
+        a, b = pair["ids"]
+        d = pair["distance"]
+        label = {
+            "mixed": "应用和地区",
+            "regions": "地区",
+            "apps": "跨应用",
+            "variants": "同应用",
+        }[pair["kind"]]
+        page += f"<p>{label} · 双底平均差 {pair['error']:.2%} · dHash 距离 {d}</p><section>{card(a)}{card(b)}</section>"
     (out / "index.html").write_text(page + "</details></html>", encoding="utf8")
