@@ -13126,6 +13126,153 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Overwatch.png",
       "reviewed_on": "2026-12-16",
       "note": "只把右下角独立白色角标区域恢复为透明；该区域以外逐像素保持原图，图案、边缘、原色、大小与位置不变。"
+    },
+    "app:中国广电营业厅": {
+      "fingerprint": "6c808857250b3e92804ba7dec602b0b55752864ebe3c48d955f54e005e8cb3bc",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a53794da34414d33b776b883f9c629ef44f653ec",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:联通智家": {
+      "fingerprint": "3df103b7e3e1692898d9c9091c56f6294676521f4ecef4916e898947160fdca7",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:联通云盘": {
+      "fingerprint": "34b9a8a97567ce97ef6392f605140947ad3f62451a19f96ece02773b15919e22",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:小翼管家": {
+      "fingerprint": "6aae5852c73a4cb4651f9d486251964055d2685aeeb24050d841f337e5f9c402",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:翼支付 BestPay": {
+      "fingerprint": "46f50fded8a4fb17de59ad5955cfd88970fdf7b506843df5487df2f3ce0e9f2a",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:天翼云电脑": {
+      "fingerprint": "9be3a7c45b7f1d0db6cfbaa436b7284f1314dc108520d534056a047112294f41",
+      "status": "source-only",
+      "source": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:T-Mobile · T-Life": {
+      "fingerprint": "2af3d6be72de1d353c38501157f982fac8666bdebc97ea71ef79c13af81d56ea",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/as_pmN0nNcb0HqFYGp2NMPL3U7ZW2mZWmBqqR3JOhEld7GHRd7NZrK8FFk6E_r2Q9dHTM2JttyAs9su4DlQPikY=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:中国移动香港 · MyLink": {
+      "fingerprint": "9c924ead5e44b50338e461ef58a8f73d4d88026106a99aa4481d618c76f37e26",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/zGJjI9ZGtwYv5ueLkuj8OXLdEd9XHRB5xdI2DZrA8AGgUdc9xJ1YK2Iqk-25vFD9lKrayz1zVSL5nY3f8N8I=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:My Singtel": {
+      "fingerprint": "9f513399631bbf941362f2826f6fa7971a8ad9d149acf89c6154cc6d0e542bd9",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/k-gBV9xxhCR5wj1k9zXVbZo9adfwyGX-gU-CjAT6XX0OObzbwT5PZ7MNJF-MyMubpYSQ8d17WXjtrHO2Vjmi9g=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:My Vodafone · 英国": {
+      "fingerprint": "4cb30fb4d8f2bfeb01258c58c311c52dcd1816eae6c83a306da51895b2f95f1f",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/-U2nyAFKXuBW1-4zxASrbly9n0aFigMO_MIPpKIxDFOO_5W3ZeLUgL7b_r4R31gQd12AYWwicp15MXeDJrIK=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:My Telstra": {
+      "fingerprint": "4ba9d93b376d734a22d9722d85940116b73443fa69801ddf440a75cd31d647c5",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/FD3rItUDJBA_2aQUQaWJxXuyc1wI9xDNdodmn5-y0e_WYfwU1YHfl7TVHSFOxbo_onWkMvPzhzgW7VDBAtjRSA=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:飞常准 VariFlight": {
+      "fingerprint": "6c8ed5011ff07eadf7d2a154ae7872e175e1129601e18b4ee8e4a18d3f922332",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0723f59fc6c7b41909647d537063ee5bfc1a86fba",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:车来了": {
+      "fingerprint": "816275c9b65a616145dce7c350ff983407dc480d5fa6dbd5c33c25a8c129e5b8",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/08303a96f09e74d0b9255e831812642b605b1d6fd",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:电子社保卡": {
+      "fingerprint": "e13d675130b6b76d46d4ecd499c47d68e0a643b2e80b561e0250824d920a18b3",
+      "status": "source-only",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/06dae6c200fef417bb54f5fa93e0b1efe708848e3",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:Amtrak": {
+      "fingerprint": "250ff590e548f250e01c2f0cc71930bf0459a3b27bcc6af70b990204248db0a0",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/r5Id4imGlEmT7-wbsdlts211F6KDSncnQtL77kwboUb8EMwn78EMxN6mleSf_y4203dpSybku9-Ycqd-1tyJrBI=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:USPS Mobile": {
+      "fingerprint": "0ff7dc4195349b1ab82f17e26b8b3781fa1d28b6e3611f4c7fb0cb87936e765f",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/jLWOf1D88wUksFXHYhEOG91n45xz5PTmqjP9z8KZDhA1aJz9pCtxoO0RJ6DIz2oRWeY8j5LfeoE-jzSAKZpy=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:UPS": {
+      "fingerprint": "08973fc6da83a97c91ad2bfba288758cec7fbaf5e5fb5071755f6ea9605d68fc",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/Qt2j0OtImOSNmAgn_7q_k25gloByYWv-VfoEW5IDXJAFU7O4KP3IHv83JDK2Ps7tphDH8SVRjg4M8dF_DgP-=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:FedEx Mobile": {
+      "fingerprint": "6a5b97285d1c839b26a3018876d6d7fc73ed8326e1cc372558cf60bf297355ef",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/eplpShCmYp-AE1E9HP6-o74BtuAffMPdhG6Qk4aQHeTH9Pq2zXcg2NgIvC-WUEWco2zgQKXBBsB8G60BQj534w=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:Home Assistant": {
+      "fingerprint": "a385539ff3d938b6fd5e5911adcb616f7e23d9894c32cc16f9b763426e8f09a4",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/5IASQpojnzcpVZ308pzZ5dvQ2v-tkOQG_QLOXvaAcCVQlgJFeztouppjHjyn8lcRnvATKRiy4qXC4orvZixfJg=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:Proton Authenticator": {
+      "fingerprint": "93751ca63cd0eba993d396b8ac13f6cd9e6ebf734d57b82e9a62d6da18c9bdc4",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/hwPjXvLnZlq3KNZ-x7WYYJxfFytXy-Dj2lxRQA4n2pBiBONG-F-aHkCYpIul4MGERIQfDCQqfgdll8yvKCDWAg=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:Life360": {
+      "fingerprint": "c5e3fd6957dcbeb6d20fb0e6c5c2f57b1036f5a2b33aa3f135935586cc509112",
+      "status": "source-only",
+      "source": "https://play-lh.googleusercontent.com/r5kVQDs6dcAj3jEzZxRtn7UWXheE8GxPZQN8p6zBhl5MMapZwvLMpR7RR-DKw7N4SnmgSWtpYoqFs-sP5BO_pAs=s512",
+      "reviewed_on": "2026-12-16",
+      "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
     }
   },
   "removals": {
