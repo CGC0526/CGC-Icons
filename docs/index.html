@@ -23,6 +23,16 @@
 .pin-row select{max-width:100%;flex:1 1 120px;min-width:0;color:var(--ink);background:var(--muted-plane);padding:8px;border-radius:10px}
 #pin-items,#matches{max-height:42vh;overflow:auto}
 #studio button:disabled{opacity:.4}
+#studio details{margin-top:12px;border-top:1px solid var(--border);padding:12px 0}
+#studio details summary{font-size:14px}
+#compare label{display:block;margin:14px 0;font-size:14px}
+#compare-size{padding:6px 12px;color:var(--ink);background:var(--muted-plane);border-radius:10px}
+#compare-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));max-height:54vh;overflow:auto}
+.sample{background:var(--muted-plane);border-radius:14px;overflow:hidden}
+.sample span{display:block;padding:10px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.swatches{display:grid;grid-template-columns:1fr 1fr}
+.sample-bg{height:90px;display:grid;place-items:center}
+.sample-bg[data-image-error]:after{content:"加载失败";color:#888;font-size:12px}
 </style>
 </head>
 <body>
@@ -42,8 +52,12 @@
 <details id="studio">
 <summary id="pin-count">自选图标 · Studio</summary>
 <p>点开任意图标，选择「加入自选」。按下方顺序导出固定版本，选择保存在此浏览器。</p>
+<details id="compare" hidden><summary>并排比较 · 浅底与深底</summary>
+<label>预览尺寸 <select id="compare-size"><option>16</option><option>24</option><option selected>32</option><option>48</option><option>64</option></select> px</label>
+<div id="compare-grid"></div></details>
 <div id="pin-items"></div>
 <div class="actions"><button class="primary" id="save-set" disabled>导出 CGC.json</button></div>
+<details><summary>下载分包</summary><p>直接导出当前目录的固定版本，不影响你的自选清单。</p><div id="packs" class="actions"></div></details>
 <details><summary>从 Surge / Loon 配置匹配策略组</summary>
 <p>仅在本机读取分组名称并精确匹配。配置内容不会上传或保存。</p>
 <input type="file" id="match-file" aria-label="本地配置" accept=".conf,.ini,.txt"><button class="subtle" id="clear-match">清空匹配</button>
@@ -337,7 +351,7 @@ function setupStudio(){
   const saved=JSON.parse(localStorage.getItem(shelfKey)||'[]');
   if(Array.isArray(saved))pins=[...new Set(saved.filter(url=>pinnedURL(url,'.png')))];
  }catch{}
- renderShelf();
+ renderPackages();renderShelf();
 }
 function savePins(){
  try{localStorage.setItem(shelfKey,JSON.stringify(pins))}
@@ -356,6 +370,7 @@ function pinButton(r){
  return b;
 }
 function renderShelf(){
+ renderCompare();
  const items=$('#pin-items');
  items.replaceChildren();
  $('#pin-count').textContent='自选图标 · '+pins.length;
@@ -374,12 +389,42 @@ function renderShelf(){
   items.append(row);
  });
 }
-$('#save-set').onclick=()=>{
- const icons=pins.map((url,i)=>({name:available.get(url)?.name||'历史固定图 '+(i+1),url}));
+function exportIcons(icons,label,filename){
+ if(!icons.length)return notify('当前没有可导出的图标');
  const a=el('a');
- a.href=URL.createObjectURL(new Blob([JSON.stringify({name:'CGC 自选',description:'Powered by CGC',icons},null,2)],{type:'application/json'}));
- a.download='CGC.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-};
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({name:label,description:'Powered by CGC',icons},null,2)],{type:'application/json'}));
+ a.download=filename+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+$('#save-set').onclick=()=>exportIcons(pins.map((url,i)=>({name:available.get(url)?.name||'历史固定图 '+(i+1),url})),'CGC 自选','CGC');
+function renderPackages(){
+ const host=$('#packs');host.replaceChildren();
+ for(const [key,label] of Object.entries({flag:'旗帜',code:'缩写',map:'地图',transparent:'透明款'})){
+  const list=[...available.values()].filter(r=>key==='transparent'?(!r.geo&&r.kind===key):r.geo?.kind===key);
+  if(!list.length)continue;
+  const b=el('button','subtle',label+' · '+list.length);
+  b.dataset.pack=key;
+  b.onclick=()=>exportIcons(list.map(r=>({name:r.name,url:r.url})),'CGC '+label,'CGC-'+key);
+  host.append(b);
+ }
+}
+function renderCompare(){
+ const panel=$('#compare'),grid=$('#compare-grid');
+ panel.hidden=!pins.length;grid.replaceChildren();
+ if(!panel.open||!pins.length)return;
+ const size=Number($('#compare-size').value);
+ for(const [i,url] of pins.entries()){
+  const tile=el('div','sample'),swatches=el('div','swatches');
+  tile.append(el('span','',available.get(url)?.name||'历史固定图 '+(i+1)));
+  for(const bg of ['#f8f8f8','#1c1c1c']){
+   const box=el('div','sample-bg'),img=makeImg(url,false);
+   box.style.background=bg;img.width=size;img.height=size;img.style.objectFit='contain';
+   box.append(img);swatches.append(box);
+  }
+  tile.append(swatches);grid.append(tile);
+ }
+}
+$('#compare-size').onchange=renderCompare;
+$('#compare').ontoggle=renderCompare;
 function policyNames(text){
  let inside=false;
  const names=new Set();

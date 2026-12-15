@@ -34,3 +34,9 @@ scripts/cgc/protected.json 锁定初始 2,555 个目录身份与 64 个稳定身
 ## 图册工作台
 
 自选清单只保存公开固定地址。匹配器读取 [Proxy Group] 和 [Policy Group] 段的等号左侧名称，忽略节点和参数。不会改写配置。复制的 icon-url 参数适用于 Surge，Loon 可用自选 JSON。文件最大 4 MB，最多 500 个分组。页面没有图标时检查目录加载，勿把空结果导作替代订阅。
+
+## 工作台验收
+
+自选后展开「并排比较」，支持 16、24、32、48、64 CSS 像素浅深底对照。下载分包按地区类型或应用透明款标签筛选，独立于自选清单。透明款指目录标记的版本，不代表所有带 Alpha 通道的 PNG。
+
+可选的浏览器回归测试需要 Playwright 和 Chromium。先在仓库根目录运行 `python -m http.server 8844 --bind 127.0.0.1`，再在另一终端运行 `python scripts/check_studio_browser.py`。可用 CGC_BROWSER 指向 Chromium。测试使用合成分组并阻断外部 HTTPS，验证本地交互和导出，不检查公网图像显示。
