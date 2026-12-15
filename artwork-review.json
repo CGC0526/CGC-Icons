@@ -11292,6 +11292,41 @@
       "source": "https://uinp.gov.ua/informaciyni-materialy/rekomendaciyi-ukrayinskogo-instytutu-nacionalnoyi-pamyati-shchodo-vykorystannya-derzhavnogo-prapora-ukrayiny",
       "reviewed_on": "2026-12-15",
       "note": "乌克兰国家记忆研究所数字使用指南 #005BBB / #FFD500。蓝上黄下等宽，旗面高宽 2:3。 保持旗面比例与库内透明圆角，不加渐变。"
+    },
+    "flag:Oman.png": {
+      "fingerprint": "d75bb3adeaa20ef2452f47a35289197e4990e55508bc67ebeb946c063b52615b",
+      "status": "source-only",
+      "source": "https://www.fm.gov.om/wp-content/uploads/Flag_of_OmanMin-of-Info.jpg",
+      "reviewed_on": "2026-12-15",
+      "note": "阿曼外交部供下载原件的平涂参考 #DB171B / #028002 / #FFFFFF；非唯一法定 RGB。按外交部下载图比例，保留白色国徽、旗杆侧竖带及三横带。 不加渐变，保持透明圆角。"
+    },
+    "flag:Singapore.png": {
+      "fingerprint": "49e13f800d879b737a95e84005cb6d888758652a4ae161efc5eb93dbc722ebf6",
+      "status": "source-only",
+      "source": "https://www.nhb.gov.sg/what-we-do/our-work/community-engagement/education/resources/national-symbols/national-flag",
+      "reviewed_on": "2026-12-15",
+      "note": "新加坡国家文物局 4780×3188 数字原件旗面平涂 #E62625 / #FFFFFF；非唯一法定 RGB。保留官方图里上红下白、月牙和五角星，原样等比缩放。 不加渐变，保持透明圆角。"
+    },
+    "flag:Slovenia.png": {
+      "fingerprint": "d23acbde10d2daec42f35faffc43beb1b9c60b49faae7955568f1ab044cf8b0f",
+      "status": "source-only",
+      "source": "https://www.gov.si/assets/vladne-sluzbe/PROTOKOL/Dokumenti/angleski-dokumenti/The-flag.png",
+      "reviewed_on": "2026-12-15",
+      "note": "斯洛文尼亚礼宾原件平涂色 #FFFFFF / #0000FF / #FF0000；非唯一法定 RGB。高宽 1:2，保留旗徽、三颗星、三峰和水纹。 不加渐变，保持透明圆角。"
+    },
+    "flag:Switzerland.png": {
+      "fingerprint": "effe9e33df511028655cc1795867d18ea1dd1f8ef678dab43a796d4ac24eca82",
+      "status": "source-only",
+      "source": "https://www.vtg.admin.ch/dam/de/sd-web/gCN93U9irCnR/250101%20Der%20Umgang%20mit%20Fahnen%2C%20Standarten%20und%20Fanions%20%28Fahnenreglement%29%2C%2051.340_d.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "瑞士官方用旗规程附录4，数字红 #FF0000 与白色。正方旗面；白十字全宽为 20/32，中央及各臂依 6:7 设置。 不加渐变，保持透明圆角。"
+    },
+    "flag:Uzbekistan.png": {
+      "fingerprint": "19489c42b18ca7f86d0e44eed578a0556b96aaff1e6b586115924fd7dba67a39",
+      "status": "source-only",
+      "source": "https://gov.uz/img/flag.jpg",
+      "reviewed_on": "2026-12-15",
+      "note": "乌兹别克斯坦政府图样取色，主要场色 #0099B5 / #FFFFFF / #1FB53A；JPEG 样色，非唯一法定 RGB。按政府原图等比输出、保留月牙、十二星和两条细红边。 不加渐变，保持透明圆角。"
     }
   },
   "removals": {

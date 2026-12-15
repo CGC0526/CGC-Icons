@@ -1622,6 +1622,41 @@
       "treatment": "蓝上黄下等宽，旗面高宽 2:3。 保持旗面比例与库内透明圆角，不加渐变。",
       "artwork_credit": "",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/UA.png"
+    },
+    "OM": {
+      "source": "https://www.fm.gov.om/wp-content/uploads/Flag_of_OmanMin-of-Info.jpg",
+      "color_basis": "阿曼外交部供下载原件的平涂参考 #DB171B / #028002 / #FFFFFF；非唯一法定 RGB",
+      "treatment": "按外交部下载图比例，保留白色国徽、旗杆侧竖带及三横带。 不加渐变，保持透明圆角。",
+      "artwork_credit": "阿曼外交部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/OM.png"
+    },
+    "SG": {
+      "source": "https://www.nhb.gov.sg/what-we-do/our-work/community-engagement/education/resources/national-symbols/national-flag",
+      "color_basis": "新加坡国家文物局 4780×3188 数字原件旗面平涂 #E62625 / #FFFFFF；非唯一法定 RGB",
+      "treatment": "保留官方图里上红下白、月牙和五角星，原样等比缩放。 不加渐变，保持透明圆角。",
+      "artwork_credit": "新加坡国家文物局",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/SG.png"
+    },
+    "SI": {
+      "source": "https://www.gov.si/assets/vladne-sluzbe/PROTOKOL/Dokumenti/angleski-dokumenti/The-flag.png",
+      "color_basis": "斯洛文尼亚礼宾原件平涂色 #FFFFFF / #0000FF / #FF0000；非唯一法定 RGB",
+      "treatment": "高宽 1:2，保留旗徽、三颗星、三峰和水纹。 不加渐变，保持透明圆角。",
+      "artwork_credit": "斯洛文尼亚政府礼宾处",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/SI.png"
+    },
+    "CH": {
+      "source": "https://www.vtg.admin.ch/dam/de/sd-web/gCN93U9irCnR/250101%20Der%20Umgang%20mit%20Fahnen%2C%20Standarten%20und%20Fanions%20%28Fahnenreglement%29%2C%2051.340_d.pdf",
+      "color_basis": "瑞士官方用旗规程附录4，数字红 #FF0000 与白色",
+      "treatment": "正方旗面；白十字全宽为 20/32，中央及各臂依 6:7 设置。 不加渐变，保持透明圆角。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/CH.png"
+    },
+    "UZ": {
+      "source": "https://gov.uz/img/flag.jpg",
+      "color_basis": "乌兹别克斯坦政府图样取色，主要场色 #0099B5 / #FFFFFF / #1FB53A；JPEG 样色，非唯一法定 RGB",
+      "treatment": "按政府原图等比输出、保留月牙、十二星和两条细红边。 不加渐变，保持透明圆角。",
+      "artwork_credit": "乌兹别克斯坦政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/UZ.png"
     }
   }
 }
