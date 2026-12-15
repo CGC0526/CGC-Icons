@@ -2004,6 +2004,195 @@
       "treatment": "原旗高宽 1:2；纠正旧统一近 1.39:1 外框造成的变形，保留旗带、标志的完整轮廓。以公开全幅 SVG 为底，交叉核验 IJF 2025 旗帜手册 PDF 第62页标注的原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=62。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SC.png"
+    },
+    "AT": {
+      "source": "https://flagcdn.com/at.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 5c5bded6c58d94069f75d61049773930b8a23aa2a73a17355f622c6ce40090dc",
+      "treatment": "原旗高宽 2:3。红白红三等横带，保留原先采用的不带国徽版本。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 23 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=23。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AT.png"
+    },
+    "ES-PV": {
+      "source": "https://www.euskadi.eus/gobierno-vasco/contenidos/informacion/himo_ikurrina/es_461/ikurrina_especi_tecnicas.html",
+      "color_basis": "政府网页旗图取样：红 #CC0000、绿 #009933、白；另行注明技术页的印刷 Pantone，不作相同数字色解释。",
+      "treatment": "高为旗长的 56%，绿斜十字与白正十字条宽约为旗长的 8.6%；依据官方制图重建，未改母图结构。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "巴斯克政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ES-PV.png"
+    },
+    "BJ": {
+      "source": "https://flagcdn.com/bj.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 03e7fd78282d719338630eaf2301fa9c9dbcbf57a9639a20e8fbb43353409569",
+      "treatment": "原旗高宽 2:3。绿色贯穿旗杆侧全高且占 2/5 宽度，余幅上金下红。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 25 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=25。 政府或法定旗制的核对资料：https://www.gouv.bj/pages/le-drapeau/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BJ.png"
+    },
+    "CM": {
+      "source": "https://flagcdn.com/cm.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 e00c6cbb0cb7364bc1b825e145ae6232d611d0e457dfa621b6bfafa3b7c76a7f",
+      "treatment": "原旗高宽 2:3。绿红黄三竖条，中央红地留黄星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 28 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=28。 政府或法定旗制的核对资料：https://conseilconstitutionnel.cm/constitution/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CM.png"
+    },
+    "IC": {
+      "source": "https://www.gobiernodecanarias.org/administracionespublicas/modernizacion/imagen/simbolos/bandera.html",
+      "color_basis": "政府数字旗图蓝 #57A9CF、黄 #EEE25A、白为样本，不称唯一法律色值。",
+      "treatment": "从旗杆侧白、蓝、黄三等竖条，遵循政府公开的无徽款，恢复名义 2:3 高宽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "加那利群岛政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IC.png"
+    },
+    "KM": {
+      "source": "https://flagcdn.com/km.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 21e3ee9de83bf7ac6b57400e92f63d81f1f174624e9a2f408a5dd23d4d8f8f04",
+      "treatment": "原旗高宽 3:5。保留四条彩带、绿三角、白月和四星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 30 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=30。 政府或法定旗制的核对资料：https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COM_Comoros_Constitution_2018.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KM.png"
+    },
+    "CI": {
+      "source": "https://flagcdn.com/ci.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 aaf7093dc7c4b1e65d6cd0a65cf20dc957971205a04985897fb3980bccb3a394",
+      "treatment": "原旗高宽 2:3。旗杆侧橙、白、绿三竖条，不与爱尔兰的配色顺序或长宽混同。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 31 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=31。 政府或法定旗制的核对资料：https://www.fonctionpublique.gouv.ci/assets/rubriques/_documentation/Symboles_Republique_CI.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CI.png"
+    },
+    "HR": {
+      "source": "https://flagcdn.com/hr.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 fa44157809f7739aabca54f3e27dfb1d7409ef17afe6ac18dd39294f124e205a",
+      "treatment": "原旗高宽 1:2。红白蓝及居中国徽，保留棋盘盾与顶部五小盾。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 32 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=32。 政府或法定旗制的核对资料：https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HR.png"
+    },
+    "DK": {
+      "source": "https://www.norden.org/en/information/danish-flag",
+      "color_basis": "北欧部长理事会数字参考红 #D21034、白；政府织物色与数字样色分别列示。",
+      "treatment": "横分段 12/4/21、竖分段 12/4/12，保留矩形民用 Dannebrog。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "北欧部长理事会",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DK.png"
+    },
+    "DJ": {
+      "source": "https://flagcdn.com/dj.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 072cd869e9430e51fe7d48b0bd33c882b6365386c9987c03cb76f802597af936",
+      "treatment": "原旗高宽 2:3。上浅蓝下绿，旗杆侧白三角保留一颗红色五角星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 34 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=34。 政府或法定旗制的核对资料：https://ddp.gouv.dj/PIP122023.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DJ.png"
+    },
+    "FJ": {
+      "source": "https://www.foreignaffairs.gov.fj/wp-content/uploads/2024/05/Flag_of_Fiji.svg-300x150.png",
+      "color_basis": "斐济外交部 300×150 公布的全幅数字图，保持天空蓝主体。",
+      "treatment": "原图足以按 282 像素以内等比制图，保留左上米字、右盾红十字及各分区图案。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "斐济外交部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FJ.png"
+    },
+    "GE": {
+      "source": "https://flagcdn.com/ge.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 dfba0d29f581ff00c2e46b69cc90e0e9ff6371ab92fbe300664f6622f7ca0355",
+      "treatment": "原旗高宽 2:3。白底大红十字，保持四个角内格鲁吉亚式小红十字。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 38 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=38。 政府或法定旗制的核对资料：https://matsne.gov.ge/en/document/view/4368486。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GE.png"
+    },
+    "GH": {
+      "source": "https://flagcdn.com/gh.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 a8c4320f89adc39f1c43f0100031e6acfce9299aed5bf035732d00d34d44ee88",
+      "treatment": "原旗高宽 2:3。上红中黄下绿，黑色五角星居中，尖端朝上。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 38 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=38。 政府或法定旗制的核对资料：https://gis.gov.gh/wp-content/uploads/2024/02/FACTS-ABOUT-GHANA.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GH.png"
+    },
+    "GT": {
+      "source": "https://flagcdn.com/gt.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 d59addea6225e7eeb09efaee9a888aacc2b93651e1306a3de84764c6c729f821",
+      "treatment": "原旗高宽 5:8。宽高 8:5，两蓝一白，保留带格查尔鸟的中心国徽。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 39 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=39。 政府或法定旗制的核对资料：https://www.congreso.gob.gt/detalle_pdf/decretos/730。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GT.png"
+    },
+    "GN": {
+      "source": "https://flagcdn.com/gn.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 4932e18d832d6a781bc00400b69136cc9406234d3800e1e66ea809550a84b423",
+      "treatment": "原旗高宽 2:3。红黄绿等宽竖条，红色靠旗杆，不与马里旗的绿黄红倒置。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 40 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=40。 政府或法定旗制的核对资料：https://dgd.gov.gn/wp-content/uploads/2023/10/CHARTE-GRAPHIQUE-RG.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GN.png"
+    },
+    "MG": {
+      "source": "https://flagcdn.com/mg.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 00a570504860576bcb032613cb185013ce9400e05fd9c1fdc274f9664d27f9d6",
+      "treatment": "原旗高宽 2:3。旗杆侧白竖带，余幅上红下绿。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 48 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=48。 政府或法定旗制的核对资料：https://cnlegis.gov.mg/uploads/D2024-268-VF.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MG.png"
+    },
+    "ML": {
+      "source": "https://flagcdn.com/ml.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 ae9516c41b4bb5385e047fc66da8e0e3e3b9360a5850c36d4b5c21950be3853c",
+      "treatment": "原旗高宽 2:3。旗杆侧绿、居中黄、飞端红的竖条，和几内亚相反。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 49 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=49。 政府或法定旗制的核对资料：https://dnat.gouv.ml/wp-content/uploads/2024/12/ATLAS-SNAT-MALI-V3-FINAL-REV-6-Mai-2021-BON.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ML.png"
+    },
+    "MD": {
+      "source": "https://flagcdn.com/md.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 a61c465c0aebd959715da03389b9aedcb9198ef840f578ef03cc2af0c76bfa31",
+      "treatment": "原旗高宽 1:2。蓝黄红等宽竖条，黄地完整保留持十字、橄榄枝与权杖的鹰徽。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 59 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=59。 政府或法定旗制的核对资料：https://presedinte.md/eng/flag。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MD.png"
+    },
+    "NE": {
+      "source": "https://presidence.ne/images/niger.png",
+      "color_basis": "尼日尔总统府数字公布图；JPEG 大色块中心橙 #E05206、绿约 #0CB02B 与白为样色，非屏幕法定值。",
+      "treatment": "采用总统府公布的全幅 1000×857 图，保留三等横带、中央橙色圆日并恢复近 6:7 高宽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "尼日尔总统府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NE.png"
+    },
+    "CG": {
+      "source": "https://flagcdn.com/cg.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 3bff163be26e1c6877bf6aebdd3115eda88535d32c56b8c6406c998385caaebb",
+      "treatment": "原旗高宽 2:3。采用绿、黄、红斜分旗制，不与刚果民主共和国旗混用。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 31 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=31。 政府或法定旗制的核对资料：https://www.finances.gouv.cg/fr/download/file/fid/10376。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CG.png"
+    },
+    "RO": {
+      "source": "https://flagcdn.com/ro.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 20c8e69585273d35ba38fe2cae0d0201445a3b410c9589f4f7053316662482e3",
+      "treatment": "原旗高宽 2:3。等宽蓝黄红三竖带，罗马尼亚参考蓝取此全幅稿，不套用乍得数字手册。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 60 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=60。 政府或法定旗制的核对资料：https://schengen.mai.gov.ro/index10.htm。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RO.png"
+    },
+    "RW": {
+      "source": "https://flagcdn.com/rw.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 21b67e23f19a1bca9b4ad87ff788b4992cebc00a6deeca1eb9c56c16b63c0de8",
+      "treatment": "原旗高宽 2:3。蓝色上半、黄绿各四分之一，太阳留在右上并保留细芒。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 60 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=60。 政府或法定旗制的核对资料：https://www.gov.rw/about。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/RW.png"
+    },
+    "SN": {
+      "source": "https://flagcdn.com/sn.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 c0593c9c104142eadae2d76bd739b28a37d2218bf1ef4b37bf8fa9655bfab087",
+      "treatment": "原旗高宽 2:3。绿黄红三竖条，黄色中央一颗绿星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 62 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=62。 政府或法定旗制的核对资料：https://www.forcesarmees.gouv.sn/dossiers/lois/loi-ndeg-2001-03-du-22-janvier-2001-portant-constitution-modifiee。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SN.png"
+    },
+    "SL": {
+      "source": "https://flagcdn.com/sl.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 21d7e0663d2b8e1d455a0e1456c63dfbb273becdacbf7c1fa0e22d915f136cf4",
+      "treatment": "原旗高宽 2:3。绿、白、蓝三条等高横带。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 63 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=63。 政府或法定旗制的核对资料：https://myconstitution.gov.sl/wp-content/uploads/2026/01/THE-CONSTITUTION-OF-SIERRA-LEONE-1991.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SL.png"
+    },
+    "SR": {
+      "source": "https://flagcdn.com/sr.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 098067b9dd5a6aac668c8883f9b96fe68865dc20a6f88a8859146900e389dd63",
+      "treatment": "原旗高宽 2:3。绿白红白绿；红色中央留一颗黄星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 66 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=66。 政府或法定旗制的核对资料：https://gov.sr/suriname/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SR.png"
+    },
+    "TN": {
+      "source": "https://flagcdn.com/tn.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 b0d8964ee6ff40309779e0a1ea2780926a85edf9f1715c22ecbd04e14a4be9b4",
+      "treatment": "原旗高宽 2:3。红地白圆盘保留红色月与五角星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 68 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=68。 政府或法定旗制的核对资料：https://www.justice.gov.tn/fileadmin/medias/ministere/musee/repertoire_musee/Constitution_de_la_republique_tunisiennefr.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TN.png"
+    },
+    "VN": {
+      "source": "https://flagcdn.com/vn.svg",
+      "color_basis": "Wikimedia/Flagpedia 全幅 SVG 数字参考配色，非官方平涂色证明。底稿 SHA-256 bd236e52dc564431ea569bca0a7b81ae8e8663675cb24a7b6da43ff926cc147c",
+      "treatment": "原旗高宽 2:3。保留红地与居中金黄五角星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 71 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=71。 政府或法定旗制的核对资料：https://investvietnam.gov.vn/en/vietnam-fundamentals.nd/national-flag-emblem-anthem-declaration-of-independence.html。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VN.png"
     }
   }
 }
