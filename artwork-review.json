@@ -13119,6 +13119,13 @@
       "source": "https://thesvg.org/icons/foursquare/default.svg",
       "reviewed_on": "2026-12-16",
       "note": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。"
+    },
+    "app:守望先锋 Overwatch": {
+      "fingerprint": "31e739c8be4dfe3f04fb234a8e3ab3bd455b36a14b39ad4e6db0dd118ac7c03e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Overwatch.png",
+      "reviewed_on": "2026-12-16",
+      "note": "只把右下角独立白色角标区域恢复为透明；该区域以外逐像素保持原图，图案、边缘、原色、大小与位置不变。"
     }
   },
   "removals": {
