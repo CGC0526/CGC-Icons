@@ -10762,7 +10762,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-ax.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/DetailedCoasts/Maps/shape-ax.png",
       "name": "Aland Islands · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -10773,28 +10773,28 @@
         "Aland Islands map"
       ],
       "region_code": "AX",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
+      "source": "https://stat.fi/en/services/statistical-data-services/geographic-data/statistical-areas/municipality-based-statistical-units",
+      "source_collection": "Statistics Finland",
       "source_features": [
-        "ALD"
+        "AX"
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/AX.png",
       "reference_color": "#0869c7",
-      "silhouette_pixels_32": 74,
+      "silhouette_pixels_32": 90,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 4.2%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "合并奥兰 16 个市镇的陆面，保留主岛海湾、近岸水道与有辨识度的东部岛链；省去小图不可见的碎屿。 同原图色系、透明外底、等比显示；细节仅限图标表达。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ax.png",
       "foreground_top": "#1189ff",
       "foreground_bottom": "#0865be",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-ax.png",
       "optical_fit": {
         "visible_bounds": [
-          34,
+          44,
           56,
-          269,
+          258,
           230
         ],
-        "uniform_scale": 1.04167
+        "method": "原有可见框内等比适配"
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ax.png",
       "gradient_stops": [
@@ -10809,7 +10809,11 @@
         "#4c98da",
         "#3073bc",
         "#1f54a1"
-      ]
+      ],
+      "source_version": "16 个市镇的 2026 年土地统计轮廓；按 CC BY 4.0 署名",
+      "artwork_credit": "Statistics Finland",
+      "previous_geometry_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-ax.png",
+      "coastline_source_sha256": "fbbe710e277891cfedc06afcdabc72f4f5c4e8e80b2aaf6a25a2f68f4d93f115"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-al.png",
@@ -11643,7 +11647,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-bh.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/DetailedCoasts/Maps/shape-bh.png",
       "name": "Bahrain · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -11654,28 +11658,28 @@
         "Bahrain map"
       ],
       "region_code": "BH",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BHR/ADM0/geoBoundaries-BHR-ADM0.geojson",
+      "source_collection": "geoBoundaries；© OpenStreetMap contributors",
       "source_features": [
-        "BHR"
+        "BH"
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BH.png",
       "reference_color": "#cf111e",
-      "silhouette_pixels_32": 38,
+      "silhouette_pixels_32": 69,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "用更细的陆面轮廓区分主岛、穆哈拉格、锡特拉与哈瓦尔群岛；对照巴林政府提交的 2024 年 BTR 地图与岛屿面积统计，不声称覆盖最新填海边线。 同原图色系、透明外底、等比显示；细节仅限图标表达。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bh.png",
       "foreground_top": "#fd414e",
       "foreground_bottom": "#ca111d",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-bh.png",
       "optical_fit": {
         "visible_bounds": [
-          83,
+          88,
           38,
-          210,
+          207,
           265
         ],
-        "uniform_scale": 1.055
+        "method": "原有可见框内等比适配"
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bh.png",
       "gradient_stops": [
@@ -11690,7 +11694,11 @@
         "#f5565f",
         "#d73640",
         "#c0252e"
-      ]
+      ],
+      "source_version": "geoBoundaries 2026-11-02 构建，几何代表 2017 年；ODbL 1.0 来源",
+      "artwork_credit": "geoBoundaries；© OpenStreetMap contributors",
+      "previous_geometry_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-bh.png",
+      "coastline_source_sha256": "ef14ef63936e9ded83c315bb2dfea0444bd7ff45560cd7aff3637f9ed035ebbe"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-bd.png",
@@ -12053,7 +12061,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-bm.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/DetailedCoasts/Maps/shape-bm.png",
       "name": "Bermuda · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -12064,28 +12072,28 @@
         "Bermuda map"
       ],
       "region_code": "BM",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
-      "source_collection": "Natural Earth v5.1.2",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BMU/ADM0/geoBoundaries-BMU-ADM0.geojson",
+      "source_collection": "geoBoundaries；Copernicus Sentinel-2",
       "source_features": [
-        "BMU"
+        "BM"
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/BM.png",
       "reference_color": "#ce1121",
-      "silhouette_pixels_32": 78,
+      "silhouette_pixels_32": 77,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "细化大湾、岛间水道与东北端岛群。以百慕大政府 Bermuda_MSP Land 图层独立复核；不声称是最新测绘岸线。 同原图色系、透明外底、等比显示；细节仅限图标表达。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-bm.png",
       "foreground_top": "#fd4151",
       "foreground_bottom": "#ca1120",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-bm.png",
       "optical_fit": {
         "visible_bounds": [
-          24,
+          25,
           58,
-          262,
-          224
+          261,
+          225
         ],
-        "uniform_scale": 1.055
+        "method": "原有可见框内等比适配"
       },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-bm.png",
       "gradient_stops": [
@@ -12100,7 +12108,11 @@
         "#f35561",
         "#d53642",
         "#be2530"
-      ]
+      ],
+      "source_version": "2021 年 Sentinel-2 10 m 陆面，geoBoundaries 2026-11-02 固定构建；CC BY 4.0",
+      "artwork_credit": "geoBoundaries；Copernicus Sentinel-2",
+      "previous_geometry_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-bm.png",
+      "coastline_source_sha256": "c43f6c45d60a48f2116927b14621d0a5d6d95d75677932022945d6a210729a16"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-bt.png",

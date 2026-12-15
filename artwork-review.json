@@ -9173,11 +9173,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Aland Islands · 地图.png": {
-      "fingerprint": "eda39e996b0c916fb3edadcf752b4cb5c3c883f1587cc2ad4e2f519e79d99e7e",
+      "fingerprint": "3afeacc0d8f995ad270ddab16eba3ebb1fdab81aa327e194cc142e434e59ec8a",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "source": "https://stat.fi/en/services/statistical-data-services/geographic-data/statistical-areas/municipality-based-statistical-units",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "依登记的地理数据精修轮廓，维持 Qure 风格、原有固定地址与识别范围；并非测绘成果。"
     },
     "flag:Albania · 地图.png": {
       "fingerprint": "d633c8cee6327bc75023f6be7f5dc0eb7e1ece3e1a34a229231cbac346b18545",
@@ -9292,11 +9292,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Bahrain · 地图.png": {
-      "fingerprint": "dc57a4d971513c02dacd1df91e6bd1ed0b451e43e2d6d27e412604e9b18d54c8",
+      "fingerprint": "16eb248212fbd544096e228b71601ad4fbd8e50a69bb8d3a3ea9372e58cf3e62",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BHR/ADM0/geoBoundaries-BHR-ADM0.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "依登记的地理数据精修轮廓，维持 Qure 风格、原有固定地址与识别范围；并非测绘成果。"
     },
     "flag:Bangladesh · 地图.png": {
       "fingerprint": "f39a6798a3991a8303f7951bf2e86e6c6cb0df06d56302f43e5ebd486060688a",
@@ -9348,11 +9348,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Bermuda · 地图.png": {
-      "fingerprint": "7bf673551af4beede49582c90d6d422b7775c36886750d58173ee544248130a1",
+      "fingerprint": "100b306f7406f360760c8df276db0fde62f6d8f5f455ab029826c056bedb8abc",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
+      "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BMU/ADM0/geoBoundaries-BMU-ADM0.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "依登记的地理数据精修轮廓，维持 Qure 风格、原有固定地址与识别范围；并非测绘成果。"
     },
     "flag:Bhutan · 地图.png": {
       "fingerprint": "ba53a0e352b561494577352f2ef1613e42ce0dcbc5ff7166238be938dd877387",
