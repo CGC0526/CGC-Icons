@@ -1961,15 +1961,17 @@
     "LK": {
       "source": "https://slsi.lk/wp-content/uploads/2023/01/sls_1_2020_National-Flag.pdf#page=15",
       "color_basis": "SLS 1:2020 表1 采用 CIE Lab 与纺织 Pantone；此图以 D65/sRGB 转换作为屏幕近似，不以示意图色块作为标准。",
-      "treatment": "依图版3保留狮剑、四菩提叶、黑描边与两竖带，恢复旗面 2:1 长宽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。；现用图标去掉展示衬边，基于原旗面拉伸至 Qure 282 × 202 px 的图标比例；不作为官方旗制尺寸参考。原版和上一版固定链接继续可用。；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。",
+      "treatment": "依图版3保留狮剑、四菩提叶、黑描边与两竖带，恢复旗面 2:1 长宽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。；现用图标去掉展示衬边，基于原旗面拉伸至 Qure 282 × 202 px 的图标比例；不作为官方旗制尺寸参考。原版和上一版固定链接继续可用。；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。；仅重整斯里兰卡最外围金边，使内弧与外弧平行；保留狮剑、四菩提叶、条带分界和旗面光影。",
       "artwork_credit": "Sri Lanka Standards Institution",
-      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/LK.png",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/BorderRefined/LK.png",
       "previous_visual_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4fa65986d38294a46f0429e8daa786d501592dda/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LK.png",
       "previous_display_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/194a9833bb4024285425909b800e5b7cfd2ad073/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/OpticalFit/LK.png",
       "pre_corner_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/LK.png",
       "corner_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
       "pre_lighting_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/LK.png",
-      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png"
+      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
+      "pre_border_refinement_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2bdc6b0e6a4814f69b19a253fbdf7209924923ab/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/LK.png",
+      "border_reference": "https://slsi.lk/wp-content/uploads/2023/01/sls_1_2020_National-Flag.pdf#page=15"
     },
     "SY": {
       "source": "https://constitutionnet.org/sites/default/files/2025-03/2025.03.13%20-%20Constitutional%20declaration%20%28Arabic%29.pdf#page=3",
@@ -2595,9 +2597,9 @@
     "GU": {
       "source": "https://flagcdn.com/gu.svg",
       "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 a5d07ad0e3b8fa236f24208d395a8d38b740f92e8d81e6856dcc3104d661a9eb",
-      "treatment": "关岛法 §407：蓝场 78×40 英寸，周围红边各 2 英寸，中央徽高 24、宽 16 英寸；恢复含红边的 82×44 外轮廓，保留徽记位置及细节。 旗形与要素核对：https://kumisionchamoru.guam.gov/wp-content/uploads/2024/07/ch_4_kumision_i_fino_chamoru_-_gca_municipal_boundaries.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。；现用图标去掉展示衬边，基于原旗面拉伸至 Qure 282 × 202 px 的图标比例；不作为官方旗制尺寸参考。原版和上一版固定链接继续可用。；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。；关岛旗的红边按原 Qure 外轮廓向内等距重绘，四条直边及转角连续等宽；中央徽标、画布、外轮廓及渐变风格保留。",
+      "treatment": "关岛法 §407：蓝场 78×40 英寸，周围红边各 2 英寸，中央徽高 24、宽 16 英寸；恢复含红边的 82×44 外轮廓，保留徽记位置及细节。 旗形与要素核对：https://kumisionchamoru.guam.gov/wp-content/uploads/2024/07/ch_4_kumision_i_fino_chamoru_-_gca_municipal_boundaries.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。；现用图标去掉展示衬边，基于原旗面拉伸至 Qure 282 × 202 px 的图标比例；不作为官方旗制尺寸参考。原版和上一版固定链接继续可用。；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。；关岛旗的红边按原 Qure 外轮廓向内等距重绘，四条直边及转角连续等宽；中央徽标、画布、外轮廓及渐变风格保留。；关岛红边沿相同透明轮廓精修，平滑转角像素和旗面衔接；不改徽记和旗面主色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
-      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/ParallelBorder/GU.png",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/BorderRefined/GU.png",
       "previous_visual_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b53cce15116bd3c37c6dbfe6454ba50b19067396/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GU.png",
       "previous_display_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/194a9833bb4024285425909b800e5b7cfd2ad073/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/OpticalFit/GU.png",
       "pre_corner_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e9d0fadf2ce0cbcce88699bb1167a325d77e8c87/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FaceFit/GU.png",
@@ -2605,7 +2607,8 @@
       "pre_lighting_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/GU.png",
       "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
       "pre_parallel_border_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2bdc6b0e6a4814f69b19a253fbdf7209924923ab/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/GU.png",
-      "border_reference": "https://guamlegislature.gov/Protocol-Guide-of-the-Island-of-Guam.pdf"
+      "border_reference": "https://guamlegislature.gov/Protocol-Guide-of-the-Island-of-Guam.pdf",
+      "pre_border_refinement_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2e2344b6a3152f3666d02257dede056efda21609/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/ParallelBorder/GU.png"
     },
     "MM": {
       "source": "https://flagcdn.com/mm.svg",
@@ -4381,13 +4384,15 @@
       "source_version": "仓库上一版固定 PNG",
       "artwork_credit": "flag-icons，沿用原署名与许可文本",
       "source_asset": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/me.svg",
-      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/ME.png",
-      "treatment": "版本或细节没有完全确认；保留内部旗样，仅调整图标边缘明暗；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/BorderRefined/ME.png",
+      "treatment": "版本或细节没有完全确认；保留内部旗样，仅调整图标边缘明暗；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。；黑山金边沿 Qure 外轮廓等距内缩，补齐先前被圆角裁薄的四角；原徽标和旗面光影保留。",
       "color_basis": "未完全核实，不当作现行官方旗样；独立数字图样对照：https://flagcdn.com/me.svg",
       "pre_corner_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ME.png",
       "corner_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
       "pre_lighting_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/ME.png",
-      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png"
+      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
+      "pre_border_refinement_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2bdc6b0e6a4814f69b19a253fbdf7209924923ab/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/ME.png",
+      "border_reference": "https://wapi.gov.me/download-preview/d29f6e29-4003-47b0-a2ec-59e016ab63b6?version=1.0"
     },
     "NA": {
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NA.png",
