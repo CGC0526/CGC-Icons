@@ -10361,40 +10361,6 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-qure-la.png",
-      "name": "LA · Qure 旧版.png",
-      "catalog_section": "地区缩写",
-      "style": "regional-code",
-      "aliases": [
-        "Qure LA",
-        "LA 缩写旧版",
-        "地区代码 · LA · Qure"
-      ],
-      "code": null,
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/LA.png",
-      "source_collection": "Qure Color",
-      "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-LA.png",
-      "previous_app_id": "app-qure-color-la",
-      "treatment": "沿用本库同款固定图，将原画布等比导出至地区库 288 px；保留配色、构图和透明边缘。；缩写底板对齐标准旗面的 282×202 可见边界，整图等比处理，保留字形、圆角风格与配色。；统一为 Qure 式纵向渐变，字面作浅白到柔白过渡；保留旗帜色系、原字形位置和原底板轮廓。",
-      "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-qure-la.png",
-      "optical_fit": {
-        "visible_bounds": [
-          3,
-          43,
-          285,
-          245
-        ],
-        "uniform_scale": 1.09146
-      },
-      "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/code-qure-la.png",
-      "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
-      "qure_unified_stops": [
-        "#ff3c3c",
-        "#df1e1e",
-        "#b70202"
-      ]
-    },
-    {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/Aligned/map-world.png",
       "name": "世界地图 · Qure.png",
       "catalog_section": "地图轮廓",
