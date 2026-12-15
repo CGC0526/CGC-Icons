@@ -1836,6 +1836,34 @@
       "artwork_credit": "乌兹别克斯坦政府",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UZ.png",
       "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/UZ.png"
+    },
+    "BI": {
+      "source": "https://presidence.gov.bi/le-drapeau/",
+      "color_basis": "总统府公布的数字旗图色场 #CE1126 / #1EB53A / #FFFFFF，非唯一法定 RGB",
+      "treatment": "保留交叉白带、白圆盘、三颗六角星及绿轮廓，用官方网页 1024 px 数字旗面。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "布隆迪共和国总统府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BI.png"
+    },
+    "TD": {
+      "source": "https://mesrsfp.gouv.td/wp-content/uploads/2026/04/Guide-pratique-de-redaction-administrative-et-de-de-Charte-graphique-de-lEtat-du-Tchad_230823_190003.pdf",
+      "color_basis": "乍得政府图形手册第109页旗帜数字 HEX #002669 / #FFCC00 / #D20F36；蓝色的同表十进制绿通道差1，采用明确列示 HEX。",
+      "treatment": "三条等宽竖带，左蓝中黄右红；区分乍得旗与相近的罗马尼亚旗。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "乍得政府行政图形手册",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TD.png"
+    },
+    "GA": {
+      "source": "https://affaires-etrangeres.gouv.ga/le-gabon-en-bref/fondements-et-symboles",
+      "color_basis": "外交部官网数字示意旗稿取样，主色 #009E61 / #FDD116 / #3A75C5，非唯一法定 RGB",
+      "treatment": "按三条等高横带重绘，旗面 3:4 高宽交叉核对国际柔道联合会旗册，未沿用官网示意图的横向拉伸。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "加蓬外交部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GA.png"
+    },
+    "MZ": {
+      "source": "https://minec.gov.mz/wp-content/uploads/2025/09/bandeira-mocambique.png",
+      "color_basis": "外交部 PNG 数字样图，主色 #007168 / #000000 / #FCE100 / #D21034 / #FFFFFF",
+      "treatment": "按原始 275 像素宽展示，不放大冒充高清；保留横带、三角、星与复合旗徽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "莫桑比克外交与合作部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MZ.png"
     }
   }
 }
