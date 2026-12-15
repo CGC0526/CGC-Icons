@@ -24,7 +24,7 @@
 
 **Surge**：复制 JSON 地址，在策略组的图标选择器中添加图标库。 **Loon**：点击表中对应的入口即可导入。
 
-[常用策略组图标](Stable/README.md) · [在线搜索图册](https://cgc-icon-catalog.pristinegenet1.chatgpt.site/) · [更新日志](CHANGELOG.md)
+[常用策略组图标](Stable/README.md) · [在线图册与自选导出](https://cgc-icon-catalog.pristinegenet1.chatgpt.site/) · [更新日志](CHANGELOG.md)
 
 <details>
 <summary>使用与维护说明</summary>
@@ -34,6 +34,12 @@
 - [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md) · [使用示例](docs/PUBLIC-EXAMPLES.md)
 
 </details>
+
+## 图标工作台
+
+在图册中打开一个图标，点「加入自选」即可排序并导出个人图标包。也可以在本机读取 Surge 或 Loon 配置，按策略组名挑选候选图标。配置文本不会上传。
+
+[资源构建与光学校样](docs/ENGINE.md)
 
 ## 许可
 
