@@ -1,6 +1,7 @@
 """Read-only App Store catalogue comparison. Never replace a pin automatically."""
 
 import argparse, json, re, time
+from http.client import HTTPException
 from collections import defaultdict, Counter
 from pathlib import Path
 from urllib.request import urlopen
@@ -51,7 +52,7 @@ def run():
                 with urlopen(url, timeout=18) as resp:
                     data = json.loads(resp.read(8_000_000))
                 found = {i["trackId"]: i for i in data["results"] if "trackId" in i}
-            except (OSError, ValueError, KeyError) as exc:
+            except (HTTPException, OSError, ValueError, KeyError) as exc:
                 print(country, type(exc).__name__, flush=True)
                 found = None
             for num in batch:
@@ -65,6 +66,7 @@ def run():
                             track=num,
                             bundleRecorded=bool(ref.get("bundle")),
                             status=state,
+                            previous=ref.get("url"),
                             current=(item or {}).get("artworkUrl100"),
                         )
                     )
@@ -74,8 +76,16 @@ def run():
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
     cli.add_argument("output", type=Path)
+    cli.add_argument("--pixels", action="store_true")
     args = cli.parse_args()
     rows = run()
+    if args.pixels:
+        if __package__:
+            from .store_pixels import inspect
+        else:
+            from store_pixels import inspect
+
+        inspect(rows)
     args.output.write_text(json.dumps(rows, indent=2) + "\n")
     print(Counter(x["status"] for x in rows))
     if not rows or all(x["status"] == "unavailable" for x in rows):
