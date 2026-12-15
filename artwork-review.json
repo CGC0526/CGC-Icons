@@ -11355,6 +11355,34 @@
       "source": "https://www.tccb.gov.tr/cumhurbaskanligi/resmi-simgeler/bayrak/",
       "reviewed_on": "2026-12-15",
       "note": "土耳其总统府数字示意图背景 #E30A17 与白 #FFFFFF，非唯一法定 RGB。按总统府附图圆弧、星径与月星间距重绘 3:2 旗面，不把织物旗杆套画到图标。 不加渐变。"
+    },
+    "flag:Malta.png": {
+      "fingerprint": "29756968f61be611c783c46288b3cefad7fddf9d1bd3af6455f5ad6fd943699e",
+      "status": "source-only",
+      "source": "https://www.gov.mt/en/About%20Malta/Documents/Maltese%20Islands/National%20Flag%20Graphical%20Specifications.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "马耳他总理办公室规范第2页官方旗图；数字样图白 #FFFFFF、红约 #CC0202，非法定唯一 RGB。按官方图等比缩放，移除页面印刷框，不删乔治十字红边和雕纹。"
+    },
+    "flag:Panama.png": {
+      "fingerprint": "ac3c3c9e1646124af08f0e83dc246a0be49bb385f9a655f29e2d37271b48ea14",
+      "status": "source-only",
+      "source": "https://www.mingob.gob.pa/conasina/wp-content/uploads/sites/24/2020/12/ANEXO_MANUAL_SIMBOLOS.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "巴拿马政府国家象征手册第22页横挂原图，主体白 #FFFFFF、红约 #DA121A、蓝约 #072357；为打印样图转数字参考。保留四格、左上蓝星与右下红星，等比输出横式旗图。"
+    },
+    "flag:Slovakia.png": {
+      "fingerprint": "0bf22259d134272f492e9592e64452d89839c34d32ffd3930e5f0dae44025ee8",
+      "status": "source-only",
+      "source": "https://www.vlada.gov.sk/site/assets/files/4166/vlajka.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "斯洛伐克政府机关 PDF 矢量转 RGB，白 #FFFFFF、蓝 #074DA1、红 #ED1C24；非唯一法定数字色。裁切矢量旗面，不带无关页边；保留双十字、三峰与盾轮廓。"
+    },
+    "flag:Trinidad_and_Tobago.png": {
+      "fingerprint": "51f9a5661910b72372117b5ab98e93245a186c083f524e6d0038ad9bf4b6bca7",
+      "status": "source-only",
+      "source": "https://natt.gov.tt/sites/default/files/pdfs/National%20Identity%20Guidelines_FINALReduced%20Size.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "政府国家形象规范第46页旗图原照片式数字插图，红约 #C12326、黑近 #030405、白 #FFFFFF，非唯一法定 RGB。保留原发布图白边黑斜带，用其完整等比旗面。"
     }
   },
   "removals": {

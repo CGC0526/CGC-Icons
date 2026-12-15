@@ -1685,6 +1685,34 @@
       "treatment": "按总统府附图圆弧、星径与月星间距重绘 3:2 旗面，不把织物旗杆套画到图标。 不加渐变。",
       "artwork_credit": "",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/TR.png"
+    },
+    "MT": {
+      "source": "https://www.gov.mt/en/About%20Malta/Documents/Maltese%20Islands/National%20Flag%20Graphical%20Specifications.pdf",
+      "color_basis": "马耳他总理办公室规范第2页官方旗图；数字样图白 #FFFFFF、红约 #CC0202，非法定唯一 RGB",
+      "treatment": "按官方图等比缩放，移除页面印刷框，不删乔治十字红边和雕纹。",
+      "artwork_credit": "马耳他总理办公室",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/MT.png"
+    },
+    "PA": {
+      "source": "https://www.mingob.gob.pa/conasina/wp-content/uploads/sites/24/2020/12/ANEXO_MANUAL_SIMBOLOS.pdf",
+      "color_basis": "巴拿马政府国家象征手册第22页横挂原图，主体白 #FFFFFF、红约 #DA121A、蓝约 #072357；为打印样图转数字参考",
+      "treatment": "保留四格、左上蓝星与右下红星，等比输出横式旗图。",
+      "artwork_credit": "巴拿马国家象征委员会",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/PA.png"
+    },
+    "SK": {
+      "source": "https://www.vlada.gov.sk/site/assets/files/4166/vlajka.pdf",
+      "color_basis": "斯洛伐克政府机关 PDF 矢量转 RGB，白 #FFFFFF、蓝 #074DA1、红 #ED1C24；非唯一法定数字色",
+      "treatment": "裁切矢量旗面，不带无关页边；保留双十字、三峰与盾轮廓。",
+      "artwork_credit": "斯洛伐克共和国政府办公室",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/SK.png"
+    },
+    "TT": {
+      "source": "https://natt.gov.tt/sites/default/files/pdfs/National%20Identity%20Guidelines_FINALReduced%20Size.pdf",
+      "color_basis": "政府国家形象规范第46页旗图原照片式数字插图，红约 #C12326、黑近 #030405、白 #FFFFFF，非唯一法定 RGB",
+      "treatment": "保留原发布图白边黑斜带，用其完整等比旗面。",
+      "artwork_credit": "特立尼达和多巴哥政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/TT.png"
     }
   }
 }
