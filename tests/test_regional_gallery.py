@@ -42,6 +42,10 @@ class RegionalGallery(unittest.TestCase):
         self.assertEqual(ids["flag-code-la"]["regionKey"], "la")
         self.assertNotIn("flag-code-qure-la", ids)
         self.assertNotIn("qure-la", self.geo["regions"])
+        self.assertNotIn("flag-um", ids)
+        self.assertNotIn("flag-code-um", ids)
+        self.assertNotIn("um", self.geo["regions"])
+        self.assertEqual(ids["flag-qure-original-us"]["regionKey"], "us")
         self.assertEqual(ids["flag-map-latin-america"]["regionKey"], "latin-america")
         self.assertEqual(ids["flag-map-united-states"]["regionKey"], "us")
         for identity in ("flag-map-united-states", "flag-map-world", "flag-map-europe"):
