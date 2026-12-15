@@ -2445,6 +2445,48 @@
       "treatment": "按荷兰王室资料核对从上至下朱红、白、钴蓝三等横带，采用常用2:3展示比例；不把数字近似色描述为法定色值。 旗制对照：https://www.royal-house.nl/topics/monarchy/flags/flag-of-the-netherlands。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NL.png"
+    },
+    "CK": {
+      "source": "https://flagcdn.com/ck.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 9bd6978ba96d708f7a318c5f2f9c7b992553cc7275cd002135ea2f755c304d97",
+      "treatment": "据宪法第三附表，1:2 蓝旗、左上米字旗，右侧15颗白星等大、等距成环。 旗制对照：https://parliament.gov.ck/wp-content/uploads/2022/07/Cook-Islands-Constitution-1965_consolidated-version.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CK.png"
+    },
+    "SZ": {
+      "source": "https://flagcdn.com/sz.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 3d48fcbb07942d6d590bceb07f8462db36130a625022f12710e53c6cfdc51f77",
+      "treatment": "按政府国家标志页和在联合国发布的国家发展计划封面核对，保留蓝金红金蓝五带、黑白盾、两长枪及传统穗饰；采用常见完整 2:3 旗形。 旗制对照：https://gov.sz/index.php/national-symbols。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SZ.png"
+    },
+    "GM": {
+      "source": "https://flagcdn.com/gm.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 d4418b31447cb5b7ddfcc3b47f3075795700363cc97132d9ab8b2de417027b98",
+      "treatment": "据宪法第一附表复原高宽18:27，红白蓝白绿自上而下精确分带 19:3:13:3:19。 旗制对照：https://moj.gov.gm/wp-content/uploads/2024/12/The-Gambia-Constitution-1997-2002-revision.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GM.png"
+    },
+    "PW": {
+      "source": "https://flagcdn.com/pw.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 47fc578c8ad500ed537a46e73859b597f819474e3d0227ccd266cdd793596aa6",
+      "treatment": "政府页面核对蓝底、左偏金色满月，5:8，圆盘中心距左边7/16、直径3/5旗高；母稿色与同页数字示例的主色一致至 JPEG 量化误差。 旗制对照：https://www.palaugov.pw/about-palau/flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PW.png"
+    },
+    "VC": {
+      "source": "https://flagcdn.com/vc.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 c2a36b00c4c8c637b6847ed2dafb6d90b879ea298ab57d062f6ab968027e1766",
+      "treatment": "按外交部现行参考，保留三颗绿菱形的 V 字排布、蓝金绿竖带，采用可靠图源的常见2:3整旗。 旗制对照：https://foreign.gov.vc/foreign/index.php/the-national-flag。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VC.png"
+    },
+    "SE": {
+      "source": "https://flagcdn.com/se.svg",
+      "color_basis": "按 Nordic cooperation 给出的数字近似色。母稿 SHA-256 426348d99d9cace2df6eaa6d6766d5a5ac21bb65a504a4ed974486cf96156b8f",
+      "treatment": "用瑞典议会规定高宽10:16，十字宽占高度2/10，色彩按 Norden 数字参考。来源另见 https://www.norden.org/en/information/swedish-flag 。 旗制对照：https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1982269-om-sveriges-flagga_sfs-1982-269/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SE.png"
     }
   }
 }
