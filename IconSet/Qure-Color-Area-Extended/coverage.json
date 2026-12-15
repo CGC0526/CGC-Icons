@@ -2193,6 +2193,90 @@
       "treatment": "原旗高宽 2:3。保留红地与居中金黄五角星。 按可靠全幅底稿等比排版，使用克制的上亮下深与圆角。独立核验 IJF 2025 旗帜手册 PDF 第 71 页所列原旗比例和旗图：https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/up/2025/02/Flag_Manual_-_01_03_2025_-_ENG-1740750116.pdf#page=71。 政府或法定旗制的核对资料：https://investvietnam.gov.vn/en/vietnam-fundamentals.nd/national-flag-emblem-anthem-declaration-of-independence.html。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；参照 International Judo Federation",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VN.png"
+    },
+    "AG": {
+      "source": "https://flagcdn.com/ag.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 73f382e91c9e9ba8e786696f20011a04c7e22354e37db61921f2c57645ec7385",
+      "treatment": "2:3 高宽，恢复政府图中的黑色天幕而非旧高光显示的近蓝；完整保留七芒日出及红色 V 形外缘。 旗形与要素核对：https://ab.gov.ag/detail_template.php?page=aboutAB%2Four_national_symbols。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AG.png"
+    },
+    "CO": {
+      "source": "https://flagcdn.com/co.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 ec3daa5a284fc6d10104a53fd16ea77eba9ac1044ffa629f953644c1de63dcd3",
+      "treatment": "2:3 高宽；黄占上半，下面蓝红各四分之一。 旗形与要素核对：https://www.cancilleria.gov.co/politica-exterior/simbolos-patrios-y-otros-datos-de-interes。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CO.png"
+    },
+    "CY": {
+      "source": "https://flagcdn.com/cy.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 4473ff55e82a2872232b71802ecf37784223bffc2f13d2e564489586f94ef691",
+      "treatment": "2:3 高宽，保持准确铜色岛形与交叉橄榄枝；政府注明印刷 Pantone 1385 C 和 574 C，非此屏幕值。 旗形与要素核对：https://www.gov.cy/en/government/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CY.png"
+    },
+    "DM": {
+      "source": "https://flagcdn.com/dm.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 b4371e4737d00b0391dbfc43db8136f9976dfc2d348c6b9cecf598e154319edc",
+      "treatment": "1:2 高宽，按当前政府图核对鹦鹉朝向、十颗绿星及黄黑白十字带，不沿用带旧方向图版。 旗形与要素核对：https://dominica.gov.dm/about-dominica/national-symbols/national-flag。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/DM.png"
+    },
+    "GU": {
+      "source": "https://flagcdn.com/gu.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 a5d07ad0e3b8fa236f24208d395a8d38b740f92e8d81e6856dcc3104d661a9eb",
+      "treatment": "关岛法 §407：蓝场 78×40 英寸，周围红边各 2 英寸，中央徽高 24、宽 16 英寸；恢复含红边的 82×44 外轮廓，保留徽记位置及细节。 旗形与要素核对：https://kumisionchamoru.guam.gov/wp-content/uploads/2024/07/ch_4_kumision_i_fino_chamoru_-_gca_municipal_boundaries.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GU.png"
+    },
+    "MM": {
+      "source": "https://flagcdn.com/mm.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 2ebf5312f5a4d89646aba2320b3dce9918136bdfd42303819830fcc29e905edb",
+      "treatment": "2:3 高宽，按宪法图保留黄绿红三等横带以及居中白色五角星。 旗形与要素核对：https://www.mofa.gov.mm/wp-content/uploads/2018/02/myanmarconstitution2008mm.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MM.png"
+    },
+    "NF": {
+      "source": "https://flagcdn.com/nf.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 224e33c2d211398fc41eaa399691312e913f08397ea80cb3931b16c289d6cbd4",
+      "treatment": "1:2 高宽，左右绿与中心白带为 7:9:7，中央绿的诺福克岛松；法定纸色 PMS 356，此图仅是其数字视觉近似且不表示政府认可。 旗形与要素核对：https://www.legislation.gov.au/C2015Q00187/asmade/2015-06-18/text/original/pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NF.png"
+    },
+    "PE": {
+      "source": "https://flagcdn.com/pe.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 a35cf7c9bb6ac08e6d60d9683c78318746edc82284022aef02c9d6a07540045c",
+      "treatment": "2:3 高宽；保留仓库原选择的不带国徽的红白红民用旗，不换政府仪仗旗。 旗形与要素核对：https://app4.ign.gob.pe/capitulos/uno/estado.php。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PE.png"
+    },
+    "LC": {
+      "source": "https://www.govt.lc/media.govt.lc/www/media/Saint-Lucia-Flag.jpg",
+      "color_basis": "圣卢西亚政府网页 JPEG 主色实测蓝近 #63CFFE、黄 #FFDF00，不称唯一法定 sRGB。",
+      "treatment": "根据政府说明 1:2 高宽，校正数码源几像素的边缘差；不重画内黑、白边与黄三角。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "圣卢西亚政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LC.png"
+    },
+    "SS": {
+      "source": "https://op.gov.ss/assets/South%20Sudan%20Flag.png",
+      "color_basis": "南苏丹总统府公布的数字样本；深蓝、亮蓝的其他流传版本未混用，此稿采用总统府青蓝。",
+      "treatment": "恢复现用图压缩前的 1:2；保留黑白红白绿、旗杆侧蓝三角和一颗金星。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "南苏丹总统府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SS.png"
+    },
+    "TK": {
+      "source": "https://flagcdn.com/tk.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 f3c7c4a9c8e0f52b5e3b4891a355f350a10f75cc7517a0755689705cd35e7b66",
+      "treatment": "保留当前托克劳纹章描述的左侧南十字四白星、蓝地和黄色扬帆舟。按全幅底稿高宽 1:2，左右留位随旗面恢复。 旗形与要素核对：https://www.tokelau.org.nz/About%2BUs/Government/Tokelau%2BFlag%2Band%2BNational%2BSymbol.html。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TK.png"
+    },
+    "UY": {
+      "source": "https://flagcdn.com/uy.svg",
+      "color_basis": "公开的 Flagpedia / Commons 完整数字参考配色，非官方屏幕色承诺；底稿 SHA-256 856fc0e14ff877b68a68c89144852808e7a17b213d5f1dba4b9d27435c0b2f54",
+      "treatment": "2:3 高宽，按全幅保留左上五月太阳与脸部线条、四蓝五白九条横带。 旗形与要素核对：https://www.gub.uy/ministerio-relaciones-exteriores/sites/ministerio-relaciones-exteriores/files/documentos/publicaciones/Boleti%CC%81n%20Informativo%20DGCV%20-%20edicio%CC%81n%20especial%2025%20de%20agosto.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定图样作交叉核对",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UY.png"
     }
   }
 }
