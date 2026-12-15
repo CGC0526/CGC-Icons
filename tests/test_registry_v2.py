@@ -43,3 +43,40 @@ class Protection(unittest.TestCase):
         self.assertEqual(strip.size, (368, 64))
         self.assertEqual(metrics["dark32"][1:3], [0, 0])
         self.assertGreater(metrics["dark32"][0], metrics["light32"][0])
+
+
+class ContrastReview(unittest.TestCase):
+    @staticmethod
+    def risk(color):
+        stream = io.BytesIO()
+        Image.new("RGB", (40, 40), color).save(stream, "PNG")
+        return inspect(stream.getvalue())[0]["contrastRisk"]
+
+    def test_dark_on_dark_and_bright_on_light(self):
+        self.assertEqual(self.risk("black"), {"dark": "weak"})
+        self.assertEqual(self.risk("white"), {"light": "weak"})
+
+    def test_yellow_is_not_invisible(self):
+        self.assertEqual(self.risk("#ffda00"), {"light": "color"})
+
+    def test_single_scale_is_insufficient(self):
+        from scripts.cgc.contrast import classify, SIZES, BACKGROUNDS
+
+        samples = {key + str(n): [0.0, 0.0] for key in BACKGROUNDS for n in SIZES}
+        samples["dark32"] = [0.03, 0.03]
+        self.assertEqual(classify(samples), {"light": "weak"})
+
+    def test_exclusive_buckets_preserve_geography(self):
+        from scripts.cgc.contrast import triage
+
+        base = dict(review=["dark-offset"], contrastRisk={})
+        rows = {
+            "map": dict(base, geography={"kind": "map"}),
+            "other": base,
+            "new": dict(review=[], contrastRisk={"light": "color"}),
+            "stable/item": dict(base, path="a.png"),
+        }
+        t = triage(rows)
+        self.assertEqual(t["map"], ["map"])
+        self.assertEqual(t["color"], ["new"])
+        self.assertCountEqual(sum(t.values(), []), ["map", "other", "new"])

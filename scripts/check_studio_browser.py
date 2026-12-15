@@ -56,7 +56,7 @@ with sync_playwright() as p:
         assert page.locator("#compare-grid img").count() == 4
         assert page.locator("#compare-grid img").first.get_attribute("width") == "64"
         page.get_by_text("下载分包", exact=True).click()
-        for key, n in [*counts.items(), ("transparent", None)]:
+        for key, n in [*counts.items(), ("transparent", None), ("reviewed", 15)]:
             with page.expect_download() as dl:
                 page.locator("[data-pack=" + key + "]").click()
             icons = json.load(open(dl.value.path()))["icons"]
@@ -66,4 +66,14 @@ with sync_playwright() as p:
         assert not errors and page.evaluate(
             "document.documentElement.scrollWidth<=innerWidth"
         )
+        assert page.evaluate(
+            """[...reviewPairs].every(([key,[,id]])=>byIdentity.has(key)&&(!id||byIdentity.has(id)))"""
+        )
+        page.evaluate(
+            """pins=[byIdentity.get('app-chat-gpt-original').url];savePins()"""
+        )
+        assert page.evaluate("pins[0]===byIdentity.get('app-chat-gpt-original').url")
+        page.locator(".shelf-hint button").click()
+        assert page.evaluate("pins[0]===byIdentity.get('app-chat-gpt-tile').url")
+        assert not errors
         page.close()

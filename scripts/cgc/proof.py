@@ -9,14 +9,24 @@ def gallery(out, rows, report):
         name = escape(r["name"])
         h = r["sha256"]
         cues = " · ".join(r["review"]) or "—"
+        risks = ["浅底" if key == "light" else "深底" for key in r["contrastRisk"]]
+        if risks:
+            cues = "、".join(risks) + "亮度对比偏低 · " + cues
         return (
             f"<article><b>{name}</b><br><small>{escape(uid)}</small>"
             f'<a href="objects/{h}.png"><img width="368" height="64" loading="lazy" src="proof/{h}.png" alt="{name}"></a>'
             f"<small>{r['size'][0]} × {r['size'][1]} · {cues}</small></article>"
         )
 
+    t = report["triage"]
     sections = [
-        ("光学复核", report["review"]),
+        ("优先检查 · 明暗与色差均弱", t["weak"]),
+        ("结合颜色复核 · 明暗相近但存在色差", t["color"]),
+        ("地图 · 核对轮廓与小岛", t["map"]),
+        ("旗帜 · 核对分色与构图", t["flag"]),
+        ("应用 · 图案分布偏向一侧", t["offset"]),
+        ("应用 · 细线、字标或深色主体", t["density"]),
+        ("原始面积与重心提示（与上方有重合）", report["review"]),
         ("工作树与固定版不同", report["workingTreeDiffers"]),
         ("相同文件", [i for group in report["sameFiles"] for i in group]),
         ("全部条目", list(rows)),

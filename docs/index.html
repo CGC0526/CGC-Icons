@@ -33,6 +33,14 @@
 .swatches{display:grid;grid-template-columns:1fr 1fr}
 .sample-bg{height:90px;display:grid;place-items:center}
 .sample-bg[data-image-error]:after{content:"加载失败";color:#888;font-size:12px}
+.card .art.proof-dark{background:#f8f8f8;border-radius:14px}
+.card .art.proof-light{background:#24242d;border-radius:14px}
+.shelf-hint{flex-basis:100%;color:var(--muted);line-height:1.7}
+.shelf-hint button{margin-left:6px}
+.choice-note{padding:12px;background:var(--muted-plane);border-radius:14px;margin:12px 0}
+.choice-note .actions img{width:36px;height:36px;object-fit:contain}
+.choice-note .actions{align-items:center}
+.choice-note strong{font-size:14px}
 </style>
 </head>
 <body>
@@ -316,7 +324,11 @@ function card(g){
  const b=el('button','card');b.type='button';b.setAttribute('aria-label',g.primary.name+', '+g.total+' 个图标');
  const a=el('div','art');
  if(g.geo&&g.total>1){const trio=el('div','region-motif');for(const r of g.rows)trio.append(makeImg(r.url,false));a.append(trio);}
- else a.append(makeImg(g.primary.url,false));
+ else {
+  const note=advice(g.primary);
+  if(note&&note.mode!=='tiny')a.classList.add('proof-'+note.mode);
+  a.append(makeImg(g.primary.url,false));
+ }
  if(g.total>1)a.append(el('span','count',g.total+' 款'));
  const name=g.geo?.title||g.primary.name;
  const sub=g.geo?[g.geo.z?.code,g.rows.map(r=>r.category).filter((x,i,a)=>a.indexOf(x)===i).join(' / ')].filter(Boolean).join(' · '):g.primary.category;
@@ -343,6 +355,40 @@ async function copy(link){
 }
 function copyButton(label,link,isPrimary){const b=el('button',isPrimary?'primary':'',label);b.type='button';b.onclick=()=>copy(link);return b;}
 // Studio stores only public pinned URLs, never configuration text or group names.
+// These are optional choices. A fixed URL must always export exactly what was selected.
+const reviewPairs=new Map(Object.entries({"app-amazon-original":["dark","app-amazon-store-tile"],"app-apple-tv-qure-apple-tv-plus":["light","app-apple-tv"],"app-cap-cut-original":["dark","app-cap-cut-tile"],"app-chat-gpt-original":["dark","app-chat-gpt-tile"],"app-cursor-original":["dark","app-cursor"],"app-git-hub-mobile-midnight-matte":["dark","app-git-hub-mobile-default"],"app-git-hub-original":["dark","app-git-hub-mobile-default"],"app-goat":["tiny",null],"app-good-rx":["light",null],"app-grok-original":["dark","app-grok-previous-frame"],"app-insta360":["light",null],"app-notion-original":["dark","app-notion"],"app-prime-video-original":["dark","app-prime-video"],"app-qure-color-apple-5f-fitness-2b-5f-letter":["light","app-apple-fitness-plus-qure-apple-fitness"],"app-qure-color-apple-5f-tv":["light","app-apple-tv"],"app-qure-color-i-qiyi":["light","app-i-qiyi"],"app-snapchat-original":["light","app-snapchat"],"app-steam-original":["dark","app-steam"],"app-threads-original":["dark","app-threads-store-tile"],"app-x-original":["dark","app-x-store-tile"]}));
+let byIdentity=new Map();
+function advice(r){
+ const pair=reviewPairs.get(r?.icon_id);
+ if(!pair)return null;
+ const [mode,id]=pair,alternative=byIdentity.get(id);
+ const message={dark:'深色背景上轮廓较弱，浅底可保留原款。',light:'浅色背景上明暗对比较弱，建议对照深底。',tiny:'小尺寸字标较细，建议放大到 48 或 64 px 预览。'}[mode];
+ return {message,alternative,mode};
+}
+function reviewedChoices(){
+ return [...new Set([...reviewPairs.values()].map(([,id])=>byIdentity.get(id)).filter(Boolean))];
+}
+function reviewPanel(r){
+ const note=advice(r);if(!note)return null;
+ const section=el('div','choice-note');
+ section.append(el('p','',note.message));
+ const alt=note.alternative;
+ if(alt){
+  const line=el('div','actions');
+  line.append(makeImg(alt.url,false),el('strong','',alt.name));
+  const add=el('button','subtle','加入建议款');
+  add.onclick=()=>{
+   if(!pins.includes(alt.url)){pins.push(alt.url);savePins()}
+   notify('自选已包含 '+alt.name);
+   for(const btn of document.querySelectorAll('#details [data-pin]')){
+    if(btn.dataset.pin===alt.url)btn.textContent='移出自选';
+   }
+  };
+  line.append(add,copyButton('复制建议款',alt.url,false));section.append(line);
+ }
+ return section;
+}
+
 const shelfKey='cgc.pins.v2';
 let pins=[], available=new Map();
 function setupStudio(){
@@ -351,6 +397,7 @@ function setupStudio(){
   const saved=JSON.parse(localStorage.getItem(shelfKey)||'[]');
   if(Array.isArray(saved))pins=[...new Set(saved.filter(url=>pinnedURL(url,'.png')))];
  }catch{}
+ byIdentity=new Map([...available.values()].filter(r=>r.icon_id).map(r=>[r.icon_id,r]));
  renderPackages();renderShelf();
 }
 function savePins(){
@@ -359,7 +406,7 @@ function savePins(){
  renderShelf();
 }
 function pinButton(r){
- const b=el('button');
+ const b=el('button');b.dataset.pin=r.url;
  function label(){b.textContent=pins.includes(r.url)?'移出自选':'加入自选'}
  label();
  b.onclick=()=>{
@@ -386,6 +433,18 @@ function renderShelf(){
    b.onclick=()=>{pins.splice(i,1);if(dir)pins.splice(i+dir,0,url);savePins()};
    row.append(b);
   }
+  const note=advice(r);
+  if(note){
+   const label=el('small','shelf-hint',note.message);
+   if(note.alternative){
+    const alt=note.alternative;
+    const change=el('button','subtle','改选「'+alt.name+'」');
+    change.disabled=pins.includes(alt.url);
+    change.onclick=()=>{pins[i]=alt.url;savePins();notify('将导出 '+alt.name)};
+    label.append(change);
+   }
+   row.append(label);
+  }
   items.append(row);
  });
 }
@@ -398,6 +457,13 @@ function exportIcons(icons,label,filename){
 $('#save-set').onclick=()=>exportIcons(pins.map((url,i)=>({name:available.get(url)?.name||'历史固定图 '+(i+1),url})),'CGC 自选','CGC');
 function renderPackages(){
  const host=$('#packs');host.replaceChildren();
+ const curated=reviewedChoices();
+ if(curated.length){
+  const b=el('button','subtle','深浅通用精选 · '+curated.length);
+  b.dataset.pack='reviewed';
+  b.onclick=()=>exportIcons(curated.map(r=>({name:r.name,url:r.url})),'CGC 深浅通用精选','CGC-Contrast');
+  host.append(b);
+ }
  for(const [key,label] of Object.entries({flag:'旗帜',code:'缩写',map:'地图',transparent:'透明款'})){
   const list=[...available.values()].filter(r=>key==='transparent'?(!r.geo&&r.kind===key):r.geo?.kind===key);
   if(!list.length)continue;
@@ -458,6 +524,7 @@ $('#match-file').onchange=async e=>{
   if(!opts.length)row.append(el('span','','无精确匹配'));
   else{
    const select=el('select');select.setAttribute('aria-label',name);
+   opts.sort((a,b)=>Number(reviewPairs.has(a.icon_id))-Number(reviewPairs.has(b.icon_id)));
    for(const r of opts)select.add(new Option(r.name,r.url));
    const add=el('button','subtle','加入'),copyParam=el('button','subtle','复制参数');
    add.onclick=()=>{if(!pins.includes(select.value))pins.push(select.value);savePins()};
@@ -570,7 +637,9 @@ function detail(g,trigger){
   if(stable&&stable.pinned===r.url)buttons.append(copyButton('复制跟随新版',stable.url,false));
   const view=el('a','','查看原尺寸');view.href=r.url;view.target='_blank';view.rel='noopener noreferrer';buttons.append(view);
   const details=showSources(r,buttons);
-  body.append(buttons);if(stable&&stable.pinned!==r.url)body.append(compareStable(r,stable));if(r.geo)body.append(regionPreview(r));if(details)body.append(details);item.append(sw,body);d.append(item);
+  body.append(buttons);
+  const suggestion=reviewPanel(r);if(suggestion)body.append(suggestion);
+  if(stable&&stable.pinned!==r.url)body.append(compareStable(r,stable));if(r.geo)body.append(regionPreview(r));if(details)body.append(details);item.append(sw,body);d.append(item);
  }
  if(g.geo){const box=regionConfig(g);if(box)d.append(box);else d.append(el('p','region-note','此地区没有单独登记配置跟随版；可复制选定图片的固定地址。'));}
  if(typeof dialog.showModal==='function'){dialog.showModal();dialog.onclose=()=>trigger.focus();}
