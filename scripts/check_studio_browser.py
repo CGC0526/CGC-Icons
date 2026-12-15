@@ -66,14 +66,13 @@ with sync_playwright() as p:
         assert not errors and page.evaluate(
             "document.documentElement.scrollWidth<=innerWidth"
         )
+        assert page.evaluate("""[...preferredIds].every(key=>byIdentity.has(key))""")
+        assert page.evaluate("""!byIdentity.has('app-chat-gpt-original')""")
         assert page.evaluate(
-            """[...reviewPairs].every(([key,[,id]])=>byIdentity.has(key)&&(!id||byIdentity.has(id)))"""
+            """grouped(state.data.apps,'ChatGPT','','').some(g=>g.primary.icon_id==='app-chat-gpt-tile')"""
         )
-        page.evaluate(
-            """pins=[byIdentity.get('app-chat-gpt-original').url];savePins()"""
+        assert page.evaluate(
+            """recommendations('ChatGPT').some(r=>r.icon_id==='app-chat-gpt-tile')"""
         )
-        assert page.evaluate("pins[0]===byIdentity.get('app-chat-gpt-original').url")
-        page.locator(".shelf-hint button").click()
-        assert page.evaluate("pins[0]===byIdentity.get('app-chat-gpt-tile').url")
         assert not errors
         page.close()

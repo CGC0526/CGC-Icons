@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-14（分类内常用优先） · 共 1746 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-15（分类内常用优先） · 共 1729 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -211,14 +211,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-tv.png"
     },
     {
-      "name": "Apple TV · TV+ 旧标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/AppleTV-qure-Apple-TV-Plus.png"
-    },
-    {
-      "name": "Apple TV · Qure 银灰字标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Apple-5f-TV.png"
-    },
-    {
       "name": "Apple Store",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-store.png"
     },
@@ -289,10 +281,6 @@
     {
       "name": "Apple Fitness+",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-apple-fitness-plus-qure-apple-fitness.png"
-    },
-    {
-      "name": "Apple Fitness+ · Qure 绿字标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Apple-5f-Fitness-2b--5f-Letter.png"
     },
     {
       "name": "睡眠（Apple Watch）",
@@ -1247,10 +1235,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-rainbow-white.png"
     },
     {
-      "name": "GitHub · 午夜哑光",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-midnight-matte.png"
-    },
-    {
       "name": "GitHub · 午夜幻想",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-midnight-fantasy.png"
     },
@@ -1373,10 +1357,6 @@
     {
       "name": "GitHub · Berry Smoothie",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-git-hub-mobile-universe2020-berry-smoothie.png"
-    },
-    {
-      "name": "GitHub · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GitHub-original.png"
     },
     {
       "name": "GitHub · 字标",
@@ -2431,20 +2411,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Ring.png"
     },
     {
+      "name": "ChatGPT · 渐变底",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-chat-gpt-tile.png"
+    },
+    {
       "name": "ChatGPT",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChatGPT.png"
     },
     {
       "name": "ChatGPT · 青绿经典",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/630f2e5b7e42ac63bcce845273c8097baf69ee2c/IconSet/Qure-Color-Apps/Icons/ChatGPT-Qure.png"
-    },
-    {
-      "name": "ChatGPT · 原版黑",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChatGPT-original.png"
-    },
-    {
-      "name": "ChatGPT · 渐变底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-chat-gpt-tile.png"
     },
     {
       "name": "ChatGPT · 白底",
@@ -2495,20 +2471,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Claude-original.png"
     },
     {
+      "name": "Grok · 原底",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-grok-previous-frame.png"
+    },
+    {
       "name": "Grok",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Grok.png"
     },
     {
-      "name": "Grok · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Grok-original.png"
-    },
-    {
       "name": "Grok · 渐变底",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-grok-tile.png"
-    },
-    {
-      "name": "Grok · 原底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-grok-previous-frame.png"
     },
     {
       "name": "Grok Bot",
@@ -2541,10 +2513,6 @@
     {
       "name": "Cursor",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-cursor.png"
-    },
-    {
-      "name": "Cursor · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Cursor-original.png"
     },
     {
       "name": "Cursor · 渐变底",
@@ -2827,16 +2795,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-whats-app-tile.png"
     },
     {
-      "name": "X",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X.png"
-    },
-    {
       "name": "X · 原底",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-x-store-tile.png"
     },
     {
-      "name": "X · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/X-original.png"
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/X.png"
     },
     {
       "name": "X · 渐变底",
@@ -2955,16 +2919,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Messenger.png"
     },
     {
-      "name": "Threads",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Threads.png"
-    },
-    {
       "name": "Threads · 原底",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-threads-store-tile.png"
     },
     {
-      "name": "Threads · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Threads-original.png"
+      "name": "Threads",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Threads.png"
     },
     {
       "name": "Threads · 渐变底",
@@ -2977,10 +2937,6 @@
     {
       "name": "Snapchat",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-snapchat.png"
-    },
-    {
-      "name": "Snapchat · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Snapchat-original.png"
     },
     {
       "name": "Signal",
@@ -3241,10 +3197,6 @@
     {
       "name": "Notion",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Notion.png"
-    },
-    {
-      "name": "Notion · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Notion-original.png"
     },
     {
       "name": "Notion · Qure 立体书页",
@@ -4087,16 +4039,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Figma.png"
     },
     {
-      "name": "CapCut",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/CapCut.png"
-    },
-    {
-      "name": "CapCut · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/CapCut-original.png"
-    },
-    {
       "name": "CapCut · 渐变底",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-cap-cut-tile.png"
+    },
+    {
+      "name": "CapCut",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/CapCut.png"
     },
     {
       "name": "醒图",
@@ -4387,10 +4335,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/iQIYI-qure-iQIYI-1.png"
     },
     {
-      "name": "爱奇艺 iQIYI · Qure 亮绿字标",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-iQIYI.png"
-    },
-    {
       "name": "Netflix",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Netflix.png"
     },
@@ -4457,10 +4401,6 @@
     {
       "name": "Prime Video",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-prime-video.png"
-    },
-    {
-      "name": "Prime Video · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/PrimeVideo-original.png"
     },
     {
       "name": "Prime Video · 浅色字标",
@@ -5139,10 +5079,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-steam.png"
     },
     {
-      "name": "Steam · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Steam-original.png"
-    },
-    {
       "name": "Steam · 简标",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Steam-minimal.png"
     },
@@ -5699,16 +5635,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-depop.png"
     },
     {
-      "name": "Amazon",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Amazon.png"
-    },
-    {
       "name": "Amazon · 原底",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-amazon-store-tile.png"
     },
     {
-      "name": "Amazon · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Amazon-original.png"
+      "name": "Amazon",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Amazon.png"
     },
     {
       "name": "Amazon · 笑脸字标",

@@ -13501,6 +13501,142 @@
       "approved_by": "CGC0526",
       "approved_on": "2026-12-15",
       "reason": "按所有者 2026-12-15 指示，有 Qure 原版时，现用目录只保留经逐字节核验的 Qure 原图。旧图片、固定地址与永久编号保留，不作物理删除。"
+    },
+    "app:CapCut · 原始配色": {
+      "fingerprint": "ecb330e5787eb2658f9049f0fd84e803ce48bc816915687085330ce29b16a30e",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「CapCut · 渐变底」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-cap-cut-original",
+      "replacement_id": "app-cap-cut-tile"
+    },
+    "app:ChatGPT · 原版黑": {
+      "fingerprint": "58eeeb3814654e131d6cdf892c3b0feb56edbfbc11f0d570b071c17fb6d383f8",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「ChatGPT · 渐变底」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-chat-gpt-original",
+      "replacement_id": "app-chat-gpt-tile"
+    },
+    "app:Cursor · 原始配色": {
+      "fingerprint": "1a9a207599d7e610735a7a8e5621bdeb5dcd20d93dbf88e287191502b2ca76fd",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Cursor」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-cursor-original",
+      "replacement_id": "app-cursor"
+    },
+    "app:GitHub · 原始配色": {
+      "fingerprint": "a9b09e1780c297dc71bdb115b6d6f22392bc7e19e08e3f23f8d89ff6e1d46d97",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「GitHub」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-git-hub-original",
+      "replacement_id": "app-git-hub-mobile-default"
+    },
+    "app:Grok · 原始配色": {
+      "fingerprint": "4101b9fbdc398aa1672b42a1921958db3ed818c28b202dada75b583d5b32cc77",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Grok · 原底」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-grok-original",
+      "replacement_id": "app-grok-previous-frame"
+    },
+    "app:Notion · 原始配色": {
+      "fingerprint": "17f7783f391cc794cb6c4155275ea34242d4ae2632e16001712e07e2b3d3429a",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Notion」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-notion-original",
+      "replacement_id": "app-notion"
+    },
+    "app:Apple Fitness+ · Qure 绿字标": {
+      "fingerprint": "91a963945f4c4b367a49830b9bdf608234c4a400d4264e44a17bda9a1b64acd9",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Apple Fitness+」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-qure-color-apple-5f-fitness-2b-5f-letter",
+      "replacement_id": "app-apple-fitness-plus-qure-apple-fitness"
+    },
+    "app:爱奇艺 iQIYI · Qure 亮绿字标": {
+      "fingerprint": "0802672de042cd887766c7e7a34d088079ab02238a20932c6faa236a475a037d",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「爱奇艺 iQIYI」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-qure-color-i-qiyi",
+      "replacement_id": "app-i-qiyi"
+    },
+    "app:Snapchat · 原始配色": {
+      "fingerprint": "2944ca2fb07ae3b3462585b55e794872f90f7e7ca16d2a6866aa11151fe06367",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Snapchat」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-snapchat-original",
+      "replacement_id": "app-snapchat"
+    },
+    "app:Steam · 原始配色": {
+      "fingerprint": "7a09405538b46747f4ccb79e7f691ca4af981ef2b27e0277d2e3942bd5ccc97e",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Steam」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-steam-original",
+      "replacement_id": "app-steam"
+    },
+    "app:Threads · 原始配色": {
+      "fingerprint": "044d1d7134cd7b490d36af5738091d805da4adc087abc25647c32c03f59be69c",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Threads · 原底」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-threads-original",
+      "replacement_id": "app-threads-store-tile"
+    },
+    "app:X · 原始配色": {
+      "fingerprint": "ab567a1a3af0e1c5fb2d50881fd2f4fea4d62928b3d14804c9c314a2486e8681",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「X · 原底」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-x-original",
+      "replacement_id": "app-x-store-tile"
+    },
+    "app:Apple TV · TV+ 旧标": {
+      "fingerprint": "2cd809cc9fdd1c787ce94a66fbdea5feb0f419fbe9e054e2893c8b1ebed0f1d0",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Apple TV」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-apple-tv-qure-apple-tv-plus",
+      "replacement_id": "app-apple-tv"
+    },
+    "app:Apple TV · Qure 银灰字标": {
+      "fingerprint": "396f91286a7b4c82800ea70f9f6e47d3f33f1734c5cc7f94b8113cedf18d0be8",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Apple TV」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-qure-color-apple-5f-tv",
+      "replacement_id": "app-apple-tv"
+    },
+    "app:Prime Video · 原始配色": {
+      "fingerprint": "65e8db506c5fc80df3b31a7e7b427563c54f1a8875025d9f6e7c6b045e8028c7",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Prime Video」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-prime-video-original",
+      "replacement_id": "app-prime-video"
+    },
+    "app:Amazon · 原始配色": {
+      "fingerprint": "8aa7e195d85820cf1e70c1328641851d239b443b132f2039def2cb80fc4575ca",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「Amazon · 原底」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-amazon-original",
+      "replacement_id": "app-amazon-store-tile"
+    },
+    "app:GitHub · 午夜哑光": {
+      "fingerprint": "0122e065c20f37861b703921afae8021acb5536412ce648a964f5d27c4a95ca4",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-15",
+      "reason": "经维护者确认以同应用的「GitHub」替代低对比旧款，不另设经典包。",
+      "retired_id": "app-git-hub-mobile-midnight-matte",
+      "replacement_id": "app-git-hub-mobile-default"
     }
   }
 }
