@@ -2403,6 +2403,48 @@
       "treatment": "用英国旗帜登记簿常规高宽 3:5，白上绿下与红龙保留；采用与登记图一致的现行国旗类别。 旗制对照：https://flaginstitute.org/flags/wales-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；官方或登记簿旗例校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GB-WLS.png"
+    },
+    "BD": {
+      "source": "https://flagcdn.com/bd.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 b509e5c29b8c32761c273449647d5a35c5301227b27ee786d353be7916bfddaf",
+      "treatment": "按第二附表保留高宽6:10、红圆盘半径为旗宽1/5，圆心距左侧45%且垂直居中，不因图标居中规则而移动旗面图案。 旗制对照：https://bdlaws.minlaw.gov.bd/upload/act/418___Schedule.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BD.png"
+    },
+    "FO": {
+      "source": "https://flagcdn.com/fo.svg",
+      "color_basis": "底稿配色对齐所列 Nordic cooperation 数字参考，非宣称官方唯一 RGB。母稿 SHA-256 ca2942942e55bfbf77cdc0c5ab8f22a99e4f4dd03f3274ed289f955786dccd15",
+      "treatment": "按 Norden 比例，高度6:1:2:1:6、长度6:1:2:1:12；保留蓝饰边红色斯堪的纳维亚十字，参考 Norden 公开数字近似色。 旗制对照：https://www.norden.org/en/information/faroese-flag。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/FO.png"
+    },
+    "GL": {
+      "source": "https://flagcdn.com/gl.svg",
+      "color_basis": "底稿配色对齐所列 Nordic cooperation 数字参考，非宣称官方唯一 RGB。母稿 SHA-256 f32a2bfa923186ebfa567af9072a38a46a4e1147a6401a44a13177d80ef63141",
+      "treatment": "保持完整2:3旗幅，红白对调的圆盘偏旗杆侧；参考 Norden 公开数字近似色。 旗制对照：https://www.norden.org/en/information/greenland-flag。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GL.png"
+    },
+    "JO": {
+      "source": "https://flagcdn.com/jo.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 fb2b2896420258e37d2e27a1d07c6488b5ff14a587edfbe7c4153f93042b8424",
+      "treatment": "按第4条核对旗面高宽1:2、三等横带及旗杆侧延伸至半旗宽的红三角，保留七芒白星。 旗制对照：https://mfa.gov.jo/a/contents/Joradnian-Flag。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/JO.png"
+    },
+    "LS": {
+      "source": "https://flagcdn.com/ls.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 66002ab481b35579ef88633fea8114d698990afdaf94b0173e9c9d614d126b49",
+      "treatment": "以政府文档封面所用旗形核对蓝、白、绿横带及正中完整黑色传统巴索托帽，保留常用2:3旗幅。 旗制对照：https://www.gov.ls/wp-content/uploads/2019/06/SDGs-VNRs-Validation-HM-Remarks-3.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LS.png"
+    },
+    "NL": {
+      "source": "https://flagcdn.com/nl.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 2f7463573cdc3a0f7760c18459a3280d9272d1e6b2060909f12b95644e4fd545",
+      "treatment": "按荷兰王室资料核对从上至下朱红、白、钴蓝三等横带，采用常用2:3展示比例；不把数字近似色描述为法定色值。 旗制对照：https://www.royal-house.nl/topics/monarchy/flags/flag-of-the-netherlands。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方机构资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NL.png"
     }
   }
 }
