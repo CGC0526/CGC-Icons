@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="按名称与分类查找 CGC Icons 的应用、VPN 和地区旗帜，预览不同版本并复制图标链接。">
 <meta name="color-scheme" content="light dark">
 <meta name="cgc-thumbnails" content="off">
@@ -54,6 +54,109 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 .similar-choice{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;background:var(--muted-plane);border-radius:14px;padding:10px 4px;gap:6px}
 .similar-choice strong{width:100%;font-size:12px;text-align:center;overflow-wrap:anywhere}
 .similar-choice button{cursor:pointer;font-size:12px;background:var(--plane);color:var(--accent);border:0;border-radius:10px;padding:8px}
+/* Screen-specific catalog layout; the same selectors and data drive both views. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.shell{max-width:96rem;padding-inline:max(clamp(.75rem,2.6vw,2rem),env(safe-area-inset-left)) max(clamp(.75rem,2.6vw,2rem),env(safe-area-inset-right))}
+.mast nav a,.mast .subtle{min-height:2.75rem;display:inline-flex;align-items:center;padding-inline:.45rem}
+.word,.catalog-jump{white-space:nowrap}
+.hero{padding-block:clamp(1.15rem,3.5vw,2.65rem)}
+.hero h1{font-size:clamp(2.3rem,5.5vw,4rem)}
+.workbench{display:grid;gap:1rem;min-width:0}
+.catalog-tools,.catalog-results{min-width:0}
+.catalog-tools{display:grid;gap:.6rem;align-content:start}
+.catalog-tools #studio{margin:0;padding:0 .85rem;border-radius:.8rem}
+#studio>summary{min-height:2.75rem;align-content:center}
+#studio[open]{padding-bottom:.75rem}
+#studio input,#studio select,.filter-fields select{font-size:1rem}
+.search{min-height:3rem}
+.search input{font-size:1rem}
+.filters{align-items:start}
+.filters .tabset{min-width:0}
+.filter-options{width:100%;min-width:0}
+.filter-options>summary{display:flex;align-items:center;gap:.45rem;min-height:2.75rem;padding-inline:.35rem;cursor:pointer;color:var(--accent);font-size:.88rem;font-weight:650}
+.filter-options>summary::-webkit-details-marker{display:none}
+.filter-options>summary::after{content:"";margin-inline-start:auto;width:.47rem;height:.47rem;transform:rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0}
+.filter-options[open]>summary::after{transform:rotate(225deg)}
+.filter-count{display:inline-grid;place-items:center;min-width:1.35rem;min-height:1.35rem;padding-inline:.2rem;border-radius:99px;background:var(--accent-soft)}
+.filter-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.filter-fields .field{min-width:0}
+.filter-fields select{width:100%;min-height:2.75rem;text-overflow:ellipsis}
+.catalogbar{margin-top:0;min-height:2.65rem}
+.catalogbar>details>summary{min-height:2.75rem;align-content:center}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,8.6rem),1fr))}
+.card strong,.card small{word-break:normal}
+.card small:empty{display:none}
+.dlg-head>div{min-width:0}
+.dlg-head h2{overflow-wrap:anywhere}
+.dlg-head form{flex:none}
+.dlg-head .subtle{min-height:2.75rem}
+.variant>:last-child{min-width:0}
+.details{overflow-wrap:anywhere}
+.actions button,.actions a{word-break:break-word}
+footer{padding-bottom:max(2rem,env(safe-area-inset-bottom))}
+.toast{bottom:max(1.15rem,calc(env(safe-area-inset-bottom) + .45rem))}
+@media(min-width:40.01rem){
+ .filter-options>summary{display:none}
+ .filter-options{flex:1 1 15rem;width:auto}
+ .tabset button{min-height:2.75rem}
+}
+@media(min-width:62rem){
+ .workbench{grid-template-columns:minmax(14rem,16.25rem) minmax(0,1fr);align-items:start;gap:1.25rem}
+ .catalog-tools{position:sticky;top:1rem}
+ .catalog-tools #studio[open]{max-height:54dvh;overflow:auto;overscroll-behavior:contain}
+ .controls .filters{display:grid;gap:.75rem}
+ .filter-options{width:100%}
+ .filter-fields{grid-template-columns:minmax(0,1fr)}
+ .tabset{display:grid;grid-template-columns:minmax(0,1fr);width:100%;margin:0}
+ .tabset button{text-align:left}
+ .grid{gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,9.6rem),1fr))}
+ .catalogbar{margin-bottom:.5rem}
+ .work{margin-top:1.35rem}
+}
+@media(max-width:40rem){
+ .mast{padding-block:.36rem}
+ .mast nav{gap:.2rem}
+ .hero{grid-template-columns:minmax(0,1fr);padding:.82rem .95rem;border-radius:.9rem;gap:0}
+ .hero h1{font-size:clamp(1.8rem,7vw,2.4rem);margin:.15rem 0 .36rem;letter-spacing:-.035em}
+ .hero p:not(.eyebrow){font-size:.9rem;line-height:1.45}
+ .hero .eyebrow{font-size:.67rem}
+ .hero .montage{display:none}
+ .metrics{margin:.55rem 0 0;font-size:.75rem;gap:.15rem .5rem}
+ .work{margin-top:.8rem}
+ .workbench{gap:.6rem}
+ .catalog-tools{gap:.42rem}
+ .controls{padding:.65rem}
+ .filters{gap:.16rem;margin-top:.46rem}
+ .filters .tabset{display:grid;grid-template-columns:1.2fr .65fr 1fr;gap:.28rem;margin:0;width:100%}
+ .tabset button{white-space:nowrap;padding:.26rem .2rem;min-height:2.75rem;font-size:.89rem}
+ .filter-options>summary{min-height:2.6rem}
+ .filter-fields{margin:.2rem 0 .15rem}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+ .card{grid-template-rows:clamp(3.3rem,16vw,4.4rem) auto auto;min-height:6.5rem}
+ .card .art img{width:3.15rem;height:3.15rem}
+ .card .region-motif img{width:28%;max-width:3.1rem;height:auto}
+ .catalogbar{gap:.25rem .5rem}
+ .catalogbar .status,.catalogbar details{font-size:.82rem}
+ .imports{z-index:4}
+ .dialog{margin:auto 0 0;width:100%;max-width:none;max-height:min(92dvh,calc(100dvh - env(safe-area-inset-top)));border-radius:1.15rem 1.15rem 0 0;border-bottom:0}
+ .dialog .dlg-head,.dialog .details{padding-inline:max(.8rem,env(safe-area-inset-left)) max(.8rem,env(safe-area-inset-right))}
+ .dialog .details{padding-bottom:max(1.15rem,calc(env(safe-area-inset-bottom) + .5rem))}
+ .dialog .dlg-head h2{font-size:1.12rem}
+ .variant{grid-template-columns:minmax(0,1fr);gap:.5rem}
+ .variant>.frames{justify-content:flex-start}
+ .variant .frame{width:2.85rem;height:2.85rem}
+ .variant .frame img{width:2.3rem;height:2.3rem}
+ .actions button,.actions a,.similar-choice button{min-height:2.75rem;display:inline-flex;align-items:center}
+ .link-compare .frames{gap:.35rem}
+}
+@media(max-width:22rem){.mast nav .catalog-jump{display:none}.brand-mark{width:1.7rem;height:1.7rem}.catalogbar>details{max-width:100%}}
+@media(min-width:30rem) and (max-width:40rem){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.catalog-tools{scroll-behavior:auto}}
+/* Give the search column a definite shrinkable track on narrow Safari/Chrome. */
+.catalog-tools{grid-template-columns:minmax(0,1fr)}
+.controls,.filters,.search{min-width:0}
+.search input{width:100%;flex:1 1 0}
+@media(max-width:40rem){.workbench{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -61,7 +164,7 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 <div class="shell">
 <header class="mast">
 <a class="word" href="./"><span class="brand-mark" aria-hidden="true">CGC</span>CGC Icons</a>
-<nav aria-label="仓库链接"><a href="https://github.com/CGC0526/CGC-Icons">GitHub</a><button class="subtle" id="theme" type="button">跟随系统</button></nav>
+<nav aria-label="图册和仓库"><a class="catalog-jump" href="#search">搜索</a><a href="https://github.com/CGC0526/CGC-Icons">GitHub</a><button class="subtle" id="theme" type="button">跟随系统</button></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="title">
@@ -69,7 +172,24 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 <div class="montage" id="montage" aria-hidden="true"></div>
 </section>
 <section class="work" aria-labelledby="catalog-title">
-<h2 id="catalog-title" hidden>图标目录</h2>
+<h2 id="catalog-title" class="sr-only">图标目录</h2>
+<div class="workbench">
+<div class="catalog-tools">
+<div class="controls" aria-label="搜索和筛选">
+<label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.4" stroke="currentColor" stroke-width="1.8"/><path d="m15.4 15.4 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" aria-label="搜索图标" placeholder="搜名称、拼音或首字母…" autocomplete="off" autocapitalize="none" enterkeyhint="search" spellcheck="false"></label>
+<div class="filters">
+<div class="tabset" aria-label="选择图标集" id="collections">
+<button type="button" data-set="apps" aria-pressed="true">应用与策略</button><button type="button" data-set="vpn" aria-pressed="false">VPN</button><button type="button" data-set="flags" aria-pressed="false">地区图标</button>
+</div>
+<details class="filter-options" id="filter-options">
+<summary>筛选<span id="filter-count" class="filter-count" hidden></span></summary>
+<div class="filter-fields">
+<label class="field"><span id="category-label">分类</span><select id="category"><option value="">全部分类</option></select></label>
+<label class="field">版本<select id="variant"><option value="">全部版本</option><option value="primary">默认款</option><option value="transparent">透明版</option><option value="alternate">其他备选</option></select></label>
+</div>
+</details>
+</div>
+</div>
 <details id="studio">
 <summary id="pin-count">自选图标 · Studio</summary>
 <p>点开任意图标，选择「加入自选」。按下方顺序导出固定版本，选择保存在此浏览器。</p>
@@ -83,28 +203,22 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 <p>仅在本机读取分组名称并精确匹配。配置内容不会上传或保存。</p>
 <input type="file" id="match-file" aria-label="本地配置" accept=".conf,.ini,.txt"><button class="subtle" id="clear-match">清空匹配</button>
 <div id="matches"></div></details></details>
-<div class="controls">
-<label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.4" stroke="currentColor" stroke-width="1.8"/><path d="m15.4 15.4 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" aria-label="搜索图标" placeholder="搜名称、拼音或首字母…" autocomplete="off" spellcheck="false"></label>
-<div class="filters">
-<div class="tabset" aria-label="选择图标集" id="collections">
-<button type="button" data-set="apps" aria-pressed="true">应用与策略</button><button type="button" data-set="vpn" aria-pressed="false">VPN</button><button type="button" data-set="flags" aria-pressed="false">地区图标</button>
 </div>
-<label class="field"><span id="category-label">分类</span><select id="category"><option value="">全部分类</option></select></label>
-<label class="field">版本<select id="variant"><option value="">全部版本</option><option value="primary">默认款</option><option value="transparent">透明版</option><option value="alternate">其他备选</option></select></label>
-</div>
-</div>
+<div class="catalog-results">
 <div class="catalogbar"><p id="status" class="status" role="status" aria-live="polite">正在加载…</p><details><summary>复制导入索引</summary><div id="imports" class="imports"></div></details></div>
 <p class="notice" id="notice" hidden></p>
 <div id="grid" class="grid"></div><div id="empty" class="empty" hidden></div>
 <div class="morewrap"><button type="button" id="more" class="more" hidden>显示更多图标</button></div>
 <noscript><p>搜索功能需要 JavaScript。可以直接打开 <a href="https://github.com/CGC0526/CGC-Icons/blob/main/Apps-Categories.md">GitHub 分类目录</a>。</p></noscript>
+</div>
+</div>
 </section>
 </main>
 <footer>固定图片链接锁定选中的图案；地区导入索引更新整个目录，配置跟随链接只更新已明确绑定的一枚图标。资料来自 <a href="https://github.com/CGC0526/CGC-Icons">CGC-Icons 仓库</a>。</footer>
 </div>
 <dialog class="dialog" id="dialog" aria-labelledby="dialog-title">
 <div class="dlg-head"><div><h2 id="dialog-title"></h2><p id="dialog-meta"></p></div><form method="dialog"><button class="subtle">关闭</button></form></div>
-<div class="details" id="details"></div>
+<div class="details" id="details" tabindex="0" aria-label="图标版本和操作"></div>
 </dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 <script>
@@ -120,6 +234,19 @@ const KEYWORDS={
 const $=s=>document.querySelector(s);
 const state={set:'apps',category:'',variant:'',query:'',limit:48,data:{apps:null,vpn:null,flags:null},errors:{},stableByUrl:new Map(),stableById:new Map(),ready:false,count:0};
 const query=$('#search'),cat=$('#category'),variant=$('#variant'),grid=$('#grid'),status=$('#status'),dialog=$('#dialog');
+const narrowFilters=matchMedia('(max-width: 40rem)'), filterOptions=$('#filter-options'), filterCount=$('#filter-count');
+function syncFilterLayout(){filterOptions.open=!narrowFilters.matches;}
+function reflectFilters(){
+ const n=Number(Boolean(state.category || cat.value))+Number(Boolean(state.variant || variant.value));
+ filterCount.hidden=!n;filterCount.textContent=n?String(n):'';
+}
+syncFilterLayout();
+narrowFilters.addEventListener('change',syncFilterLayout);
+document.addEventListener('keydown',event=>{
+ if(event.key!=='/'||event.altKey||event.ctrlKey||event.metaKey||event.defaultPrevented||dialog.open)return;
+ if(event.target instanceof Element&&event.target.closest('input,select,textarea,[contenteditable]'))return;
+ event.preventDefault();query.focus();
+});
 function el(tag,cls,t){const e=document.createElement(tag);if(cls)e.className=cls;if(t!==undefined)e.textContent=t;return e}
 function normal(v){return String(v??'').normalize('NFKC').toLowerCase().replace(/\.png$/,'').replace(/[^\p{L}\p{N}]+/gu,'');}
 function nice(v){return String(v??'').replace(/\.png$/i,'').replace(/_/g,' ');}
@@ -411,6 +538,7 @@ function card(g){
  b.onclick=()=>detail(g,b);return b;
 }
 function render(){
+ reflectFilters();
  if(!state.ready)return;
  const list=state.data[state.set]||[],found=grouped(list,state.query,state.category,state.variant),n=found.reduce((sum,g)=>sum+g.total,0);
  state.count=found.length;grid.replaceChildren(...found.slice(0,state.limit).map(card));
