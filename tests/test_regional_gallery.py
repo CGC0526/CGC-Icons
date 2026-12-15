@@ -39,7 +39,9 @@ class RegionalGallery(unittest.TestCase):
     def test_ambiguous_la_and_qure_map_scopes(self):
         ids = self.geo["byId"]
         self.assertEqual(ids["flag-shape-la"]["regionKey"], "la")
-        self.assertEqual(ids["flag-code-qure-la"]["regionKey"], "qure-la")
+        self.assertEqual(ids["flag-code-la"]["regionKey"], "la")
+        self.assertNotIn("flag-code-qure-la", ids)
+        self.assertNotIn("qure-la", self.geo["regions"])
         self.assertEqual(ids["flag-map-latin-america"]["regionKey"], "latin-america")
         self.assertEqual(ids["flag-map-united-states"]["regionKey"], "us")
         for identity in ("flag-map-united-states", "flag-map-world", "flag-map-europe"):

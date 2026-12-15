@@ -13679,6 +13679,12 @@
       "reason": "经维护者确认以同应用的「GitHub」替代低对比旧款，不另设经典包。",
       "retired_id": "app-git-hub-mobile-midnight-matte",
       "replacement_id": "app-git-hub-mobile-default"
+    },
+    "flag:LA · Qure 旧版.png": {
+      "fingerprint": "caa3142aac6714758ef42c7601a3e59095a51257471ec8f52f7b29c009b1b4c3",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-16",
+      "reason": "维护者指示下架红底 Qure LA 旧款，保留蓝底老挝 LA、相关地图及历史固定图片地址。"
     }
   }
 }
