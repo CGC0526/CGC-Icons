@@ -2739,6 +2739,48 @@
       "treatment": "按列支敦士登旗徽法与行政网站核对高宽3:5、蓝上红下两等带、靠旗杆侧蓝带中的金色王冠。不混用带完整纹章的政府用旗。 旗制对照：https://www.gesetze.li/konso/pdf/1982058000?version=3。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定资料校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LI.png"
+    },
+    "PF": {
+      "source": "https://flagcdn.com/pf.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 f04ae2415d82f1ca5b3e1803d9321374821baedee0dcf5e1b5660d8c83dde39f",
+      "treatment": "核对1984年地方审议通过的图样，红白红分带与白带中央的独木舟、五个群岛符号、海浪和日光均保留。原图依据另见 https://anaite.upf.pf/s/anaite/media/51573 。 旗制对照：https://www.assemblee.pf/Article/Document/6064?docId=1617456#page=61。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；登记簿或政府资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PF.png"
+    },
+    "TF": {
+      "source": "https://flagcdn.com/tf.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 2d5150d06ce92b0ef019ae45eeb2f1134931c2fa12ada80822430985a8735056",
+      "treatment": "按地方政府纪念资料核对深蓝旗面、左上三色旗、右侧白色TAAF字样及五星。仅更新此地区条目的旗帜。 旗制对照：https://taaf.fr/content/uploads/2025/04/DOSSIER-DE-PRESSE-70-ANS-2025.pdf#page=9。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；登记簿或政府资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TF.png"
+    },
+    "GI": {
+      "source": "https://flagcdn.com/gi.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 e5f4e6d23324e3b8682aad7033492640affac084ea7989e3f4c9a3f2a6347ee6",
+      "treatment": "登记页文字为3:5，但其公开参考旗文件为2:1；这里采用同源2:1流通旗制，保留白上红下、三塔和金钥形。不把它写成唯一标准。登记页 https://flaginstitute.org/flags/gibraltar-flag/ 。 旗制对照：https://flaginstitute.org/wp-content/uploads/2013/05/gibraltar-flag.png。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；登记簿或政府资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GI.png"
+    },
+    "GG": {
+      "source": "https://flagcdn.com/gg.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 05fb56e4a8b3b94470f678ce261ce93ce22f08b189aa86d8441b32210c183d50",
+      "treatment": "按登记3:5版本与参考 PNG 对齐旗面；保持白底圣乔治红十字上叠黄色诺曼十字。取登记公开参考的红/金数字颜色。 旗制对照：https://flaginstitute.org/flags/guernsey-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；登记簿或政府资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GG.png"
+    },
+    "IM": {
+      "source": "https://flagcdn.com/im.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 788070565e793244f601cc111a4ef03afd8c4840b33e976da14cd1afdf4f5f35",
+      "treatment": "恢复登记3:5完整旗幅；足部图案保持等比、三足不变形，按登记图可视占比调整并保留红底、银色腿甲和金色马刺。 旗制对照：https://flaginstitute.org/flags/isle-of-man-flag/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；登记簿或政府资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IM.png"
+    },
+    "NU": {
+      "source": "https://flagcdn.com/nu.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 33af519360a2305beb3a58a41e800b23157f49db8b508363e52de9619a7f3b69",
+      "treatment": "按选务署用旗和《Niue Flag Act 1975》附表核对金黄旗地、左上米字旗、四小星与蓝圆中的大星，共五枚。附表 https://www.wipo.int/wipolex/en/text/427816 。采用通常1:2全旗格式。 旗制对照：https://www.gov.nu/media/pages/gazette/b04fd42110-1779149112/ceo-public-notice-2-6.4.26.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；登记簿或政府资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/NU.png"
     }
   }
 }
