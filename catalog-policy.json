@@ -295,6 +295,101 @@
       "Apple Intelligence",
       "苹果智能",
       "白底虹环"
+    ],
+    "app-cbn": [
+      "中国广电",
+      "广电营业厅",
+      "10099",
+      "CBN"
+    ],
+    "app-unicom-smart-home": [
+      "中国联通智家",
+      "智慧沃家"
+    ],
+    "app-unicom-cloud": [
+      "中国联通云盘",
+      "沃云盘"
+    ],
+    "app-xiaoyi": [
+      "中国电信小翼管家",
+      "小翼管家 App"
+    ],
+    "app-bestpay": [
+      "中国电信翼支付",
+      "BestPay"
+    ],
+    "app-ctyun-desktop": [
+      "天翼AI云电脑",
+      "天翼量子AI云电脑",
+      "中国电信云电脑"
+    ],
+    "app-tlife": [
+      "T-Life",
+      "T Mobile",
+      "TMobile"
+    ],
+    "app-mylink": [
+      "香港移动",
+      "CMHK",
+      "MyLink My Zone"
+    ],
+    "app-mysingtel": [
+      "Singtel",
+      "新加坡电信"
+    ],
+    "app-vodafone-uk": [
+      "Vodafone UK",
+      "英国沃达丰",
+      "My Vodafone"
+    ],
+    "app-mytelstra": [
+      "Telstra",
+      "澳洲电讯",
+      "澳大利亚电信"
+    ],
+    "app-variflight": [
+      "飞常准",
+      "航班飞常准",
+      "VariFlight"
+    ],
+    "app-chelaile": [
+      "车来了公交",
+      "Chelaile"
+    ],
+    "app-esscard": [
+      "电子社保",
+      "人社社保卡"
+    ],
+    "app-amtrak": [
+      "美国铁路",
+      "美国国铁",
+      "Amtrak App"
+    ],
+    "app-usps": [
+      "USPS",
+      "美国邮政"
+    ],
+    "app-ups": [
+      "UPS Mobile",
+      "UPS App",
+      "联合包裹"
+    ],
+    "app-fedex": [
+      "FedEx",
+      "联邦快递"
+    ],
+    "app-home-assistant": [
+      "Home Assistant Companion",
+      "HA Companion",
+      "家庭助理"
+    ],
+    "app-proton-authenticator": [
+      "Proton 2FA",
+      "质子验证器"
+    ],
+    "app-life360": [
+      "Life 360",
+      "家庭定位"
     ]
   },
   "vpn_preferred_ids": [

@@ -375,16 +375,16 @@
     {
       "section": "开发、网络与安全",
       "start": 886,
-      "end": 901,
-      "icons": 16,
-      "apps": 14,
+      "end": 902,
+      "icons": 17,
+      "apps": 15,
       "first": "Speedtest by Ookla",
-      "last": "PostBox · 工具标"
+      "last": "Proton Authenticator"
     },
     {
       "section": "云服务与网盘",
-      "start": 902,
-      "end": 921,
+      "start": 903,
+      "end": 922,
       "icons": 20,
       "apps": 16,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 922,
-      "end": 1005,
+      "start": 923,
+      "end": 1006,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1006,
-      "end": 1071,
+      "start": 1007,
+      "end": 1072,
       "icons": 66,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1072,
-      "end": 1213,
+      "start": 1073,
+      "end": 1214,
       "icons": 142,
       "apps": 83,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1214,
-      "end": 1268,
+      "start": 1215,
+      "end": 1269,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1269,
-      "end": 1323,
+      "start": 1270,
+      "end": 1324,
       "icons": 55,
       "apps": 48,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1324,
-      "end": 1348,
+      "start": 1325,
+      "end": 1349,
       "icons": 25,
       "apps": 24,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1349,
-      "end": 1398,
+      "start": 1350,
+      "end": 1399,
       "icons": 50,
       "apps": 46,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1399,
-      "end": 1455,
+      "start": 1400,
+      "end": 1456,
       "icons": 57,
       "apps": 47,
       "first": "淘宝 Taobao",
@@ -464,35 +464,44 @@
     },
     {
       "section": "生活服务",
-      "start": 1456,
-      "end": 1520,
-      "icons": 65,
-      "apps": 60,
+      "start": 1457,
+      "end": 1519,
+      "icons": 63,
+      "apps": 59,
       "first": "美团 Meituan",
-      "last": "TikTok Pro – Events"
+      "last": "Life360"
+    },
+    {
+      "section": "通信运营商",
+      "start": 1520,
+      "end": 1536,
+      "icons": 17,
+      "apps": 16,
+      "first": "中国移动",
+      "last": "翼支付 BestPay"
     },
     {
       "section": "交通与地图",
-      "start": 1521,
-      "end": 1549,
-      "icons": 29,
-      "apps": 27,
+      "start": 1537,
+      "end": 1567,
+      "icons": 31,
+      "apps": 29,
       "first": "高德地图 Amap",
-      "last": "Moovit"
+      "last": "车来了"
     },
     {
       "section": "旅行与住宿",
-      "start": 1550,
-      "end": 1585,
-      "icons": 36,
-      "apps": 35,
+      "start": 1568,
+      "end": 1604,
+      "icons": 37,
+      "apps": 36,
       "first": "携程旅行",
       "last": "TripIt"
     },
     {
       "section": "运动与健康",
-      "start": 1586,
-      "end": 1622,
+      "start": 1605,
+      "end": 1641,
       "icons": 37,
       "apps": 36,
       "first": "Keep 运动",
@@ -500,8 +509,8 @@
     },
     {
       "section": "天气",
-      "start": 1623,
-      "end": 1631,
+      "start": 1642,
+      "end": 1650,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -509,8 +518,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1632,
-      "end": 1682,
+      "start": 1651,
+      "end": 1701,
       "icons": 51,
       "apps": 46,
       "first": "支付宝 Alipay",
@@ -518,8 +527,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1683,
-      "end": 1690,
+      "start": 1702,
+      "end": 1709,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -527,17 +536,17 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 1691,
-      "end": 1698,
-      "icons": 8,
-      "apps": 8,
+      "start": 1710,
+      "end": 1718,
+      "icons": 9,
+      "apps": 9,
       "first": "米家 Mi Home",
       "last": "Ring – Always Home"
     },
     {
       "section": "医学与科研",
-      "start": 1699,
-      "end": 1711,
+      "start": 1719,
+      "end": 1731,
       "icons": 13,
       "apps": 13,
       "first": "丁香医生",
@@ -545,8 +554,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 1712,
-      "end": 1714,
+      "start": 1732,
+      "end": 1734,
       "icons": 3,
       "apps": 3,
       "first": "GitLab",
@@ -554,17 +563,17 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 1715,
-      "end": 1721,
-      "icons": 7,
-      "apps": 7,
+      "start": 1735,
+      "end": 1742,
+      "icons": 8,
+      "apps": 8,
       "first": "学信网",
       "last": "电子税务局"
     },
     {
       "section": "智能汽车与充电",
-      "start": 1722,
-      "end": 1729,
+      "start": 1743,
+      "end": 1750,
       "icons": 8,
       "apps": 8,
       "first": "比亚迪汽车",
@@ -42872,6 +42881,37 @@
       "icon_id": "app-post-box-qure-post-box-1"
     },
     {
+      "app": "ProtonAuthenticator",
+      "name": "Proton Authenticator",
+      "group": "开发、网络与安全",
+      "region": "海外",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/hwPjXvLnZlq3KNZ-x7WYYJxfFytXy-Dj2lxRQA4n2pBiBONG-F-aHkCYpIul4MGERIQfDCQqfgdll8yvKCDWAg=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=proton.android.authenticator",
+      "source_asset": "https://play-lh.googleusercontent.com/hwPjXvLnZlq3KNZ-x7WYYJxfFytXy-Dj2lxRQA4n2pBiBONG-F-aHkCYpIul4MGERIQfDCQqfgdll8yvKCDWAg=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · proton.android.authenticator · 2026-12-16 核对",
+      "source_package": "proton.android.authenticator",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "c4696d38d4798c9e3443f3671bf38dab615aad85f38a35fa8131410e362f10d8",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-proton-authenticator.png",
+      "size": 512,
+      "catalog_section": "开发、网络与安全",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-proton-authenticator"
+    },
+    {
       "app": "BaiduNetdisk",
       "name": "百度网盘 Baidu Netdisk",
       "group": "办公工具",
@@ -66671,6 +66711,99 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/SFExpress.png"
     },
     {
+      "app": "USPSMobile",
+      "name": "USPS Mobile",
+      "group": "生活服务",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/jLWOf1D88wUksFXHYhEOG91n45xz5PTmqjP9z8KZDhA1aJz9pCtxoO0RJ6DIz2oRWeY8j5LfeoE-jzSAKZpy=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.usps.app",
+      "source_asset": "https://play-lh.googleusercontent.com/jLWOf1D88wUksFXHYhEOG91n45xz5PTmqjP9z8KZDhA1aJz9pCtxoO0RJ6DIz2oRWeY8j5LfeoE-jzSAKZpy=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.usps.app · 2026-12-16 核对",
+      "source_package": "com.usps.app",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "57060f7bd6a6d04e5c897455c7ff0dbfb12cc9f438ec7e84168c2f5c6432709d",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-usps.png",
+      "size": 512,
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-usps"
+    },
+    {
+      "app": "UPSMobile",
+      "name": "UPS",
+      "group": "生活服务",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/Qt2j0OtImOSNmAgn_7q_k25gloByYWv-VfoEW5IDXJAFU7O4KP3IHv83JDK2Ps7tphDH8SVRjg4M8dF_DgP-=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.ups.mobile.android",
+      "source_asset": "https://play-lh.googleusercontent.com/Qt2j0OtImOSNmAgn_7q_k25gloByYWv-VfoEW5IDXJAFU7O4KP3IHv83JDK2Ps7tphDH8SVRjg4M8dF_DgP-=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.ups.mobile.android · 2026-12-16 核对",
+      "source_package": "com.ups.mobile.android",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "242c71cf9b7debc587a077876355c8d684cef29fbb3583e06389edca08b46133",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-ups.png",
+      "size": 512,
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-ups"
+    },
+    {
+      "app": "FedExMobile",
+      "name": "FedEx Mobile",
+      "group": "生活服务",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/eplpShCmYp-AE1E9HP6-o74BtuAffMPdhG6Qk4aQHeTH9Pq2zXcg2NgIvC-WUEWco2zgQKXBBsB8G60BQj534w=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.fedex.ida.android",
+      "source_asset": "https://play-lh.googleusercontent.com/eplpShCmYp-AE1E9HP6-o74BtuAffMPdhG6Qk4aQHeTH9Pq2zXcg2NgIvC-WUEWco2zgQKXBBsB8G60BQj534w=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.fedex.ida.android · 2026-12-16 核对",
+      "source_package": "com.fedex.ida.android",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "23effe3cfe6a541a6ce002008ef179e4b4984308757a9954d76c584fa8e89fc2",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-fedex.png",
+      "size": 512,
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-fedex"
+    },
+    {
       "app": "McDonaldsCN",
       "name": "麦当劳",
       "group": "生活服务",
@@ -66896,31 +67029,6 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Anjuke-StoreCGC.png"
     },
     {
-      "app": "MyVerizon",
-      "name": "My Verizon",
-      "group": "生活服务",
-      "region": "美国",
-      "style": "store-cgc",
-      "source": "https://apps.apple.com/us/app/my-verizon/id416023011",
-      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/4c/52/504c5298-ed0f-bd71-d3ad-e98631512bc5/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
-      "source_version": "美国区正式版 · 2026-12-14 · 素材 504c5298",
-      "source_sha256": "864dd5bd57e3ff77a306d34033011eb2a26b679295a9f5cf1fc94757d68f43a3",
-      "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-verizon.png",
-      "size": 512,
-      "catalog_section": "生活服务",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "icon_id": "app-my-verizon",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MyVerizon-StoreCGC.png"
-    },
-    {
       "app": "TLife",
       "name": "T-Life",
       "group": "生活服务",
@@ -66969,213 +67077,6 @@
         488
       ],
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Starlink-StoreCGC.png"
-    },
-    {
-      "app": "MyATT",
-      "name": "AT&T",
-      "group": "生活服务",
-      "region": "美国",
-      "style": "store-cgc",
-      "source": "https://apps.apple.com/us/app/at-t/id309172177",
-      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/af/92/52af92c1-fcc9-f094-13ac-6ff41a5d420c/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
-      "source_version": "美国区正式版 · 2026-12-14 · 素材 52af92c1",
-      "source_sha256": "5d3258acad1db1c848d2319b32225190e7fd94592fff8a6d8fe3d77e2cda0bcf",
-      "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-att.png",
-      "size": 512,
-      "catalog_section": "生活服务",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "icon_id": "app-my-att",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MyATT-StoreCGC.png"
-    },
-    {
-      "app": "ChinaMobile",
-      "name": "中国移动",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://apps.apple.com/cn/app/id583700738",
-      "method": "store-artwork-adapted",
-      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile.png",
-      "size": 512,
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id583700738",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-        "bundle": "cn.10086.app",
-        "name": "中国移动（手机营业厅）",
-        "developer": "中移在线",
-        "id": 583700738,
-        "store": "cn",
-        "version": "12.5.9"
-      },
-      "original_review": "已对照官方当前图标并修正主图。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务",
-      "icon_id": "app-china-mobile",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        16,
-        16,
-        496,
-        496
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png"
-    },
-    {
-      "name": "中国移动 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-china-mobile-dual-theme.png",
-      "app": "ChinaMobile",
-      "style": "transparent-dual",
-      "group": "购物出行",
-      "region": "国内",
-      "size": 512,
-      "source": "https://apps.apple.com/cn/app/id583700738",
-      "method": "matched-primary-subtle-tone-and-matte;existing-optical-refinement",
-      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
-      "layout_review": {
-        "date": "2026-12-14",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
-        "rendered_area_px": [
-          92,
-          92,
-          420,
-          420
-        ],
-        "previous_rendered_area_px": [
-          106,
-          106,
-          406,
-          407
-        ],
-        "sizes_px": [
-          24,
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#FFFFFF",
-          "#1C1C1E"
-        ],
-        "paired_with": "中国移动",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png"
-      },
-      "catalog_section": "生活服务",
-      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
-      "source_sha256": "581f51222a9d53bd80d82f6cca71cbeda3d8b1cb661418a2d8bf90de23bdc613",
-      "source_version": "既有固定版 e0d3349f · 2026-12-14 光学精修",
-      "dual_theme_check": {
-        "date": "2026-12-14",
-        "sizes_px": [
-          24,
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#FFFFFF",
-          "#1C1C1E"
-        ],
-        "status": "kept-readable-on-both"
-      },
-      "icon_id": "app-china-mobile-dual-theme",
-      "motif_fit": {
-        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
-        "scale": 1.13,
-        "dx_fraction": 0.0,
-        "dy_fraction": 0.0,
-        "reason": "与中国移动有底版和联通、电信的无底版本并排，略放主体，保留蓝绿线条间距。"
-      }
-    },
-    {
-      "app": "ChinaUnicom",
-      "name": "中国联通",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaUnicom.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaUnicom.png",
-      "size": 512,
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id416457422",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-        "bundle": "com.chinaunicom.mobilebusiness",
-        "name": "中国联通",
-        "developer": "China United Network Communications Corporation Limited",
-        "id": 416457422,
-        "store": "cn",
-        "version": "13.2"
-      },
-      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8809,
-        "new_visible_span": 0.9473
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E8%81%94%E9%80%9A/id416457422?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务",
-      "icon_id": "app-china-unicom"
-    },
-    {
-      "app": "ChinaTelecom",
-      "name": "中国电信",
-      "group": "购物出行",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaTelecom.png",
-      "method": "pictogram",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaTelecom.png",
-      "size": 512,
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id513836029",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-        "bundle": "CtClient",
-        "name": "中国电信-全国统一官方服务平台",
-        "developer": "CHINA TELECOM Corporation Ltd.",
-        "id": 513836029,
-        "store": "cn",
-        "version": "13.5.0"
-      },
-      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8652,
-        "new_visible_span": 0.9473
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1-%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%AE%98%E6%96%B9%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0/id513836029?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "生活服务",
-      "icon_id": "app-china-telecom"
     },
     {
       "app": "StateGrid",
@@ -68661,6 +68562,610 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cbfc68b56d8643e3acd423d3e72bc288c3a8db24/IconSet/Qure-Color-Apps/Icons/TikTokProEvents-StoreCGC.png"
     },
     {
+      "app": "Life360",
+      "name": "Life360",
+      "group": "生活服务",
+      "region": "海外",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/r5kVQDs6dcAj3jEzZxRtn7UWXheE8GxPZQN8p6zBhl5MMapZwvLMpR7RR-DKw7N4SnmgSWtpYoqFs-sP5BO_pAs=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.life360.android.safetymapd",
+      "source_asset": "https://play-lh.googleusercontent.com/r5kVQDs6dcAj3jEzZxRtn7UWXheE8GxPZQN8p6zBhl5MMapZwvLMpR7RR-DKw7N4SnmgSWtpYoqFs-sP5BO_pAs=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.life360.android.safetymapd · 2026-12-16 核对",
+      "source_package": "com.life360.android.safetymapd",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "de2d82d2695988d151439238829aa6874f9222dae74d0816d396b098b8871def",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-life360.png",
+      "size": 512,
+      "catalog_section": "生活服务",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-life360"
+    },
+    {
+      "app": "ChinaMobile",
+      "name": "中国移动",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://apps.apple.com/cn/app/id583700738",
+      "method": "store-artwork-adapted",
+      "treatment": "对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id583700738",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "cn.10086.app",
+        "name": "中国移动（手机营业厅）",
+        "developer": "中移在线",
+        "id": 583700738,
+        "store": "cn",
+        "version": "12.5.9"
+      },
+      "original_review": "已对照官方当前图标并修正主图。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "通信运营商",
+      "icon_id": "app-china-mobile",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png"
+    },
+    {
+      "name": "中国移动 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-china-mobile-dual-theme.png",
+      "app": "ChinaMobile",
+      "style": "transparent-dual",
+      "group": "通信运营商",
+      "region": "国内",
+      "size": 512,
+      "source": "https://apps.apple.com/cn/app/id583700738",
+      "method": "matched-primary-subtle-tone-and-matte;existing-optical-refinement",
+      "treatment": "无底主体在实际小尺寸偏小；保持原形、配色和孔洞，适度等比放大、居中，保留真透明；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
+      "layout_review": {
+        "date": "2026-12-14",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
+        "rendered_area_px": [
+          92,
+          92,
+          420,
+          420
+        ],
+        "previous_rendered_area_px": [
+          106,
+          106,
+          406,
+          407
+        ],
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "paired_with": "中国移动",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ca30da52f88afdf0874ffb9fba3396be9f2f85a9/IconSet/Qure-Color-Apps/Icons/ChinaMobile.png"
+      },
+      "catalog_section": "通信运营商",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e0d3349f06cb2a196e6641ac2a5c4577ac10617e/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme.png",
+      "source_sha256": "581f51222a9d53bd80d82f6cca71cbeda3d8b1cb661418a2d8bf90de23bdc613",
+      "source_version": "既有固定版 e0d3349f · 2026-12-14 光学精修",
+      "dual_theme_check": {
+        "date": "2026-12-14",
+        "sizes_px": [
+          24,
+          32,
+          104
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#1C1C1E"
+        ],
+        "status": "kept-readable-on-both"
+      },
+      "icon_id": "app-china-mobile-dual-theme",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/ChinaMobile-Dual-Theme-LibraryFit.png",
+        "scale": 1.13,
+        "dx_fraction": 0.0,
+        "dy_fraction": 0.0,
+        "reason": "与中国移动有底版和联通、电信的无底版本并排，略放主体，保留蓝绿线条间距。"
+      }
+    },
+    {
+      "app": "ChinaUnicom",
+      "name": "中国联通",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaUnicom.png",
+      "method": "pictogram",
+      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaUnicom.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id416457422",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "bundle": "com.chinaunicom.mobilebusiness",
+        "name": "中国联通",
+        "developer": "China United Network Communications Corporation Limited",
+        "id": 416457422,
+        "store": "cn",
+        "version": "13.2"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。",
+      "size_review": {
+        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
+        "reference": "同轮廓 Qure 样本",
+        "old_visible_span": 0.8809,
+        "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E8%81%94%E9%80%9A/id416457422?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "通信运营商",
+      "icon_id": "app-china-unicom"
+    },
+    {
+      "app": "ChinaTelecom",
+      "name": "中国电信",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ChinaTelecom.png",
+      "method": "pictogram",
+      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaTelecom.png",
+      "size": 512,
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id513836029",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "CtClient",
+        "name": "中国电信-全国统一官方服务平台",
+        "developer": "CHINA TELECOM Corporation Ltd.",
+        "id": 513836029,
+        "store": "cn",
+        "version": "13.5.0"
+      },
+      "original_review": "已找到并与对应 iPhone App Store 的图案对照；不等同于所有变体都用同一图。",
+      "size_review": {
+        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
+        "reference": "同轮廓 Qure 样本",
+        "old_visible_span": 0.8652,
+        "new_visible_span": 0.9473
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1-%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%AE%98%E6%96%B9%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0/id513836029?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "通信运营商",
+      "icon_id": "app-china-telecom"
+    },
+    {
+      "app": "ChinaBroadnet",
+      "name": "中国广电营业厅",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a53794da34414d33b776b883f9c629ef44f653ec",
+      "source_page": "https://app.mi.com/details?id=com.ai.obc.cbn.app",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a53794da34414d33b776b883f9c629ef44f653ec",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 2.3.3 · com.ai.obc.cbn.app · 2026-12-16 核对",
+      "source_package": "com.ai.obc.cbn.app",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "fff3f4820b174cfe6b5278e28e821094a6d005d12df4bc413bb51727e45c91b1",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-cbn.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-cbn"
+    },
+    {
+      "app": "MyVerizon",
+      "name": "My Verizon",
+      "group": "通信运营商",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://apps.apple.com/us/app/my-verizon/id416023011",
+      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/4c/52/504c5298-ed0f-bd71-d3ad-e98631512bc5/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
+      "source_version": "美国区正式版 · 2026-12-14 · 素材 504c5298",
+      "source_sha256": "864dd5bd57e3ff77a306d34033011eb2a26b679295a9f5cf1fc94757d68f43a3",
+      "method": "store-artwork-cgc-tile",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-verizon.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "icon_id": "app-my-verizon",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MyVerizon-StoreCGC.png"
+    },
+    {
+      "app": "MyATT",
+      "name": "AT&T",
+      "group": "通信运营商",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://apps.apple.com/us/app/at-t/id309172177",
+      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/af/92/52af92c1-fcc9-f094-13ac-6ff41a5d420c/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
+      "source_version": "美国区正式版 · 2026-12-14 · 素材 52af92c1",
+      "source_sha256": "5d3258acad1db1c848d2319b32225190e7fd94592fff8a6d8fe3d77e2cda0bcf",
+      "method": "store-artwork-cgc-tile",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-my-att.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "icon_id": "app-my-att",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/MyATT-StoreCGC.png"
+    },
+    {
+      "app": "TMobileTLife",
+      "name": "T-Mobile · T-Life",
+      "group": "通信运营商",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/as_pmN0nNcb0HqFYGp2NMPL3U7ZW2mZWmBqqR3JOhEld7GHRd7NZrK8FFk6E_r2Q9dHTM2JttyAs9su4DlQPikY=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.tmobile.tuesdays",
+      "source_asset": "https://play-lh.googleusercontent.com/as_pmN0nNcb0HqFYGp2NMPL3U7ZW2mZWmBqqR3JOhEld7GHRd7NZrK8FFk6E_r2Q9dHTM2JttyAs9su4DlQPikY=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.tmobile.tuesdays · 2026-12-16 核对",
+      "source_package": "com.tmobile.tuesdays",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "7161273793ffba756c4cd9f00e365c6de7197b96125d4d927ad6a060d3238593",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-tlife.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-tlife"
+    },
+    {
+      "app": "CMHKMyLink",
+      "name": "中国移动香港 · MyLink",
+      "group": "通信运营商",
+      "region": "香港",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/zGJjI9ZGtwYv5ueLkuj8OXLdEd9XHRB5xdI2DZrA8AGgUdc9xJ1YK2Iqk-25vFD9lKrayz1zVSL5nY3f8N8I=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.ChinaMobile",
+      "source_asset": "https://play-lh.googleusercontent.com/zGJjI9ZGtwYv5ueLkuj8OXLdEd9XHRB5xdI2DZrA8AGgUdc9xJ1YK2Iqk-25vFD9lKrayz1zVSL5nY3f8N8I=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.ChinaMobile · 2026-12-16 核对",
+      "source_package": "com.ChinaMobile",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "9408ee1845ec28666a9bba6ca29733762acc4f7a18a479b6d35d1d8442184df1",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-mylink.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-mylink"
+    },
+    {
+      "app": "MySingtel",
+      "name": "My Singtel",
+      "group": "通信运营商",
+      "region": "新加坡",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/k-gBV9xxhCR5wj1k9zXVbZo9adfwyGX-gU-CjAT6XX0OObzbwT5PZ7MNJF-MyMubpYSQ8d17WXjtrHO2Vjmi9g=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.singtel.mysingtel",
+      "source_asset": "https://play-lh.googleusercontent.com/k-gBV9xxhCR5wj1k9zXVbZo9adfwyGX-gU-CjAT6XX0OObzbwT5PZ7MNJF-MyMubpYSQ8d17WXjtrHO2Vjmi9g=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.singtel.mysingtel · 2026-12-16 核对",
+      "source_package": "com.singtel.mysingtel",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "86b5077b00853bbcee527bd5c6f02544578672fa34dbf448c1bdd1bf00d7e962",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-mysingtel.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-mysingtel"
+    },
+    {
+      "app": "MyVodafoneUK",
+      "name": "My Vodafone · 英国",
+      "group": "通信运营商",
+      "region": "英国",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/-U2nyAFKXuBW1-4zxASrbly9n0aFigMO_MIPpKIxDFOO_5W3ZeLUgL7b_r4R31gQd12AYWwicp15MXeDJrIK=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.myvodafoneapp",
+      "source_asset": "https://play-lh.googleusercontent.com/-U2nyAFKXuBW1-4zxASrbly9n0aFigMO_MIPpKIxDFOO_5W3ZeLUgL7b_r4R31gQd12AYWwicp15MXeDJrIK=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.myvodafoneapp · 2026-12-16 核对",
+      "source_package": "com.myvodafoneapp",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "e28cc2fb1259b2fb286520a8738a98c4fdfbb091402d03e187c765602c05b615",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-vodafone-uk.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-vodafone-uk"
+    },
+    {
+      "app": "MyTelstra",
+      "name": "My Telstra",
+      "group": "通信运营商",
+      "region": "澳大利亚",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/FD3rItUDJBA_2aQUQaWJxXuyc1wI9xDNdodmn5-y0e_WYfwU1YHfl7TVHSFOxbo_onWkMvPzhzgW7VDBAtjRSA=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.telstra.mobile.android.mytelstra",
+      "source_asset": "https://play-lh.googleusercontent.com/FD3rItUDJBA_2aQUQaWJxXuyc1wI9xDNdodmn5-y0e_WYfwU1YHfl7TVHSFOxbo_onWkMvPzhzgW7VDBAtjRSA=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.telstra.mobile.android.mytelstra · 2026-12-16 核对",
+      "source_package": "com.telstra.mobile.android.mytelstra",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "478790315174c1845bcbbba27e874f5d73061166b6f967750d34b08405c223f1",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-mytelstra.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-mytelstra"
+    },
+    {
+      "app": "UnicomSmartHome",
+      "name": "联通智家",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
+      "source_page": "https://app.mi.com/details?id=com.woapp.hebei",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 8.9.4 · com.woapp.hebei · 2026-12-16 核对",
+      "source_package": "com.woapp.hebei",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "aa588167a953f42cb7e7edbb3399256c7f13ea962077e7fe4c2f0c335c0f5645",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-smart-home.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-unicom-smart-home"
+    },
+    {
+      "app": "UnicomCloud",
+      "name": "联通云盘",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
+      "source_page": "https://app.mi.com/details?id=com.chinaunicom.bol.cloudapp",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 6.6.0 · com.chinaunicom.bol.cloudapp · 2026-12-16 核对",
+      "source_package": "com.chinaunicom.bol.cloudapp",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "a8b955e62f78d4a38d15ea38d81ead160ff796f148ed991e4f84edcdc44766a5",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-cloud.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-unicom-cloud"
+    },
+    {
+      "app": "XiaoyiSmartHome",
+      "name": "小翼管家",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
+      "source_page": "https://app.mi.com/details?id=com.yueme.itv",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 7.0.1 · com.yueme.itv · 2026-12-16 核对",
+      "source_package": "com.yueme.itv",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "0f5c473050464e1efbdf1e8ac89cba98f0cf0f2af13047b464961239f032d778",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-xiaoyi.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-xiaoyi"
+    },
+    {
+      "app": "TianyiCloudComputer",
+      "name": "天翼云电脑",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
+      "source_page": "https://sj.qq.com/appdetail/com.ctg.itrdc.clouddesk",
+      "source_asset": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
+      "source_platform": "应用宝 · Android 4.1.4",
+      "source_version": "应用宝 · Android 4.1.4 · com.ctg.itrdc.clouddesk · 2026-12-16 核对",
+      "source_package": "com.ctg.itrdc.clouddesk",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "c26798b47f118e048e66bf387afbb7e2096198eb8c46d924e1c9b24be081f520",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-ctyun-desktop.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-ctyun-desktop"
+    },
+    {
+      "app": "BestPay",
+      "name": "翼支付 BestPay",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
+      "source_page": "https://app.mi.com/details?id=com.chinatelecom.bestpayclient",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 10.98.80 · com.chinatelecom.bestpayclient · 2026-12-16 核对",
+      "source_package": "com.chinatelecom.bestpayclient",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "3c6e1bf454e14ec24947747bc9e71eff6231684fd42b62011c8423d63e377697",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-bestpay.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-bestpay"
+    },
+    {
       "app": "Amap",
       "name": "高德地图 Amap",
       "group": "购物出行",
@@ -68916,6 +69421,37 @@
         496
       ],
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3fed9224f3de21110c54f45d67fdd9d1920264f0/IconSet/Qure-Color-Apps/Icons/Railway.png"
+    },
+    {
+      "app": "Amtrak",
+      "name": "Amtrak",
+      "group": "交通与地图",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/r5Id4imGlEmT7-wbsdlts211F6KDSncnQtL77kwboUb8EMwn78EMxN6mleSf_y4203dpSybku9-Ycqd-1tyJrBI=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=com.amtrak.rider",
+      "source_asset": "https://play-lh.googleusercontent.com/r5Id4imGlEmT7-wbsdlts211F6KDSncnQtL77kwboUb8EMwn78EMxN6mleSf_y4203dpSybku9-Ycqd-1tyJrBI=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · com.amtrak.rider · 2026-12-16 核对",
+      "source_package": "com.amtrak.rider",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "b31aa03508dfcf0dcd25731f5ac80663c7f36873faaa1ade34a6a6cdfe01e440",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-amtrak.png",
+      "size": 512,
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-amtrak"
     },
     {
       "app": "Uber",
@@ -69718,6 +70254,37 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Moovit.png"
     },
     {
+      "app": "Chelaile",
+      "name": "车来了",
+      "group": "交通与地图",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/08303a96f09e74d0b9255e831812642b605b1d6fd",
+      "source_page": "https://app.mi.com/details?id=com.ygkj.chelaile.standard",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/08303a96f09e74d0b9255e831812642b605b1d6fd",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 7.7.3 · com.ygkj.chelaile.standard · 2026-12-16 核对",
+      "source_package": "com.ygkj.chelaile.standard",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "951a3712f2a07d5deb4bdae10f48dbb61d683beca29a613c9bf9ea47c8dbde9f",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-chelaile.png",
+      "size": 512,
+      "catalog_section": "交通与地图",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-chelaile"
+    },
+    {
       "app": "Ctrip",
       "name": "携程旅行",
       "group": "购物出行",
@@ -70025,6 +70592,37 @@
         493
       ],
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/2b5ccde5c39d832c85da9aa60e06bad66810ecca/IconSet/Qure-Color-Apps/Icons/CAAC.png"
+    },
+    {
+      "app": "VariFlight",
+      "name": "飞常准 VariFlight",
+      "group": "旅行与住宿",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0723f59fc6c7b41909647d537063ee5bfc1a86fba",
+      "source_page": "https://app.mi.com/details?id=vz.com",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0723f59fc6c7b41909647d537063ee5bfc1a86fba",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 6.9.2 · vz.com · 2026-12-16 核对",
+      "source_package": "vz.com",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "e971859de2f1c7afa9805879d0ea7b26f764417b657116b1796fd2df19be0f4f",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-variflight.png",
+      "size": 512,
+      "catalog_section": "旅行与住宿",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-variflight"
     },
     {
       "app": "TripCom",
@@ -75073,6 +75671,37 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/MiHome.png"
     },
     {
+      "app": "HomeAssistant",
+      "name": "Home Assistant",
+      "group": "智能家居与 NAS",
+      "region": "海外",
+      "style": "store-cgc",
+      "source": "https://play-lh.googleusercontent.com/5IASQpojnzcpVZ308pzZ5dvQ2v-tkOQG_QLOXvaAcCVQlgJFeztouppjHjyn8lcRnvATKRiy4qXC4orvZixfJg=s512",
+      "source_page": "https://play.google.com/store/apps/details?id=io.homeassistant.companion.android",
+      "source_asset": "https://play-lh.googleusercontent.com/5IASQpojnzcpVZ308pzZ5dvQ2v-tkOQG_QLOXvaAcCVQlgJFeztouppjHjyn8lcRnvATKRiy4qXC4orvZixfJg=s512",
+      "source_platform": "Google Play · Android",
+      "source_version": "Google Play · Android · io.homeassistant.companion.android · 2026-12-16 核对",
+      "source_package": "io.homeassistant.companion.android",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "30280af142c27331543c83f1a448e4dc2f8ea2947f32dc6fcd24ddb78bcaed5f",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-home-assistant.png",
+      "size": 512,
+      "catalog_section": "智能家居与 NAS",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-home-assistant"
+    },
+    {
       "app": "HuaweiSmartLife",
       "name": "华为智慧生活",
       "group": "智能家居与 NAS",
@@ -75965,6 +76594,37 @@
         494
       ],
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/NationalHealthInsurance.png"
+    },
+    {
+      "app": "ElectronicSocialSecurityCard",
+      "name": "电子社保卡",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/06dae6c200fef417bb54f5fa93e0b1efe708848e3",
+      "source_page": "https://app.mi.com/details?id=com.esscard.esscardapp",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/06dae6c200fef417bb54f5fa93e0b1efe708848e3",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 4.9.7 · com.esscard.esscardapp · 2026-12-16 核对",
+      "source_package": "com.esscard.esscardapp",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "a31908861ac4c8452067602035c5b34a7bc09a965485b6afc746b182ec4d02bb",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-esscard.png",
+      "size": 512,
+      "catalog_section": "政务与公共服务",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-esscard"
     },
     {
       "app": "NationalNetworkIdentity",
