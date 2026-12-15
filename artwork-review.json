@@ -11383,6 +11383,34 @@
       "source": "https://natt.gov.tt/sites/default/files/pdfs/National%20Identity%20Guidelines_FINALReduced%20Size.pdf",
       "reviewed_on": "2026-12-15",
       "note": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。；色证为底稿，不称成品为官方版本。"
+    },
+    "flag:Burundi.png": {
+      "fingerprint": "d6ca50874c4edbd636f9ad186d671b385640cd37e01d25f942c2955a62a8d814",
+      "status": "source-only",
+      "source": "https://presidence.gov.bi/le-drapeau/",
+      "reviewed_on": "2026-12-15",
+      "note": "保留交叉白带、白圆盘、三颗六角星及绿轮廓，用官方网页 1024 px 数字旗面。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Chad.png": {
+      "fingerprint": "950637765d106fb5cc60adf60d3e0735c0f8d98d8172444ffdbc45b85f8145eb",
+      "status": "source-only",
+      "source": "https://mesrsfp.gouv.td/wp-content/uploads/2026/04/Guide-pratique-de-redaction-administrative-et-de-de-Charte-graphique-de-lEtat-du-Tchad_230823_190003.pdf",
+      "reviewed_on": "2026-12-15",
+      "note": "三条等宽竖带，左蓝中黄右红；区分乍得旗与相近的罗马尼亚旗。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Gabon.png": {
+      "fingerprint": "8ba4e64acce9d2426590228b420189d098f50a8c0ad926786ad5c1163a731e51",
+      "status": "source-only",
+      "source": "https://affaires-etrangeres.gouv.ga/le-gabon-en-bref/fondements-et-symboles",
+      "reviewed_on": "2026-12-15",
+      "note": "按三条等高横带重绘，旗面 3:4 高宽交叉核对国际柔道联合会旗册，未沿用官网示意图的横向拉伸。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Mozambique.png": {
+      "fingerprint": "dd851ec7aca95184d5dfd9447692ec098553abf0afd842c92569877669714107",
+      "status": "source-only",
+      "source": "https://minec.gov.mz/wp-content/uploads/2025/09/bandeira-mocambique.png",
+      "reviewed_on": "2026-12-15",
+      "note": "按原始 275 像素宽展示，不放大冒充高清；保留横带、三角、星与复合旗徽。 仅添加 Q 风格明暗，不称成品为官方旗图。"
     }
   },
   "removals": {
