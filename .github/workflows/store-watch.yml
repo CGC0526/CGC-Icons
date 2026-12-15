@@ -8,7 +8,7 @@ permissions:
 jobs:
   compare:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -16,8 +16,14 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/store_watch.py
+            /scripts/store_pixels.py
+            /requirements-release.txt
             /IconSet/Qure-Color-Apps/Sources.json
-      - run: python3 scripts/store_watch.py store-report.json
+      - name: Compare store references and equal-size thumbnails
+        run: |
+          python3 -m venv "$RUNNER_TEMP/compare"
+          "$RUNNER_TEMP/compare/bin/pip" install --only-binary=:all: --no-deps -r requirements-release.txt
+          "$RUNNER_TEMP/compare/bin/python" scripts/store_watch.py store-report.json --pixels
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
