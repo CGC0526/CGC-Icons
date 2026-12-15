@@ -1864,6 +1864,20 @@
       "treatment": "按原始 275 像素宽展示，不放大冒充高清；保留横带、三角、星与复合旗徽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "莫桑比克外交与合作部",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MZ.png"
+    },
+    "LK": {
+      "source": "https://slsi.lk/wp-content/uploads/2023/01/sls_1_2020_National-Flag.pdf#page=15",
+      "color_basis": "SLS 1:2020 表1 采用 CIE Lab 与纺织 Pantone；此图以 D65/sRGB 转换作为屏幕近似，不以示意图色块作为标准。",
+      "treatment": "依图版3保留狮剑、四菩提叶、黑描边与两竖带，恢复旗面 2:1 长宽。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Sri Lanka Standards Institution",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LK.png"
+    },
+    "SY": {
+      "source": "https://constitutionnet.org/sites/default/files/2025-03/2025.03.13%20-%20Constitutional%20declaration%20%28Arabic%29.pdf#page=3",
+      "color_basis": "驻联合国代表团 2026-04-15 公文页眉数字图样，取样绿色 #007B38、红色近 #E80524，并非唯一法定 RGB：https://estatements.un.org/estatements/10.0010/20260415100000000/hkflPHuwYt/hFJeTYrTJ_nyc_ar.pdf",
+      "treatment": "按宪法宣言第6条恢复高宽 2:3 和绿白黑三等横带，保留正中央三颗红色五角星，不沿用页眉比例。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "叙利亚宪法宣言、驻联合国代表团",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SY.png"
     }
   }
 }
