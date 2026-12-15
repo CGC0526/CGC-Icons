@@ -32494,33 +32494,38 @@
       "group": "AI",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/invoke-ai.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/InvokeAi.png",
+      "source": "https://raw.githubusercontent.com/invoke-ai/InvokeAI/42d523475f50df6ea210338ab9cbb8a21ffcfa3b/docs/public/favicon.svg",
+      "method": "official-vector-optical",
+      "treatment": "采用项目文档的黄底黑色官方矢量图标，保留字形、线宽与原配色，统一画布和外缘。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/98ef9a53856085b0af840919321efea5211b4f56/IconSet/Qure-Color-Apps/Optical/app-invoke-ai.png",
       "size": 512,
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8652,
-        "new_visible_span": 0.9473
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "last-verified-held",
-        "evidence": "https://www.invoke.com/",
-        "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
-      },
-      "supplemental_review": {
-        "status": "pass",
-        "page": "https://www.invoke.com/",
-        "image_url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/invoke-ai.svg",
-        "note": "Homarr 固定来源中 Z/N 异形线与库内一致；整体对比度低，可列后续视觉改良，非品牌误配。",
-        "source_type": "固定第三方图档／设计来源",
-        "date": "2026-12-08"
-      },
       "catalog_section": "AI",
-      "icon_id": "app-invoke-ai"
+      "icon_id": "app-invoke-ai",
+      "source_asset": "https://raw.githubusercontent.com/invoke-ai/InvokeAI/42d523475f50df6ea210338ab9cbb8a21ffcfa3b/docs/public/favicon.svg",
+      "source_sha256": "f800c6e60e9b1e8140220f72716cb399816f07aa85223d74b3998f19291fb14c",
+      "source_version": "InvokeAI · 42d5234 · docs/public/favicon.svg",
+      "source_type": "发行方素材",
+      "brand_source": "https://github.com/invoke-ai/InvokeAI",
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/InvokeAi.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "sizes_px": [
+          24,
+          32,
+          48,
+          64
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1C"
+        ]
+      }
     },
     {
       "app": "Jan",
@@ -40304,33 +40309,38 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/caldotcom.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Caldotcom.png",
+      "source": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+      "method": "official-vector-optical",
+      "treatment": "以品牌包的深灰底白字方形图标替代细小的长字标，保留原字形和间距，只适配库内画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/98ef9a53856085b0af840919321efea5211b4f56/IconSet/Qure-Color-Apps/Optical/app-caldotcom.png",
       "size": 512,
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8828,
-        "new_visible_span": 0.9746
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "last-verified-held",
-        "evidence": "https://cal.com/",
-        "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
-      },
-      "supplemental_review": {
-        "status": "pass",
-        "page": "https://cal.com/",
-        "image_url": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/caldotcom.svg",
-        "note": "Cal.com 官网字标及第三方原稿同形，无明显裁切。",
-        "source_type": "固定第三方图档／设计来源",
-        "date": "2026-12-08"
-      },
       "catalog_section": "办公与效率",
-      "icon_id": "app-caldotcom"
+      "icon_id": "app-caldotcom",
+      "source_asset": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+      "source_sha256": "b7d72404b9634ca009d54a0d4322778e6a22ec9be804e31fab3d83e5e8bbf8af",
+      "source_version": "Cal.com Brand Assets · cal-logo-square-black.svg",
+      "source_type": "发行方素材",
+      "brand_source": "https://cal.com/brand",
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Caldotcom.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "sizes_px": [
+          24,
+          32,
+          48,
+          64
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1C"
+        ]
+      }
     },
     {
       "app": "Clockify",
@@ -40868,33 +40878,38 @@
       "group": "办公工具",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/n8n/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/N8n.png",
+      "source": "https://guidelines.n8n.design/downloads/logo/symbol/n8n-symbol-accent.svg",
+      "method": "official-vector-optical",
+      "treatment": "使用品牌指南中的粉色 SVG，保留矢量轮廓与官方原色。透明画布居中，改善深底下灰色标志不清的问题。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/98ef9a53856085b0af840919321efea5211b4f56/IconSet/Qure-Color-Apps/Optical/app-n8n.png",
       "size": 512,
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8789,
-        "new_visible_span": 0.9727
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-official-brand",
-        "evidence": "https://n8n.io/",
-        "note": "核对了产品官网目前使用的同一徽记；保留图库的清晰版和原背景选择。"
-      },
-      "supplemental_review": {
-        "status": "pass",
-        "page": "https://n8n.io/",
-        "image_url": "https://thesvg.org/icons/n8n/default.svg",
-        "note": "现行 https://n8n.io/ 官方图形和原素材连接节点的轮廓相同；单色不作官色。",
-        "source_type": "固定第三方图档／设计来源",
-        "date": "2026-12-08"
-      },
       "catalog_section": "办公与效率",
-      "icon_id": "app-n8n"
+      "icon_id": "app-n8n",
+      "source_asset": "https://guidelines.n8n.design/downloads/logo/symbol/n8n-symbol-accent.svg",
+      "source_sha256": "30c9c3805971765a8d3b30e1ba488d957f18c86d623296c3482a36213bf44646",
+      "source_version": "n8n Brand System · Symbol, Pink",
+      "source_type": "发行方素材",
+      "brand_source": "https://guidelines.n8n.design/logo",
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/N8n.png",
+        "rendered_area_px": [
+          32,
+          166,
+          480,
+          346
+        ],
+        "sizes_px": [
+          24,
+          32,
+          48,
+          64
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1C"
+        ]
+      }
     },
     {
       "app": "RaindropIO",
@@ -68827,11 +68842,11 @@
       "group": "购物出行",
       "region": "海外",
       "style": "primary",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/grab.svg",
-      "method": "redrawn",
-      "brand_source": "https://en.wikipedia.org/wiki/File:Grab_(application)_logo.svg",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Grab.png",
+      "source": "https://ap-northeast-1.graphassets.com/AcIVEaAzgR8qrk1PFXBadz/q3nT8j5nQfqLqkpQn4Jq",
+      "method": "official-vector-optical",
+      "brand_source": "https://merchant.grab.com/en-sg/brand-centre/brand-assets",
+      "treatment": "取自品牌中心横式绿色 SVG，保留双线字形与原色。采用浅色连续圆角底，改善暗底时细线难辨。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/98ef9a53856085b0af840919321efea5211b4f56/IconSet/Qure-Color-Apps/Optical/app-grab.png",
       "size": 512,
       "store_reference": {
         "name": "Grab: Taxi Ride, Food Delivery",
@@ -68843,21 +68858,32 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/24/ef/6124ef62-c576-2ad5-c8b2-86399bf152a8/GrabIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
       },
-      "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8789,
-        "new_visible_span": 0.9727
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/us/app/grab-taxi-ride-food-delivery/id647268330?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
       "catalog_section": "交通与地图",
-      "icon_id": "app-grab"
+      "icon_id": "app-grab",
+      "source_asset": "https://ap-northeast-1.graphassets.com/AcIVEaAzgR8qrk1PFXBadz/q3nT8j5nQfqLqkpQn4Jq",
+      "source_sha256": "2d81e48e701d76d25e23fc7d119e944ee10f26459322b8d79365bbf464eb6858",
+      "source_version": "Grab Brand Centre · Grab_Final_Master_Logo_2019_RGB_(green).svg",
+      "source_type": "发行方素材",
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Grab.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "sizes_px": [
+          24,
+          32,
+          48,
+          64
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1C"
+        ]
+      }
     },
     {
       "app": "CARInc",
