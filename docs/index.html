@@ -47,6 +47,12 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 .scale-sample img{object-fit:contain;max-width:none}
 .scale-scroll{max-width:100%;overflow-x:auto}
 .scale-table{min-width:230px;grid-template-columns:repeat(3,minmax(34px,1fr)) minmax(52px,1fr) minmax(68px,1fr)}
+.similar-panel{margin:12px 0;contain:inline-size}
+.similar-panel summary{font-size:14px;cursor:pointer;color:var(--accent)}
+.similar-grid{margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,100%),1fr));gap:8px}
+.similar-choice{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;background:var(--muted-plane);border-radius:14px;padding:10px 4px;gap:6px}
+.similar-choice strong{width:100%;font-size:12px;text-align:center;overflow-wrap:anywhere}
+.similar-choice button{cursor:pointer;font-size:12px;background:var(--plane);color:var(--accent);border:0;border-radius:10px;padding:8px}
 </style>
 </head>
 <body>
@@ -77,7 +83,7 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 <input type="file" id="match-file" aria-label="本地配置" accept=".conf,.ini,.txt"><button class="subtle" id="clear-match">清空匹配</button>
 <div id="matches"></div></details></details>
 <div class="controls">
-<label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.4" stroke="currentColor" stroke-width="1.8"/><path d="m15.4 15.4 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" aria-label="搜索图标" placeholder="搜 NACY、掌中世界、CS2…" autocomplete="off" spellcheck="false"></label>
+<label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.4" stroke="currentColor" stroke-width="1.8"/><path d="m15.4 15.4 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" aria-label="搜索图标" placeholder="搜名称、拼音或首字母…" autocomplete="off" spellcheck="false"></label>
 <div class="filters">
 <div class="tabset" aria-label="选择图标集" id="collections">
 <button type="button" data-set="apps" aria-pressed="true">应用与策略</button><button type="button" data-set="vpn" aria-pressed="false">VPN</button><button type="button" data-set="flags" aria-pressed="false">地区图标</button>
@@ -266,7 +272,7 @@ function refreshFilters(){
  const regional=state.set==='flags';
  const options=regional?Object.values(REGION_KIND):[...new Set((state.data[state.set]||[]).map(x=>x.category))];
  $('#category-label').textContent=regional?'图标类型':'分类';
- query.placeholder=regional?'搜 奥兰、Åland、AX、老挝…':'搜 NACY、掌中世界、CS2…';
+ query.placeholder=regional?'搜 奥兰、Åland、AX、老挝…':'搜名称、拼音或首字母…';
  if(state.ready&&!options.includes(state.category))state.category='';
  const opts=[new Option(regional?'全部类型':'全部分类','')].concat(options.map(x=>new Option(x,x)));cat.replaceChildren(...opts);cat.value=state.category;
  cat.disabled=options.length<2;
@@ -274,6 +280,59 @@ function refreshFilters(){
  if(variant.disabled&&state.ready)state.variant='';variant.value=state.variant;
  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===state.set)));
 }
+const neighbours=new Map(),phonetics=new Map();
+function pyScore(r,q){
+ if(q.length<2)return 0;
+ const hint=phonetics.get(r.icon_id);
+ if(!hint)return 0;
+ return q===hint[0]?3:q===hint[1]?2:q.length>=3&&hint[0].startsWith(q)?1:0;
+}
+async function loadDiscovery(){
+ const local=new URL('discovery.json',location.href).href;
+ const remote=ROOT+'docs/discovery.json';
+ const sources=location.hostname.endsWith('.chatgpt.site')?[remote,local]:[local,remote];
+ for(const url of sources){
+  try{
+   const response=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(8000)});
+   if(!response.ok)continue;
+   const data=await response.json();
+   if(data.version!==1||!Array.isArray(data.ids)||data.ids.length!==data.near.length)continue;
+   const linked=data.ids.map((id,i)=>{
+    const row=byIdentity.get(id);
+    return row&&row.url.startsWith(REPO+data.pins[i])?row:null;
+   });
+   if(!linked.some(Boolean))continue;
+   linked.forEach((row,i)=>{
+    if(!row)return;
+    if(data.py[i])phonetics.set(row.icon_id,data.py[i]);
+    neighbours.set(row.icon_id,data.near[i].map(j=>linked[j]).filter(Boolean));
+   });
+   if(state.query)render();
+   document.querySelectorAll('.similar-panel').forEach(x=>{if(x.open)x.dispatchEvent(new Event('toggle'))});
+   return;
+  }catch{}
+ }
+}
+function visualPanel(r){
+ const host=el('details','similar-panel');
+ host.append(el('summary','','以图找图 · 相似款'));
+ host.ontoggle=()=>{
+  if(!host.open)return;
+  const area=el('div','similar-grid'),rows=neighbours.get(r.icon_id)||[];
+  if(!rows.length)area.append(el('small','','此款的视觉索引暂不可用'));
+  for(const alt of rows){
+   const tile=el('div','similar-choice'),pic=makeImg(alt.url,false);
+   pic.alt=alt.name;pic.width=pic.height=48;
+   const copyAlt=copyButton('复制',alt.url,false);
+   copyAlt.setAttribute('aria-label','复制 '+alt.name);
+   tile.append(pic,el('strong','',alt.name),copyAlt,pinButton(alt));
+   area.append(tile);
+  }
+  host.querySelector('.similar-grid')?.remove();host.append(area);
+ };
+ return host;
+}
+
 function regionRank(r,q){
  const v=q.trim(), key=regionNorm(v), z=r.geo.z, isShort=/^[a-z]{2,3}$/i.test(v);
  if(!key)return 1;
@@ -281,6 +340,7 @@ function regionRank(r,q){
  if(key===regionNorm(z?.code)&&!r.geo.m?.historical&&r.geo.key!=='qure-la')return 100;
  if(key===regionNorm(r.geo.title)||key===regionNorm(z?.en))return 85;
  if(source.some(n=>regionNorm(n)===key))return r.geo.key==='qure-la'?45:70;
+ if(key.length>3&&pyScore(r,key))return 60;
  if(isShort){
   if(key==='la'&&r.geo.key==='qure-la')return 45;
   if(key==='la'&&r.geo.key==='latin-america')return 40;
@@ -314,8 +374,8 @@ function grouped(list,q,category,ver){
  for(const a of groups.values()){
   const visible=a.filter(r=>(!category||r.category===category)&&(!ver||r.kind===ver));
   const domain=a.filter(r=>!category||r.category===category);
-  if(!visible.length || !domain.some(r=>!qnorm||r.searchText.includes(qnorm)||terms.every(t=>r.searchText.includes(t))))continue;
-  const score=qnorm?Math.max(...visible.map(r=>normal(r.name)===qnorm?4:normal(r.name).startsWith(qnorm)?3:r.aliasesAll.some(v=>normal(v)===qnorm)?2:1)):0;
+  if(!visible.length || !domain.some(r=>!qnorm||pyScore(r,qnorm)||r.searchText.includes(qnorm)||terms.every(t=>r.searchText.includes(t))))continue;
+  const score=qnorm?Math.max(...visible.map(r=>normal(r.name)===qnorm?6:pyScore(r,qnorm)?pyScore(r,qnorm)+2:normal(r.name).startsWith(qnorm)?3:r.aliasesAll.some(v=>normal(v)===qnorm)?2:1)):0;
   const primary=visible.find(r=>preferredIds.has(r.icon_id))||visible.find(r=>normal(r.name)===qnorm)||visible.find(r=>r.kind==='primary')||visible[0];
   picked.push({primary,rows:visible,total:visible.length,score});
  }
@@ -401,6 +461,7 @@ function pinButton(r){
   if(pins.includes(r.url))pins.splice(pins.indexOf(r.url),1);
   else pins.push(r.url);
   savePins();label();
+  document.querySelectorAll('#details [data-pin]').forEach(other=>{if(other.dataset.pin===r.url)other.textContent=b.textContent});
  };
  return b;
 }
@@ -626,7 +687,7 @@ function detail(g,trigger){
   const details=showSources(r,buttons);
   body.append(buttons);
   const suggestion=reviewPanel(r);if(suggestion)body.append(suggestion);
-  if(stable&&stable.pinned!==r.url)body.append(compareStable(r,stable));body.append(scaleProof(r));if(details)body.append(details);item.append(sw,body);d.append(item);
+  if(stable&&stable.pinned!==r.url)body.append(compareStable(r,stable));body.append(scaleProof(r),visualPanel(r));if(details)body.append(details);item.append(sw,body);d.append(item);
  }
  if(g.geo){const box=regionConfig(g);if(box)d.append(box);else d.append(el('p','region-note','此地区没有单独登记配置跟随版；可复制选定图片的固定地址。'));}
  if(typeof dialog.showModal==='function'){dialog.showModal();dialog.onclose=()=>trigger.focus();}
@@ -709,7 +770,7 @@ stateHash();refreshFilters();
  configureRegions(regionMeta,regionLinks);
  if(!regionMeta&&got.flags){$('#notice').hidden=false;$('#notice').textContent='地区别名暂不可用，可用文件名搜索，导入链接不受影响。';}
  install(got);applyAliases(got.stable,got.stableLinks);state.ready=true;
- setupStudio();refreshFilters();hero();render();
+ setupStudio();refreshFilters();hero();render();loadDiscovery();
 })();
 </script>
 </body>

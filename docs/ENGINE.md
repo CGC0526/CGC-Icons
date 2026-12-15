@@ -58,3 +58,17 @@ scripts/cgc/protected.json 锁定现用目录身份与 64 个稳定身份的固�
 registry.json 的 silhouette 记录 Alpha 至少为 128 的外框、相对偏移、按 Alpha 加权的重心、有效面积以及远离主体的微弱像素数。边缘提示可能来自设计阴影，不能据此裁切或移动图标。
 
 review.json 保留原始 similar 列表。pairReview 先按 32 px 浅深底合并后的 RGB 平均绝对差排序，另记至少一个通道相差超过 24 的像素占比。按同应用、跨应用、地区、跨库分组。自动比较不判定品牌或地理语义，禁止用近似分数自动移除图标。收录总数需要减少时，先申请维护者批准。
+
+## 视觉索引与拼音
+
+在独立的分析环境安装 ai-edge-litert==2.4.1、pypinyin==0.55.0 及仓库固定依赖。使用 [MediaPipe MobileNet V3 Small 浮点模型](https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite)，脚本会检查模型和源图 SHA-256。先完整构建，再运行以下命令。
+
+```sh
+OPENBLAS_NUM_THREADS=1 python scripts/build_discovery.py ../cgc-release /tmp/m.tflite
+```
+
+模型对深浅底分别提取并归一化 1,024 维向量。拼接后按余弦相似度返回同一类型内最多六个不同文件，包含同品牌变体。相似不代表同品牌。图册只下载 docs/discovery.json，不接收用户图片。每次换图重新构建并同步到图册静态目录。旧记录的固定提交前缀不匹配时跳过该项。地区短代码优先，应用支持全拼和首字母。
+
+## App Store 图源巡检
+
+运行 `python scripts/store_watch.py /tmp/store-report.json`。按商店和数字 ID 批量匹配，有 Bundle ID 时再校验它。比较去掉缩略图尺寸后的路径。路径变化可能只是重新发布，需复核图案；路径相同也不保证像素相同。报告只做提示，不下载替换素材、不修改订阅。每周三北京时间 09:31 的 GitHub Actions 任务保存 14 天报告。

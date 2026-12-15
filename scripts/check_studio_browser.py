@@ -27,6 +27,16 @@ with sync_playwright() as p:
                 '[available.size,recommendations("Apple").length,recommendations("日本").length]'
             ),
         )
+        page.wait_for_function("neighbours.size===available.size")
+        for query, uid in [("weixin", "app-we-chat"), ("zfb", "app-alipay")]:
+            page.locator("#search").fill(query)
+            page.wait_for_function("q=>state.query===q", arg=query)
+            assert page.evaluate(
+                "([q,id])=>grouped(state.data.apps,q,'','').some(g=>g.rows.some(r=>r.icon_id===id))",
+                [query, uid],
+            )
+        page.locator("#search").fill("")
+        page.wait_for_function("state.query===''")
         page.set_default_timeout(3000)
         page.locator("#grid .card").first.click()
         preview = page.locator(".scale-proof").first
@@ -40,6 +50,14 @@ with sync_playwright() as p:
         assert page.evaluate(
             "document.querySelector('dialog').scrollWidth<=document.querySelector('dialog').clientWidth+1"
         )
+        related = page.locator(".similar-panel").first
+        related.locator("summary").click()
+        page.wait_for_selector(".similar-choice")
+        assert related.locator(".similar-choice").count() == 6
+        assert page.evaluate(
+            "document.querySelector('dialog').scrollWidth<=document.querySelector('dialog').clientWidth+1"
+        )
+        related.locator("summary").click()
         page.get_by_text("加入自选", exact=True).first.click()
         page.keyboard.press("Escape")
         page.reload()

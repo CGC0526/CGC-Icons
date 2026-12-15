@@ -1,0 +1,26 @@
+name: Check App Store artwork references
+on:
+  schedule:
+    - cron: '31 1 * * 3'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/store_watch.py
+            /IconSet/Qure-Color-Apps/Sources.json
+      - run: python3 scripts/store_watch.py store-report.json
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: artwork-reference-report
+          path: store-report.json
+          retention-days: 14
