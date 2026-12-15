@@ -1,0 +1,7 @@
+# 奥兰、巴林和百慕大地图来源
+
+三枚地图是在 288 px 透明图标上重绘的比例示意，并非测绘或航行资料。项目调整了轮廓细节、裁去图标尺度无法显示的零碎多边形，并沿用各图原有渐变。旧图的固定地址继续保留。
+
+- **奥兰（AX）：** [Statistics Finland — Municipality-based statistical units](https://stat.fi/en/services/statistical-data-services/geographic-data/statistical-areas/municipality-based-statistical-units)，2026 年 `kunta1000k_2026` 中的奥兰 16 个市镇；[Statistics Finland 开放许可 CC BY 4.0](https://stat.fi/en/services/statistical-data-services/open-data-and-interfaces)。获取日期 2026-12-15。
+- **巴林（BH）：** [geoBoundaries BHR ADM0](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BHR/ADM0/geoBoundaries-BHR-ADM0.geojson)，来源 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。地理版本代表 2017 年，结合[巴林提交的 2024 年 BTR 地图](https://unfccc.int/sites/default/files/resource/30112025_Bahrain%27s_BTR1_2024_to_the_UNFCCC_vSubmitted.pdf#page=15)及[巴林政府岛屿面积数据](https://data.gov.bh/explore/dataset/03-area-by-island-2023/)复核主要岛群；不把此图作为最新填海纪录。
+- **百慕大（BM）：** [geoBoundaries BMU ADM0](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BMU/ADM0/geoBoundaries-BMU-ADM0.geojson)，基于 Copernicus Sentinel-2 2021 年 10 m 陆面数据，geoBoundaries [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。与[百慕大政府 Bermuda_MSP 陆面图层](https://services1.arcgis.com/4TXrdeWh0RyCqPgB/ArcGIS/rest/services/Bermuda_MSP/FeatureServer/49)单独对照；政府图层未拷贝到图标中。
