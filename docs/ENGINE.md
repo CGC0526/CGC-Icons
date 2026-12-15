@@ -89,3 +89,15 @@ OPENBLAS_NUM_THREADS=1 python scripts/build_discovery.py ../cgc-release /tmp/m.t
 
 - 应用字标来自 Sources.json 中相应的固定资源。cal-black、grab、n8n、docs_public_favicon 分别对应 Cal.com、Grab、n8n、InvokeAI。图形沿用源文件配色，Uber 反白，使用库内连续圆角轮廓。
 - 地图采用 [Natural Earth 固定版](https://github.com/nvkelso/natural-earth-vector/tree/f1890d9f152c896d250a77557a5751a93d494776/geojson)。安装 shapely==2.1.2 后从仓库根目录运行 `python scripts/map_vectors.py /path/to/ne_10m_admin_0_countries.geojson`。保留原投影及远岛筛选规则，按 288 px 画布简化单个多边形，容差 0.48 px，以同色描边增强小图显示。该轮廓用于图标识别。
+
+## 图册发布版本与回退
+
+发布预检生成 `docs/gallery-release.json`。目录、地区分组、Stable 资料、相似图／拼音索引和历史快照必须属于同一份清单。浏览器在托管站点先查主分支的固定提交，再读取并校验这套文件；任一核心文件缺失或摘要不符时，整套切到站点随附目录，再尝试浏览器上一次完整验真的目录。详细图源按当前清单延后读取，不跨版本填补。只缓存公开目录文件，不缓存上传的配置、搜索词或自选清单。单图预览未生成时仍回退到该条相同固定版本的 PNG。
+
+`python scripts/build_site.py ../cgc-release ../cgc-dist --commit <published-sha>` 会打包同版本备用数据和预览。已有站点只更新数据时，可在同一份站点版本内以 `python scripts/gallery_release.py --bundle /path/to/dist --commit <published-sha>` 同步全部目录数据；`gallery-release.js` 与 `index.html` 则随相同发布版本部署。故障时回退整份站点版本，不逐个回退清单。原有 Surge / Loon 根目录导入和固定 PNG 地址保持不变。
+
+## 旗帜选版与增量构建
+
+官方核对稿、历史档案、现用 Qure 原图和现用 Qure 风格旗帜分别登记。预检禁止官方平涂或历史款误入现用旗帜列表，有 Qure 原图的地区不能同时发布另一枚旗帜版本。以发布基准运行时单列现用旗帜差异，与 Stable 配置链接影响报告区分。
+
+`scripts/build_discovery.py` 与 `scripts/build_site.py` 支持 `--cache /path/outside/repo`，也可设置 `CGC_DERIVATIVE_CACHE`。缓存按源 PNG 的 SHA-256、尺寸、算法与依赖版本隔离；源文件和缓存内容均校验，损坏就重算。未变化图片复用视觉特征和 WebP 缩略图；相似图排名仍用现行全量特征重排，以免漏掉新图对旧图的影响。普通预检只移除对不上当前图源的过期索引，不运行模型；换图批次用增量命令补齐。完整审计继续用既有发布检查和定期巡检，无需为每枚图开启一条 GitHub 工作流。
