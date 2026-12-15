@@ -12440,6 +12440,48 @@
       "source": "https://flagcdn.com/py.svg",
       "reviewed_on": "2026-12-15",
       "note": "依第11400号法令第2、5、6条维持正面国徽和红白蓝等宽色带，旗面长边:短边=1:0.55。未改成背面的狮徽，也不把在审草案当现行。旗制对照：https://informacionpublica.paraguay.gov.py/public/5475046-59749pdf-59749.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Cuba.png": {
+      "fingerprint": "f948bc62793211ec013cfa79340bdd0aef3981dd503041dd91e4a98a2912e428",
+      "status": "source-only",
+      "source": "https://flagcdn.com/cu.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "依古巴第128号法第7、8条恢复1:2，五道等宽横带、左侧红等边三角、三角中心白色五芒星的外接圆直径为旗高三分之一；不声称数字主色是法定唯一RGB。旗制对照：https://www.gacetaoficial.gob.cu/sites/default/files/goc-2019-o71_0.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:El_Salvador.png": {
+      "fingerprint": "dfc21262987bd63976b0d9ab952918db84f1bdd9c61531a0c249638a4c4451a1",
+      "status": "source-only",
+      "source": "https://flagcdn.com/sv.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按立法机关刊载国徽国旗法第5、7条，保留目前选用的带完整国徽版本，比例采用旗典所载1.89:3.35，区别于印词的办公或游行版本。不将官方介绍网页中的另一个数字当法规。旗制对照：https://www.asamblea.gob.sv/sites/default/files/documents/decretos/0718B3F4-7075-4296-B6ED-2530A9B36F52.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Iran.png": {
+      "fingerprint": "7e96ecbf0aec76a817cc8a2d45b81302ac06124dcd3b711c5d4b5c28b43e1769",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ir.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "依 ISIRI 1 简式作图法保留4:7、相等的绿白红带、中央红徽及两排各11组库法体文字；维持目录现行图案，不换历史版本。旗制对照：https://persian-computing.org/references/ISIRI/ISIRI-1.pdf。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Kenya.png": {
+      "fingerprint": "ae1747d0733f13b9ef4f6663493dddff10bb37dff62def5afaeaf577cf0aeb64",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ke.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "依肯尼亚宪法附表2，恢复通行2:3，保留黑红绿配白细线、居中盾牌及对称矛，明确黑带为黑而非旧图的深蓝。旗制对照：https://kenyalaw.org/akn/ke/act/2010/constitution/eng。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Taiwan.png": {
+      "fingerprint": "f36f5bcf9635be5f337bf2c6a46d323ca47c64cb2e6fe8cd1241eaabcc16182e",
+      "status": "source-only",
+      "source": "https://flagcdn.com/tw.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "依据第3、4条规定和内政主管部门发布的绘图作法核对2:3、蓝色左上四分之一、日轮与十二尖芒画法。以发布的AI色面采三色参考（#E31B22、#1D3C85、#FFFFFF），按法定几何等比例绘制；原图样为色彩参考，不把CMYK或数字色认作法定唯一值。沿用库中地区代码与名称。旗制对照：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0020020。 官方数字色样：https://www.moi.gov.tw/cp.aspx?n=10621。 仅添加 Q 风格明暗，不称成品为官方旗图。"
+    },
+    "flag:Uganda.png": {
+      "fingerprint": "05209699d80b7111b992b9dfc1a249a2b0a90ccb3362dd1dd9f87957e4cd5903",
+      "status": "source-only",
+      "source": "https://flagcdn.com/ug.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "依乌干达旗帜法附表2保持六条黑黄红黑黄红等宽横带、居中白圆及面向旗杆的灰冠鹤；修复旧图中黑带偏蓝，按可核实全幅图例采用2:3。旗制对照：https://www.vicepresident.go.ug/national-symbols/。 仅添加 Q 风格明暗，不称成品为官方旗图。"
     }
   },
   "removals": {
