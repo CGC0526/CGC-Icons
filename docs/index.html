@@ -47,7 +47,7 @@ details.scale-proof{margin:12px 0;max-width:100%;min-width:0;contain:inline-size
 .scale-sample div[data-image-error]:after{content:'—';color:#888}
 .scale-sample img{object-fit:contain;max-width:none}
 .scale-scroll{max-width:100%;overflow-x:auto}
-.scale-table{min-width:230px;grid-template-columns:repeat(3,minmax(34px,1fr)) minmax(52px,1fr) minmax(68px,1fr)}
+.scale-table{min-width:380px;grid-template-columns:repeat(5,minmax(36px,1fr)) minmax(44px,1fr) minmax(52px,1fr) minmax(68px,1fr)}
 .similar-panel{margin:12px 0;contain:inline-size}
 .similar-panel summary{font-size:14px;cursor:pointer;color:var(--accent)}
 .similar-grid{margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,100%),1fr));gap:8px}
@@ -659,14 +659,16 @@ function regionConfig(g){
 }
 function scaleProof(r){
  const host=el('details','scale-proof');
- host.append(el('summary','','多尺寸校样 · 浅底与深底'));
+ host.append(el('summary','','多尺寸校样 · 8 档尺寸 × 4 种背景'));
  host.ontoggle=()=>{
   if(!host.open||host.childElementCount>1)return;
   const scroll=el('div','scale-scroll'),grid=el('div','scale-table');
-  for(const n of [16,24,32,48,64]){
+  for(const n of [16,20,24,28,32,40,48,64]){
    const column=el('div','scale-sample',n+' px');
-   for(const theme of ['浅底','深底']){
+   for(const [theme,color] of [['纯白','#fff'],['浅灰','#f8f8f8'],['深灰','#1c1c1c'],['纯黑','#000']]){
     const cell=el('div'),image=makeImg(r.url,true);
+    cell.style.backgroundColor=color;
+    cell.title=theme;
     image.width=image.height=n;
     image.alt=r.name+' '+n+' px '+theme;
     cell.append(image);column.append(cell);

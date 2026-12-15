@@ -843,11 +843,11 @@
       "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
     },
     "app:Midjourney": {
-      "fingerprint": "7398419ef8c41468fd8158e842540e14357d70601fb76a16f89baa462133a031",
+      "fingerprint": "edf80e06cdc71eb9d95ccc8539d4569b6da977851af1030f0e7f562d2f09b5ef",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
-      "reviewed_on": "2026-12-14",
-      "note": "以固定旧版图标为本次光学调整底稿，保留原始主题、配色、来源和旧文件。"
+      "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/midjourney.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按帆船矢量轮廓等比导出黑线白底版，保留帆索与波浪间隙。"
     },
     "app:Jitsi": {
       "fingerprint": "c68bf93340569bd179fc0446b6b8c86571af9a08d8c440e6f4a60c386d195b13",
@@ -9502,11 +9502,11 @@
       "note": "深色背景可读性微调：只轻抬偏暗区域，保留主色色相、渐变方向、原透明轮廓及尺寸。"
     },
     "flag:Chile · 地图.png": {
-      "fingerprint": "6e153d920511929449391870a369680d527e53f0134b038a66f41b5531f84172",
+      "fingerprint": "a757983e394ad5b2b748a03f5cca727271ce6184043c8e4e86aea76de2c552a2",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。"
     },
     "flag:China · 地图.png": {
       "fingerprint": "9af1c161a3ffd6a14fe6d5d0608abe164b26f5db472521d20b5c892f79b0ed61",
@@ -9950,11 +9950,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Indonesia · 地图.png": {
-      "fingerprint": "1da58d1fa6fe19cffbb7f3990b499b0d4773e8a16e474cb3c7e1703f4f0b5215",
+      "fingerprint": "690797f7c22168620a96332e323ea920e88fab74c04998ae20a878b1c9ddf79c",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。"
     },
     "flag:Iran · 地图.png": {
       "fingerprint": "34dbe342f85296fd6de9c89fbfcde4fd7c71afa7f86a3b755ecceb792663800c",
@@ -10006,11 +10006,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Japan · 地图.png": {
-      "fingerprint": "a86de96973712a7304889aaf6e865259f784ee8e698fd0077b0fa5f04ff0e6a7",
+      "fingerprint": "c52e93be60a04f13dd6cfc9b5a44840a557970ea42542363fb759337422ee7a1",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。"
     },
     "flag:Jersey · 地图.png": {
       "fingerprint": "96cf0d7df0e3f10853df8ff38b68e80c2abe9c3c9f80de756e283dba97e0cbe7",
@@ -10314,11 +10314,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:New Zealand · 地图.png": {
-      "fingerprint": "12057a39ebf5b79c1a8787c6337827b5ec1480a1d3e41f9911c20c68533f1c0d",
+      "fingerprint": "53c368d1f55ca246ab9c8f2d3de15bcb73726e8513af6f29b4acb0cb5e864341",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。"
     },
     "flag:Nicaragua · 地图.png": {
       "fingerprint": "5179d968b5f9c60b54d35a4a59c16db91313ef6f9b8552f1338e08fb633add35",
@@ -10384,11 +10384,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Norway · 地图.png": {
-      "fingerprint": "2f8865813826564eccd433b1d91c1c29b0f9f5a7838335bebe94d1c93759a121",
+      "fingerprint": "f994cd512cf1de2c37af8222f6bba2dbaa164a730422016fc6a3aac50283c501",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。"
     },
     "flag:Oman · 地图.png": {
       "fingerprint": "dba9d4e74154cec97c9882b8dea3157065d36676de7b7a7d949cc9229f4b179e",
@@ -10440,11 +10440,11 @@
       "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
     },
     "flag:Philippines · 地图.png": {
-      "fingerprint": "6cf94d849f0c302bd67b20bdd4bb7949d21fd620567a8cb5fbcc25c17306ac64",
+      "fingerprint": "7f417f35e0ebc3664200e39c73daf5c4af1002bb6931ff66d58fac3f0a400a30",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_admin_0_countries.geojson",
       "reviewed_on": "2026-12-15",
-      "note": "与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。"
+      "note": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。"
     },
     "flag:Pitcairn · 地图.png": {
       "fingerprint": "8e3cb3f90f6fb02c99eacf9070c1cea38dc9f2b8c4acd1863bcbdd6ed80a9ab8",
@@ -13035,6 +13035,20 @@
       "source": "https://ap-northeast-1.graphassets.com/AcIVEaAzgR8qrk1PFXBadz/q3nT8j5nQfqLqkpQn4Jq",
       "reviewed_on": "2026-12-15",
       "note": "取自品牌中心横式绿色 SVG，保留双线字形与原色。采用浅色连续圆角底，改善暗底时细线难辨。"
+    },
+    "app:Hulu": {
+      "fingerprint": "d65ab7e87a490c7e06ce827d18a25495c36065089749210c5d1116c018bf3ee3",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/hulu.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "沿用字标 SVG 的绿色，深墨绿底提升小字号下的明暗对比。"
+    },
+    "app:Uber": {
+      "fingerprint": "82c806e4a96fb771d144edd1a3bce732cc5814ec0c9a137cde01543127d4fe5c",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/uber.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "按固定矢量字形等比导出黑底白字版。"
     }
   },
   "removals": {
