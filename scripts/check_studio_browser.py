@@ -1,0 +1,69 @@
+"""Run with Playwright and a loopback static server; see docs/ENGINE.md."""
+
+import json
+import os
+from collections import Counter
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+geo = json.loads((root / "docs/regional-gallery.json").read_text(encoding="utf8"))
+counts = Counter(r["kind"] for r in geo["byId"].values())
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path=os.getenv("CGC_BROWSER"))
+    for w in [390, 1024, 1440]:
+        page = b.new_page(viewport={"width": w, "height": 850})
+        errors = []
+        page.on("pageerror", lambda e: errors.append(str(e)))
+        page.route("https://**", lambda route: route.abort())
+        page.goto("http://127.0.0.1:8844/docs/")
+        page.wait_for_function("available.size>0")
+        print(
+            w,
+            errors,
+            page.locator("#pin-count").inner_text(),
+            page.evaluate(
+                '[available.size,recommendations("Apple").length,recommendations("日本").length]'
+            ),
+        )
+        page.set_default_timeout(3000)
+        page.locator("#grid .card").first.click()
+        page.get_by_text("加入自选", exact=True).first.click()
+        page.keyboard.press("Escape")
+        page.reload()
+        page.wait_for_function("pins.length===1")
+        page.locator("#pin-count").click()
+        page.get_by_text("从 Surge / Loon 配置匹配策略组").click()
+        page.locator("#match-file").set_input_files(
+            {
+                "name": "a.conf",
+                "mimeType": "text/plain",
+                "buffer": b"[Proxy Group]\nTelegram = select, secret\nJapan = select, secret\n[General]\nproxy=secret",
+            }
+        )
+        page.wait_for_selector("#matches select")
+        assert "secret" not in page.locator("#matches").inner_text()
+        page.locator("#matches button").first.click()
+        with page.expect_download() as dl:
+            page.locator("#save-set").click()
+        a = json.load(open(dl.value.path()))
+        assert len(a["icons"]) == 2 and "secret" not in str(a)
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        assert not errors, errors
+        page.locator("#compare summary").click()
+        page.locator("#compare-size").select_option(label="64")
+        assert page.locator("#compare-grid img").count() == 4
+        assert page.locator("#compare-grid img").first.get_attribute("width") == "64"
+        page.get_by_text("下载分包", exact=True).click()
+        for key, n in [*counts.items(), ("transparent", None)]:
+            with page.expect_download() as dl:
+                page.locator("[data-pack=" + key + "]").click()
+            icons = json.load(open(dl.value.path()))["icons"]
+            print(key, len(icons))
+            assert icons and (n is None or len(icons) == n)
+            assert len({item["url"] for item in icons}) == len(icons)
+        assert not errors and page.evaluate(
+            "document.documentElement.scrollWidth<=innerWidth"
+        )
+        page.close()
