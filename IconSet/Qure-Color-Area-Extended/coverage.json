@@ -2879,6 +2879,20 @@
       "treatment": "对照特里斯坦-达库尼亚政府公开图例，修正旧图误用其他岛屿旗徽。维持1:2深蓝旗幅，保留左上联合王国旗及四只信天翁、两只龙虾、长艇和海军冠。采用 xrmap 矢量的 2019-09-22 修订；不主张王室旗徽本身版权已到期。旗制对照：https://www.tristandc.com/government.php。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "xrmap / Wikimedia Commons；特里斯坦-达库尼亚政府图示校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH-TA.png"
+    },
+    "BO": {
+      "source": "https://flagcdn.com/bo.svg",
+      "color_basis": "旗帜参考色：根据官方公报的潘通体系对照数字母稿，成品非唯一法定 RGB。母稿 SHA-256 7d724dac914eaed951a3e3dd901350b9636cfbba0fc4d78f1fcf193c1f29e67b",
+      "treatment": "保留既有带徽公务版，不用普通三色旗替换。依 DS 0241 第5、9、21条核对三等带、中央国徽，旗幅按第9条公务旗物理规格2:3，横向延伸原有色带而不拉伸国徽。旗制对照：https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/56983。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；玻利维亚官方公报校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/BO.png"
+    },
+    "PY": {
+      "source": "https://flagcdn.com/py.svg",
+      "color_basis": "旗帜视觉参考色，不声称为官方唯一 RGB。母稿 SHA-256 5bb06bf5b8f3ea2633dcfc0d417400786c69d6b1cb681208072f4658d2838af2",
+      "treatment": "依第11400号法令第2、5、6条维持正面国徽和红白蓝等宽色带，旗面长边:短边=1:0.55。未改成背面的狮徽，也不把在审草案当现行。旗制对照：https://informacionpublica.paraguay.gov.py/public/5475046-59749pdf-59749.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；巴拉圭政府公开法令校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PY.png"
     }
   }
 }
