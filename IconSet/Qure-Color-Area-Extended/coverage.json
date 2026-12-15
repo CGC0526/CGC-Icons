@@ -2935,6 +2935,27 @@
       "treatment": "依乌干达旗帜法附表2保持六条黑黄红黑黄红等宽横带、居中白圆及面向旗杆的灰冠鹤；修复旧图中黑带偏蓝，按可核实全幅图例采用2:3。旗制对照：https://www.vicepresident.go.ug/national-symbols/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia；乌干达副总统办公室与旗帜法校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UG.png"
+    },
+    "SH-AC": {
+      "source": "https://flaginstitute.org/flags/ascension-island-flag/",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 98a3bcf728e22bc8b59a562ae1b147ba7bfba7d23a2b9263c6c78e8bf073ac74",
+      "treatment": "采用英国旗帜登记库 ASCE0001 可再用的官方图例，完整1:2深蓝旗幅，保留左上联合王国旗、旗面右侧原有纹章及盾徽。英国纹章院确认2012年王室授予的纹章。对照：https://www.college-of-arms.gov.uk/news-grants/newsletter/item/85-june-2013。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "UK Flag Registry / Flag Institute（Graham Bartram 核定）；英国纹章院校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SH-AC.png"
+    },
+    "HT": {
+      "source": "https://flagcdn.com/ht.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 65839463e163fd812f732f606111c68961e9bb23aa9624c8c448605fe0e086a1",
+      "treatment": "依海地宪法第3条与使馆旗图，保留等高蓝红带、棕榈与自由帽、纪念章及题铭。按宪法原文恢复居中白色正方形，旗幅3:5为可追溯数字母稿比例，不说成宪法写定尺寸。参照：https://www.omrh.gouv.ht/Media/Publications/1-Constitution/Constitution1987.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；海地使馆与宪法校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/HT.png"
+    },
+    "VA": {
+      "source": "https://flagcdn.com/va.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 23174e1d9538ebf371a55e0dbe1ada98b3e5062859b0c0d3b85f7f6f1427fa99",
+      "treatment": "依梵蒂冈2026年7月31日《基本法》第24条附件A核对黄白平分、白半部居中的交叉金银钥匙、三重冠和红绳；采用与图例相符的方形，修复旧版横向展宽。不用2000或2023版当现行。现行图版：https://www.vatican.va/content/dam/leo-xiv/images/motu-proprio/legge-fondamentale-scv/allegato-a.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；梵蒂冈2026年基本法附件A校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/VA.png"
     }
   }
 }
