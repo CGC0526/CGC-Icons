@@ -59876,9 +59876,9 @@
         256
       ],
       "publisher": "Blizzard Entertainment, Inc.",
-      "method": "issuer-steam-client-icon",
-      "treatment": "保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Overwatch.png",
+      "method": "issuer-steam-client-icon;isolated-mark-cleanup",
+      "treatment": "只把右下角独立白色角标区域恢复为透明；该区域以外逐像素保持原图，图案、边缘、原色、大小与位置不变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/370950d4bd9ae4bb12c41e163068de2198aa17c6/IconSet/Qure-Color-Apps/Optical/Game-Overwatch-Clean.png",
       "size": 512,
       "catalog_section": "游戏与动漫",
       "size_review": {
@@ -59897,7 +59897,10 @@
           "#FFFFFF"
         ]
       },
-      "icon_id": "app-game-overwatch"
+      "icon_id": "app-game-overwatch",
+      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce999da2b414bb1a7fe7412558be84f792eb3f04/IconSet/Qure-Color-Apps/Icons/Game-Overwatch.png",
+      "source_sha256": "d27e07116746f0281ed2291fdf3ddfe78d79646ce8eb6e8e132f13689dddc6f8",
+      "source_version": "对库内 Steam 来源固定版本清理独立角标"
     },
     {
       "app": "CrossFireMobileCN",
