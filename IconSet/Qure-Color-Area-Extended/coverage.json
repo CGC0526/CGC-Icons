@@ -2893,6 +2893,48 @@
       "treatment": "依第11400号法令第2、5、6条维持正面国徽和红白蓝等宽色带，旗面长边:短边=1:0.55。未改成背面的狮徽，也不把在审草案当现行。旗制对照：https://informacionpublica.paraguay.gov.py/public/5475046-59749pdf-59749.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia；巴拉圭政府公开法令校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PY.png"
+    },
+    "CU": {
+      "source": "https://flagcdn.com/cu.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 afba6d3e29d510e256c07b23f2afc00a9cea87296765138e5645fe995d24249f",
+      "treatment": "依古巴第128号法第7、8条恢复1:2，五道等宽横带、左侧红等边三角、三角中心白色五芒星的外接圆直径为旗高三分之一；不声称数字主色是法定唯一RGB。旗制对照：https://www.gacetaoficial.gob.cu/sites/default/files/goc-2019-o71_0.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；第128号法校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CU.png"
+    },
+    "SV": {
+      "source": "https://flagcdn.com/sv.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 cbd0f1c0170aad674c898a602f0e43fcf330640cbbab0653d6ae4f941f7cd83d",
+      "treatment": "按立法机关刊载国徽国旗法第5、7条，保留目前选用的带完整国徽版本，比例采用旗典所载1.89:3.35，区别于印词的办公或游行版本。不将官方介绍网页中的另一个数字当法规。旗制对照：https://www.asamblea.gob.sv/sites/default/files/documents/decretos/0718B3F4-7075-4296-B6ED-2530A9B36F52.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；萨尔瓦多国会法律校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SV.png"
+    },
+    "IR": {
+      "source": "https://flagcdn.com/ir.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 8e3015ef6405ba9c80a9c93897e3d75f21e4df303f3bcf8e363ea4c96cd06272",
+      "treatment": "依 ISIRI 1 简式作图法保留4:7、相等的绿白红带、中央红徽及两排各11组库法体文字；维持目录现行图案，不换历史版本。旗制对照：https://persian-computing.org/references/ISIRI/ISIRI-1.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；伊朗国家标准镜像与联合国礼宾名录校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/IR.png"
+    },
+    "KE": {
+      "source": "https://flagcdn.com/ke.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 0c65788e07b97827d85662c06cd74e83ab6027c8915579821df896446b26d4d5",
+      "treatment": "依肯尼亚宪法附表2，恢复通行2:3，保留黑红绿配白细线、居中盾牌及对称矛，明确黑带为黑而非旧图的深蓝。旗制对照：https://kenyalaw.org/akn/ke/act/2010/constitution/eng。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；肯尼亚法定图样校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/KE.png"
+    },
+    "TW": {
+      "source": "https://flagcdn.com/tw.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 5e68330a1f2a298257ebbd3201512e8f947a688f4ff395df802ef7f15aeeb79b；内政主管部门 AI SHA-256 2976845961de158c8293d7e1828406368321ca5fe26d0d2e00508d99b2aee29e",
+      "treatment": "依据第3、4条规定和内政主管部门发布的绘图作法核对2:3、蓝色左上四分之一、日轮与十二尖芒画法。以发布的AI色面采三色参考（#E31B22、#1D3C85、#FFFFFF），按法定几何等比例绘制；原图样为色彩参考，不把CMYK或数字色认作法定唯一值。沿用库中地区代码与名称。旗制对照：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0020020。 官方数字色样：https://www.moi.gov.tw/cp.aspx?n=10621。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia 几何矢量；内政主管部门公开色样与图样校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TW.png"
+    },
+    "UG": {
+      "source": "https://flagcdn.com/ug.svg",
+      "color_basis": "图标色基为可追溯数字参考，不声称为官方唯一 RGB。母稿 SHA-256 b0d36274f9eac739b04046783a38c18bebd42587a0b0b1cc3d31a32e1ec05374",
+      "treatment": "依乌干达旗帜法附表2保持六条黑黄红黑黄红等宽横带、居中白圆及面向旗杆的灰冠鹤；修复旧图中黑带偏蓝，按可核实全幅图例采用2:3。旗制对照：https://www.vicepresident.go.ug/national-symbols/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia；乌干达副总统办公室与旗帜法校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UG.png"
     }
   }
 }
