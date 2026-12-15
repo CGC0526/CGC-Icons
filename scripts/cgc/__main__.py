@@ -9,6 +9,7 @@ import sqlite3
 import tempfile
 from .registry import ROOT, LOCK, digest, read, protect, registry, blobs
 from .vision import inspect
+from .contrast import triage
 from .proof import gallery
 from .registry import source
 
@@ -57,6 +58,7 @@ def build(out, rows):
         if p != q and (x ^ y).bit_count() <= 3:
             near.append([a, b, (x ^ y).bit_count()])
     report = dict(
+        triage=triage(rows),
         sameFiles=groups(rows, "sha256"),
         samePixels=groups(rows, "pixels"),
         similar=near,

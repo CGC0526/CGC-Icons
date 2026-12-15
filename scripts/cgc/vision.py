@@ -4,6 +4,7 @@ from io import BytesIO
 import numpy as np
 from PIL import Image, ImageOps
 from .registry import digest
+from .contrast import BACKGROUNDS, SIZES, visibility, classify
 
 
 def inspect(raw):
@@ -20,12 +21,15 @@ def inspect(raw):
     )
     tiles = []
     cues = []
+    samples = {}
     for n in (16, 24, 32, 48, 64):
         thumb = ImageOps.pad(im, (n, n), method=Image.Resampling.LANCZOS)
-        for label, bg in [("light", 248), ("dark", 28)]:
+        for label, bg in BACKGROUNDS.items():
             tile = Image.new("RGB", thumb.size, (bg,) * 3)
             tile.paste(thumb, mask=thumb.getchannel("A"))
             tiles.append(tile)
+            if n in SIZES:
+                samples[f"{label}{n}"] = visibility(tile, bg)
             rgb = np.asarray(tile, dtype=np.float32) / 255
             linear = np.where(
                 rgb <= 0.04045, rgb / 12.92, ((rgb + 0.055) / 1.055) ** 2.4
@@ -47,6 +51,8 @@ def inspect(raw):
     out["dhash"] = (
         np.packbits(np.diff(np.asarray(small, dtype=int), axis=1) > 0).tobytes().hex()
     )
+    out["visibility"] = samples
+    out["contrastRisk"] = classify(samples)
     out["review"] = sorted(set(cues))
     strip = Image.new("RGB", (368, 64), "#888888")
     x = 0
