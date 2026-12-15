@@ -179,6 +179,13 @@ def main():
             for step in CHECKS:
                 call(*step)
             if args.base_ref:
+                # New assets are fine. Replacing any existing PNG needs an
+                # explicit owner-reviewed change to the protection policy.
+                modified = run_git("diff", "--no-renames", "--diff-filter=MDT",
+                                   "--name-only", args.base_ref, "HEAD", "--", ":(icase)*.png")
+                if modified:
+                    raise ValueError("Existing PNG changed. Obtain owner approval before release: "
+                                     + modified.decode("utf-8", "replace")[:600])
                 flags = load(ROOT, FLAGS)["icons"]
                 check_regional_transition(
                     json.loads(run_git("show", f"{args.base_ref}:{FLAGS}"))["icons"],
