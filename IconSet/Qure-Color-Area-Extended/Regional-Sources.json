@@ -13193,7 +13193,7 @@
       }
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-cl.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Retina/flag-shape-cl.png",
       "name": "Chile · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -13211,46 +13211,31 @@
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/CL.png",
       "reference_color": "#ce1906",
-      "silhouette_pixels_32": 19,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 5.3%，各岛与内湖一起缩放，保留配色和安全留白。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-cl.png",
-      "foreground_top": "#ff412e",
-      "foreground_bottom": "#c91806",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-cl.png",
-      "optical_fit": {
-        "visible_bounds": [
-          122,
-          30,
-          166,
-          257
-        ],
-        "uniform_scale": 1.055
-      },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-cl.png",
-      "gradient_stops": [
-        "#fd4734",
-        "#d62d1c",
-        "#bc2819"
-      ],
       "gradient_style": "柔和渐变",
       "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-cl.png",
-      "small_icon_optical_fit": {
-        "visible_bounds": [
-          120,
-          23,
-          168,
-          264
-        ],
-        "uniform_scale": 1.0534
-      },
       "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/62b4e1ed93aa5c57aa9645eaa7e42a686f0b6432/IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-cl.png",
       "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
       "qure_unified_stops": [
         "#f25948",
         "#d43c2b",
         "#bd2b1b"
-      ]
+      ],
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-cl.png",
+        "rendered_area_px": [
+          117,
+          12,
+          171,
+          276
+        ]
+      },
+      "vector_master": "docs/artwork/retina/flag-shape-cl.svg"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-cx.png",
@@ -16492,7 +16477,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-id.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Retina/flag-shape-id.png",
       "name": "Indonesia · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16511,28 +16496,11 @@
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/ID.png",
       "reference_color": "#f22e37",
-      "silhouette_pixels_32": 41,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-id.png",
-      "foreground_top": "#fc434b",
-      "foreground_bottom": "#c3252c",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-id.png",
-      "optical_fit": {
-        "visible_bounds": [
-          26,
-          101,
-          265,
-          188
-        ],
-        "uniform_scale": 1.055
-      },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-id.png",
-      "gradient_stops": [
-        "#ff434a",
-        "#d23238",
-        "#b82c31"
-      ],
       "gradient_style": "柔和渐变",
       "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-id.png",
       "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
@@ -16540,7 +16508,18 @@
         "#f7686d",
         "#d9474c",
         "#c23338"
-      ]
+      ],
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-id.png",
+        "rendered_area_px": [
+          12,
+          95,
+          276,
+          193
+        ]
+      },
+      "vector_master": "docs/artwork/retina/flag-shape-id.svg"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-ir.png",
@@ -16906,7 +16885,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-jp.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Retina/flag-shape-jp.png",
       "name": "Japan · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -16926,28 +16905,11 @@
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/JP.png",
       "reference_color": "#e01f1f",
-      "silhouette_pixels_32": 27,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-jp.png",
-      "foreground_top": "#fd4343",
-      "foreground_bottom": "#c71b1b",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-jp.png",
-      "optical_fit": {
-        "visible_bounds": [
-          34,
-          37,
-          240,
-          264
-        ],
-        "uniform_scale": 1.055
-      },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-jp.png",
-      "gradient_stops": [
-        "#fe4444",
-        "#d52e2e",
-        "#bb2929"
-      ],
       "gradient_style": "柔和渐变",
       "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-jp.png",
       "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
@@ -16955,7 +16917,18 @@
         "#fc4341",
         "#e02725",
         "#ca1614"
-      ]
+      ],
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-jp.png",
+        "rendered_area_px": [
+          25,
+          12,
+          263,
+          276
+        ]
+      },
+      "vector_master": "docs/artwork/retina/flag-shape-jp.svg"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-je.png",
@@ -19153,7 +19126,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-nz.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Retina/flag-shape-nz.png",
       "name": "New Zealand · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -19172,28 +19145,11 @@
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NZ.png",
       "reference_color": "#1f46b0",
-      "silhouette_pixels_32": 25,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-nz.png",
-      "foreground_top": "#5883fa",
-      "foreground_bottom": "#2859e1",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-nz.png",
-      "optical_fit": {
-        "visible_bounds": [
-          72,
-          36,
-          227,
-          264
-        ],
-        "uniform_scale": 1.055
-      },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-nz.png",
-      "gradient_stops": [
-        "#5481f9",
-        "#3c64d0",
-        "#375cbf"
-      ],
       "gradient_style": "柔和渐变",
       "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-nz.png",
       "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
@@ -19201,7 +19157,18 @@
         "#5c84d6",
         "#3d5fb8",
         "#2b419e"
-      ]
+      ],
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-nz.png",
+        "rendered_area_px": [
+          54,
+          13,
+          234,
+          276
+        ]
+      },
+      "vector_master": "docs/artwork/retina/flag-shape-nz.svg"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-ni.png",
@@ -19652,7 +19619,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-no.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Retina/flag-shape-no.png",
       "name": "Norway · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -19670,28 +19637,11 @@
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/NO.png",
       "reference_color": "#d71721",
-      "silhouette_pixels_32": 23,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-no.png",
-      "foreground_top": "#fe414b",
-      "foreground_bottom": "#c9151f",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-no.png",
-      "optical_fit": {
-        "visible_bounds": [
-          76,
-          23,
-          210,
-          251
-        ],
-        "uniform_scale": 1.055
-      },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-no.png",
-      "gradient_stops": [
-        "#fd4450",
-        "#db202b",
-        "#c11c26"
-      ],
       "gradient_style": "柔和渐变",
       "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-no.png",
       "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
@@ -19699,7 +19649,18 @@
         "#f75b5f",
         "#d93b3f",
         "#c2292d"
-      ]
+      ],
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-no.png",
+        "rendered_area_px": [
+          66,
+          12,
+          222,
+          275
+        ]
+      },
+      "vector_master": "docs/artwork/retina/flag-shape-no.svg"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-om.png",
@@ -20050,7 +20011,7 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-ph.png",
+      "path": "IconSet/Qure-Color-Area-Extended/Regional/Retina/flag-shape-ph.png",
       "name": "Philippines · 地图.png",
       "catalog_section": "地图轮廓",
       "style": "regional-map-matched",
@@ -20070,46 +20031,31 @@
       ],
       "color_source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/PH.png",
       "reference_color": "#2077c0",
-      "silhouette_pixels_32": 34,
       "island_inset": false,
-      "treatment": "按地理数据绘制轮廓，保留方位并等比放入圆角底板；底色取本库同地区旗帜主色。小图标保留主要陆块，省略部分微小或偏远岛礁。；地图本体按旗帜主色着色；无底板，保留投影轮廓，按可见面积和重心等比适配。；透明地图在原视觉适配基础上等比放大 5.5%；保持安全留白，不加底板，不改变色调或轮廓比例。；柔和渐变。按轮廓面积、细长程度和岛屿分布选用不同渐变；保持现有旗帜代表色、透明轮廓、比例和大小。；透明轮廓按小尺寸显示等比放大 3.6%，各岛与内湖一起缩放，保留配色和安全留白。；与同地区缩写共用色系和明暗方向，细长或碎岛降低暗部反差；原地图透明轮廓逐像素保留。",
+      "treatment": "按固定 Natural Earth 数据重建等积投影，保留原有岛屿筛选规则，拓扑简化后以同色细线补强岸线，沿用三段渐变。",
       "previous_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/10edf25471e205a9ba6e975cbdf0e02ef8772d24/IconSet/Qure-Color-Area-Extended/Regional/shape-ph.png",
-      "foreground_top": "#268ee4",
-      "foreground_bottom": "#1c68a9",
       "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b19be21e55fc0e434ed44d78b18f4db4586ef08/IconSet/Qure-Color-Area-Extended/Regional/Silhouette/shape-ph.png",
-      "optical_fit": {
-        "visible_bounds": [
-          72,
-          27,
-          207,
-          254
-        ],
-        "uniform_scale": 1.055
-      },
       "previous_gradient_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/shape-ph.png",
-      "gradient_stops": [
-        "#258be1",
-        "#1d6eb1",
-        "#1b65a4"
-      ],
       "gradient_style": "柔和渐变",
       "previous_optical_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4aa7b1d76b8e065fe53216ff98060226f12fba58/IconSet/Qure-Color-Area-Extended/Regional/QureStyle/shape-ph.png",
-      "small_icon_optical_fit": {
-        "visible_bounds": [
-          71,
-          23,
-          213,
-          260
-        ],
-        "uniform_scale": 1.03586
-      },
       "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/62b4e1ed93aa5c57aa9645eaa7e42a686f0b6432/IconSet/Qure-Color-Area-Extended/Regional/SmallFit/shape-ph.png",
       "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
       "qure_unified_stops": [
         "#539cd8",
         "#3577ba",
         "#24589f"
-      ]
+      ],
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c612291049574a116cdd442bf869d5c14729ab17/IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-ph.png",
+        "rendered_area_px": [
+          65,
+          12,
+          223,
+          276
+        ]
+      },
+      "vector_master": "docs/artwork/retina/flag-shape-ph.svg"
     },
     {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Maps/shape-pn.png",

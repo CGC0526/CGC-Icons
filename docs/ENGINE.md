@@ -51,7 +51,7 @@ scripts/cgc/protected.json 锁定现用目录身份与 64 个稳定身份的固�
 
 ## 独立尺寸校样与重复候选
 
-打开任一图标的「多尺寸校样」，可在浅深背景下检查 16、24、32、48、64 个 CSS 像素的显示。实际设备像素数取决于屏幕倍率。复核时优先检查 24 与 32 px，再看两端尺寸。
+打开任一图标的「多尺寸校样」，可在四种背景下检查 16、20、24、28、32、40、48、64 个 CSS 像素的显示。实际设备像素数取决于屏幕倍率。复核时优先检查 24 与 32 px，再看两端尺寸。
 
 完整构建中，proof 继续使用原校样路径，便于跨版本对比。linear 提供线性光模拟。按 sRGB 解释输入，将 RGB 线性化后乘以 Alpha，从源图分别对五档尺寸做 Lanczos 采样，限制透明边缘溢出，叠加背景再编码。此模拟不替换原始图标，也不声称复现某个客户端的内部算法。
 
@@ -80,3 +80,12 @@ OPENBLAS_NUM_THREADS=1 python scripts/build_discovery.py ../cgc-release /tmp/m.t
 ## 图册部署和缩略图
 
 构建完整资源表和视觉索引后，运行 `python scripts/build_site.py ../cgc-release ../cgc-dist`。输出目录需为仓库外的新目录。脚本核对资源表中的每个固定地址和原图摘要，再生成透明通道完整的 128 px WebP 预览。将输出目录用作图册站点的 dist。预览路径含完整提交号和素材路径，后续主分支换图时，本站未提供的新预览会请求该条原 PNG。校样、原尺寸视图、订阅及复制链接继续使用固定 PNG。每次部署重新构建预览，GitHub 仓库无需提交缩略图。
+
+## 小尺寸显示与矢量母版
+
+图册的单图校样提供 16、20、24、28、32、40、48、64 CSS px，使用白、浅灰、深灰、黑四种背景。离线运行 `python scripts/check_retina.py ../cgc-release /tmp/retina.json` 可模拟同样八档逻辑尺寸在 2× 和 3× 的显示。每个数组按黑、深灰、浅灰、白排列，记录任一 sRGB 通道与背景相差至少 48 的像素占比。相同物理尺寸共享测量结果。该指标包含底板，细线和负空间须对照校样。客户端实际缩放还取决于设备和软件。
+
+在 Node 环境安装 Playwright 和 Chromium 后，用 `node scripts/render_vectors.cjs ../staging` 把 docs/artwork/retina 的母版导出至新目录。可用 CGC_BROWSER 指定 Chromium。渲染仅用于受信的本地矢量稿。发布前逐图核验，沿用固定链接的发布流程。
+
+- 应用字标来自 Sources.json 中相应的固定资源。cal-black、grab、n8n、docs_public_favicon 分别对应 Cal.com、Grab、n8n、InvokeAI。图形沿用源文件配色，Uber 反白，使用库内连续圆角轮廓。
+- 地图采用 [Natural Earth 固定版](https://github.com/nvkelso/natural-earth-vector/tree/f1890d9f152c896d250a77557a5751a93d494776/geojson)。安装 shapely==2.1.2 后从仓库根目录运行 `python scripts/map_vectors.py /path/to/ne_10m_admin_0_countries.geojson`。保留原投影及远岛筛选规则，按 288 px 画布简化单个多边形，容差 0.48 px，以同色描边增强小图显示。该轮廓用于图标识别。

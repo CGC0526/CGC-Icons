@@ -31141,60 +31141,27 @@
       "region": "海外",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/midjourney.svg",
-      "method": "redrawn;existing-optical-refinement",
-      "treatment": "细线在 24 px 较弱；轻托原色边缘的抗锯齿，保留线条走向与原有孔隙，不加描边和底板。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Midjourney-LibraryFit.png",
+      "method": "vector-optical",
+      "treatment": "按帆船矢量轮廓等比导出黑线白底版，保留帆索与波浪间隙。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/926d2be337b60219e1951092d875a75e8b7f0c0a/IconSet/Qure-Color-Apps/Retina/app-midjourney.png",
       "size": 512,
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.875,
-        "new_visible_span": 0.9492
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "last-verified-held",
-        "evidence": "https://www.midjourney.com/",
-        "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
-      },
-      "supplemental_review": {
-        "status": "pass",
-        "page": "https://www.midjourney.com/",
-        "image_url": "https://www.midjourney.com/public/apple-touch-icon.png",
-        "note": "官方帆船同形；轮廓复核通过，库内蓝灰配色为适配。",
-        "source_type": "发布者官网图档",
-        "date": "2026-12-08"
-      },
       "catalog_section": "AI",
-      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
-      "source_sha256": "d9dab9ace3a9889e696080745f1cd012ce82330101e6d91e1a8683a01f274087",
-      "source_version": "既有固定版 994b0b37 · 2026-12-14 光学精修",
+      "source_asset": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/midjourney.svg",
+      "source_sha256": "e09640ccbf6f643b4624e540f198cd704a6bf3d75dc43b0938628caf4e98c30b",
+      "source_version": "5034719d101444e1e5931831bdc1a858c9111f8a",
+      "icon_id": "app-midjourney",
+      "source_type": "第三方图标库",
       "layout_review": {
-        "date": "2026-12-14",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Midjourney.png",
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Midjourney-LibraryFit.png",
         "rendered_area_px": [
-          11,
-          51,
-          502,
-          460
-        ],
-        "previous_rendered_area_px": [
-          12,
-          52,
-          500,
-          458
-        ],
-        "sizes_px": [
           24,
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#FFFFFF",
-          "#1C1C1E"
+          24,
+          488,
+          488
         ]
       },
-      "icon_id": "app-midjourney"
+      "vector_master": "docs/artwork/retina/app-midjourney.svg"
     },
     {
       "app": "Wenxin",
@@ -52785,9 +52752,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/hulu.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Hulu.png",
+      "method": "vector-optical",
+      "treatment": "沿用字标 SVG 的绿色，深墨绿底提升小字号下的明暗对比。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/926d2be337b60219e1951092d875a75e8b7f0c0a/IconSet/Qure-Color-Apps/Retina/app-hulu.png",
       "size": 512,
       "store_reference": {
         "name": "Hulu: Stream TV shows & movies",
@@ -52799,21 +52766,23 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/77/99/a87799ae-08bd-7e07-5fa8-9d85ee57a436/HuluAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
       },
-      "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同款 Qure Hulu.png",
-        "old_visible_span": 0.8828,
-        "new_visible_span": 0.9766
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/us/app/hulu-stream-tv-shows-movies/id376510438?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
       "catalog_section": "影视与直播",
-      "icon_id": "app-hulu"
+      "icon_id": "app-hulu",
+      "source_type": "第三方图标库",
+      "source_version": "a3b1928ca23eb004d33577c7473474aeb0d58bef",
+      "source_asset": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/hulu.svg",
+      "source_sha256": "b1edb8d6ffa25fa030d9dbba46f0f686e6873d3d35b5f4cddc73dc913823b7e1",
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Hulu.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ]
+      },
+      "vector_master": "docs/artwork/retina/app-hulu.svg"
     },
     {
       "app": "Hulu",
@@ -68804,11 +68773,11 @@
       "region": "海外",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/uber.svg",
-      "method": "redrawn",
+      "method": "vector-optical",
       "brand_source": "https://assets.uber.com/d/k4nuxdZ8MC7E/logos/collection/151",
       "brand_guidelines": "https://assets.uber.com/d/k4nuxdZ8MC7E/user-guide#/user-guide/terms-of-use",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Uber.png",
+      "treatment": "按固定矢量字形等比导出黑底白字版。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/926d2be337b60219e1951092d875a75e8b7f0c0a/IconSet/Qure-Color-Apps/Retina/app-uber.png",
       "size": 512,
       "store_reference": {
         "name": "Uber - Rides, Eats, Hotels",
@@ -68820,21 +68789,23 @@
         "store": "us",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/51/38/8351389b-b96b-626f-38c7-1ae11a7d7f99/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
       },
-      "original_review": "已记录对应 App Store 原图；保留现款，待细节复核确认",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.8828,
-        "new_visible_span": 0.9746
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
       "catalog_section": "交通与地图",
-      "icon_id": "app-uber"
+      "icon_id": "app-uber",
+      "source_type": "第三方图标库",
+      "source_version": "729dbe463529b4a7c692443dc9df7de3360736c3",
+      "source_asset": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/uber.svg",
+      "source_sha256": "8e580232236d43c715637618ce31621f2afc802a22af9b12706dc153c6a52002",
+      "layout_review": {
+        "date": "2026-12-15",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Uber.png",
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ]
+      },
+      "vector_master": "docs/artwork/retina/app-uber.svg"
     },
     {
       "app": "Grab",

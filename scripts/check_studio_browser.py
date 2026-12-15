@@ -42,11 +42,11 @@ with sync_playwright() as p:
         preview = page.locator(".scale-proof").first
         preview.locator("summary").click()
         page.wait_for_function(
-            "document.querySelectorAll('.scale-proof img').length===10"
+            "document.querySelectorAll('.scale-proof img').length===32"
         )
         assert preview.locator("img").evaluate_all(
             "images => images.map(i => i.width)"
-        ) == [16, 16, 24, 24, 32, 32, 48, 48, 64, 64]
+        ) == [n for n in (16, 20, 24, 28, 32, 40, 48, 64) for _ in range(4)]
         assert page.evaluate(
             "document.querySelector('dialog').scrollWidth<=document.querySelector('dialog').clientWidth+1"
         )
