@@ -158,17 +158,35 @@ def create():
         if not p.startswith(FLAG_DIR + "/Flags/") or code in from_flags:
             raise ValueError(f"Noncanonical or duplicate flag path: {p}")
         from_flags[code] = x
-    if set(mit) & set(qure) or set(mit) | set(qure) != set(from_flags):
+    originals = {PurePosixPath(p).stem for p in regional if "/QureOriginal/" in p}
+    qure_catalog = cov.get("flag_catalog_mode") == "qure-original-or-style"
+    if qure_catalog and set(from_flags) & originals:
+        raise ValueError("Only the upstream Qure original may be active for its region")
+    covered = set(from_flags) | (originals if qure_catalog else set())
+    if set(mit) & set(qure) or set(mit) | set(qure) != covered:
         raise ValueError("Flag evidence must cover every catalog entry exactly once")
     if not (ROOT / f"{FLAG_DIR}/LICENSE-flag-icons").read_text(encoding="utf-8").strip():
         raise ValueError("Upstream MIT notice is missing")
     official = cov.get("official_references", {})
-    if not isinstance(official,dict) or set(official) - set(from_flags):
-        raise ValueError("Official flag references do not match the active flag codes")
+    if not isinstance(official,dict) or set(official) - covered:
+        raise ValueError("Official flag references do not match local region codes")
+    styled = cov.get("qure_style_references", {})
+    if not isinstance(styled,dict) or set(styled) - set(from_flags):
+        raise ValueError("Qure style references do not match the active flag codes")
+    for code, record in official.items():
+        if code not in from_flags or image_path(from_flags[code]["url"]) != record.get("image"):
+            if not qure_catalog or not record.get("source") or not record.get("image", "").startswith(FLAG_DIR + "/Flags/Official/"):
+                raise ValueError(f"Invalid flag source archive: {code}")
+            a = provenance(record, treatment="兼容存档，非现用入口；" + record["treatment"] + "；" + record["color_basis"])
+            archive.append(public_row(PurePosixPath(record["image"]).name, record["image"], a))
     flag_sources = []
     for code,x in from_flags.items():
-        if code in official:
-            r=official[code]
+        p = image_path(x["url"])
+        is_style = p.startswith(FLAG_DIR + "/Flags/QureStyle/")
+        if is_style != (code in styled) or (is_style and x.get("style") != "qure-style-flag"):
+            raise ValueError(f"Invalid Qure-style artwork or provenance: {code}")
+        if code in styled or code in official and p == official[code].get("image"):
+            r=styled.get(code, official.get(code))
             if r.get("image") != image_path(x["url"]) or not r.get("source") or not r.get("color_basis"):
                 raise ValueError(f"Missing official flag reference or mismatched version: {code}")
             a=provenance(r,treatment=r["treatment"]+"；"+r["color_basis"])
@@ -190,7 +208,7 @@ def create():
         records=read(f"{FLAG_DIR}/Regional-Sources.json")["icons"]
         by_path={x["path"]:x for x in records}
         codes=[x["code"] for x in records if x.get("code")]
-        if len(by_path)!=len(records) or set(by_path)!=set(regional) or len(codes)!=len(from_flags) or set(codes)!=set(from_flags):
+        if len(by_path)!=len(records) or set(by_path)!=set(regional) or len(codes)!=len(covered) or set(codes)!=covered:
             raise ValueError("Regional artwork source metadata or flag abbreviation coverage differs")
         for p,x in regional.items():
             row=by_path[p]

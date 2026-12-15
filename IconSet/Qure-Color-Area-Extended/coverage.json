@@ -1714,5 +1714,128 @@
       "artwork_credit": "特立尼达和多巴哥政府",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/TT.png"
     }
+  },
+  "flag_catalog_mode": "qure-original-or-style",
+  "qure_style_references": {
+    "CZ": {
+      "source": "https://mzv.gov.cz/public/8a/34/d9/13912_14945_vlajka_original.ai",
+      "color_basis": "底稿证据：外交部原制图文件转 sRGB，平涂中心 #FFFFFF / #BF2E37 / #054EA2；非法律唯一色值",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "捷克外交部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CZ.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/CZ.png"
+    },
+    "EE": {
+      "source": "https://riigikantselei.ee/sites/default/files/2022-04/Eesti%20lipp_06.04.2022.svg",
+      "color_basis": "底稿证据：爱沙尼亚总理府数字图 #0072CE / #000000 / #FFFFFF，与布旗标准分开",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/EE.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/EE.png"
+    },
+    "LA": {
+      "source": "https://asean.org/wp-content/uploads/2020/10/flagspec_Lao-PDR-Flag-Specs.pdf",
+      "color_basis": "底稿证据：东盟礼宾示意图取色红 #CE1127、深蓝 #002768、白 #FFFFFF，示意取样而非老挝法定数字",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LA.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/LA.png"
+    },
+    "LT": {
+      "source": "https://lrv.lt/uploads/main/documents/files/Naudinga_informacija/Valstybes_ir_vyriausybes_simboliai/LR_veliava_ir_herbas.pdf",
+      "color_basis": "底稿证据：立陶宛政府总理府数字规范 #FDB913 / #006A44 / #C1272D",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/LT.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/LT.png"
+    },
+    "MT": {
+      "source": "https://www.gov.mt/en/About%20Malta/Documents/Maltese%20Islands/National%20Flag%20Graphical%20Specifications.pdf",
+      "color_basis": "底稿证据：马耳他总理办公室规范第2页官方旗图；数字样图白 #FFFFFF、红约 #CC0202，非法定唯一 RGB",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "马耳他总理办公室",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MT.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/MT.png"
+    },
+    "MA": {
+      "source": "https://maroc.ma/sites/default/files/2024-11/Drapeau%20du%20Maroc.svg",
+      "color_basis": "底稿证据：摩洛哥国家门户旗图 SVG 的红 #C1272D、绿 #006233；取自其数字发行图。",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "摩洛哥国家门户",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/MA.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/MA.png"
+    },
+    "OM": {
+      "source": "https://www.fm.gov.om/wp-content/uploads/Flag_of_OmanMin-of-Info.jpg",
+      "color_basis": "底稿证据：阿曼外交部供下载原件的平涂参考 #DB171B / #028002 / #FFFFFF；非唯一法定 RGB",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "阿曼外交部",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/OM.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/OM.png"
+    },
+    "PA": {
+      "source": "https://www.mingob.gob.pa/conasina/wp-content/uploads/sites/24/2020/12/ANEXO_MANUAL_SIMBOLOS.pdf",
+      "color_basis": "底稿证据：巴拿马政府国家象征手册第22页横挂原图，主体白 #FFFFFF、红约 #DA121A、蓝约 #072357；为打印样图转数字参考",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "巴拿马国家象征委员会",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PA.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/PA.png"
+    },
+    "PT": {
+      "source": "https://www.presidencia.pt/media/povd31yj/bandeiranacional.svg",
+      "color_basis": "底稿证据：葡萄牙总统府 SVG 色板，旗面 #006035 / #ED1C24；数字原件而非唯一法定 RGB",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "葡萄牙共和国总统府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/PT.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/PT.png"
+    },
+    "SK": {
+      "source": "https://www.vlada.gov.sk/site/assets/files/4166/vlajka.pdf",
+      "color_basis": "底稿证据：斯洛伐克政府机关 PDF 矢量转 RGB，白 #FFFFFF、蓝 #074DA1、红 #ED1C24；非唯一法定数字色",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "斯洛伐克共和国政府办公室",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SK.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/SK.png"
+    },
+    "SI": {
+      "source": "https://www.gov.si/assets/vladne-sluzbe/PROTOKOL/Dokumenti/angleski-dokumenti/The-flag.png",
+      "color_basis": "底稿证据：斯洛文尼亚礼宾原件平涂色 #FFFFFF / #0000FF / #FF0000；非唯一法定 RGB",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "斯洛文尼亚政府礼宾处",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/SI.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/SI.png"
+    },
+    "CH": {
+      "source": "https://www.vtg.admin.ch/dam/de/sd-web/gCN93U9irCnR/250101%20Der%20Umgang%20mit%20Fahnen%2C%20Standarten%20und%20Fanions%20%28Fahnenreglement%29%2C%2051.340_d.pdf",
+      "color_basis": "底稿证据：瑞士官方用旗规程附录4，数字红 #FF0000 与白色",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/CH.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/CH.png"
+    },
+    "TT": {
+      "source": "https://natt.gov.tt/sites/default/files/pdfs/National%20Identity%20Guidelines_FINALReduced%20Size.pdf",
+      "color_basis": "底稿证据：政府国家形象规范第46页旗图原照片式数字插图，红约 #C12326、黑近 #030405、白 #FFFFFF，非唯一法定 RGB",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "特立尼达和多巴哥政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TT.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/TT.png"
+    },
+    "UA": {
+      "source": "https://uinp.gov.ua/informaciyni-materialy/rekomendaciyi-ukrayinskogo-instytutu-nacionalnoyi-pamyati-shchodo-vykorystannya-derzhavnogo-prapora-ukrayiny",
+      "color_basis": "底稿证据：乌克兰国家记忆研究所数字使用指南 #005BBB / #FFD500",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UA.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/UA.png"
+    },
+    "UZ": {
+      "source": "https://gov.uz/img/flag.jpg",
+      "color_basis": "底稿证据：乌兹别克斯坦政府图样取色，主要场色 #0099B5 / #FFFFFF / #1FB53A；JPEG 样色，非唯一法定 RGB",
+      "treatment": "以已核实旗帜为底，仅增加克制的 Q 风格上亮下深与顶部柔光。透明轮廓、比例、位置与徽记几何不变。成品并非官方原图或官方平涂色。",
+      "artwork_credit": "乌兹别克斯坦政府",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UZ.png",
+      "master_path": "IconSet/Qure-Color-Area-Extended/Flags/Official/UZ.png"
+    }
   }
 }
