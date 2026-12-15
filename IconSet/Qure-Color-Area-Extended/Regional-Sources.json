@@ -9825,44 +9825,6 @@
       ]
     },
     {
-      "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-um.png",
-      "name": "United States Minor Outlying Islands · UM.png",
-      "catalog_section": "地区缩写",
-      "style": "regional-code",
-      "aliases": [
-        "UM",
-        "United States Minor Outlying Islands"
-      ],
-      "code": "UM",
-      "display": "UM",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UM.png",
-      "reference_color": "#be0001",
-      "upper_plate_color": "#c62122",
-      "treatment": "本库重新排字绘制；圆角彩色底板取对应旗帜的主要有色调，浅色调适度压暗确保白字可读。；缩写底板对齐标准旗面的 282×202 可见边界，整图等比处理，保留字形、圆角风格与配色。；本次按对应旗面的单一代表色微调色相并提亮中间调、抬升暗部；保护白色字形及原透明边缘，尺寸不变。；统一为 Qure 式纵向渐变，字面作浅白到柔白过渡；保留旗帜色系、原字形位置和原底板轮廓。",
-      "previous_fit_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/14177af947ed2069cbba2d969577060a2ba22c88/IconSet/Qure-Color-Area-Extended/Regional/code-um.png",
-      "optical_fit": {
-        "visible_bounds": [
-          3,
-          43,
-          285,
-          245
-        ],
-        "uniform_scale": 1.0754
-      },
-      "previous_brightness_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1a6410d441cfcc4b22497acb9eb7e10844d0e971/IconSet/Qure-Color-Area-Extended/Regional/Aligned/code-um.png",
-      "palette_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UM.png",
-      "plate_sample_center": "#c22b27",
-      "final_plate_top": "#d02825",
-      "plate_reference_color": "#c81214",
-      "previous_unified_style_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/62b7653f6ceda91bf6776daaf26b35838d149d17/IconSet/Qure-Color-Area-Extended/Regional/Bright/code-um.png",
-      "qure_style_reference": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
-      "qure_unified_stops": [
-        "#e84747",
-        "#c62828",
-        "#9e0d0d"
-      ]
-    },
-    {
       "path": "IconSet/Qure-Color-Area-Extended/Regional/QureUnified/Codes/code-uy.png",
       "name": "Uruguay · UY.png",
       "catalog_section": "地区缩写",

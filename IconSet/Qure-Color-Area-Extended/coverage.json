@@ -1,6 +1,6 @@
 {
   "source_revision": "4612960fd030e9e37648ec0f0cd19a663e27831e",
-  "added_count": 247,
+  "added_count": 246,
   "flags": [
     {
       "code": "AD",
@@ -1377,12 +1377,6 @@
       "source": "flags/4x3/ug.svg"
     },
     {
-      "code": "UM",
-      "name": "United States Minor Outlying Islands",
-      "iso": true,
-      "source": "flags/4x3/um.svg"
-    },
-    {
       "code": "UY",
       "name": "Uruguay",
       "iso": true,
@@ -1486,9 +1480,9 @@
     }
   ],
   "original_qure_count": 23,
-  "total_flags": 270,
+  "total_flags": 269,
   "local_rendered_px": 288,
-  "local_flag_count": 270,
+  "local_flag_count": 269,
   "official_references": {
     "CN": {
       "source": "https://www.sac.gov.cn/jdbnhbz/bzgs/art/2021/art_f4bbe011c1e94650bc6e30c11aee541a.html",
@@ -4768,19 +4762,6 @@
       "pre_corner_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AE.png",
       "corner_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
       "pre_lighting_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/AE.png",
-      "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png"
-    },
-    "UM": {
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c0e955f5a824122886d58fd632e5e5416e0b4f0c/IconSet/Qure-Color-Area-Extended/Flags/UM.png",
-      "source_version": "仓库上一版固定 PNG",
-      "artwork_credit": "flag-icons，沿用原署名与许可文本",
-      "source_asset": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/um.svg",
-      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureLight/UM.png",
-      "treatment": "共享、历史或组织展示，沿用原身份；固定透明边界、图案及比例，仅做克制 Q 风格明暗修饰；保留原旗面尺寸、图案和配色；四角透明轮廓取自加拿大 Qure 原图，按四角对称校准，不再随旗面拉伸。；以加拿大 Qure 原图旗面取样，统一为上亮下深的柔和渐变，避免白区发灰；不改变旗帜图案、透明轮廓和尺寸。",
-      "color_basis": "未完全核实，不当作现行官方旗样；独立数字图样对照：https://flagcdn.com/um.svg",
-      "pre_corner_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/41784f33852b1d6018657b3b9fe07f9d09830a75/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/UM.png",
-      "corner_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png",
-      "pre_lighting_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fb4add5e8cdd63ae3de9243ad8ff8ae88d7eb3cd/IconSet/Qure-Color-Area-Extended/Flags/QureStyle/QureCorners/UM.png",
       "lighting_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f5bbb9dc2afffcb367d58d9798d9c76fcd9113de/IconSet/Qure-Color-Area-Extended/Regional/QureOriginal/CA.png"
     },
     "VE": {
