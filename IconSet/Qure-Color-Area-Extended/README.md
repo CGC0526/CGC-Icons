@@ -8,6 +8,9 @@
 - [Flags.json 原始地址](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Flags.json)
 - [逐图出处与处理方式](../../docs/rights/flags.csv) · [覆盖和图源清单](coverage.json)
 
+
+特别扁长的矩形旗帜（原可见高度不超过 174 px）在旗面之外加了低对比的中性展示衬底，外高以 Qure 标准 202 px 为参考。原旗面等比保留，衬底不是旗帜图样。Qure 原图、方旗、非矩形旗及旧 PNG 未改。
+
 现用目录中的旗形不会为填满图标而拉伸；非标准旗形保留本身剪影。既有扩展底图来自 [lipis / flag-icons](https://github.com/lipis/flag-icons/tree/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3)，相应文件保留 [MIT 许可](LICENSE-flag-icons)；具体使用的官方或其他核实图样另记在出处。旧预览与重绘清单供历史查询，不是当前发布版本。
 
 导入地址统一为仓库根目录的 `Flags.json`。子目录旧索引已停用。PNG 链接固定到当前已验证的素材提交，避免客户端复用旧文件；今后更新旗面时只需更新这一份索引。
