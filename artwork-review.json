@@ -11327,6 +11327,34 @@
       "source": "https://gov.uz/img/flag.jpg",
       "reviewed_on": "2026-12-15",
       "note": "乌兹别克斯坦政府图样取色，主要场色 #0099B5 / #FFFFFF / #1FB53A；JPEG 样色，非唯一法定 RGB。按政府原图等比输出、保留月牙、十二星和两条细红边。 不加渐变，保持透明圆角。"
+    },
+    "flag:Brazil.png": {
+      "fingerprint": "8480b28febb4d306817941cd641e96d41bec5bfa0934b2412864e190e7ebeda4",
+      "status": "source-only",
+      "source": "https://www.gov.br/ancine/pt-br/centrais-de-conteudo/publicacoes/manuais/OrientacoesparaInsercaodaBandeiraNacionalnosmateriaisdedivulgacaoem3marc.pdf/@@download/file",
+      "reviewed_on": "2026-12-15",
+      "note": "巴西国家电影机构旗帜使用指引第2页内嵌旗图取样，平场约 #019541 / #FFCA00 / #312682，非唯一法定 RGB。保留原图黄菱形、星群与格言带，按官方数字图等比输出。 不加渐变。"
+    },
+    "flag:Finland.png": {
+      "fingerprint": "91b6a711b5e3371cbd172d4aa23c90e3aee7c4feb0eecf27de71e560110275c1",
+      "status": "source-only",
+      "source": "https://toolbox.finland.fi/brand-identity-and-guidelines/flag/",
+      "reviewed_on": "2026-12-15",
+      "note": "芬兰公共传播官方数字双色旗 PNG 的白 #FFFFFF、蓝 #002EA2。与布旗法定 CIE 标准分开。。按旗面 18:11 及偏旗杆侧蓝十字精确重制，不加指引中可选外描边。 不加渐变。"
+    },
+    "flag:Morocco.png": {
+      "fingerprint": "52b2930c06fe74aa61c1b14cfeea0dea2a74065f97c694bc4923448d1820b380",
+      "status": "source-only",
+      "source": "https://maroc.ma/sites/default/files/2024-11/Drapeau%20du%20Maroc.svg",
+      "reviewed_on": "2026-12-15",
+      "note": "摩洛哥国家门户旗图 SVG 的红 #C1272D、绿 #006233；取自其数字发行图。。保留门户发布图的 20:13 与中央完整交织五芒星。 不加渐变。"
+    },
+    "flag:Turkey.png": {
+      "fingerprint": "ac1d77ff790f916bcfc9fc8ea11732b62d556052017e8079697718db9443ce1d",
+      "status": "source-only",
+      "source": "https://www.tccb.gov.tr/cumhurbaskanligi/resmi-simgeler/bayrak/",
+      "reviewed_on": "2026-12-15",
+      "note": "土耳其总统府数字示意图背景 #E30A17 与白 #FFFFFF，非唯一法定 RGB。按总统府附图圆弧、星径与月星间距重绘 3:2 旗面，不把织物旗杆套画到图标。 不加渐变。"
     }
   },
   "removals": {

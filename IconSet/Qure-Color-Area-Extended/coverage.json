@@ -1657,6 +1657,34 @@
       "treatment": "按政府原图等比输出、保留月牙、十二星和两条细红边。 不加渐变，保持透明圆角。",
       "artwork_credit": "乌兹别克斯坦政府",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/UZ.png"
+    },
+    "BR": {
+      "source": "https://www.gov.br/ancine/pt-br/centrais-de-conteudo/publicacoes/manuais/OrientacoesparaInsercaodaBandeiraNacionalnosmateriaisdedivulgacaoem3marc.pdf/@@download/file",
+      "color_basis": "巴西国家电影机构旗帜使用指引第2页内嵌旗图取样，平场约 #019541 / #FFCA00 / #312682，非唯一法定 RGB",
+      "treatment": "保留原图黄菱形、星群与格言带，按官方数字图等比输出。 不加渐变。",
+      "artwork_credit": "巴西国家电影机构",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/BR.png"
+    },
+    "FI": {
+      "source": "https://toolbox.finland.fi/brand-identity-and-guidelines/flag/",
+      "color_basis": "芬兰公共传播官方数字双色旗 PNG 的白 #FFFFFF、蓝 #002EA2。与布旗法定 CIE 标准分开。",
+      "treatment": "按旗面 18:11 及偏旗杆侧蓝十字精确重制，不加指引中可选外描边。 不加渐变。",
+      "artwork_credit": "芬兰外交部 Toolbox",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/FI.png"
+    },
+    "MA": {
+      "source": "https://maroc.ma/sites/default/files/2024-11/Drapeau%20du%20Maroc.svg",
+      "color_basis": "摩洛哥国家门户旗图 SVG 的红 #C1272D、绿 #006233；取自其数字发行图。",
+      "treatment": "保留门户发布图的 20:13 与中央完整交织五芒星。 不加渐变。",
+      "artwork_credit": "摩洛哥国家门户",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/MA.png"
+    },
+    "TR": {
+      "source": "https://www.tccb.gov.tr/cumhurbaskanligi/resmi-simgeler/bayrak/",
+      "color_basis": "土耳其总统府数字示意图背景 #E30A17 与白 #FFFFFF，非唯一法定 RGB",
+      "treatment": "按总统府附图圆弧、星径与月星间距重绘 3:2 旗面，不把织物旗杆套画到图标。 不加渐变。",
+      "artwork_credit": "",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/Official/TR.png"
     }
   }
 }
