@@ -17816,9 +17816,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/githubcopilot.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GithubCopilot.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "保留 Copilot 机器人轮廓、占位、位置和蓝灰配色；只改善暗底的蓝灰渐变对比。旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-github-copilot.png",
       "size": 512,
       "brand_family": "Microsoft",
       "brand_review": "沿用当前可辨识图案；未取得可用于覆盖的产品专用首方原稿，不当作已更新。",
@@ -17843,7 +17843,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "Microsoft",
-      "icon_id": "app-github-copilot"
+      "icon_id": "app-github-copilot",
+      "source_asset": "https://raw.githubusercontent.com/lobehub/lobe-icons/5034719d101444e1e5931831bdc1a858c9111f8a/packages/static-svg/icons/githubcopilot.svg",
+      "source_sha256": "bbc7fddc13448236e5edea8c399d2072dc40aa5da5bca07f7a2f412405c500a3",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GithubCopilot.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "MicrosoftTodo",
@@ -31702,9 +31718,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/ollama/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Ollama.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-ollama.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -31727,7 +31743,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "AI",
-      "icon_id": "app-ollama"
+      "icon_id": "app-ollama",
+      "source_asset": "https://thesvg.org/icons/ollama/default.svg",
+      "source_sha256": "7a357fec20e633c15f932388725331728df07f4985f8d0962d1fbd9378cf44e8",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Ollama.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "Dify",
@@ -31882,9 +31914,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/pika/mono.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Pika.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-pika.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -31907,7 +31939,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "AI",
-      "icon_id": "app-pika"
+      "icon_id": "app-pika",
+      "source_asset": "https://thesvg.org/icons/pika/mono.svg",
+      "source_sha256": "e6a3940cd66e1569f2e6ab0d5e44e6592ba364baf4eb00dc897d81371968fa04",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Pika.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "MistralAi",
@@ -32428,9 +32476,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/ideogram/mono.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Ideogram.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-ideogram.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -32453,7 +32501,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "AI",
-      "icon_id": "app-ideogram"
+      "icon_id": "app-ideogram",
+      "source_asset": "https://thesvg.org/icons/ideogram/mono.svg",
+      "source_sha256": "33eba6499facba3410f9b394c1ca84deccb3c25dbe96d6aec35d9c1ee50ac64e",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Ideogram.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "InvokeAi",
@@ -32723,9 +32787,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/phind/mono.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Phind.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-phind.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -32748,7 +32812,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "AI",
-      "icon_id": "app-phind"
+      "icon_id": "app-phind",
+      "source_asset": "https://thesvg.org/icons/phind/mono.svg",
+      "source_sha256": "3396f272f81d101a0e2f3857a932ea54702bf67475c4ce2232e9c88eba5501ab",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Phind.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "TongyiLingma",
@@ -38136,16 +38216,16 @@
       "group": "社交通讯",
       "region": "海外",
       "style": "primary",
-      "source": "https://thesvg.org/icons/jitsi/default.svg",
-      "method": "redrawn;existing-optical-refinement",
-      "treatment": "细线在 24 px 较弱；轻托原色边缘的抗锯齿，保留线条走向与原有孔隙，不加描边和底板。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Jitsi-LibraryFit.png",
+      "source": "https://raw.githubusercontent.com/jitsi/jitsi-meet/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/favicon.svg",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "用发布方独立山羊标志矢量母版重新输出，保持图案比例、内部留白和透明背景，平衡浅底与深底。旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-jitsi.png",
       "size": 512,
       "publisher_reference": {
-        "page": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg",
-        "url": "https://raw.githubusercontent.com/jitsi/jitsi-meet/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg"
+        "url": "https://raw.githubusercontent.com/jitsi/jitsi-meet/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/favicon.svg",
+        "page": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/favicon.svg"
       },
-      "original_review": "发布方源码是含 Jitsi 字样的水印；当前只留山羊图形。水印不替代独立图案。",
+      "original_review": "已核实发布方独立山羊徽记 SVG，同款轮廓，无水印字样。",
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
         "reference": "同轮廓 Qure 样本",
@@ -38153,37 +38233,25 @@
         "new_visible_span": 0.9473
       },
       "currency_review": {
-        "date": "2026-12-07",
-        "status": "last-verified-held",
-        "evidence": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg",
-        "note": "暂时没有能确认同一应用且可替换的现行官方图源；沿用经典／已确认的现有版本，不标为最新版。"
+        "date": "2026-12-16",
+        "status": "classic-current-brand-shape",
+        "evidence": "https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/favicon.svg",
+        "note": "固定提交中的独立徽记；不冒称最新版或系统启动图。"
       },
       "catalog_section": "邮箱与会议",
-      "source_asset": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
-      "source_sha256": "e087256fac534148d3eebc57f9647f08806ae73e1b6bcb7d83062a3c0f88cd55",
-      "source_version": "既有固定版 994b0b37 · 2026-12-14 光学精修",
+      "source_asset": "https://raw.githubusercontent.com/jitsi/jitsi-meet/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/favicon.svg",
+      "source_sha256": "13e3d67ae763585b36bc6dc6adaa6bdaa2702dcbff7be793a30be2c8caecfd6a",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
       "layout_review": {
-        "date": "2026-12-14",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Jitsi.png",
-        "rendered_area_px": [
-          90,
-          10,
-          421,
-          501
-        ],
-        "previous_rendered_area_px": [
-          91,
-          12,
-          419,
-          500
-        ],
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Jitsi-LibraryFit.png",
         "sizes_px": [
           24,
-          32,
-          104
+          40,
+          96
         ],
         "backgrounds": [
-          "#FFFFFF",
+          "#F8F8F8",
           "#1C1C1E"
         ]
       },
@@ -49948,9 +50016,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/lucid/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Lucid.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-lucid.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -49973,7 +50041,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "设计、摄影与创作",
-      "icon_id": "app-lucid"
+      "icon_id": "app-lucid",
+      "source_asset": "https://thesvg.org/icons/lucid/default.svg",
+      "source_sha256": "ef6eece10004d4940b5922899214bf5713dde23ee4b45183f21004c49b290fa0",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Lucid.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "Mural",
@@ -53875,9 +53959,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/cbs/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Cbs.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-cbs.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -53900,7 +53984,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "影视与直播",
-      "icon_id": "app-cbs"
+      "icon_id": "app-cbs",
+      "source_asset": "https://thesvg.org/icons/cbs/default.svg",
+      "source_sha256": "16a920f3d75f292bdb4b47057f321ace84f29d933354ffda13fb59e7f1e64049",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Cbs.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "My5",
@@ -57685,9 +57785,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qobuz.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Qobuz.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-qobuz.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -57710,7 +57810,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "音乐与音频",
-      "icon_id": "app-qobuz"
+      "icon_id": "app-qobuz",
+      "source_asset": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qobuz.svg",
+      "source_sha256": "84c1294cd8dcc31f7274c956782cc9cebd48c48e331d5f02b1349d79ae79c638",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Qobuz.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "KugouKSong",
@@ -63804,9 +63920,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/figshare/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Figshare.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-figshare.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -63829,7 +63945,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "阅读与学习",
-      "icon_id": "app-figshare"
+      "icon_id": "app-figshare",
+      "source_asset": "https://thesvg.org/icons/figshare/default.svg",
+      "source_sha256": "510783c54a52d5888aa863d8f8724318990740684e80fa912d95ddddce86fcf0",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Figshare.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "Kahoot",
@@ -68103,9 +68235,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://thesvg.org/icons/foursquare/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Foursquare.png",
+      "method": "same-mark-vector-optical-refinement",
+      "treatment": "从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b936d22311b508cde6d1eb91f823223ac45702b9/IconSet/Qure-Color-Apps/Optical/Contrast/app-foursquare.png",
       "size": 512,
       "size_review": {
         "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
@@ -68128,7 +68260,23 @@
         "date": "2026-12-08"
       },
       "catalog_section": "生活服务",
-      "icon_id": "app-foursquare"
+      "icon_id": "app-foursquare",
+      "source_asset": "https://thesvg.org/icons/foursquare/default.svg",
+      "source_sha256": "15a0ff9e0174d68d4ed598cf159599dbb08288dc53a5969f62f33b5dcc3d23e3",
+      "source_version": "固定矢量路径；按图库深浅底对比重新导出",
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Foursquare.png",
+        "sizes_px": [
+          24,
+          40,
+          96
+        ],
+        "backgrounds": [
+          "#F8F8F8",
+          "#1C1C1E"
+        ]
+      }
     },
     {
       "app": "Glassdoor",

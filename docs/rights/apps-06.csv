@@ -141,7 +141,7 @@ Goodreads,IconSet/Qure-Color-Apps/Continuous/app-goodreads.png,App Store,https:/
 猿辅导,IconSet/Qure-Color-Apps/Continuous/app-yuanfudao.png,App Store,https://apps.apple.com/cn/app/id974568444,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Bookpedia,IconSet/Qure-Color-Apps/Icons/Bookpedia-qure-Bookpedia.png,发行方素材,https://bruji.com/bookpedia/images/bookpediaLogo@2x.png,,以 Bruji 官方产品页书脊标替换与产品不符的闪电图；双底小图对照。,
 Bookpedia · Qure 蓝紫闪电,IconSet/Qure-Color-Apps/Icons/QureColor-Bookpedia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bookpedia.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
-figshare,IconSet/Qure-Color-Apps/Icons/Figshare.png,公开图源,https://thesvg.org/icons/figshare/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
+figshare,IconSet/Qure-Color-Apps/Optical/Contrast/app-figshare.png,公开图源,https://thesvg.org/icons/figshare/default.svg,固定矢量路径；按图库深浅底对比重新导出,从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。,
 Kahoot!,IconSet/Qure-Color-Apps/Icons/Kahoot.png,公开图源,https://thesvg.org/icons/kahoot/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 Libby,IconSet/Qure-Color-Apps/Continuous/app-libby.png,App Store,https://apps.apple.com/us/app/id1076402606,,基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Overleaf,IconSet/Qure-Color-Apps/Icons/Overleaf.png,公开图源,https://thesvg.org/icons/overleaf/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
