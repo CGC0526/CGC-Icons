@@ -4,6 +4,7 @@ from io import BytesIO
 import numpy as np
 from PIL import Image, ImageOps
 from .registry import digest
+from .optics import silhouette
 from .contrast import BACKGROUNDS, SIZES, visibility, classify
 
 
@@ -16,6 +17,7 @@ def inspect(raw):
         raise ValueError("Empty image")
     out = dict(
         size=im.size,
+        silhouette=silhouette(im),
         bounds=im.getbbox(),
         pixels=digest(str(im.size).encode() + im.tobytes()),
     )

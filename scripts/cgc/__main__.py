@@ -1,6 +1,10 @@
 """Build an immutable release in an external directory."""
 
 import argparse
+from io import BytesIO
+from PIL import Image
+from .display import simulate
+from .optics import pair_review
 from collections import defaultdict
 from itertools import combinations
 import json
@@ -35,6 +39,8 @@ def build(out, rows):
     objects.mkdir()
     previews = out / "proof"
     previews.mkdir()
+    linear = out / "linear"
+    linear.mkdir()
     measures = {}
     changed = []
     for uid, raw in blobs(rows):
@@ -43,6 +49,8 @@ def build(out, rows):
             (objects / (h + ".png")).write_bytes(raw)
             m, strip = inspect(raw)
             strip.save(previews / (h + ".png"))
+            with Image.open(BytesIO(raw)) as im:
+                simulate(im).save(linear / (h + ".png"))
             measures[h] = m
         rows[uid].update(sha256=h, bytes=len(raw), **measures[h])
         if "path" not in rows[uid]:
@@ -62,6 +70,7 @@ def build(out, rows):
         sameFiles=groups(rows, "sha256"),
         samePixels=groups(rows, "pixels"),
         similar=near,
+        pairReview=pair_review(rows, near, previews),
         workingTreeDiffers=changed,
         review=[uid for uid, r in rows.items() if r["review"] and "path" not in r],
     )
