@@ -2655,6 +2655,41 @@
       "treatment": "参照公开政府资料所示通行国家旗，保留红白黑三条等高横带，不额外添加地区图案，也不混用历史旗。 旗制对照：https://travel.state.gov/content/dam/NEWIPCAAssets/pdfs/AnnualReports/2016%20Annual%20Report.pdf#page=87。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
       "artwork_credit": "Flagpedia / Wikimedia Commons；政府或法定资料校核",
       "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/YE.png"
+    },
+    "AX": {
+      "source": "https://flagcdn.com/ax.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 df64c5be1cc6592dc1aa6bd6891a8950f021311a86503ecc56143968c3ed4932",
+      "treatment": "按当地旗法17:26和地区政府图形手册校对红十字、黄色饰边和蓝底，引用数字近似参考 #0064AD/#FFD300/#DA0E15。另见 https://www.regeringen.ax/sites/default/files/law/code/a_1-26.pdf 。 旗制对照：https://www.regeringen.ax/sites/default/files/attachments/page/grafisk_manual_13_oktober_-22.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或法定资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AX.png"
+    },
+    "AO": {
+      "source": "https://flagcdn.com/ao.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 0f10545c2991c7ad5332dff881c0e176de0a021260e722af7cfdd996ce9b497e",
+      "treatment": "按宪法附录第一项核对红上黑下、金黄色半齿轮、长刀及五芒星。保持完整常用高宽2:3。 旗制对照：https://tribunalsupremo.ao/wp-content/uploads/2018/05/constituicao-da-republica-de-angola.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或法定资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/AO.png"
+    },
+    "ER": {
+      "source": "https://flagcdn.com/er.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 69f92c176c843d7c899eaa7beaa1f75a0499d49fbb24e2053ed98be77e176498",
+      "treatment": "参照第4条颜色与通行旗例，保留绿、红、蓝三角、旗杆红三角内的金橄榄枝环及中央枝，采用常用1:2。 旗制对照：https://peacemaker.un.org/sites/default/files/document/files/2022/07/ertheconstitutionoferitreaenglish1997.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或法定资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/ER.png"
+    },
+    "GY": {
+      "source": "https://flagcdn.com/gy.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 910830b8f1f35c778f37eb37d47eea0ea952d1bf04070f7eaeb697d0f8ead948",
+      "treatment": "按宪法第二附表选3:5陆用版，不混用1:2海用版；绿底、白边金箭头及黑边红三角保留。 旗制对照：https://mlgrd.gov.gy/wp-content/uploads/2014/05/cap101.pdf。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或法定资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/GY.png"
+    },
+    "TG": {
+      "source": "https://flagcdn.com/tg.svg",
+      "color_basis": "取全幅数字母稿参考色；不声称为官方唯一 RGB。母稿 SHA-256 8d50a4818de595d967b3cd0d6b0dc91ce0532b1679813af9eea27a560a7662c1",
+      "treatment": "按总统府现行图例核对绿黄共五道等宽横带、左上红色正方形和白五角星，完整幅宽采用数字母稿常见比例。 旗制对照：https://presidence.gouv.tg/symboles-de-la-republique/。 仅添加克制的 Q 风格纵向明暗，旗面特征不变；不是官方平涂色。",
+      "artwork_credit": "Flagpedia / Wikimedia Commons；官方或法定资料校核",
+      "image": "IconSet/Qure-Color-Area-Extended/Flags/QureStyle/TG.png"
     }
   }
 }
