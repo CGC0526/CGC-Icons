@@ -235,7 +235,9 @@ function regionRank(r,q){
  if(key===regionNorm(r.geo.title)||key===regionNorm(z?.en))return 85;
  if(source.some(n=>regionNorm(n)===key))return r.geo.key==='qure-la'?45:70;
  if(isShort){
-  return source.some(n=>typeof n==='string'&&n.split(/[^\p{L}\p{N}]+/u).some(w=>regionNorm(w)===key))?20:0;
+  if(key==='la'&&r.geo.key==='qure-la')return 45;
+  if(key==='la'&&r.geo.key==='latin-america')return 40;
+  return 0;
  }
  const terms=v.split(/\s+/).map(regionNorm).filter(Boolean);
  return terms.length&&terms.every(t=>source.some(n=>regionNorm(n).includes(t)))?30:0;
