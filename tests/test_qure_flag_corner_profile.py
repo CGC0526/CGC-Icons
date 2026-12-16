@@ -8,6 +8,7 @@ import unittest
 
 import numpy as np
 from PIL import Image
+from scripts.measure_qure_flag_style import PROFILE_PATH, measure, read_repository
 
 ROOT = Path(__file__).resolve().parents[1]
 PREFIX = "https://raw.githubusercontent.com/CGC0526/CGC-Icons/"
@@ -29,12 +30,10 @@ def bounds(a):
 class RegionalFlagCorners(unittest.TestCase):
     def test_expanded_rectangles_match_qure_corner_profile(self):
         rows = json.loads((ROOT / "Flags.json").read_text())["icons"]
-        ca = next(x for x in rows if x["name"] == "Canada · Qure 原图.png")
-        alpha = load_rgba(ca).getchannel("A")
-        a, b, c, d = bounds(np.asarray(alpha))
-        z = np.asarray(alpha.resize((282, 202), Image.Resampling.LANCZOS,
-                                    box=(a, b, c, d)), dtype=np.float32)
-        ref = (z + z[:, ::-1] + z[::-1, :] + z[::-1, ::-1]) / 4 >= 127.5
+        profile, alpha = measure(ROOT)
+        self.assertEqual(profile, json.loads(read_repository(PROFILE_PATH, ROOT)))
+        self.assertTrue(all(sample["chromatic_bands"] for sample in profile["samples"]))
+        ref = alpha >= 128
         for row in rows:
             if row.get("style") != "qure-style-flag" or row["name"] == "Nepal.png":
                 continue
