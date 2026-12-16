@@ -1,6 +1,4 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
-账号本子 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10868.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
-得力e+ · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10007.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
 大疆农服 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10069.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
 存储空间清理 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11387.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
 讯飞翻译 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10092.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
@@ -249,3 +247,5 @@ OpenVPN for Android,IconSet/Qure-Color-Apps/Continuous/app-open-vpn-for-android.
 OpenVPN for Android · 透明,IconSet/Qure-Color-Apps/Adaptive/apps/app-open-vpn-for-android-transparent.png,公开图源,https://play-lh.googleusercontent.com/4E1WPA2oIRHlUkkAijlncok7e25I5e8tiSqlbc0k__oU7O7R7Dug9n709glWD49oJCfkcem4aXIpaUHtVg1fgIQ=s512,既有透明版 1fc02900 · 2026-12-14 光学精修,等比扩大，保留 Android 双耳、锁孔及配色，与 OpenVPN Connect 保持区别。上一版固定链接与底板版保留；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。,
 AirVPN Eddie,IconSet/Qure-Color-Apps/Icons/AirVPNEddie.png,公开图源,https://raw.githubusercontent.com/AirVPN/Eddie/9db823767377c19d88728af114742018e28e6d1d/resources/icons/icon.png,固定提交 9db823767377,保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选。,
 AmneziaVPN,IconSet/Qure-Color-Apps/Icons/AmneziaVPN.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/97/b9/8f97b992-f0e0-0d6a-e920-80d861d55e2a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png,,旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。；上一版固定链接继续保留。,
+Check Point Capsule Connect,IconSet/Qure-Color-Apps/Continuous/app-check-point-capsule-connect.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/15/3c/69153cb8-dd96-1867-d8b8-84e1fd846204/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png,,保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+Check Point Capsule Connect · 透明,IconSet/Qure-Color-Apps/Icons/CheckPointCapsuleConnect-Transparent.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/15/3c/69153cb8-dd96-1867-d8b8-84e1fd846204/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png,,去底保留粉色主体与细节，在 512 px 画布内下移 51 px 使居中；未改颜色、比例或轮廓。,

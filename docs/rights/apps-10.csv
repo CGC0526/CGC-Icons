@@ -1,7 +1,4 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
-花雨旋律 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11863.png,第三方图标库,镜界图标,,镜界图标 icon_11863，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-藏宝阁 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11980.png,第三方图标库,镜界图标,,镜界图标 icon_11980，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-远方 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11860.png,第三方图标库,镜界图标,,镜界图标 icon_11860，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 逃脱者：困境突围 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11861.png,第三方图标库,镜界图标,,镜界图标 icon_11861，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 阿尔托的冒险 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11854.png,第三方图标库,镜界图标,,镜界图标 icon_11854，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 阿尔托的奥德赛 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11855.png,第三方图标库,镜界图标,,镜界图标 icon_11855，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
@@ -249,3 +246,6 @@ Goodreads,IconSet/Qure-Color-Apps/Continuous/app-goodreads.png,App Store,https:/
 Bookpedia,IconSet/Qure-Color-Apps/Icons/Bookpedia-qure-Bookpedia.png,发行方素材,https://bruji.com/bookpedia/images/bookpediaLogo@2x.png,,以 Bruji 官方产品页书脊标替换与产品不符的闪电图；双底小图对照。,
 Bookpedia · Qure 蓝紫闪电,IconSet/Qure-Color-Apps/Icons/QureColor-Bookpedia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Bookpedia.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 figshare,IconSet/Qure-Color-Apps/Optical/Contrast/app-figshare.png,公开图源,https://thesvg.org/icons/figshare/default.svg,固定矢量路径；按图库深浅底对比重新导出,从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。,
+Kahoot!,IconSet/Qure-Color-Apps/Icons/Kahoot.png,公开图源,https://thesvg.org/icons/kahoot/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
+Libby,IconSet/Qure-Color-Apps/Continuous/app-libby.png,App Store,https://apps.apple.com/us/app/id1076402606,,基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+Overleaf,IconSet/Qure-Color-Apps/Icons/Overleaf.png,公开图源,https://thesvg.org/icons/overleaf/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
