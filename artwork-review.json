@@ -2565,11 +2565,13 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:豆包 Doubao": {
-      "fingerprint": "9e9b8fe88ad47d411d74902e7b4c8c191bf9923be2d097a6b4b2e7b4c45f4044",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e93158d85c6aeff88cbf5124dec0c0582b43b475/IconSet/Qure-Color-Apps/Icons/Doubao.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "fingerprint": "81a41ee51f6d97b5f97b26b5037dfc915c2c7709c233af58d2966c669055d748",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/76/96/c87696c8-6d8c-c171-cdce-4b14a6ff4488/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/fa1c4df0c7ac6a0af1a672f040e4eb8209728727/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6459478672 / com.bot.doubao / 16.2.0。采用 16.2.0 常驻人物头像，保留原图五官细节、构图和颜色；仅等比适配既有连续圆角底板。"
     },
     "app:千问 Qwen": {
       "fingerprint": "61d5464a314b88b36ea820a1a647cc0ff738285072b9854b2ebb925378f04726",
@@ -2915,11 +2917,13 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Discord": {
-      "fingerprint": "de3fb09fd85a674b2b098a2d4bd77e89661670d42e6f1f567c3d0533e6d0977a",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Discord.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "fingerprint": "96c604e9085cf4a6194e36c9bf2f072dc4cf3d9b172cd0f05527ba1491b733ab",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/b5/81/4cb58180-f3b4-0fb8-7d4f-4b629872bdd5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/fa1c4df0c7ac6a0af1a672f040e4eb8209728727/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 985746746 / com.hammerandchisel.discord / 358.0。采用常驻 Blurple 底与白色 Clyde，去除旧版立体反光；保留原图构形、现用底板尺寸与独立原始配色变体。"
     },
     "app:知乎 Zhihu": {
       "fingerprint": "62699c54284dec653e6116862d284f613ba504751f1d1cf75c528d271c10db37",
@@ -3993,11 +3997,13 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Canva": {
-      "fingerprint": "df6f89c6ae3024ec9fab105798b178f6f1c2777e8869d673b126ec75a5d2d6a5",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Canva.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "fingerprint": "6c67c87ca4bb523d4d73dd06058a17c868091a895a62065a9e074155c12e4ff6",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/fa1c4df0c7ac6a0af1a672f040e4eb8209728727/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 897446215 / com.canva.canvaeditor / 4.240.0。采用常驻白字标及官方新渐变，未重绘字标，仅等比适配既有连续圆角底板。"
     },
     "app:CapCut · 渐变底": {
       "fingerprint": "830eeaa0ff165678d5dbecb170dd63d7d480ec73b3fdefcd234ab204ab0ee09e",
@@ -5568,11 +5574,13 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:拼多多 Pinduoduo": {
-      "fingerprint": "a9f8a441ba46d75a54f88b478f3911708962aeea32539d40fcaf9803a43b7e49",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/Pinduoduo.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "fingerprint": "fb7a38ae29e4514eb591eb5c594e698b41b9a7976e0d41f3d16e4dde9bf7a57b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/59/ef/8759ef70-c24c-7779-dc29-56e3768f8ebf/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/fa1c4df0c7ac6a0af1a672f040e4eb8209728727/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1044283059 / com.xunmeng.pinduoduo / 8.36.0。采用去掉双十二促销条后回归的红底白心常驻原图；保留正方形底板尺寸和连续圆角。"
     },
     "app:闲鱼 Xianyu": {
       "fingerprint": "1e61f17c99e32522c4c0e22f183ab248bceae6bc6e52299cffc17f0357e365ba",
@@ -5995,11 +6003,13 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Glassdoor": {
-      "fingerprint": "44a6cdb68fc547d0be1d60fde0b29b3ffd74a745a8f8e2e902f55b5c960eee7f",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Glassdoor.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "fingerprint": "d5eede8c521dbf094efc9224ffe08ba0ff73c5395f8959df102d3d6d0fa9fa4a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/62/cd/5262cd7a-a8d4-4a15-86cc-d2c220f7b62a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/fa1c4df0c7ac6a0af1a672f040e4eb8209728727/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 589698942 / com.glassdoor.glassdoor / 13.18.1。采用发布者常驻绿色底板与深色字标，经深浅底校验，保留旧透明适配，不改品牌主体构形。"
     },
     "app:Meetup": {
       "fingerprint": "47e9b3555ef62892181ce2834412473a7ac104a5fb453af7cceb2ccb006e511c",
