@@ -14,7 +14,7 @@ import sys
 from PIL import Image, ImageChops, ImageDraw, ImageStat
 
 from check_artwork_changes import APP, image_path
-from apple_photo_corner import PROFILE, STENCIL_PROFILE, CANONICAL_BOX, mask as continuous_mask, patches
+from apple_photo_corner import PROFILE, STENCIL_PROFILE, CANONICAL_BOX, LEGACY_CANONICAL_BOX, mask as continuous_mask, patches
 
 from stable_provenance import INDEX, from_git, icon_index, read
 
@@ -54,7 +54,7 @@ def verify_app_layout(rows, load_png):
             if profile == ROUND_PROFILE:
                 correct = image.size == (512, 512) and image.getchannel("A").tobytes() == expected
             else:
-                box = row.get("corner_box", list(CANONICAL_BOX))
+                box = row.get("corner_box", list(LEGACY_CANONICAL_BOX))
                 if (not isinstance(box, list) or len(box) != 4 or any(type(n) is not int for n in box)
                         or image.size[0] != image.size[1] or image.width != row.get("size")):
                     raise ValueError(f'{row["name"]}: invalid continuous corner canvas or plate bounds')
@@ -82,7 +82,7 @@ def verify_new_app_layout(rows, previous):
             continue
         if (layout not in (PROFILE, STENCIL_PROFILE) or row.get("size") != 512
                 or row.get("corner_box", list(CANONICAL_BOX)) != list(CANONICAL_BOX)):
-            raise ValueError(f'{row["name"]}: new square tiles require the canonical 464px continuous outline')
+            raise ValueError(f'{row["name"]}: new square tiles require the canonical 480px continuous outline')
 
 
 def decode(data):
