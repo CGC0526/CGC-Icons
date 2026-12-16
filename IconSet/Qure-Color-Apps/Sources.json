@@ -501,16 +501,16 @@
     {
       "section": "运动与健康",
       "start": 3359,
-      "end": 3452,
-      "icons": 94,
+      "end": 3451,
+      "icons": 93,
       "apps": 74,
       "first": "Keep 运动",
       "last": "OPPO 健康 · 镜界"
     },
     {
       "section": "天气",
-      "start": 3453,
-      "end": 3480,
+      "start": 3452,
+      "end": 3479,
       "icons": 28,
       "apps": 22,
       "first": "墨迹天气",
@@ -518,8 +518,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 3481,
-      "end": 3703,
+      "start": 3480,
+      "end": 3702,
       "icons": 223,
       "apps": 179,
       "first": "支付宝 Alipay",
@@ -527,8 +527,8 @@
     },
     {
       "section": "数字资产",
-      "start": 3704,
-      "end": 3715,
+      "start": 3703,
+      "end": 3714,
       "icons": 12,
       "apps": 7,
       "first": "Coinbase",
@@ -536,8 +536,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 3716,
-      "end": 3816,
+      "start": 3715,
+      "end": 3815,
       "icons": 101,
       "apps": 70,
       "first": "米家 Mi Home",
@@ -545,8 +545,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 3817,
-      "end": 3858,
+      "start": 3816,
+      "end": 3857,
       "icons": 42,
       "apps": 38,
       "first": "丁香医生",
@@ -554,8 +554,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 3859,
-      "end": 3906,
+      "start": 3858,
+      "end": 3905,
       "icons": 48,
       "apps": 34,
       "first": "GitLab",
@@ -563,8 +563,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 3907,
-      "end": 3987,
+      "start": 3906,
+      "end": 3986,
       "icons": 81,
       "apps": 64,
       "first": "学信网",
@@ -572,8 +572,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 3988,
-      "end": 4092,
+      "start": 3987,
+      "end": 4091,
       "icons": 105,
       "apps": 89,
       "first": "比亚迪汽车",
@@ -117233,41 +117233,6 @@
       "source_collection": "镜界图标",
       "artwork_credit": "镜界图标",
       "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
-      "app": "AppStore1089497855",
-      "name": "NBA APP",
-      "group": "运动与健康",
-      "region": "国内",
-      "style": "store-cgc",
-      "catalog_section": "运动与健康",
-      "icon_id": "app-store-1089497855",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/80/5d/64805dc6-987f-6ce0-166f-e38f672b57a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1089497855.png",
-      "size": 512,
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id1089497855",
-        "store": "cn",
-        "name": "NBA APP (NBA中国官方应用)",
-        "developer": "NBA HONG KONG OPERATIONS LIMITED",
-        "bundle": "com.tencent.nbagametime",
-        "id": 1089497855,
-        "version": "7.22.5",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/80/5d/64805dc6-987f-6ce0-166f-e38f672b57a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
-      }
     },
     {
       "app": "AppStore1089497855",
