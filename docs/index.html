@@ -899,9 +899,10 @@ stateHash();refreshFilters();
   }
   for(const [name,hints] of Object.entries(got.policy?.search_aliases??{})){if(Array.isArray(hints))ALIASES.push([name,...hints.filter(x=>typeof x==='string')]);}
   configureRegions(active.data.regions,active.data.stable);
-  install(got);applyAliases(got.stable,got.stableLinks);loadDiscovery(active.data.discovery);
+  install(got);applyAliases(got.stable,got.stableLinks);
   state.ready=true;
-  setupStudio();refreshFilters();hero();render();
+  // Link the verified discovery pins only after the live identity map exists.
+  setupStudio();loadDiscovery(active.data.discovery);refreshFilters();hero();render();
  }catch{
   $('#notice').hidden=false;$('#notice').textContent='暂时无法读取完整图册。请刷新重试；也可使用原来的导入链接。';
   status.textContent='图册未载入';
