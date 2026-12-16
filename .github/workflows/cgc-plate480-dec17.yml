@@ -1,0 +1,68 @@
+name: Build approved CGC 480px plates
+on:
+  push:
+    branches: [ops/cgc-plate480-dec17]
+permissions:
+  contents: write
+concurrency:
+  group: cgc-plate480-dec17
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository == 'CGC0526/CGC-Icons'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '3'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 1
+      - name: Reproduce and verify the approved square-plate release
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/plate480"
+          mkdir -p "$D"
+          cp .cgc-plate480/* "$D/"
+          B=d4d492d8359de4ebaa6db9c15a8d3e1170581bd7
+          git fetch -q --no-tags --depth=2 origin refs/heads/main
+          test "$(git rev-parse FETCH_HEAD)" = "$B"
+          git switch --detach "$B"
+          python3 -m venv "$D/venv"
+          source "$D/venv/bin/activate"
+          python -m pip install -r requirements-release.txt ai-edge-litert==2.4.1 pypinyin==0.55.0
+          MISS=$(python "$D/pins.py")
+          if test -n "$MISS"; then git fetch -q --depth=1 --no-tags origin $MISS; fi
+          python "$D/build_plates.py" render --config "$D/target.json" --manifest "$D/rendered.json" --approved "$D/approved.json"
+          python "$D/pixel-check.py" "$D" rendered.json
+          git config user.name 'CGC Icons Build'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add IconSet/Qure-Color-Apps/Continuous/Plate480
+          git commit -m '新增 2412 枚 480px 方底 PNG'
+          test "$(git rev-parse HEAD^)" = "$B"
+          A=$(git rev-parse HEAD)
+          python scripts/release_preflight.py assets --base-ref "$B" --asset-ref "$A"
+          test "$(git ls-remote --heads origin refs/heads/main | cut -f1)" = "$B"
+          test -z "$(git ls-remote --heads origin refs/heads/release/cgc-plate480-dec17)"
+          git push origin HEAD:refs/heads/release/cgc-plate480-dec17
+          python scripts/release_preflight.py assets --base-ref "$B" --asset-ref "$A" --online
+          python "$D/build_plates.py" activate --manifest "$D/rendered.json" --asset-sha "$A"
+          python "$D/upgrade_spec.py"
+          python scripts/release_preflight.py prepare
+          python "$D/build_plates.py" lock --manifest "$D/rendered.json"
+          curl -fsSL --retry 2 'https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite' -o "$D/model.tflite"
+          echo "bbbb4c51a55a53905af1daec995ca1aae355046f8839bb8c9f5ce9271394bc40  $D/model.tflite" | sha256sum -c -
+          python "$D/build_plates.py" export-discovery --output "$D/discovery"
+          python scripts/build_discovery.py "$D/discovery" "$D/model.tflite"
+          python scripts/release_preflight.py prepare
+          git add -u
+          git commit -m '应用统一方底扩大至 480px'
+          git diff --quiet "$B" HEAD -- Flags.json Stable/Index.json
+          python scripts/release_preflight.py local --base-ref "$B"
+          python scripts/release_preflight.py links --base-ref "$B"
+          test "$(git ls-remote --heads origin refs/heads/main | cut -f1)" = "$B"
+          test "$(git ls-remote --heads origin refs/heads/release/cgc-plate480-dec17 | cut -f1)" = "$A"
+          git push origin HEAD:refs/heads/release/cgc-plate480-dec17
+          printf 'asset=%s\nhead=%s\n' "$A" "$(git rev-parse HEAD)"
