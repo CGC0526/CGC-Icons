@@ -45,12 +45,12 @@ class TestContinuousCorners(unittest.TestCase):
 
     def test_new_marked_tile_cannot_reuse_legacy_bounds(self):
         row = {"icon_id": "app-a", "name": "A", "layout_profile": PROFILE, "size": 512,
-               "corner_box": [16, 16, 496, 496]}
-        with self.assertRaisesRegex(ValueError, "canonical 464px"):
+               "corner_box": [24, 24, 488, 488]}
+        with self.assertRaisesRegex(ValueError, "canonical 480px"):
             verify_new_app_layout([row], [])
         verify_new_app_layout([row], [row])
         row["corner_box"] = list(CANONICAL_BOX)
         verify_new_app_layout([row], [])
         row["layout_profile"] = "CGC-Round-464-R104"
-        with self.assertRaisesRegex(ValueError, "canonical 464px"):
+        with self.assertRaisesRegex(ValueError, "canonical 480px"):
             verify_new_app_layout([row], [])
