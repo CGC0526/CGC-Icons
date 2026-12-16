@@ -339,16 +339,16 @@
     {
       "section": "社交与通讯",
       "start": 794,
-      "end": 987,
-      "icons": 194,
-      "apps": 106,
+      "end": 985,
+      "icons": 192,
+      "apps": 104,
       "first": "微信 WeChat",
       "last": "OPPO社区 · 镜界"
     },
     {
       "section": "邮箱与会议",
-      "start": 988,
-      "end": 1014,
+      "start": 986,
+      "end": 1012,
       "icons": 27,
       "apps": 17,
       "first": "QQ 邮箱",
@@ -356,8 +356,8 @@
     },
     {
       "section": "办公与效率",
-      "start": 1015,
-      "end": 1285,
+      "start": 1013,
+      "end": 1283,
       "icons": 271,
       "apps": 199,
       "first": "WPS Office",
@@ -365,8 +365,8 @@
     },
     {
       "section": "浏览器与搜索",
-      "start": 1286,
-      "end": 1336,
+      "start": 1284,
+      "end": 1334,
       "icons": 51,
       "apps": 34,
       "first": "百度 Baidu",
@@ -374,8 +374,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 1337,
-      "end": 1395,
+      "start": 1335,
+      "end": 1393,
       "icons": 59,
       "apps": 47,
       "first": "Speedtest by Ookla",
@@ -383,8 +383,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 1396,
-      "end": 1438,
+      "start": 1394,
+      "end": 1436,
       "icons": 43,
       "apps": 33,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 1439,
-      "end": 1541,
+      "start": 1437,
+      "end": 1539,
       "icons": 103,
       "apps": 67,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1542,
-      "end": 1721,
+      "start": 1540,
+      "end": 1719,
       "icons": 180,
       "apps": 140,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1722,
-      "end": 1956,
+      "start": 1720,
+      "end": 1954,
       "icons": 235,
       "apps": 140,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1957,
-      "end": 2095,
+      "start": 1955,
+      "end": 2093,
       "icons": 139,
       "apps": 93,
       "first": "网易云音乐",
@@ -428,17 +428,17 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 2096,
-      "end": 2342,
-      "icons": 247,
+      "start": 2094,
+      "end": 2339,
+      "icons": 246,
       "apps": 184,
       "first": "Steam",
       "last": "火山的女儿：再度重逢 · 镜界"
     },
     {
       "section": "新闻资讯",
-      "start": 2343,
-      "end": 2430,
+      "start": 2340,
+      "end": 2427,
       "icons": 88,
       "apps": 67,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 2431,
-      "end": 2699,
+      "start": 2428,
+      "end": 2696,
       "icons": 269,
       "apps": 210,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 2700,
-      "end": 2875,
+      "start": 2697,
+      "end": 2872,
       "icons": 176,
       "apps": 129,
       "first": "淘宝 Taobao",
@@ -464,17 +464,17 @@
     },
     {
       "section": "生活服务",
-      "start": 2876,
-      "end": 3084,
-      "icons": 209,
+      "start": 2873,
+      "end": 3080,
+      "icons": 208,
       "apps": 150,
       "first": "美团 Meituan",
       "last": "就问律师版（律师端） · 镜界"
     },
     {
       "section": "通信运营商",
-      "start": 3085,
-      "end": 3169,
+      "start": 3081,
+      "end": 3165,
       "icons": 85,
       "apps": 68,
       "first": "中国移动",
@@ -482,17 +482,17 @@
     },
     {
       "section": "交通与地图",
-      "start": 3170,
-      "end": 3286,
-      "icons": 117,
+      "start": 3166,
+      "end": 3281,
+      "icons": 116,
       "apps": 85,
       "first": "高德地图 Amap",
       "last": "小象超市骑士 · 镜界"
     },
     {
       "section": "旅行与住宿",
-      "start": 3287,
-      "end": 3363,
+      "start": 3282,
+      "end": 3358,
       "icons": 77,
       "apps": 56,
       "first": "携程旅行",
@@ -500,8 +500,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 3364,
-      "end": 3457,
+      "start": 3359,
+      "end": 3452,
       "icons": 94,
       "apps": 74,
       "first": "Keep 运动",
@@ -509,8 +509,8 @@
     },
     {
       "section": "天气",
-      "start": 3458,
-      "end": 3485,
+      "start": 3453,
+      "end": 3480,
       "icons": 28,
       "apps": 22,
       "first": "墨迹天气",
@@ -518,17 +518,17 @@
     },
     {
       "section": "金融与支付",
-      "start": 3486,
-      "end": 3710,
-      "icons": 225,
-      "apps": 180,
+      "start": 3481,
+      "end": 3703,
+      "icons": 223,
+      "apps": 179,
       "first": "支付宝 Alipay",
       "last": "缤纷生活（中国银行信用卡） · 镜界"
     },
     {
       "section": "数字资产",
-      "start": 3711,
-      "end": 3722,
+      "start": 3704,
+      "end": 3715,
       "icons": 12,
       "apps": 7,
       "first": "Coinbase",
@@ -536,8 +536,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 3723,
-      "end": 3823,
+      "start": 3716,
+      "end": 3816,
       "icons": 101,
       "apps": 70,
       "first": "米家 Mi Home",
@@ -545,8 +545,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 3824,
-      "end": 3865,
+      "start": 3817,
+      "end": 3858,
       "icons": 42,
       "apps": 38,
       "first": "丁香医生",
@@ -554,8 +554,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 3866,
-      "end": 3913,
+      "start": 3859,
+      "end": 3906,
       "icons": 48,
       "apps": 34,
       "first": "GitLab",
@@ -563,8 +563,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 3914,
-      "end": 3994,
+      "start": 3907,
+      "end": 3987,
       "icons": 81,
       "apps": 64,
       "first": "学信网",
@@ -572,8 +572,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 3995,
-      "end": 4099,
+      "start": 3988,
+      "end": 4092,
       "icons": 105,
       "apps": 89,
       "first": "比亚迪汽车",
@@ -41933,29 +41933,6 @@
       "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
     },
     {
-      "app": "Android:com.sina.weibolite",
-      "name": "微博极速版 · 镜界",
-      "group": "社交与通讯",
-      "region": "国内",
-      "catalog_section": "社交与通讯",
-      "icon_id": "app-jingjie-icon-11612",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界图标 icon_11612，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。",
-      "size": 512,
-      "source_sha256": "a72121bc865123522afed656af2d78f0f196243caaf9481ba8e7e6d054d994f4",
-      "source_package": "com.sina.weibolite",
-      "source_size_px": [
-        384,
-        384
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11612.png",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
       "app": "Android:com.tencent.weworklocal",
       "name": "政务微信 · 镜界",
       "group": "社交与通讯",
@@ -42158,29 +42135,6 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10643.png",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
-      "app": "Android:com.oneplus.bbs",
-      "name": "一加社区 · 镜界",
-      "group": "社交与通讯",
-      "region": "国内",
-      "catalog_section": "社交与通讯",
-      "icon_id": "app-jingjie-icon-10632",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界图标 icon_10632，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。",
-      "size": 512,
-      "source_sha256": "e60ce3e79efcdc66346ad4bda168b03f262fa893b53a527f0f046455b1d3f998",
-      "source_package": "com.oneplus.bbs",
-      "source_size_px": [
-        384,
-        384
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10632.png",
       "source_collection": "镜界图标",
       "artwork_credit": "镜界图标",
       "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
@@ -81505,29 +81459,6 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/749288f51c53e7048768a4882a07c054458a61c1/IconSet/Qure-Color-Apps/Icons/WutheringWaves.png"
     },
     {
-      "app": "WutheringWaves",
-      "name": "鸣潮 Wuthering Waves · 镜界",
-      "group": "游戏动漫",
-      "region": "国内",
-      "catalog_section": "游戏与动漫",
-      "icon_id": "app-jingjie-icon-10527",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界图标 icon_10527，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。",
-      "size": 512,
-      "source_sha256": "a824b85cbb21ee7e1b73d4fcb52cf89fde900720a85dc728715cf9c036949b37",
-      "source_package": "com.kurogame.mingchao",
-      "source_size_px": [
-        512,
-        512
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10527.png",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
       "app": "HypergryphEndfield",
       "name": "明日方舟终末地",
       "group": "游戏平台",
@@ -102538,29 +102469,6 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Maoyan.png"
     },
     {
-      "app": "Maoyan",
-      "name": "猫眼 · 镜界",
-      "group": "购物生活",
-      "region": "国内",
-      "catalog_section": "生活服务",
-      "icon_id": "app-jingjie-icon-11411",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界图标 icon_11411，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。",
-      "size": 512,
-      "source_sha256": "a3e0831a2484ef6bc79e5f1ad702b012b4df4ca783a36639ecb6f9f18d18d734",
-      "source_package": "com.sankuai.movie",
-      "source_size_px": [
-        384,
-        384
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11411.png",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
       "app": "Hivebox",
       "name": "丰巢",
       "group": "生活服务",
@@ -112540,29 +112448,6 @@
       "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
     },
     {
-      "app": "Android:com.topnet.trainexpress",
-      "name": "铁路95306 · 镜界（另款）",
-      "group": "交通与地图",
-      "region": "国内",
-      "catalog_section": "交通与地图",
-      "icon_id": "app-jingjie-icon-10445",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。",
-      "size": 512,
-      "source_package": "com.topnet.trainexpress",
-      "source_sha256": "31c8f27bedc0304a64a8f2efdaefeb59f5f6dccb650569fc5427471810cc304e",
-      "source_size_px": [
-        384,
-        384
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10445.png"
-    },
-    {
       "app": "Android:com.baidu.carlife",
       "name": "百度 CarLife+ · 镜界",
       "group": "交通与地图",
@@ -120625,29 +120510,6 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Tonghuashun.png"
     },
     {
-      "app": "Tonghuashun",
-      "name": "同花顺 · 镜界",
-      "group": "购物出行",
-      "region": "国内",
-      "catalog_section": "金融与支付",
-      "icon_id": "app-jingjie-icon-11730",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界图标 icon_11730，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。",
-      "size": 512,
-      "source_sha256": "1f6e9b02e8d72209b68d45c6f099494e20a28246e42bf3491e86d0ed137b34a4",
-      "source_package": "com.hexin.plat.android",
-      "source_size_px": [
-        384,
-        384
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11730.png",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
       "app": "Xueqiu",
       "name": "雪球",
       "group": "购物出行",
@@ -124862,29 +124724,6 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11256.png"
-    },
-    {
-      "app": "Android:com.nxy.mobilebank.gx",
-      "name": "广西农信 · 镜界",
-      "group": "金融与支付",
-      "region": "国内",
-      "catalog_section": "金融与支付",
-      "icon_id": "app-jingjie-icon-11325",
-      "style": "jingjie-theme",
-      "source": "镜界图标",
-      "source_collection": "镜界图标",
-      "artwork_credit": "镜界图标",
-      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
-      "method": "theme-visible-bounds-fit",
-      "treatment": "镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。 与另一地区农信主题共用图案，但分别按独立发行方与应用包名归类。",
-      "size": 512,
-      "source_package": "com.nxy.mobilebank.gx",
-      "source_sha256": "bd029c0398e2694cfed9d09362f9a2a0a72ee721485548f16533a833698deecf",
-      "source_size_px": [
-        384,
-        384
-      ],
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11325.png"
     },
     {
       "app": "Android:cn.com.cqb.mobilecqcbank.per",

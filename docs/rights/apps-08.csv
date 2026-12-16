@@ -1,6 +1,4 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
-快手 Kuaishou,IconSet/Qure-Color-Apps/Continuous/app-kuaishou.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/kuaishou.svg,固定提交 729dbe463529,以核对的 iPhone App Store 原图替换早期候选，加统一无描边圆角；不重绘标志；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
-快手 Kuaishou · 原始配色,IconSet/Qure-Color-Apps/Icons/Kuaishou-original.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/kuaishou.svg,固定提交 729dbe463529,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 快手 Kuaishou · 渐变底,IconSet/Qure-Color-Apps/Continuous/app-kuaishou-tile.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/kuaishou.svg,固定提交 729dbe463529,底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 快手 Kuaishou · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11520.png,第三方图标库,镜界图标,,镜界图标 icon_11520，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 优酷 Youku,IconSet/Qure-Color-Apps/Icons/Youku.png,公开图源,https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/YoukuVideo.png,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
@@ -249,3 +247,5 @@ Pandora · Qure 多彩旧标,IconSet/Qure-Color-Apps/Icons/QureColor-Pandora.png
 iHeartRadio,IconSet/Qure-Color-Apps/Icons/Iheartradio.png,公开图源,https://thesvg.org/icons/iheartradio/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 Sonos,IconSet/Qure-Color-Apps/Continuous/app-sonos.png,App Store,https://apps.apple.com/us/app/id1488977981,,基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Bose,IconSet/Qure-Color-Apps/Continuous/app-bose.png,App Store,https://apps.apple.com/us/app/id1364986984,,基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+Qobuz,IconSet/Qure-Color-Apps/Optical/Contrast/app-qobuz.png,第三方图标库,https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/qobuz.svg,固定矢量路径；按图库深浅底对比重新导出,从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。,
+酷狗唱唱,IconSet/Qure-Color-Apps/Continuous/app-kugou-k-song.png,App Store,https://apps.apple.com/cn/app/id1282270796,,使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,

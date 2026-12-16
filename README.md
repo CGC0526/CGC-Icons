@@ -17,7 +17,7 @@
 
 | 图标库 | 图标数 | 导入 |
 | --- | ---: | --- |
-| [应用与策略组](Apps-Categories.md) | 4,099 | [Surge / JSON](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json) · [Loon](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FApps.json) |
+| [应用与策略组](Apps-Categories.md) | 4,092 | [Surge / JSON](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Apps.json) · [Loon](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FApps.json) |
 | [VPN 专库](IconSet/Qure-Color-Apps/README.md#vpn-与网络代理) | 83 | [Surge / JSON](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/VPN.json) · [Loon](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FVPN.json) |
 | [CGC 地区图标](IconSet/Qure-Color-Area-Extended/README.md) | 806 | [Surge / JSON](https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Flags.json) · [Loon](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2FCGC0526%2FCGC-Icons%2Fmain%2FFlags.json) |
 <!-- overview:end -->

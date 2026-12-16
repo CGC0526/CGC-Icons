@@ -30889,6 +30889,62 @@
       "reason": "维护者指定保留细节更多的 SSlinks · Orz-3 mini；从 APP 现用目录退出近似的 Qure 版，保留原图与历史固定地址。",
       "retired_id": "app-qure-color-ss-links",
       "replacement_id": "app-orz3-mini-s-slinks"
+    },
+    "app:微博极速版 · 镜界": {
+      "fingerprint": "73b62faa6132a8aefa806060ae0cdc0e605478e7f21e5ec088f1ba3906151d42",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示完全同图的镜界版仅保留一个现用条目；两图固定版本逐字节相同。现用目录保留「微博国际版 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-11612",
+      "replacement_id": "app-jingjie-icon-11611"
+    },
+    "app:一加社区 · 镜界": {
+      "fingerprint": "9697367438a33b12efe3f9b02bf5c59be6ed4dffbec5261afc568a6180e84fa6",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示完全同图的镜界版仅保留一个现用条目；两图固定版本逐字节相同。现用目录保留「OPPO社区 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-10632",
+      "replacement_id": "app-jingjie-icon-11101"
+    },
+    "app:鸣潮 Wuthering Waves · 镜界": {
+      "fingerprint": "985835b46cc244d396347fd869bf23e3cf1c739d8488c81f6c3e69f6a04e46da",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示完全同图的镜界版仅保留一个现用条目；两图固定版本逐字节相同。现用目录保留「云鸣潮 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-10527",
+      "replacement_id": "app-jingjie-icon-11858"
+    },
+    "app:猫眼 · 镜界": {
+      "fingerprint": "af65ecf30f53618595f8c68683ee1ebad4a26b47f2470d6c84389ed67206b456",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示完全同图的镜界版仅保留一个现用条目；两图固定版本逐字节相同。现用目录保留「猫眼专业版 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-11411",
+      "replacement_id": "app-jingjie-icon-11412"
+    },
+    "app:同花顺 · 镜界": {
+      "fingerprint": "450186bb3f7f10c0be165ce37f2b91345adcea01f40ba89104dba1a94180944b",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示完全同图的镜界版仅保留一个现用条目；两图固定版本逐字节相同。现用目录保留「同花顺至尊版 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-11730",
+      "replacement_id": "app-jingjie-icon-10681"
+    },
+    "app:广西农信 · 镜界": {
+      "fingerprint": "85ed4282663a880789565fe339f6e108d7b4ae17c8d7d9ad58a9d21d9a0c070c",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示完全同图的镜界版仅保留一个现用条目；两图固定版本逐字节相同。现用目录保留「江西农商 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-11325",
+      "replacement_id": "app-jingjie-icon-11256"
+    },
+    "app:铁路95306 · 镜界（另款）": {
+      "fingerprint": "6bdbe366adb9fefcc7c062e71012ad6b018a063c11a646ccf589aef997347f53",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者明确指示铁路95306镜界两款只留效果较好的一款；保留白色徽记层次更清楚的镜界主款。现用目录保留「铁路95306 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
+      "retired_id": "app-jingjie-icon-10445",
+      "replacement_id": "app-jingjie-icon-12096"
     }
   }
 }
