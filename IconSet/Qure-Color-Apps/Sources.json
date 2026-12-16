@@ -111928,8 +111928,8 @@
         1024
       ],
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-672902340.png",
+      "treatment": "保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a446268cdcb890e8cce20a4fff5b622c6159742a/IconSet/Qure-Color-Apps/Optical/app-store-672902340.png",
       "size": 512,
       "layout_profile": "CGC-Continuous-Corner-v1",
       "corner_box": [
@@ -111947,6 +111947,19 @@
         "id": 672902340,
         "version": "26.49.0",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/d2/f1/61d2f166-adaf-27ca-c980-b58db62b3463/AppIcon-Hunt-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-672902340.png",
+        "scale": 1.085,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.239583,
+          0.239583,
+          0.760417,
+          0.760417
+        ],
+        "reason": "对照同区相邻标志，原主体偏小；在深浅底小尺寸下略放大，保留同一底板和官方标志原色。"
       }
     },
     {
@@ -117443,8 +117456,8 @@
         1024
       ],
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1149253183.png",
+      "treatment": "保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a446268cdcb890e8cce20a4fff5b622c6159742a/IconSet/Qure-Color-Apps/Optical/app-store-1149253183.png",
       "size": 512,
       "layout_profile": "CGC-Continuous-Corner-v1",
       "corner_box": [
@@ -117462,6 +117475,19 @@
         "id": 1149253183,
         "version": "4.3.3",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/42/8a/52428a13-d089-7b7c-98c7-c1df90d21afc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png"
+      },
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1149253183.png",
+        "scale": 1.065,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.302083,
+          0.229167,
+          0.697917,
+          0.770833
+        ],
+        "reason": "对照同区相邻标志，原主体偏小；在深浅底小尺寸下略放大，保留同一底板和官方标志原色。"
       }
     },
     {
