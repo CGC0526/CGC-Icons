@@ -1,0 +1,182 @@
+图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+GitLab,IconSet/Qure-Color-Apps/Icons/GitLab.png,发行方素材,https://about.gitlab.com/press/press-kit/,,采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。,
+Wireshark,IconSet/Qure-Color-Apps/Icons/Wireshark.png,发行方素材,https://raw.githubusercontent.com/wireshark/wireshark/c26995a9f4a2df22aabf2cebacfbd5bb927eb064/resources/icons/wsicon256.png,固定提交 c26995a9f4a2,只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。,Wireshark Foundation
+DevToys,IconSet/Qure-Color-Apps/Icons/DevToys-LibraryFit.png,发行方素材,https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png,既有固定版 fa1581df · 2026-12-14 光学精修,独立轮廓触及画布边界；等比收边并居中，保留原圆形或异形，不增加方底。,DevToys contributors
+Sekai,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6504506653.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/3d/40/b43d40dc-cd47-3193-a510-5ff4db04b488/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+小鹰看看,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1602054864.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0e/28/ad0e2814-156c-9266-db4b-068fbd029c4a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+a-Shell mini,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1543537943.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/68/39/01683927-a2a3-6da2-7417-6127237da11b/AppIcon-mini-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+Scriptable,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1405459188.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/77/c8/0677c844-fccd-98d8-dabd-8606bcdcef56/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+Orca IDE,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6766130217.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/8f/b6/208fb6ac-eb3b-01b9-b57b-ec7e21a09aca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+AI-HUB,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6821681438.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/b7/a1/85b7a187-1f23-9afb-aea4-ca90043fdf23/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+Fish Pocket,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6830703602.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/b6/9e/68b69eea-367f-36c7-221c-0982bf5b78de/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+CSDN,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1437086352.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/27/be/2927be32-65b8-d45a-3a9f-b68e0cd357ab/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+CSDN · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11369.png,第三方图标库,镜界图标,,镜界图标 icon_11369，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+T3 Code,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6787819824.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/2c/46/3d2c4627-f40e-c021-3fa5-656126bd252e/app-icon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+Expo Go,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-982107779.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/9a/56/7e9a560d-1546-759c-161c-70fdbf723bc8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+Stream,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1312141691.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/18/cf/ec/18cfec38-3bb2-a06f-fe0f-4a995477379a/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+OpenCode,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6788226734.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/8c/0f/e48c0f7d-0f41-f26e-afd1-6a74d0255d50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+蓝牙调试助手,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1536579599.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/83/9c/cc839c04-dd21-8c26-2305-da1dd12eeda1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+AccuBattery,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-digibites-accubattery.png,发行方素材,https://play-lh.googleusercontent.com/CO5EuNTM6QRlBDKvC6PKneqRTt_aKynOeLmL9wI0nOCpBmdayO5pYxxHvHBwV9611JPapWha0al9OySPurxd,,Digibites · Android com.digibites.accubattery。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+AccuBattery · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11015.png,第三方图标库,镜界图标,,镜界图标 icon_11015，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+App Ops,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-rikka-appops.png,发行方素材,https://play-lh.googleusercontent.com/xnBHEcNlyGR9XJ_6ODKqM94Z8TlsbRdXegSRT0CuP8GdHLB_qPHIM3ej8eBaHXQpIkRNwH3w2XVsIKKg5aPN,,Xingchen & Rikka · Android rikka.appops。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+App Ops · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11328.png,第三方图标库,镜界图标,,镜界图标 icon_11328，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Bluetooth Codec Changer,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-amrg-bluetooth-codec-converter.png,发行方素材,https://play-lh.googleusercontent.com/rV-IqBVuPw7DkO4a_koPN5M3i-TKs-BimnehXiRtuuYON8OshW11kVcHGSJWalvJ3P12GeBL4NBg62ASDLpXGw,,AmrG DEV · Android com.amrg.bluetooth_codec_converter。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Bluetooth Codec Changer · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10922.png,第三方图标库,镜界图标,,镜界图标 icon_10922，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+FilterBox,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-catchingnow-np.png,发行方素材,https://play-lh.googleusercontent.com/FMLGMagIuQST_8hpjmGI5emlAUh2TtOP_HEqIOoY_lD83aSqMRm9SFIGzbIwBjjwpfcoLqQXhsJmRFCf0C2QDFo,,Ruoxin He · Android com.catchingnow.np。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+FilterBox · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10956.png,第三方图标库,镜界图标,,镜界图标 icon_10956，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Cellular-Pro,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-make-more-r2d2-cellular-pro.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/094012451c26946383dc3fb4d00aa7f328b4532ef,,郑州层三信息科技有限公司 · Android make.more.r2d2.cellular_pro。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Cellular-Pro · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10366.png,第三方图标库,镜界图标,,镜界图标 icon_10366，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Cellular-Z,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-make-more-r2d2-cellular-z.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0165ae6dd93b34a4e9c12741edbb6b0876e348b4e,,郑州层三信息科技有限公司 · Android make.more.r2d2.cellular_z。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Cellular-Z · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10913.png,第三方图标库,镜界图标,,镜界图标 icon_10913，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+DevCheck,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-flar2-devcheck.png,发行方素材,https://play-lh.googleusercontent.com/xS5MzTqoVxoGd_Zz852hz11aHT3KTzpHLplKHPsjpx59iyG2d-9T_WpfIw6Nm4VOF6lhEwSSy2pfyvyMs6mcbw,,flar2 · Android flar2.devcheck。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+DevCheck · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10756.png,第三方图标库,镜界图标,,镜界图标 icon_10756，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Dev Tools,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-cn-trinea-android-developertools.png,发行方素材,https://play-lh.googleusercontent.com/ZHd8ZqnYMwXQpudP4nW1zPGGXu5L1mev712l7JIMtVest4NNqTLBQsCYtJKm2IUyaf4IVuWH-wd2jlaJByjZ5sA,,TimeShining · Android cn.trinea.android.developertools。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Dev Tools · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10342.png,第三方图标库,镜界图标,,镜界图标 icon_10342，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Device Info,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-liuzh-deviceinfo.png,发行方素材,https://play-lh.googleusercontent.com/dc5OECGT4xYJPMFlaFbdl5N4T400CKXcC5EofhFVhAtkGRQPJLbtASXYDc6Ezh7QQ6Focc7oBbf__ZpHXZ_8QOc,,LiuZho Soft · Android com.liuzh.deviceinfo。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Device Info · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10375.png,第三方图标库,镜界图标,,镜界图标 icon_10375，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Fake Location,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-dev-lerist-fakelocation.png,发行方素材,https://play-lh.googleusercontent.com/7iHq4xIgh5_3nnP2DBjX7jnAelTy1iZPasREPXU7Mdx-PAQpZuI96GDj9d-PUGOMBJrrQC-Us33Km9u6L5KWw30,,Lerist.dev · Android dev.lerist.fakelocation。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Fake Location · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11904.png,第三方图标库,镜界图标,,镜界图标 icon_11904，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+MIFARE Classic Tool,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-de-syss-mifareclassictool.png,发行方素材,https://play-lh.googleusercontent.com/E8LheuUg2EGBipBrEbu4cLVcYvByRauozeRlUtNBcqM-z8MaOSQ4jMXBCcENsly-ZtOUjuS1zx0VfWyU0wTWNfM,,IKARUS Projects · Android de.syss.MifareClassicTool。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+MIFARE Classic Tool · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10932.png,第三方图标库,镜界图标,,镜界图标 icon_10932，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Package Name Viewer,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-csdroid-pkg.png,发行方素材,https://play-lh.googleusercontent.com/90b4KLzeZWFsz0T8d8RWBtJsYIHhgA-bfC-oH6F9bEIfsaNyp-1HaejrT8b0zreP0sN6dxQ56jH-xfTUTROSfA,,csdroid · Android com.csdroid.pkg。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Package Name Viewer · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11081.png,第三方图标库,镜界图标,,镜界图标 icon_11081，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Shizuku,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-moe-shizuku-privileged-api.png,发行方素材,https://play-lh.googleusercontent.com/vqtoZBfwl9hlfwhD3153xfdB7WbK87KQKHhznW9HkrBHQVFrdhMkpcHvlKlLLYEsAjhgDr9Yq_lyCk2mGxvpybE,,Xingchen & Rikka · Android moe.shizuku.privileged.api。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+Shizuku · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11071.png,第三方图标库,镜界图标,,镜界图标 icon_11071，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Scene · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10656.png,第三方图标库,镜界图标,,镜界图标 icon_10656，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Vectras VM · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11772.png,第三方图标库,镜界图标,,镜界图标 icon_11772，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+VMOS · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10739.png,第三方图标库,镜界图标,,镜界图标 icon_10739，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+VMOS Pro · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11183.png,第三方图标库,镜界图标,,镜界图标 icon_11183，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+安兔兔评测 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11231.png,第三方图标库,镜界图标,,镜界图标 icon_11231，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+学信网,IconSet/Qure-Color-Apps/Continuous/app-chsi.png,App Store,https://apps.apple.com/cn/app/id1488854568,,使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+学信网 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11292.png,第三方图标库,镜界图标,,镜界图标 icon_11292，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+交管12123,IconSet/Qure-Color-Apps/Continuous/app-traffic12123.png,App Store,https://apps.apple.com/cn/app/id1039727169,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+交管12123 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11690.png,第三方图标库,镜界图标,,镜界图标 icon_11690，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+个人所得税,IconSet/Qure-Color-Apps/Continuous/app-national-tax.png,App Store,https://apps.apple.com/cn/app/id1436002627,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+个人所得税 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11727.png,第三方图标库,镜界图标,,镜界图标 icon_11727，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+皖事通,IconSet/Qure-Color-Apps/Continuous/app-wanshitong.png,App Store,https://apps.apple.com/cn/app/id1302204874,,使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+皖事通 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11124.png,第三方图标库,镜界图标,,镜界图标 icon_11124，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+国家医保服务平台,IconSet/Qure-Color-Apps/Continuous/app-national-health-insurance.png,App Store,https://apps.apple.com/cn/app/id1490383593,,使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+国家医保服务平台 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11263.png,第三方图标库,镜界图标,,镜界图标 icon_11263，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+电子社保卡,IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-esscard.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/06dae6c200fef417bb54f5fa93e0b1efe708848e3,小米应用商店 · Android 4.9.7 · com.esscard.esscardapp · 2026-12-16 核对,采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。,
+电子社保卡 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11805.png,第三方图标库,镜界图标,,镜界图标 icon_11805，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+国家网络身份认证,IconSet/Qure-Color-Apps/Continuous/app-national-network-identity-official.png,发行方素材,https://cdnrefresh.ctdidcii.cn/w1/WHClient_H5/img/Logo.png,,公安部安装页原始「数字身份」PNG；与当前 iOS 图标对照，文字与外观一致。 保留源文件尺寸和原始字节，未重绘、放大、改色或裁切；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+电子税务局,IconSet/Qure-Color-Apps/Continuous/app-china-e-tax.png,App Store,https://apps.apple.com/cn/app/%E7%94%B5%E5%AD%90%E7%A8%8E%E5%8A%A1%E5%B1%80/id6468941332,中国区正式版 · 2026-12-14 · 素材 ae511150,保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+电子税务局 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10454.png,第三方图标库,镜界图标,,镜界图标 icon_10454，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+江苏医保云,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1485186343.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/ef/d4/62efd455-e172-ae40-7afe-cdc781c35227/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+DFAS myPay,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6800382207.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/57/49/375749e0-f4b9-b6eb-fb8a-fe60a6f23251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+江苏预防接种,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6484163377.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/ae/63/16ae637a-7735-723a-4bc2-51b6eda745d4/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+津医保,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1288496418.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/c2/07/25c20767-976f-5fd5-7af2-19503729a3a6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+Trusted Traveler,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6761013741.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/3f/58/863f58e1-2ad3-655e-011f-693a5e6e7f92/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+掌上12333,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-959435187.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/3e/78/513e7883-e01a-d6e2-6687-2004ee6ebfc6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+掌上12333 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10871.png,第三方图标库,镜界图标,,镜界图标 icon_10871，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+国家反诈中心,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1552823102.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/9e/63/b09e6310-8b2a-2292-9559-1897b89bf91a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+国家反诈中心 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11421.png,第三方图标库,镜界图标,,镜界图标 icon_11421，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+爱山东,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-hanweb-android-sdzwfw-activity.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/069261034ad83479992fd5d72f5b2de8955b2e982,,山东省大数据中心 · Android com.hanweb.android.sdzwfw.activity。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+爱山东 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10588.png,第三方图标库,镜界图标,,镜界图标 icon_10588，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+北京工会12351,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-zhihuigonghui-bjgh12351.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0113c40751cd04a88a7bbce67e02a8fa0df5fa736,,北京市总工会 · Android com.zhihuigonghui.bjgh12351。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+北京工会12351 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10908.png,第三方图标库,镜界图标,,镜界图标 icon_10908，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+中国邮政,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-wisentsoft-chinapost-android.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0c039530bd2fc4d389fb88ac0b0d0c5ad39e4ee89,,中国邮政集团有限公司 · Android com.wisentsoft.chinapost.android。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+中国邮政 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10154.png,第三方图标库,镜界图标,,镜界图标 icon_10154，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+非触式 e-道,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-hk-gov-immd-contactless.png,发行方素材,https://play-lh.googleusercontent.com/YWMSe00kJma3fidSErfXKuIysrdO2XOyYIONtXRWjkOLJKOSJ0s0naNZZ9v_BZIBGuop4HsRO-IJsNg6eLuiGA,,HK Immigration · Android hk.gov.immd.contactless。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+非触式 e-道 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11947.png,第三方图标库,镜界图标,,镜界图标 icon_11947，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+香港入境事务处,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-hk-gov-immd-mobileapps.png,发行方素材,https://play-lh.googleusercontent.com/pXx6QpLarijgy_jrVPQOS1_kGDbdAd1Z-7fuPC0depNMtTiL6GZ3dDGSSF_L1zo6IqzlCq6AbS76sntgN3lyCg,,HK Immigration · Android hk.gov.immd.mobileapps。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+香港入境事务处 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11946.png,第三方图标库,镜界图标,,镜界图标 icon_11946，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+香港警察,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-hk-gov-police-mobile.png,发行方素材,https://play-lh.googleusercontent.com/HEGBCwbfevnyucv-wbV7kBzIiiDy9qtaHGgpL_6mdhGq7jMdwMNJASUWZDWbwMO82lwz_c7XYe4lfCa07bk-,,Hong Kong Police Force · Android hk.gov.police.mobile。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+香港警察 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11944.png,第三方图标库,镜界图标,,镜界图标 icon_11944，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+北京交警 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11895.png,第三方图标库,镜界图标,,镜界图标 icon_11895，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+学习强国 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11630.png,第三方图标库,镜界图标,,镜界图标 icon_11630，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+我的南京 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12050.png,第三方图标库,镜界图标,,镜界图标 icon_12050，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+浙政钉 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12140.png,第三方图标库,镜界图标,,镜界图标 icon_12140，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+随申办政务云 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12093.png,第三方图标库,镜界图标,,镜界图标 icon_12093，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+e福州 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11033.png,第三方图标库,镜界图标,,镜界图标 icon_11033，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+中国政府网 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10463.png,第三方图标库,镜界图标,,镜界图标 icon_10463，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+i深圳 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10300.png,第三方图标库,镜界图标,,镜界图标 icon_10300，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+郑好办 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10422.png,第三方图标库,镜界图标,,镜界图标 icon_10422，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+津心办 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10296.png,第三方图标库,镜界图标,,镜界图标 icon_10296，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+蒙速办 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10864.png,第三方图标库,镜界图标,,镜界图标 icon_10864，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+重庆医保 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10526.png,第三方图标库,镜界图标,,镜界图标 icon_10526，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+四川人社 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10255.png,第三方图标库,镜界图标,,镜界图标 icon_10255，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+天津公安 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10286.png,第三方图标库,镜界图标,,镜界图标 icon_10286，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+天津人力社保 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11127.png,第三方图标库,镜界图标,,镜界图标 icon_11127，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+粤政易 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11265.png,第三方图标库,镜界图标,,镜界图标 icon_11265，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+云南人社12333 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10251.png,第三方图标库,镜界图标,,镜界图标 icon_10251，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+云南税务 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10252.png,第三方图标库,镜界图标,,镜界图标 icon_10252，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+志愿汇 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10821.png,第三方图标库,镜界图标,,镜界图标 icon_10821，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+掌上海关 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10461.png,第三方图标库,镜界图标,,镜界图标 icon_10461，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+湘易办 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10196.png,第三方图标库,镜界图标,,镜界图标 icon_10196，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+全国12315平台 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10462.png,第三方图标库,镜界图标,,镜界图标 icon_10462，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+比亚迪汽车,IconSet/Qure-Color-Apps/Continuous/app-byd.png,App Store,https://apps.apple.com/cn/app/id493482713,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+比亚迪汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11224.png,第三方图标库,镜界图标,,镜界图标 icon_11224，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+理想汽车,IconSet/Qure-Color-Apps/Continuous/app-li-auto.png,App Store,https://apps.apple.com/cn/app/id1370245656,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+理想汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11068.png,第三方图标库,镜界图标,,镜界图标 icon_11068，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+蔚来 NIO,IconSet/Qure-Color-Apps/Continuous/app-nio.png,App Store,https://apps.apple.com/cn/app/id1116095987,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+小鹏汽车,IconSet/Qure-Color-Apps/Optical/app-x-peng.png,App Store,https://apps.apple.com/cn/app/id1331318404,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。,
+小鹏汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11225.png,第三方图标库,镜界图标,,镜界图标 icon_11225，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+EVMap,IconSet/Qure-Color-Apps/Continuous/app-ev-map-rounded-fit.png,发行方素材,https://raw.githubusercontent.com/ev-map/EVMap/de169e074876dfe82f8111f28d4a627643b05cc8/_img/ic_launcher-playstore.png,固定提交 de169e074876,只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,EVMap contributors
+Open Charge Map,IconSet/Qure-Color-Apps/Continuous/app-open-charge-map-rounded-fit.png,发行方素材,https://raw.githubusercontent.com/openchargemap/ocm-app/9ed6f943b0956bb23b6683cba2f32283dabea258/resources/ios/Assets/AppIcon.appiconset/AppIcon-marketing-1024x1024.png,固定提交 9ed6f943b095,只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,Open Charge Map contributors
+Tesla Robotaxi,IconSet/Qure-Color-Apps/Continuous/app-tesla-robotaxi.png,App Store,https://apps.apple.com/us/app/tesla-robotaxi/id6744257048,美国区正式版 · 2026-12-14 · 素材 2e717e5e,保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+平安好车主,IconSet/Qure-Color-Apps/Continuous/app-ping-an-auto-owner.png,App Store,https://apps.apple.com/cn/app/%E5%B9%B3%E5%AE%89%E5%A5%BD%E8%BD%A6%E4%B8%BB-%E5%A5%94%E8%B5%B4%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB/id796339836,中国区正式版 · 2026-12-14 · 素材 ead5443d,保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+平安好车主 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11670.png,第三方图标库,镜界图标,,镜界图标 icon_11670，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Shell,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1410234033.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/ea/8a/77ea8a6b-89fe-0db2-8e0d-6c60d59a7fd4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+earnify,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6502012127.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/27/06/38270676-7065-2cd1-28a9-3b280d4b8a79/AppIcon-US-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+中油好客e站,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-687173477.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/5b/a5/205ba50a-5bd4-5800-f776-dd225f9f27fa/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+途虎养车,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-943708006.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/4e/e6/fe4ee69a-1e78-e80a-0e48-5a08014ea640/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
+途虎养车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11376.png,第三方图标库,镜界图标,,镜界图标 icon_11376，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+车行168,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-zjw-chehang168.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0d8a9964143314770a662243d28ebd73996cf6f37,,北京车行一六八信息技术有限公司 · Android com.zjw.chehang168。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+车行168 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11055.png,第三方图标库,镜界图标,,镜界图标 icon_11055，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+埃安,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-gacne-www.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0557a88b622ee4b779b23546604828a818f9c535b,,广汽埃安新能源汽车股份有限公司 · Android com.gacne.www。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+埃安 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10430.png,第三方图标库,镜界图标,,镜界图标 icon_10430，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+AITO,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-app-huawei-auto.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/03cb00e0e2f814bc9a56da2d51bb12759e41d8e17,,华为终端有限公司 · Android app.huawei.auto。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+AITO · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10591.png,第三方图标库,镜界图标,,镜界图标 icon_10591，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+长安启源,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-changan-oushangcos1.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0b8bf3552c47f435a989c12d6fa48cfddf7d80f89,,重庆长安汽车股份有限公司 · Android com.changan.oushangCos1。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+长安启源 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10095.png,第三方图标库,镜界图标,,镜界图标 icon_10095，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+长安汽车,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-changan-scrm.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0db33b525e830471aa50de04b855c7e2733c1ddcc,,重庆长安汽车股份有限公司 · Android com.changan.scrm。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+长安汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10096.png,第三方图标库,镜界图标,,镜界图标 icon_10096，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+长安Topspace,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-cn-com-changan-sdamobile.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/076857d35a1014c5a87a11a50b691bcb6d9006ed3,,重庆长安汽车股份有限公司 · Android cn.com.changan.sdamobile。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+长安Topspace · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10097.png,第三方图标库,镜界图标,,镜界图标 icon_10097，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+引力域,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-changan-uni.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/01326e33877d84dc9bfe77bb751272f251f46abde,,重庆长安汽车股份有限公司 · Android com.changan.uni。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+引力域 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10094.png,第三方图标库,镜界图标,,镜界图标 icon_10094，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+奇瑞汽车,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-digitalmall-chery.png,发行方素材,https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/01b585dd184794844b7515809fe3688e2c2ac8882,,安徽奇瑞汽车销售有限公司 · Android com.digitalmall.chery。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
+奇瑞汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10184.png,第三方图标库,镜界图标,,镜界图标 icon_10184，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Tesla 特斯拉,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-teslamotors-tesla.png,发行方素材,https://play-lh.googleusercontent.com/UzdRAQDS0HBndAYrjplxcf0qEEEoC-NNZQcefNOJeLN8nrtybgUN2ZxWHZ7WOzxR8ASPrjR57zzkaPWQDXA7,,"Tesla, Inc. · Android com.teslamotors.tesla。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。",
+Tesla 特斯拉 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11695.png,第三方图标库,镜界图标,,镜界图标 icon_11695，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+firefly萤火虫 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11779.png,第三方图标库,镜界图标,,镜界图标 icon_11779，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+smart汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12101.png,第三方图标库,镜界图标,,镜界图标 icon_12101，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+一汽大众 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11704.png,第三方图标库,镜界图标,,镜界图标 icon_11704，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+仰望 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12131.png,第三方图标库,镜界图标,,镜界图标 icon_12131，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+华为乾崑 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12094.png,第三方图标库,镜界图标,,镜界图标 icon_12094，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+小牛电动 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11894.png,第三方图标库,镜界图标,,镜界图标 icon_11894，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+小马智行 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12039.png,第三方图标库,镜界图标,,镜界图标 icon_12039，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+懂车帝 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11586.png,第三方图标库,镜界图标,,镜界图标 icon_11586，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+智导互联 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12149.png,第三方图标库,镜界图标,,镜界图标 icon_12149，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+智租换电 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11761.png,第三方图标库,镜界图标,,镜界图标 icon_11761，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+汽车之家 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11594.png,第三方图标库,镜界图标,,镜界图标 icon_11594，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+爱玛出行 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11918.png,第三方图标库,镜界图标,,镜界图标 icon_11918，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+特来电 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12108.png,第三方图标库,镜界图标,,镜界图标 icon_12108，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+红旗 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12145.png,第三方图标库,镜界图标,,镜界图标 icon_12145，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+零跑汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12023.png,第三方图标库,镜界图标,,镜界图标 icon_12023，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+深蓝汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10917.png,第三方图标库,镜界图标,,镜界图标 icon_10917，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+吉利汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10126.png,第三方图标库,镜界图标,,镜界图标 icon_10126，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+瓜子二手车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10124.png,第三方图标库,镜界图标,,镜界图标 icon_10124，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+哈弗智家 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11004.png,第三方图标库,镜界图标,,镜界图标 icon_11004，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+iBuick · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10720.png,第三方图标库,镜界图标,,镜界图标 icon_10720，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+林肯之道 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10582.png,第三方图标库,镜界图标,,镜界图标 icon_10582，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+路特斯 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12114.png,第三方图标库,镜界图标,,镜界图标 icon_12114，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+领克 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11107.png,第三方图标库,镜界图标,,镜界图标 icon_11107，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+My BMW · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10593.png,第三方图标库,镜界图标,,镜界图标 icon_10593，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+九号出行 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11304.png,第三方图标库,镜界图标,,镜界图标 icon_11304，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+乐道汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10334.png,第三方图标库,镜界图标,,镜界图标 icon_10334，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+蔚来加电 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10963.png,第三方图标库,镜界图标,,镜界图标 icon_10963，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+汽修宝 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11054.png,第三方图标库,镜界图标,,镜界图标 icon_11054，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+今日油价 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10730.png,第三方图标库,镜界图标,,镜界图标 icon_10730，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+团油 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11469.png,第三方图标库,镜界图标,,镜界图标 icon_11469，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+汽车之家二手车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10809.png,第三方图标库,镜界图标,,镜界图标 icon_10809，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+沃尔沃汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11194.png,第三方图标库,镜界图标,,镜界图标 icon_11194，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+五菱汽车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10132.png,第三方图标库,镜界图标,,镜界图标 icon_10132，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+五羊-本田 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10090.png,第三方图标库,镜界图标,,镜界图标 icon_10090，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+雅迪智行 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10204.png,第三方图标库,镜界图标,,镜界图标 icon_10204，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+极核 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10144.png,第三方图标库,镜界图标,,镜界图标 icon_10144，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+极氪 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10787.png,第三方图标库,镜界图标,,镜界图标 icon_10787，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+赛科龙 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10087.png,第三方图标库,镜界图标,,镜界图标 icon_10087，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+大风车 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11051.png,第三方图标库,镜界图标,,镜界图标 icon_11051，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+车e兴 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10423.png,第三方图标库,镜界图标,,镜界图标 icon_10423，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
