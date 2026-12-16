@@ -14160,13 +14160,11 @@
       "note": "US App Store 1089294040 / com.wikibuy.prod.main / 2.169.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
     },
     "app:步道乐跑": {
-      "fingerprint": "ba80a132d52f15afea2c41c9f35d14c9773d8a9322e9412eabf85b15a7539ff4",
-      "status": "user-authorized",
-      "scope": "public-redistribution",
+      "fingerprint": "68f6aecc4dcc0e66c44f82a1a53fbca51a87320fe79bedcbb7b675863018fd4d",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1149253183.png",
       "reviewed_on": "2026-12-16",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/42/8a/52428a13-d089-7b7c-98c7-c1df90d21afc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
-      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
-      "note": "CN App Store 1149253183 / com.lepao.lptiyu / 4.3.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+      "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
     },
     "app:天文通": {
       "fingerprint": "151fc0f89de61b7d2ce266e16c1c624b236034910ef670824b450567a0d1d3a2",
@@ -14619,13 +14617,11 @@
       "note": "CN App Store 578186621 / cn.autopai.violationquery / 10.0.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
     },
     "app:onX Hunt": {
-      "fingerprint": "72192f817a70d19a55cab7d0125907b1b329ab30b6a92a6db2a5ae8feed93a57",
-      "status": "user-authorized",
-      "scope": "public-redistribution",
+      "fingerprint": "34fd29aadfb321698dfcd3a6bfcf564df7ab4e64e0fe2654fb8caef8acfc89e9",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/01d577c518e9120074e854a7c7e06b6dcc7550d5/IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-672902340.png",
       "reviewed_on": "2026-12-16",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/d2/f1/61d2f166-adaf-27ca-c980-b58db62b3463/AppIcon-Hunt-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
-      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
-      "note": "US App Store 672902340 / com.mtmapping.onxhunt / 26.49.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+      "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
     },
     "app:OpenSnow": {
       "fingerprint": "356d181c5e538119e3f4afa3de071c82328a2a5aee0767404a5a44a673d077d6",
