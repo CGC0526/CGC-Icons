@@ -7174,11 +7174,11 @@
       "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。"
     },
     "app:SSlinks · Orz-3 mini": {
-      "fingerprint": "aa0b9411be8a917cbac51f8b2ec1db68eb6fc1fc882e907233d4550b76da2af1",
+      "fingerprint": "6eac9f300236391840f12eab3c7f681f2f5c126015c497ee1910fe785a8acd75",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/84fdadfaf7f8f7947f44823e65b136cea8f167d8/IconSet/Qure-Color-Apps/Icons/Orz3Mini-SSlinks.png",
-      "reviewed_on": "2026-12-14",
-      "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。"
+      "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/SSlinks.png",
+      "reviewed_on": "2026-12-16",
+      "note": "已核对 Orz-3 mini 144 px 固定原图及前一固定版。深浅底 24/32/48/72/104/144 px 检查，不改尺寸和透明轮廓。"
     },
     "app:Catnet · Qure": {
       "fingerprint": "bc3d14efb11513e9c59d37b3651e1d124bca486a0f2efa6fb4cc9db76bdaf986",
@@ -13931,6 +13931,14 @@
       "approved_by": "CGC0526",
       "approved_on": "2026-12-16",
       "reason": "维护者按截图指示下架 UM 旗帜及缩写，保留美国 US 的 Qure 原旗及历史图片地址。"
+    },
+    "app:ssLinks · Qure": {
+      "fingerprint": "be6d1a0c26457464c0432032c5f2c3bae92633ecac351521245611ea0783f763",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-16",
+      "reason": "维护者指定保留细节更多的 SSlinks · Orz-3 mini；从 APP 现用目录退出近似的 Qure 版，保留原图与历史固定地址。",
+      "retired_id": "app-qure-color-ss-links",
+      "replacement_id": "app-orz3-mini-s-slinks"
     }
   }
 }

@@ -312,16 +312,16 @@
     {
       "section": "网络服务商图标",
       "start": 485,
-      "end": 586,
-      "icons": 102,
+      "end": 585,
+      "icons": 101,
       "apps": 92,
       "first": "TAG · Qure",
       "last": "Mickey · Orz-3 mini"
     },
     {
       "section": "趣味策略图标",
-      "start": 587,
-      "end": 602,
+      "start": 586,
+      "end": 601,
       "icons": 16,
       "apps": 16,
       "first": "Qure · Qure",
@@ -329,8 +329,8 @@
     },
     {
       "section": "AI",
-      "start": 603,
-      "end": 672,
+      "start": 602,
+      "end": 671,
       "icons": 70,
       "apps": 51,
       "first": "ChatGPT · 渐变底",
@@ -338,8 +338,8 @@
     },
     {
       "section": "社交与通讯",
-      "start": 673,
-      "end": 778,
+      "start": 672,
+      "end": 777,
       "icons": 106,
       "apps": 58,
       "first": "微信 WeChat",
@@ -347,8 +347,8 @@
     },
     {
       "section": "邮箱与会议",
-      "start": 779,
-      "end": 796,
+      "start": 778,
+      "end": 795,
       "icons": 18,
       "apps": 14,
       "first": "QQ 邮箱",
@@ -356,8 +356,8 @@
     },
     {
       "section": "办公与效率",
-      "start": 797,
-      "end": 864,
+      "start": 796,
+      "end": 863,
       "icons": 68,
       "apps": 59,
       "first": "WPS Office",
@@ -365,8 +365,8 @@
     },
     {
       "section": "浏览器与搜索",
-      "start": 865,
-      "end": 885,
+      "start": 864,
+      "end": 884,
       "icons": 21,
       "apps": 17,
       "first": "百度 Baidu",
@@ -374,8 +374,8 @@
     },
     {
       "section": "开发、网络与安全",
-      "start": 886,
-      "end": 902,
+      "start": 885,
+      "end": 901,
       "icons": 17,
       "apps": 15,
       "first": "Speedtest by Ookla",
@@ -383,8 +383,8 @@
     },
     {
       "section": "云服务与网盘",
-      "start": 903,
-      "end": 922,
+      "start": 902,
+      "end": 921,
       "icons": 20,
       "apps": 16,
       "first": "百度网盘 Baidu Netdisk",
@@ -392,8 +392,8 @@
     },
     {
       "section": "VPN 与网络代理",
-      "start": 923,
-      "end": 1006,
+      "start": 922,
+      "end": 1005,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1007,
-      "end": 1072,
+      "start": 1006,
+      "end": 1071,
       "icons": 66,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1073,
-      "end": 1214,
+      "start": 1072,
+      "end": 1213,
       "icons": 142,
       "apps": 83,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1215,
-      "end": 1269,
+      "start": 1214,
+      "end": 1268,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1270,
-      "end": 1324,
+      "start": 1269,
+      "end": 1323,
       "icons": 55,
       "apps": 48,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1325,
-      "end": 1349,
+      "start": 1324,
+      "end": 1348,
       "icons": 25,
       "apps": 24,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1350,
-      "end": 1399,
+      "start": 1349,
+      "end": 1398,
       "icons": 50,
       "apps": 46,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1400,
-      "end": 1456,
+      "start": 1399,
+      "end": 1455,
       "icons": 57,
       "apps": 47,
       "first": "淘宝 Taobao",
@@ -464,8 +464,8 @@
     },
     {
       "section": "生活服务",
-      "start": 1457,
-      "end": 1519,
+      "start": 1456,
+      "end": 1518,
       "icons": 63,
       "apps": 59,
       "first": "美团 Meituan",
@@ -473,8 +473,8 @@
     },
     {
       "section": "通信运营商",
-      "start": 1520,
-      "end": 1536,
+      "start": 1519,
+      "end": 1535,
       "icons": 17,
       "apps": 16,
       "first": "中国移动",
@@ -482,8 +482,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 1537,
-      "end": 1567,
+      "start": 1536,
+      "end": 1566,
       "icons": 31,
       "apps": 29,
       "first": "高德地图 Amap",
@@ -491,8 +491,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1568,
-      "end": 1604,
+      "start": 1567,
+      "end": 1603,
       "icons": 37,
       "apps": 36,
       "first": "携程旅行",
@@ -500,8 +500,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1605,
-      "end": 1641,
+      "start": 1604,
+      "end": 1640,
       "icons": 37,
       "apps": 36,
       "first": "Keep 运动",
@@ -509,8 +509,8 @@
     },
     {
       "section": "天气",
-      "start": 1642,
-      "end": 1650,
+      "start": 1641,
+      "end": 1649,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -518,8 +518,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1651,
-      "end": 1701,
+      "start": 1650,
+      "end": 1700,
       "icons": 51,
       "apps": 46,
       "first": "支付宝 Alipay",
@@ -527,8 +527,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1702,
-      "end": 1709,
+      "start": 1701,
+      "end": 1708,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -536,8 +536,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 1710,
-      "end": 1718,
+      "start": 1709,
+      "end": 1717,
       "icons": 9,
       "apps": 9,
       "first": "米家 Mi Home",
@@ -545,8 +545,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 1719,
-      "end": 1731,
+      "start": 1718,
+      "end": 1730,
       "icons": 13,
       "apps": 13,
       "first": "丁香医生",
@@ -554,8 +554,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 1732,
-      "end": 1734,
+      "start": 1731,
+      "end": 1733,
       "icons": 3,
       "apps": 3,
       "first": "GitLab",
@@ -563,8 +563,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 1735,
-      "end": 1742,
+      "start": 1734,
+      "end": 1741,
       "icons": 8,
       "apps": 8,
       "first": "学信网",
@@ -572,8 +572,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 1743,
-      "end": 1750,
+      "start": 1742,
+      "end": 1749,
       "icons": 8,
       "apps": 8,
       "first": "比亚迪汽车",
@@ -24900,42 +24900,6 @@
     },
     {
       "app": "Provider:SSlinks",
-      "name": "ssLinks · Qure",
-      "group": "网络服务商图标",
-      "region": "通用",
-      "style": "qure-policy",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ssLinks.png",
-      "source_collection": "Qure Color",
-      "source_name": "ssLinks",
-      "source_size_px": [
-        144,
-        144
-      ],
-      "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ssLinks.png",
-      "size": 512,
-      "catalog_section": "网络服务商图标",
-      "size_review": {
-        "visible_bounds_px": [
-          69,
-          20,
-          443,
-          492
-        ],
-        "preview_px": [
-          32,
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-qure-color-ss-links"
-    },
-    {
-      "app": "Provider:SSlinks",
       "name": "SSlinks · Orz-3 mini",
       "group": "网络服务商图标",
       "region": "通用",
@@ -24948,8 +24912,8 @@
         144
       ],
       "method": "source-preserving-alpha-edge-optical-normalization",
-      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-orz3-mini-s-slinks.png",
+      "treatment": "保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中；对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。；保留原生深色内线和紫青渐变，微调不透明区域的内轮廓局部明暗并清理全透明像素残色；不改 Alpha、位置、大小或外形。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/92d18e499001f398f5c54a9864d443ffc9d05c9c/IconSet/Qure-Color-Apps/Optical/app-orz3-mini-s-slinks-optical.png",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -24969,23 +24933,25 @@
         ]
       },
       "clarity_review": {
-        "date": "2026-12-08",
-        "method": "局部重整透明过渡和不透明区的高对比细节，保留上一版居中、图形轮廓、原有配色与渐变。",
+        "date": "2026-12-16",
+        "method": "沿原有内轮廓轻微调整明暗，深色细线及渐变保留；透明度逐像素保持一致。",
         "source_native_px": 144,
         "export_px": 512,
         "preview_px": [
+          24,
           32,
-          104
+          48,
+          72,
+          104,
+          144
         ],
         "backgrounds": [
-          "#252527",
-          "#FFFFFF"
+          "#F5F7FC",
+          "#282A32"
         ],
         "layout_changed": false,
-        "silhouette_overlap": {
-          "32": 0.9967,
-          "104": 0.9987
-        }
+        "alpha_byte_identical": true,
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-orz3-mini-s-slinks.png"
       },
       "icon_id": "app-orz3-mini-s-slinks",
       "motif_fit": {
