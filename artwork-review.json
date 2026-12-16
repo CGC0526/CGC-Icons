@@ -13283,6 +13283,177 @@
       "source": "https://play-lh.googleusercontent.com/r5kVQDs6dcAj3jEzZxRtn7UWXheE8GxPZQN8p6zBhl5MMapZwvLMpR7RR-DKw7N4SnmgSWtpYoqFs-sP5BO_pAs=s512",
       "reviewed_on": "2026-12-16",
       "note": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。"
+    },
+    "app:中国联通 · 官方营业厅": {
+      "fingerprint": "9e677b6578c172a3d05fb58b0e10610fe96f34d133b4895def01984afedc49c0",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 416457422 / com.chinaunicom.mobilebusiness / 13.3。中国区运营商正式版，保留红结标志与官方字标。已完成浅深底 32／104 px 校样。"
+    },
+    "app:中国电信 · 官方营业厅": {
+      "fingerprint": "0388abb7e75d35109bd3a1d897fc696cccd18442bfb914c60e24a29721bc522f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 513836029 / CtClient / 13.5.0。采用中国区运营商 13.5.0 版的官方常驻主图，未采用当前带「智享福利」的推广版。已完成浅深底 32／104 px 校样。"
+    },
+    "app:香港电讯 · My HKT": {
+      "fingerprint": "1e76fddbf16a4b902e10f650a48dd8fa22412fa173ef003f087fce0b2c348131",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/53/db/6153dba4-9868-ec54-77be-8e69a2789652/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "HK App Store 664964247 / com.pccw.myhkt / 2.3.57。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:数码通 · SmarTone CARE": {
+      "fingerprint": "915e2ca4bb7fe4ab364d723c5fdaec2665090acb99b70b0a8544d5025e232df1",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "HK App Store 1171031993 / com.smartone.SmarToneCare / 3.1.13。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:csl. · 香港": {
+      "fingerprint": "377e830f0deb6707e2344852438fd8372771f8eded0f7627c17bb76d4ade61dc",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/0e/ff/310eff42-9570-ef77-2749-93edf5668fd0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "HK App Store 433378614 / com.hkcsl.one2free / 7.58。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Rogers · MyRogers": {
+      "fingerprint": "3e7d5c422fb813e98c4fc5932b66cff21b64ef69d71dbed96aecc98da5c0968e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/1c/9d/f81c9d02-04fe-e97b-26c9-a3c4226881b5/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CA App Store 337618972 / com.rci.fivemobile.myaccount / 6.46.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Bell · MyBell": {
+      "fingerprint": "db5a6534d73d9ff5ca6e09326e09045bfeb8dd28ddf777cc07d9cc30f36dbf0d",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/6f/3a/1d6f3a21-d054-659f-ea55-8ef42595a568/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CA App Store 850549838 / ca.bell.selfserve.mybellmobile / 12.19.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:TELUS · My TELUS": {
+      "fingerprint": "acfceff28f253f98a1bda1a7689219923d33154785e82a97d95cfc88ba783e0b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/d3/d6/b1d3d697-0229-8eb6-6a55-2b8b4c732f9b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CA App Store 543953973 / com.telus.myaccount / 5.20.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:My O2 · 英国": {
+      "fingerprint": "e07bd360ae9439b84004ab85d45b7f80229ef860223313523b3f70962fc1dc73",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/b6/2b/d1b62b8f-4c92-e11f-4cb3-d72ef95dfeb3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "GB App Store 325533754 / uk.co.o2.myo2 / 26.6.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:EE · 英国": {
+      "fingerprint": "ae17308f53e4256047f102e7b2cbd815eaf07cf7230a061dc59ee0eb3abe95fd",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/76/dc/2776dc39-c54b-6147-95de-99c42ec3540e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "GB App Store 567457151 / uk.co.ee.MyEE / 5.99.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:德国电信 · MeinMagenta": {
+      "fingerprint": "e3e0e54e4b160f9826df2d1310bd35f4aaed80f6e9f743a4a11e040d9e3a3815",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/22/88/b022888f-3f5a-5568-58aa-4f14611b2ec9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "DE App Store 407932476 / de.telekom.Kundencenter / 26.2621.25。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Orange France · 法国": {
+      "fingerprint": "55b30124637a97454cc6c2311357e989306553622f67bea830ddb8f696ebbc28",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/3e/09/7e3e09e0-7c7b-3ff5-4ade-ffb107fd1d5c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "FR App Store 367722531 / com.orange.fr.orangeetmoi / 26.11.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Optus · My Optus": {
+      "fingerprint": "dc5f61678223e0c6ce9613b7a492ef41050058183a93f219924787cd0e549ec2",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/7e/d9/657ed9cf-0a6a-6926-d3c4-6adc5c8d70a2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "AU App Store 503716230 / au.com.optus.selfserviceapp / 10.51。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:StarHub · 新加坡": {
+      "fingerprint": "b812e59c9ddb13f330b7547a4774dcf9e769c1afb9ef1cb2208d3c0c6353cdeb",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/71/57/cf71577c-0761-f8fd-c3da-ff935d087f76/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "SG App Store 470460379 / com.starhub.ins.mystarhub.selfhelp / 7.25.8。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:One NZ · 新西兰": {
+      "fingerprint": "00b85b6ba35e33b93465155d4fc122891a76c63f99dddbcdfde698bed470364b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/3c/d9/4c3cd982-a0d4-3307-aabc-de238e0c5212/OneIcon-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "NZ App Store 370880990 / nz.co.vodafone.MyVodafoneApp / 9.2.0。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Spark NZ · 新西兰": {
+      "fingerprint": "cab8f7ae4dcbdf2d95d5449c71e11bb2d86933ff3296eda2a9e60085b74f5ca7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/73/79/ae73798e-82e4-b11d-ab52-ee8f01b1c60e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "NZ App Store 703229756 / nz.co.telecom.TNZSmartphone / 4.0.1。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Movistar · 西班牙": {
+      "fingerprint": "248cf3558c1166c1821b3505a837daec08ada079dd7c08ac190cd5df230ff28f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/89/f5/2b89f544-cae3-2a2e-784f-10ec894bf2ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "ES App Store 1246644017 / com.movistar.mimovistarios / Version 25.14.4。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:SK Telecom · T world": {
+      "fingerprint": "bf43b0111ac91edbc2b2ba764c5b7577b379fe369a3e5301f117eb99a915824e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "KR App Store 428872117 / com.sktelecom.miniTworld / 6.2.1。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:Telkomsel · MyTelkomsel": {
+      "fingerprint": "0858a75423d776e44790750db17b436afc2488b931a901ccd8906465f2536b64",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "ID App Store 651412430 / com.telkomsel.my / 9.4.1。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
     }
   },
   "removals": {

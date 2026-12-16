@@ -474,16 +474,16 @@
     {
       "section": "通信运营商",
       "start": 1519,
-      "end": 1535,
-      "icons": 17,
-      "apps": 16,
+      "end": 1554,
+      "icons": 36,
+      "apps": 33,
       "first": "中国移动",
       "last": "翼支付 BestPay"
     },
     {
       "section": "交通与地图",
-      "start": 1536,
-      "end": 1566,
+      "start": 1555,
+      "end": 1585,
       "icons": 31,
       "apps": 29,
       "first": "高德地图 Amap",
@@ -491,8 +491,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1567,
-      "end": 1603,
+      "start": 1586,
+      "end": 1622,
       "icons": 37,
       "apps": 36,
       "first": "携程旅行",
@@ -500,8 +500,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1604,
-      "end": 1640,
+      "start": 1623,
+      "end": 1659,
       "icons": 37,
       "apps": 36,
       "first": "Keep 运动",
@@ -509,8 +509,8 @@
     },
     {
       "section": "天气",
-      "start": 1641,
-      "end": 1649,
+      "start": 1660,
+      "end": 1668,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -518,8 +518,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 1650,
-      "end": 1700,
+      "start": 1669,
+      "end": 1719,
       "icons": 51,
       "apps": 46,
       "first": "支付宝 Alipay",
@@ -527,8 +527,8 @@
     },
     {
       "section": "数字资产",
-      "start": 1701,
-      "end": 1708,
+      "start": 1720,
+      "end": 1727,
       "icons": 8,
       "apps": 5,
       "first": "Coinbase",
@@ -536,8 +536,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 1709,
-      "end": 1717,
+      "start": 1728,
+      "end": 1736,
       "icons": 9,
       "apps": 9,
       "first": "米家 Mi Home",
@@ -545,8 +545,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 1718,
-      "end": 1730,
+      "start": 1737,
+      "end": 1749,
       "icons": 13,
       "apps": 13,
       "first": "丁香医生",
@@ -554,8 +554,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 1731,
-      "end": 1733,
+      "start": 1750,
+      "end": 1752,
       "icons": 3,
       "apps": 3,
       "first": "GitLab",
@@ -563,8 +563,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 1734,
-      "end": 1741,
+      "start": 1753,
+      "end": 1760,
       "icons": 8,
       "apps": 8,
       "first": "学信网",
@@ -572,8 +572,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 1742,
-      "end": 1749,
+      "start": 1761,
+      "end": 1768,
       "icons": 8,
       "apps": 8,
       "first": "比亚迪汽车",
@@ -68858,6 +68858,41 @@
     },
     {
       "app": "ChinaUnicom",
+      "name": "中国联通 · 官方营业厅",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-china-unicom-hall",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "中国区运营商正式版，保留红结标志与官方字标。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-china-unicom-hall.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id416457422",
+        "store": "cn",
+        "name": "中国联通",
+        "developer": "China United Network Communications Corporation Limited",
+        "bundle": "com.chinaunicom.mobilebusiness",
+        "id": 416457422,
+        "version": "13.3",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "ChinaUnicom",
       "name": "中国联通",
       "group": "通信运营商",
       "region": "国内",
@@ -68892,6 +68927,48 @@
       },
       "catalog_section": "通信运营商",
       "icon_id": "app-china-unicom"
+    },
+    {
+      "app": "ChinaTelecom",
+      "name": "中国电信 · 官方营业厅",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-china-telecom-hall",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用中国区运营商 13.5.0 版的官方常驻主图，未采用当前带「智享福利」的推广版。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-china-telecom-hall.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id513836029",
+        "store": "cn",
+        "name": "中国电信-全国统一官方服务平台",
+        "developer": "CHINA TELECOM Corporation Ltd.",
+        "bundle": "CtClient",
+        "id": 513836029,
+        "version": "13.5.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png"
+      },
+      "campaign_review": {
+        "policy": "保留已核对的官方常驻版本，不换活动与推广版。",
+        "latest_checked_version": "14.0.0",
+        "reference_page": "https://apps.apple.com/cn/app/id513836029",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/96/6f/c4966fee-d805-077e-db34-947d34b1487f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+        "latest_decision": "当前图带「智享福利」推广条，不作为现用图。"
+      }
     },
     {
       "app": "ChinaTelecom",
@@ -69043,6 +69120,111 @@
       "icon_id": "app-tlife"
     },
     {
+      "app": "MyRogers",
+      "name": "Rogers · MyRogers",
+      "group": "通信运营商",
+      "region": "加拿大",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-myrogers",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/1c/9d/f81c9d02-04fe-e97b-26c9-a3c4226881b5/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-myrogers.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/ca/app/id337618972",
+        "store": "ca",
+        "name": "MyRogers - Manage your account",
+        "developer": "Rogers Communications Inc.",
+        "bundle": "com.rci.fivemobile.myaccount",
+        "id": 337618972,
+        "version": "6.46.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/1c/9d/f81c9d02-04fe-e97b-26c9-a3c4226881b5/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "MyBell",
+      "name": "Bell · MyBell",
+      "group": "通信运营商",
+      "region": "加拿大",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-mybell",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/6f/3a/1d6f3a21-d054-659f-ea55-8ef42595a568/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mybell.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/ca/app/id850549838",
+        "store": "ca",
+        "name": "MyBell",
+        "developer": "Bell Canada",
+        "bundle": "ca.bell.selfserve.mybellmobile",
+        "id": 850549838,
+        "version": "12.19.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/6f/3a/1d6f3a21-d054-659f-ea55-8ef42595a568/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "MyTELUS",
+      "name": "TELUS · My TELUS",
+      "group": "通信运营商",
+      "region": "加拿大",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-my-telus",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/d3/d6/b1d3d697-0229-8eb6-6a55-2b8b4c732f9b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-telus.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/ca/app/id543953973",
+        "store": "ca",
+        "name": "My TELUS",
+        "developer": "TELUS Communications Inc.",
+        "bundle": "com.telus.myaccount",
+        "id": 543953973,
+        "version": "5.20.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/d3/d6/b1d3d697-0229-8eb6-6a55-2b8b4c732f9b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
       "app": "CMHKMyLink",
       "name": "中国移动香港 · MyLink",
       "group": "通信运营商",
@@ -69072,6 +69254,111 @@
         488
       ],
       "icon_id": "app-mylink"
+    },
+    {
+      "app": "HKTMyHKT",
+      "name": "香港电讯 · My HKT",
+      "group": "通信运营商",
+      "region": "香港",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-my-hkt",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/53/db/6153dba4-9868-ec54-77be-8e69a2789652/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-hkt.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/hk/app/id664964247",
+        "store": "hk",
+        "name": "My HKT",
+        "developer": "Hong Kong Telecommunications Limited",
+        "bundle": "com.pccw.myhkt",
+        "id": 664964247,
+        "version": "2.3.57",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/53/db/6153dba4-9868-ec54-77be-8e69a2789652/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "SmarToneCARE",
+      "name": "数码通 · SmarTone CARE",
+      "group": "通信运营商",
+      "region": "香港",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-smartone-care",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-smartone-care.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/hk/app/id1171031993",
+        "store": "hk",
+        "name": "SmarTone CARE - 您最貼心的賬戶助理",
+        "developer": "SmarTone Mobile Communications Limited",
+        "bundle": "com.smartone.SmarToneCare",
+        "id": 1171031993,
+        "version": "3.1.13",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "CSLMobile",
+      "name": "csl. · 香港",
+      "group": "通信运营商",
+      "region": "香港",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-csl-hk",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/0e/ff/310eff42-9570-ef77-2749-93edf5668fd0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-csl-hk.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/hk/app/id433378614",
+        "store": "hk",
+        "name": "csl.",
+        "developer": "CSL Mobile Limited",
+        "bundle": "com.hkcsl.one2free",
+        "id": 433378614,
+        "version": "7.58",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/0e/ff/310eff42-9570-ef77-2749-93edf5668fd0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "MySingtel",
@@ -69105,6 +69392,41 @@
       "icon_id": "app-mysingtel"
     },
     {
+      "app": "StarHubSG",
+      "name": "StarHub · 新加坡",
+      "group": "通信运营商",
+      "region": "新加坡",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-starhub",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/71/57/cf71577c-0761-f8fd-c3da-ff935d087f76/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-starhub.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/sg/app/id470460379",
+        "store": "sg",
+        "name": "StarHub App",
+        "developer": "StarHub Ltd",
+        "bundle": "com.starhub.ins.mystarhub.selfhelp",
+        "id": 470460379,
+        "version": "7.25.8",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/71/57/cf71577c-0761-f8fd-c3da-ff935d087f76/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
       "app": "MyVodafoneUK",
       "name": "My Vodafone · 英国",
       "group": "通信运营商",
@@ -69136,6 +69458,181 @@
       "icon_id": "app-vodafone-uk"
     },
     {
+      "app": "MyO2UK",
+      "name": "My O2 · 英国",
+      "group": "通信运营商",
+      "region": "英国",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-my-o2-uk",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/b6/2b/d1b62b8f-4c92-e11f-4cb3-d72ef95dfeb3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-o2-uk.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/gb/app/id325533754",
+        "store": "gb",
+        "name": "My O2 - UK Offers, Data, Bills",
+        "developer": "Telefonica UK Limited",
+        "bundle": "uk.co.o2.myo2",
+        "id": 325533754,
+        "version": "26.6.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/b6/2b/d1b62b8f-4c92-e11f-4cb3-d72ef95dfeb3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "EEUK",
+      "name": "EE · 英国",
+      "group": "通信运营商",
+      "region": "英国",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-ee-uk",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/76/dc/2776dc39-c54b-6147-95de-99c42ec3540e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-ee-uk.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/gb/app/id567457151",
+        "store": "gb",
+        "name": "EE: Mobile, broadband & tech",
+        "developer": "EE LIMITED",
+        "bundle": "uk.co.ee.MyEE",
+        "id": 567457151,
+        "version": "5.99.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/76/dc/2776dc39-c54b-6147-95de-99c42ec3540e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "TelekomMeinMagenta",
+      "name": "德国电信 · MeinMagenta",
+      "group": "通信运营商",
+      "region": "德国",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-meinmagenta",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/22/88/b022888f-3f5a-5568-58aa-4f14611b2ec9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-meinmagenta.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/de/app/id407932476",
+        "store": "de",
+        "name": "MeinMagenta: Handy & Festnetz",
+        "developer": "Telekom Deutschland GmbH",
+        "bundle": "de.telekom.Kundencenter",
+        "id": 407932476,
+        "version": "26.2621.25",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/22/88/b022888f-3f5a-5568-58aa-4f14611b2ec9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "OrangeFrance",
+      "name": "Orange France · 法国",
+      "group": "通信运营商",
+      "region": "法国",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-orange-france",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/3e/09/7e3e09e0-7c7b-3ff5-4ade-ffb107fd1d5c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-orange-france.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/fr/app/id367722531",
+        "store": "fr",
+        "name": "Orange France",
+        "developer": "Orange",
+        "bundle": "com.orange.fr.orangeetmoi",
+        "id": 367722531,
+        "version": "26.11.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/3e/09/7e3e09e0-7c7b-3ff5-4ade-ffb107fd1d5c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "MiMovistarES",
+      "name": "Movistar · 西班牙",
+      "group": "通信运营商",
+      "region": "西班牙",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-mi-movistar-es",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/89/f5/2b89f544-cae3-2a2e-784f-10ec894bf2ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mi-movistar-es.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/es/app/id1246644017",
+        "store": "es",
+        "name": "Mi Movistar",
+        "developer": "Telefonica Espana SAU",
+        "bundle": "com.movistar.mimovistarios",
+        "id": 1246644017,
+        "version": "Version 25.14.4",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/89/f5/2b89f544-cae3-2a2e-784f-10ec894bf2ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
       "app": "MyTelstra",
       "name": "My Telstra",
       "group": "通信运营商",
@@ -69165,6 +69662,181 @@
         488
       ],
       "icon_id": "app-mytelstra"
+    },
+    {
+      "app": "MyOptus",
+      "name": "Optus · My Optus",
+      "group": "通信运营商",
+      "region": "澳大利亚",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-my-optus",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/7e/d9/657ed9cf-0a6a-6926-d3c4-6adc5c8d70a2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-optus.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/au/app/id503716230",
+        "store": "au",
+        "name": "My Optus",
+        "developer": "Optus Mobile",
+        "bundle": "au.com.optus.selfserviceapp",
+        "id": 503716230,
+        "version": "10.51",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/7e/d9/657ed9cf-0a6a-6926-d3c4-6adc5c8d70a2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "MyOneNZ",
+      "name": "One NZ · 新西兰",
+      "group": "通信运营商",
+      "region": "新西兰",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-my-one-nz",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/3c/d9/4c3cd982-a0d4-3307-aabc-de238e0c5212/OneIcon-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-one-nz.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/nz/app/id370880990",
+        "store": "nz",
+        "name": "My One NZ",
+        "developer": "One New Zealand Group Limited",
+        "bundle": "nz.co.vodafone.MyVodafoneApp",
+        "id": 370880990,
+        "version": "9.2.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/3c/d9/4c3cd982-a0d4-3307-aabc-de238e0c5212/OneIcon-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "SparkNZ",
+      "name": "Spark NZ · 新西兰",
+      "group": "通信运营商",
+      "region": "新西兰",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-spark-nz",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/73/79/ae73798e-82e4-b11d-ab52-ee8f01b1c60e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-spark-nz.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/nz/app/id703229756",
+        "store": "nz",
+        "name": "Spark NZ",
+        "developer": "Spark New Zealand Trading Limited",
+        "bundle": "nz.co.telecom.TNZSmartphone",
+        "id": 703229756,
+        "version": "4.0.1",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/73/79/ae73798e-82e4-b11d-ab52-ee8f01b1c60e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "SKTelecomTWorld",
+      "name": "SK Telecom · T world",
+      "group": "通信运营商",
+      "region": "韩国",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-sk-t-world",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-sk-t-world.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/kr/app/id428872117",
+        "store": "kr",
+        "name": "T world: SK텔레콤 데이터/요금/혜택 확인",
+        "developer": "SK Telecom",
+        "bundle": "com.sktelecom.miniTworld",
+        "id": 428872117,
+        "version": "6.2.1",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "MyTelkomsel",
+      "name": "Telkomsel · MyTelkomsel",
+      "group": "通信运营商",
+      "region": "印度尼西亚",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-mytelkomsel",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mytelkomsel.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/id/app/id651412430",
+        "store": "id",
+        "name": "MyTelkomsel",
+        "developer": "Telekomunikasi Selular, PT",
+        "bundle": "com.telkomsel.my",
+        "id": 651412430,
+        "version": "9.4.1",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      }
     },
     {
       "app": "UnicomSmartHome",

@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-16（分类内常用优先） · 共 1749 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-16（分类内常用优先） · 共 1768 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -6083,8 +6083,16 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-china-mobile-dual-theme.png"
     },
     {
+      "name": "中国联通 · 官方营业厅",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-china-unicom-hall.png"
+    },
+    {
       "name": "中国联通",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaUnicom.png"
+    },
+    {
+      "name": "中国电信 · 官方营业厅",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-china-telecom-hall.png"
     },
     {
       "name": "中国电信",
@@ -6107,20 +6115,88 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-tlife.png"
     },
     {
+      "name": "Rogers · MyRogers",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-myrogers.png"
+    },
+    {
+      "name": "Bell · MyBell",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mybell.png"
+    },
+    {
+      "name": "TELUS · My TELUS",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-telus.png"
+    },
+    {
       "name": "中国移动香港 · MyLink",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-mylink.png"
+    },
+    {
+      "name": "香港电讯 · My HKT",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-hkt.png"
+    },
+    {
+      "name": "数码通 · SmarTone CARE",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-smartone-care.png"
+    },
+    {
+      "name": "csl. · 香港",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-csl-hk.png"
     },
     {
       "name": "My Singtel",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-mysingtel.png"
     },
     {
+      "name": "StarHub · 新加坡",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-starhub.png"
+    },
+    {
       "name": "My Vodafone · 英国",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-vodafone-uk.png"
     },
     {
+      "name": "My O2 · 英国",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-o2-uk.png"
+    },
+    {
+      "name": "EE · 英国",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-ee-uk.png"
+    },
+    {
+      "name": "德国电信 · MeinMagenta",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-meinmagenta.png"
+    },
+    {
+      "name": "Orange France · 法国",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-orange-france.png"
+    },
+    {
+      "name": "Movistar · 西班牙",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mi-movistar-es.png"
+    },
+    {
       "name": "My Telstra",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-mytelstra.png"
+    },
+    {
+      "name": "Optus · My Optus",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-optus.png"
+    },
+    {
+      "name": "One NZ · 新西兰",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-one-nz.png"
+    },
+    {
+      "name": "Spark NZ · 新西兰",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-spark-nz.png"
+    },
+    {
+      "name": "SK Telecom · T world",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-sk-t-world.png"
+    },
+    {
+      "name": "Telkomsel · MyTelkomsel",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mytelkomsel.png"
     },
     {
       "name": "联通智家",
