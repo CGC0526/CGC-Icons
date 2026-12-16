@@ -20,7 +20,7 @@ VLC · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11138.
 Kodi,IconSet/Qure-Color-Apps/Icons/Kodi.png,公开图源,https://thesvg.org/icons/kodi/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 西瓜视频,IconSet/Qure-Color-Apps/Icons/XiguaVideo.png,App Store,https://apps.apple.com/cn/app/id1134496215,,以已核实的商店原图或品牌方发布的图案替掉通用线稿。浅深底共用同一透明 PNG，保留真实镂空或内部标记。,
 西瓜视频 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11524.png,第三方图标库,镜界图标,,镜界图标 icon_11524，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-NBA,IconSet/Qure-Color-Apps/Continuous/app-nba.png,App Store,https://apps.apple.com/us/app/id484672289,,保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
+NBA,IconSet/Qure-Color-Apps/Continuous/Optical/app-nba-official-inset.png,App Store,https://apps.apple.com/us/app/id484672289,,以美区发行方完整黑色方形原图重新排入标准画布，恢复原图的上下留白；不单独裁切或放大 NBA 标志，不改品牌配色和其他 NBA 版本。,
 NBA · Qure 联盟经典字标,IconSet/Qure-Color-Apps/Icons/QureColor-NBA.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/NBA.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 Crunchyroll,IconSet/Qure-Color-Apps/Icons/Crunchyroll.png,公开图源,https://thesvg.org/icons/crunchyroll/default.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 DAZN,IconSet/Qure-Color-Apps/Continuous/app-dazn.png,公开图源,https://www.dazn.com/,,采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,

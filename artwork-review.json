@@ -4447,11 +4447,13 @@
       "note": "深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。"
     },
     "app:NBA": {
-      "fingerprint": "ce6094d7a8bf5fa5e9acd41e1c06b9ad9ca0f3df108c590e813c94c64c629d00",
-      "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Nba.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "fingerprint": "81f5eda7542c8f780adf30a8c02ea382723df72b3b06099e4f347de8633d61db",
+      "reviewed_on": "2026-12-16",
+      "note": "以美区发行方完整黑色方形原图重新排入标准画布，恢复原图的上下留白；不单独裁切或放大 NBA 标志，不改品牌配色和其他 NBA 版本。",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/4b/26/034b263e-4da7-3d46-d82f-d6d88679ff7d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png"
     },
     "app:DAZN": {
       "fingerprint": "061632c582a17cd23706883f797dc924c9a4f9f31b6c3ca6d6c70b1a66db33c8",
