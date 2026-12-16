@@ -5,6 +5,7 @@
 - 新增、改名、调整位置、改来源或更新图片，先改 `IconSet/Qure-Color-Apps/Sources.json` 的 `icons`。同一应用的变体相邻，分类连续，不手改导入索引。
 - `Flags.json` 保持独立。VPN 是应用 VPN 分类的精选视图，补充排序偏好 `vpn_preferred_ids` 与例外写在 `catalog-policy.json`。新增 VPN 条目会按应用分类顺序补入；已经不存在的排序偏好会告警。
 - 发布应用更新时，在 `catalog-policy.json` 更新 `apps_updated_on`；别名用 `search_aliases_by_id`，不重复建立图标。用 `python3 scripts/catalog_identity.py --assign` 仅为新款分配永久 `icon_id`；移动分类、改展示名或换 PNG 时，必须保留原款 ID。不借用旧 ID 指代另一个 App。
+- 设计和复核地区图标时参照[地区组图标规范](IconSet/Qure-Color-Area-Extended/DESIGN-STANDARD.md)。
 - 地区旗帜、缩写、地图的永久 ID 统一登记在 `catalog-policy.json` 的 `regional_assets_by_id`。新增款分配一个未使用的 `flag-…` ID，把它指向 `IconSet/Qure-Color-Area-Extended/` 下的相对 PNG 路径。换提交版本但路径不变，不用改登记；换文件名或移动路径只改对应值，保留键和此前已公开的链接。展示名称不决定 ID。
 - 地区导入文件 `Flags.json` 不加 ID 字段。发布预检拦截漏登记、重复绑定、旧 ID 消失或被误换；经明确同意下架时才把该 ID 的值置为 `null` 保留编号，仍须走原有的图标下架审核。
 - 生成器同步客户端索引、应用分类范围、首页数量；图册只读独立的轻量快照，完整出处在查看详细图源时再读。在线图册读取 `main` 的轻量目录；站点界面本身单独部署，不要把 GitHub Pages 当作当前入口。
