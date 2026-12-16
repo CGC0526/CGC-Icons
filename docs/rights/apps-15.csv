@@ -1,4 +1,5 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+HA Go · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11926.png,第三方图标库,镜界图标,,镜界图标 icon_11926，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 GitLab,IconSet/Qure-Color-Apps/Icons/GitLab.png,发行方素材,https://about.gitlab.com/press/press-kit/,,采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。,
 Wireshark,IconSet/Qure-Color-Apps/Icons/Wireshark.png,发行方素材,https://raw.githubusercontent.com/wireshark/wireshark/c26995a9f4a2df22aabf2cebacfbd5bb927eb064/resources/icons/wsicon256.png,固定提交 c26995a9f4a2,只等比渲染或缩放至 512 px 居中画布，不改配色、轮廓或重绘；仅用于标识对应应用。,Wireshark Foundation
 DevToys,IconSet/Qure-Color-Apps/Icons/DevToys-LibraryFit.png,发行方素材,https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png,既有固定版 fa1581df · 2026-12-14 光学精修,独立轮廓触及画布边界；等比收边并居中，保留原圆形或异形，不增加方底。,DevToys contributors

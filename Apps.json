@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-16（分类内常用优先） · 共 3681 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-16（分类内常用优先） · 共 3682 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -6519,6 +6519,26 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-douyin.png"
     },
     {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok.png"
+    },
+    {
+      "name": "TikTok · 原始配色",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TikTok-original.png"
+    },
+    {
+      "name": "TikTok · 白底",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok-light.png"
+    },
+    {
+      "name": "TikTok · 双色描线",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TikTok-qure-TikTok-1.png"
+    },
+    {
+      "name": "TikTok · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7c215def81e888ea2f16bcda9edd0d9db9521e4c/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11517.png"
+    },
+    {
       "name": "腾讯视频 Tencent Video",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TencentVideo.png"
     },
@@ -6605,22 +6625,6 @@
     {
       "name": "芒果TV Mango TV · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11536.png"
-    },
-    {
-      "name": "TikTok",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok.png"
-    },
-    {
-      "name": "TikTok · 原始配色",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TikTok-original.png"
-    },
-    {
-      "name": "TikTok · 白底",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok-light.png"
-    },
-    {
-      "name": "TikTok · 双色描线",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TikTok-qure-TikTok-1.png"
     },
     {
       "name": "Prime Video",

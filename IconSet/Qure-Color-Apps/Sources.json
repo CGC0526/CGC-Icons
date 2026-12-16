@@ -411,16 +411,16 @@
     {
       "section": "影视与直播",
       "start": 1620,
-      "end": 1835,
-      "icons": 216,
+      "end": 1836,
+      "icons": 217,
       "apps": 126,
       "first": "哔哩哔哩 Bilibili",
       "last": "GreenTuber · 镜界"
     },
     {
       "section": "音乐与音频",
-      "start": 1836,
-      "end": 1966,
+      "start": 1837,
+      "end": 1967,
       "icons": 131,
       "apps": 86,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1967,
-      "end": 2183,
+      "start": 1968,
+      "end": 2184,
       "icons": 217,
       "apps": 154,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 2184,
-      "end": 2267,
+      "start": 2185,
+      "end": 2268,
       "icons": 84,
       "apps": 63,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 2268,
-      "end": 2484,
+      "start": 2269,
+      "end": 2485,
       "icons": 217,
       "apps": 158,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 2485,
-      "end": 2638,
+      "start": 2486,
+      "end": 2639,
       "icons": 154,
       "apps": 109,
       "first": "淘宝 Taobao",
@@ -464,8 +464,8 @@
     },
     {
       "section": "生活服务",
-      "start": 2639,
-      "end": 2830,
+      "start": 2640,
+      "end": 2831,
       "icons": 192,
       "apps": 134,
       "first": "美团 Meituan",
@@ -473,8 +473,8 @@
     },
     {
       "section": "通信运营商",
-      "start": 2831,
-      "end": 2906,
+      "start": 2832,
+      "end": 2907,
       "icons": 76,
       "apps": 59,
       "first": "中国移动",
@@ -482,8 +482,8 @@
     },
     {
       "section": "交通与地图",
-      "start": 2907,
-      "end": 3004,
+      "start": 2908,
+      "end": 3005,
       "icons": 98,
       "apps": 69,
       "first": "高德地图 Amap",
@@ -491,8 +491,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 3005,
-      "end": 3079,
+      "start": 3006,
+      "end": 3080,
       "icons": 75,
       "apps": 54,
       "first": "携程旅行",
@@ -500,8 +500,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 3080,
-      "end": 3161,
+      "start": 3081,
+      "end": 3162,
       "icons": 82,
       "apps": 64,
       "first": "Keep 运动",
@@ -509,8 +509,8 @@
     },
     {
       "section": "天气",
-      "start": 3162,
-      "end": 3188,
+      "start": 3163,
+      "end": 3189,
       "icons": 27,
       "apps": 22,
       "first": "墨迹天气",
@@ -518,8 +518,8 @@
     },
     {
       "section": "金融与支付",
-      "start": 3189,
-      "end": 3363,
+      "start": 3190,
+      "end": 3364,
       "icons": 175,
       "apps": 132,
       "first": "支付宝 Alipay",
@@ -527,8 +527,8 @@
     },
     {
       "section": "数字资产",
-      "start": 3364,
-      "end": 3375,
+      "start": 3365,
+      "end": 3376,
       "icons": 12,
       "apps": 7,
       "first": "Coinbase",
@@ -536,8 +536,8 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 3376,
-      "end": 3464,
+      "start": 3377,
+      "end": 3465,
       "icons": 89,
       "apps": 59,
       "first": "米家 Mi Home",
@@ -545,8 +545,8 @@
     },
     {
       "section": "医学与科研",
-      "start": 3465,
-      "end": 3500,
+      "start": 3466,
+      "end": 3501,
       "icons": 36,
       "apps": 33,
       "first": "丁香医生",
@@ -554,8 +554,8 @@
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 3501,
-      "end": 3548,
+      "start": 3502,
+      "end": 3549,
       "icons": 48,
       "apps": 34,
       "first": "GitLab",
@@ -563,8 +563,8 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 3549,
-      "end": 3606,
+      "start": 3550,
+      "end": 3607,
       "icons": 58,
       "apps": 43,
       "first": "学信网",
@@ -572,8 +572,8 @@
     },
     {
       "section": "智能汽车与充电",
-      "start": 3607,
-      "end": 3681,
+      "start": 3608,
+      "end": 3682,
       "icons": 75,
       "apps": 61,
       "first": "比亚迪汽车",
@@ -64615,6 +64615,179 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c2f1719479ada463d07c45b82873481f3b7c5dc2/IconSet/Qure-Color-Apps/Icons/Douyin-LibraryFit.png"
     },
     {
+      "app": "TikTok",
+      "name": "TikTok",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "primary",
+      "source": "independent-design",
+      "method": "store-artwork-adapted",
+      "treatment": "以核对的 iPhone App Store 原图替换早期候选，加统一无描边圆角；不重绘标志；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "store_reference": {
+        "name": "TikTok - Videos, Shop & LIVE",
+        "store": "us",
+        "id": 835599320,
+        "page": "https://apps.apple.com/us/app/id835599320",
+        "version": "48.2.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+        "bundle": "com.zhiliaoapp.musically"
+      },
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok.png",
+      "size": 512,
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "影视与直播",
+      "icon_id": "app-tik-tok",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok.png"
+    },
+    {
+      "app": "TikTok",
+      "name": "TikTok · 原始配色",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "original",
+      "source": "https://thesvg.org/icons/tiktok/default.svg",
+      "method": "redrawn",
+      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
+      "store_reference": {
+        "name": "TikTok - Videos, Shop & LIVE",
+        "store": "us",
+        "id": 835599320,
+        "page": "https://apps.apple.com/us/app/id835599320",
+        "version": "48.2.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+        "bundle": "com.zhiliaoapp.musically"
+      },
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TikTok-original.png",
+      "size": 512,
+      "usage": "原始配色，不等于官方启动图",
+      "size_review": {
+        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
+        "reference": "同轮廓 Qure 样本",
+        "old_visible_span": 0.834,
+        "new_visible_span": 0.9492
+      },
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://thesvg.org/icons/tiktok/default.svg",
+        "note": "这是可选样式，不作为该应用的现行首选。"
+      },
+      "catalog_section": "影视与直播",
+      "icon_id": "app-tik-tok-original"
+    },
+    {
+      "app": "TikTok",
+      "name": "TikTok · 白底",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "light",
+      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
+      "method": "redrawn",
+      "brand_source": "https://tiktok.com",
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "store_reference": {
+        "name": "TikTok - Videos, Shop & LIVE",
+        "store": "us",
+        "id": 835599320,
+        "page": "https://apps.apple.com/us/app/id835599320",
+        "version": "48.2.0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+        "bundle": "com.zhiliaoapp.musically"
+      },
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok-light.png",
+      "size": 512,
+      "usage": "浅色底板版",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
+        "note": "这是可选样式，不作为该应用的现行首选。"
+      },
+      "catalog_section": "影视与直播",
+      "icon_id": "app-tik-tok-light",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok-light.png"
+    },
+    {
+      "app": "TikTok",
+      "name": "TikTok · 双色描线",
+      "group": "视频影音",
+      "region": "海外",
+      "style": "qure-variant",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TikTok-qure-TikTok-1.png",
+      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
+      "qure_reference": {
+        "project": "Koolson/Qure",
+        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
+        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
+        "width_px": 144,
+        "height_px": 144
+      },
+      "method": "qure-derived-reviewed",
+      "size": 512,
+      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
+      "usage": "Qure 艺术风格备选，不表示当前官方图标",
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "alternate",
+        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
+        "note": "这是可选样式，不作为该应用的现行首选。"
+      },
+      "catalog_section": "影视与直播",
+      "icon_id": "app-tik-tok-qure-tik-tok-1"
+    },
+    {
+      "app": "TikTok",
+      "name": "TikTok · 镜界",
+      "group": "视频影音",
+      "region": "海外",
+      "catalog_section": "影视与直播",
+      "icon_id": "app-jingjie-icon-11517",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "同一镜界主题图同时映射抖音与 TikTok；仅作为 TikTok 的镜界主题收录一份，和抖音相邻。按本图册 512 px 画布等比调整留白，保留原色与透明轮廓。",
+      "size": 512,
+      "source_sha256": "8c35f80a3f9347c1fd1b942fb131aba4e31a0aeec5866a1316af25c3858afb52",
+      "source_package": "com.zhiliaoapp.musically",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/7c215def81e888ea2f16bcda9edd0d9db9521e4c/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11517.png"
+    },
+    {
       "app": "TencentVideo",
       "name": "腾讯视频 Tencent Video",
       "group": "视频影音",
@@ -65392,156 +65565,6 @@
       "source_collection": "镜界图标",
       "artwork_credit": "镜界图标",
       "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
-    },
-    {
-      "app": "TikTok",
-      "name": "TikTok",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "primary",
-      "source": "independent-design",
-      "method": "store-artwork-adapted",
-      "treatment": "以核对的 iPhone App Store 原图替换早期候选，加统一无描边圆角；不重绘标志；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "store_reference": {
-        "name": "TikTok - Videos, Shop & LIVE",
-        "store": "us",
-        "id": 835599320,
-        "page": "https://apps.apple.com/us/app/id835599320",
-        "version": "48.2.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-        "bundle": "com.zhiliaoapp.musically"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok.png",
-      "size": 512,
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "影视与直播",
-      "icon_id": "app-tik-tok",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        16,
-        16,
-        496,
-        496
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok.png"
-    },
-    {
-      "app": "TikTok",
-      "name": "TikTok · 原始配色",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "original",
-      "source": "https://thesvg.org/icons/tiktok/default.svg",
-      "method": "redrawn",
-      "treatment": "逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。",
-      "store_reference": {
-        "name": "TikTok - Videos, Shop & LIVE",
-        "store": "us",
-        "id": 835599320,
-        "page": "https://apps.apple.com/us/app/id835599320",
-        "version": "48.2.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-        "bundle": "com.zhiliaoapp.musically"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/TikTok-original.png",
-      "size": 512,
-      "usage": "原始配色，不等于官方启动图",
-      "size_review": {
-        "method": "Qure optical layout comparison; proportional source-preserving 512 px canvas re-export",
-        "reference": "同轮廓 Qure 样本",
-        "old_visible_span": 0.834,
-        "new_visible_span": 0.9492
-      },
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "alternate",
-        "evidence": "https://thesvg.org/icons/tiktok/default.svg",
-        "note": "这是可选样式，不作为该应用的现行首选。"
-      },
-      "catalog_section": "影视与直播",
-      "icon_id": "app-tik-tok-original"
-    },
-    {
-      "app": "TikTok",
-      "name": "TikTok · 白底",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "light",
-      "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
-      "method": "redrawn",
-      "brand_source": "https://tiktok.com",
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "treatment": "底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "store_reference": {
-        "name": "TikTok - Videos, Shop & LIVE",
-        "store": "us",
-        "id": 835599320,
-        "page": "https://apps.apple.com/us/app/id835599320",
-        "version": "48.2.0",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-        "bundle": "com.zhiliaoapp.musically"
-      },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tik-tok-light.png",
-      "size": 512,
-      "usage": "浅色底板版",
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "alternate",
-        "evidence": "https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/tiktok.svg",
-        "note": "这是可选样式，不作为该应用的现行首选。"
-      },
-      "catalog_section": "影视与直播",
-      "icon_id": "app-tik-tok-light",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        16,
-        16,
-        496,
-        496
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cee60e674ab3b9a3f57264861334bf0191fd1576/IconSet/Qure-Color-Apps/Icons/TikTok-light.png"
-    },
-    {
-      "app": "TikTok",
-      "name": "TikTok · 双色描线",
-      "group": "视频影音",
-      "region": "海外",
-      "style": "qure-variant",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9509539608d8e0dc96f6215040e77981c207abb1/IconSet/Qure-Color-Apps/Icons/TikTok-qure-TikTok-1.png",
-      "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
-      "qure_reference": {
-        "project": "Koolson/Qure",
-        "url": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
-        "commit": "b16b260625f873266f6a6a9b88710132774997b8",
-        "width_px": 144,
-        "height_px": 144
-      },
-      "method": "qure-derived-reviewed",
-      "size": 512,
-      "treatment": "以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。",
-      "usage": "Qure 艺术风格备选，不表示当前官方图标",
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "alternate",
-        "evidence": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/TikTok_1.png",
-        "note": "这是可选样式，不作为该应用的现行首选。"
-      },
-      "catalog_section": "影视与直播",
-      "icon_id": "app-tik-tok-qure-tik-tok-1"
     },
     {
       "app": "PrimeVideo",
