@@ -6266,7 +6266,7 @@
         "version": "3.13.2"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/396e0a62b8e3a31d4cba5107d7dc55c39beaf0cd/IconSet/Qure-Color-Apps/Reference/app-apple-music-for-artists-FrameAligned.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e36822bf84b3a139f255c86ba73f9456dc1a7e7d/IconSet/Qure-Color-Apps/Reference/ParallelInsets/app-apple-music-for-artists.png",
       "source": "https://apps.apple.com/us/app/id1366467972",
       "size": 512,
       "source_size_px": [
@@ -6274,7 +6274,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "采用和黑色内框成套的原外轮廓，同时保留已经核准的 Apple 官方整图比例，不另移或缩放音符。；上一版固定链接继续保留。",
+      "treatment": "采用和黑色内框成套的原外轮廓，同时保留已经核准的 Apple 官方整图比例，不另移或缩放音符。；上一版固定链接继续保留；只校正内框圆角：沿外轮廓法线保持等距，使用原有描边色彩和厚度，外框 Alpha、中心标识及其比例完全不变。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -6294,7 +6294,13 @@
         "mode": "frame-alpha",
         "note": "采用和黑色内框成套的原外轮廓，同时保留已经核准的 Apple 官方整图比例，不另移或缩放音符。"
       },
-      "parallel_frame_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png"
+      "parallel_frame_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png",
+      "inset_frame_review": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/396e0a62b8e3a31d4cba5107d7dc55c39beaf0cd/IconSet/Qure-Color-Apps/Reference/app-apple-music-for-artists-FrameAligned.png",
+        "method": "euclidean-distance-frame-registration",
+        "outer_gap_px": 27.034,
+        "review": "保留原图色彩与中心，按外轮廓修正内框圆角。"
+      }
     },
     {
       "app": "AppleBeatsPill",
@@ -7016,7 +7022,7 @@
         "version": "3.3.1"
       },
       "apple_platform": "Apple App Store · iPhone/iPad 或多平台",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e36822bf84b3a139f255c86ba73f9456dc1a7e7d/IconSet/Qure-Color-Apps/Reference/ParallelInsets/app-apple-app-store-connect.png",
       "source": "https://apps.apple.com/us/app/id1234793120",
       "size": 512,
       "source_size_px": [
@@ -7024,7 +7030,7 @@
         512
       ],
       "method": "official-apple-store-artwork",
-      "treatment": "恢复原版蓝色内描边和旧外角的配套轮廓，原标志的大小、位置不变。；上一版固定链接继续保留。",
+      "treatment": "恢复原版蓝色内描边和旧外角的配套轮廓，原标志的大小、位置不变。；上一版固定链接继续保留；只校正内框圆角：沿外轮廓法线保持等距，使用原有描边色彩和厚度，外框 Alpha、中心标识及其比例完全不变。",
       "frame": {
         "cornerRadiusRatio": 0.2,
         "stroke": false,
@@ -7044,7 +7050,13 @@
         "mode": "old-frame",
         "note": "恢复原版蓝色内描边和旧外角的配套轮廓，原标志的大小、位置不变。"
       },
-      "parallel_frame_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png"
+      "parallel_frame_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png",
+      "inset_frame_review": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png",
+        "method": "euclidean-distance-frame-registration",
+        "outer_gap_px": 22.0,
+        "review": "保留原图色彩与中心，按外轮廓修正内框圆角。"
+      }
     },
     {
       "app": "AppleConfigurator",

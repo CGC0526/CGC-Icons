@@ -1522,11 +1522,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Apple Music for Artists": {
-      "fingerprint": "4fbcb9feeaef72b9d860188d0f9d65412921257167038c9ef5ae97855a77ceaf",
+      "fingerprint": "6682fccf6b2e9521fb1c7fed3a1d7e649bad6768aa93cd6a421eb549a5496e06",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleMusicForArtists.png",
-      "reviewed_on": "2026-12-14",
-      "note": "采用和黑色内框成套的原外轮廓，同时保留已经核准的 Apple 官方整图比例，不另移或缩放音符。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/396e0a62b8e3a31d4cba5107d7dc55c39beaf0cd/IconSet/Qure-Color-Apps/Reference/app-apple-music-for-artists-FrameAligned.png",
+      "reviewed_on": "2026-12-17",
+      "note": "只校正内框圆角：沿外轮廓法线保持等距，使用原有描边色彩和厚度，外框 Alpha、中心标识及其比例完全不变。"
     },
     "app:Beats Pill⁺": {
       "fingerprint": "68cf161c4ff1f3e4f94b501c5700b14c8689536c0749ce6cc56e5e5459051a87",
@@ -1620,11 +1620,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:App Store Connect": {
-      "fingerprint": "fec422a518e1ac01e1a4686273cc0e543f5dbc4cf64a079ae3f5bbe0f440285b",
+      "fingerprint": "9a843cfe06a071835815b94936802945f86cf17161b428c96c24dcdeb2e17eeb",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/aa69f09c3cb1c9cb1ed7d244a30b238142603fa0/IconSet/Qure-Color-Apps/Icons/AppleAppStoreConnect.png",
-      "reviewed_on": "2026-12-14",
-      "note": "恢复原版蓝色内描边和旧外角的配套轮廓，原标志的大小、位置不变。"
+      "reviewed_on": "2026-12-17",
+      "note": "只校正内框圆角：沿外轮廓法线保持等距，使用原有描边色彩和厚度，外框 Alpha、中心标识及其比例完全不变。"
     },
     "app:Apple Configurator": {
       "fingerprint": "b48ecacbdfbdc3a07263dd71d942da843ea3e80a939ab5356bcb7d6970bc1a06",
