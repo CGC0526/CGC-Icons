@@ -1,4 +1,5 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+Peacock,IconSet/Qure-Color-Apps/Optical/app-peacock.png,App Store,https://apps.apple.com/us/app/id1508186374,,按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。,
 Peacock · 白字彩点,IconSet/Qure-Color-Apps/Continuous/app-peacock-qure-peacock-2.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Peacock_2.png,固定提交 b16b260625f8,以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。采用实色深蓝圆角底，避免浅色界面把浅色字形吞掉；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Peacock · Qure 彩点简标,IconSet/Qure-Color-Apps/Icons/QureColor-Peacock.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Peacock.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 Pluto TV,IconSet/Qure-Color-Apps/Continuous/app-pluto-tv.png,App Store,https://apps.apple.com/us/app/id751712884,,基于美国 App Store 发布者原图，保留品牌造型和底色；一致的 512 px 画布、边缘内留白和圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
@@ -248,4 +249,3 @@ Nintendo · Qure Switch 渐变简标,IconSet/Qure-Color-Apps/Icons/QureColor-Nin
 Roblox,IconSet/Qure-Color-Apps/Continuous/app-roblox.png,App Store,https://apps.apple.com/us/app/id431946152,,撤回导致边缘暗痕的主体缩放；保留已验收的连续圆角和原图案。；上一版固定链接继续保留。,
 三角洲行动,IconSet/Qure-Color-Apps/Continuous/app-delta-force-cn.png,App Store,https://apps.apple.com/cn/app/id1642894547,,使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 三角洲行动 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10226.png,第三方图标库,镜界图标,,镜界图标 icon_10226，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-绝地求生 PUBG: BATTLEGROUNDS,IconSet/Qure-Color-Apps/Icons/Game-PUBGBattlegrounds.png,公开图源,https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/578080/f962202b06de547cf47c156bdd7aaa5bf7f2cdbb.ico,,保留图源原有透明轮廓、细节与原色，按实际可见内容等比居中。,

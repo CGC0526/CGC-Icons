@@ -1,4 +1,5 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+Amazon,IconSet/Qure-Color-Apps/Icons/Amazon.png,第三方图标库,https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/amazon.svg,固定提交 a3b1928ca23e,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 Amazon · 笑脸字标,IconSet/Qure-Color-Apps/Icons/Amazon-qure-Amazon-1.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Amazon_1.png,固定提交 b16b260625f8,以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。,
 Amazon · Qure 渐变笑脸,IconSet/Qure-Color-Apps/Icons/QureColor-Amazon.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Amazon.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 Amazon · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10389.png,第三方图标库,镜界图标,,镜界图标 icon_10389，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
@@ -248,4 +249,3 @@ Partiful,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1662982304.png,
 7 Brew Coffee,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6762023973.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/19/21/211921af-536b-55fe-813a-7d54652ac976/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
 恰饭啦,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6815054779.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8d/e0/688de08d-743c-386c-600a-88a8ed59cd08/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
 自律茄子,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-6502774426.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/66/e5/7666e5b0-4221-e03b-4fb5-9a5d54e708ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
-喜茶GO,IconSet/Qure-Color-Apps/Continuous/MarketApps/app-store-1412534170.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/ef/e1/43efe1bd-41ca-8ccc-eade-b737d9edf5fa/AppIcon-883d6ca2-0-0-1x_U007emarketing-0-8-0-0-85-220.png/1024x1024bb.png,,保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。,
