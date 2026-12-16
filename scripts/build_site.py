@@ -54,7 +54,8 @@ def build(release, dist, cache_dir=None, commit=None):
         stage = Path(temp) / "dist"
         stage.mkdir()
         bundle(ROOT, stage, commit)
-        (stage / "gallery-release.js").write_bytes((docs / "gallery-release.js").read_bytes())
+        for asset in ("gallery-release.js", "gallery-sw.js", "gallery.webmanifest", "gallery-icon-192.png", "gallery-icon-512.png"):
+            (stage / asset).write_bytes((docs / asset).read_bytes())
         (stage / "index.html").write_text(
             index.replace(MARKER, MARKER.replace('"off"', '"on"')), encoding="utf8"
         )

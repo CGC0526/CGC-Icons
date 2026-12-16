@@ -39,3 +39,21 @@ class DiscoveryTests(unittest.TestCase):
         )
         self.assertEqual(compare(ref, dict(item, bundleId="other")), "identity")
         self.assertEqual(compare(ref, None), "missing")
+
+    def test_store_report_distinguishes_recorded_identity_from_lookup(self):
+        from unittest.mock import patch
+        from io import BytesIO
+        from scripts import store_watch
+
+        manifest = {"icons": [{"icon_id": "test", "store_reference": {
+            "store": "us", "id": "42", "bundle": "com.example.test",
+            "version": "1.0", "url": "https://old.example/path/100.png",
+        }}]}
+        response = {"results": [{"trackId": 42, "bundleId": "com.example.test",
+                     "version": "1.1", "artworkUrl100": "https://new.example/path/100.png"}]}
+        with patch.object(Path, "read_bytes", return_value=json.dumps(manifest).encode()), \
+             patch.object(store_watch, "urlopen", return_value=BytesIO(json.dumps(response).encode())):
+            [row] = store_watch.run()
+        self.assertEqual((row["store"], row["track"], row["status"]), ("us", 42, "same-path"))
+        self.assertEqual((row["recordedBundle"], row["currentBundle"]), ("com.example.test",)*2)
+        self.assertEqual((row["recordedVersion"], row["currentVersion"]), ("1.0", "1.1"))

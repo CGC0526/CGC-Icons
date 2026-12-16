@@ -55,8 +55,18 @@
   let cache=opts.storage;
   if(cache===undefined){try{cache=root.localStorage;}catch{cache=null;}}
   const budget=opts.budget||3200;
+  const offline=()=>root.navigator?.onLine===false;
+  const snapshotURL=new URL('.cgc-verified-gallery-v1',page).href;
+  const snapshotCache=()=>root.caches?.open('cgc-gallery-v1:verified');
+  async function saved(){
+   let raw;
+   try{raw=cache?.getItem(cacheKey);}catch{}
+   let backup;
+   try{backup=await (await snapshotCache())?.match(snapshotURL);}catch{}
+   return [raw,backup];
+  }
   async function request(url,signal,cap=MAX_FILE){
-   const res=await get(url,{cache:'default',credentials:'omit',signal});
+   const res=await get(url,{cache:url===api||url===new URL(manifestName,page).href?'no-store':'default',credentials:'omit',signal});
    assert(res.ok,'图册数据请求失败');
    const announced=res.headers?.get('content-length');
    if(announced)assert(Number(announced)<=cap,'图册数据超限');
@@ -89,27 +99,41 @@
     return {manifest,commit,raw,data,mode};
    }finally{clearTimeout(timer);}
   }
-  let pending=null;
-  function load(){
-   if(pending)return pending;
-   pending=(async()=>{
-    assert(subtle,'当前页面不支持安全的目录校验');
-    const modes=preferred==='remote'?['remote','local']:['local','remote'];
-    // Do not download two full catalog sets on a successful primary read.
-    const primary=await candidate(modes[0]).catch(()=>null);
-    const current=primary||await candidate(modes[1]).catch(()=>null);
-    if(current){
-     try{cache?.setItem(cacheKey,JSON.stringify({manifest:current.manifest,raw:current.raw,commit:current.commit}));}catch{}
-     return current;
-    }
+  async function previous(){
+   const [local,backup]=await saved();
+   for(const value of [local,backup]){
     try{
-     const stored=cache?.getItem(cacheKey);
+     const stored=typeof value==='string'?value:await value?.text();
      assert(stored&&stored.length<maxCore*2+16000,'没有完整的上次可用版');
      const last=JSON.parse(stored), manifest=manifestShape(last.manifest);
      await verifyManifest(subtle,manifest);
      const data=companionShape(toFiles(core,await Promise.all(core.map(k=>checked(subtle,manifest,k,last.raw[k])))));
      return {manifest,commit:sha1.test(last.commit)?last.commit:null,mode:'previous',data};
-    }catch{throw Error('暂时无法读取完整图册，原导入链接不受影响。');}
+    }catch{}
+   }
+   return null;
+  }
+  let pending=null;
+  function load(){
+   if(pending)return pending;
+   pending=(async()=>{
+    assert(subtle,'当前页面不支持安全的目录校验');
+    if(offline()){
+     const last=await previous();
+     if(last)return last;
+    }
+    const modes=preferred==='remote'?['remote','local']:['local','remote'];
+    const primary=await candidate(modes[0]).catch(()=>null);
+    const current=primary||await candidate(modes[1]).catch(()=>null);
+    if(current){
+     const raw=JSON.stringify({manifest:current.manifest,raw:current.raw,commit:current.commit});
+     try{cache?.setItem(cacheKey,raw);}catch{}
+     try{await (await snapshotCache())?.put(snapshotURL,new root.Response(raw));}catch{}
+     return current;
+    }
+    const last=await previous();
+    if(last)return last;
+    throw Error('暂时无法读取完整图册，原导入链接不受影响。');
    })();
    return pending;
   }

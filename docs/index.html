@@ -158,6 +158,9 @@ footer{padding-bottom:max(2rem,env(safe-area-inset-bottom))}
 .search input{width:100%;flex:1 1 0}
 @media(max-width:40rem){.workbench{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link rel="manifest" href="./gallery.webmanifest">
+<link rel="apple-touch-icon" href="./gallery-icon-192.png">
+<meta name="theme-color" content="#162135">
 </head>
 <body>
 <a class="skip" href="#search">跳到图标搜索</a>
@@ -292,6 +295,10 @@ function sourceLabel(r){
  return '';
 }
 function asArray(x){return Array.isArray(x?.icons)?x.icons:Array.isArray(x)?x:null;}
+// Do not block the ordinary gallery on worker support or hosted routing.
+const offlineWorker='serviceWorker' in navigator
+ ? navigator.serviceWorker.register('./gallery-sw.js').then(()=>navigator.serviceWorker.ready).catch(()=>null)
+ : Promise.resolve(null);
 const releaseLoader=globalThis.CGCGalleryRelease?.create();
 function data(name){return releaseLoader.file(name);}
 function unpack(z){
@@ -437,6 +444,7 @@ function regionRank(r,q){
  if(key===regionNorm(r.geo.title)||key===regionNorm(z?.en))return 85;
  if(source.some(n=>regionNorm(n)===key))return r.geo.key==='qure-la'?45:70;
  if(key.length>3&&pyScore(r,key))return 60;
+ if(key.length>3&&phonetics.get(r.icon_id)?.[0]?.match(/^zhongguo(.+)tebiexingzhengqu$/)?.[1]===key)return 60;
  if(isShort){
   if(key==='la'&&r.geo.key==='qure-la')return 45;
   if(key==='la'&&r.geo.key==='latin-america')return 40;
@@ -480,6 +488,8 @@ function grouped(list,q,category,ver){
 const HAS_THUMBNAILS=document.querySelector('meta[name="cgc-thumbnails"]')?.content==='on';
 function makeImg(url,eager,small=false){
  const i=el('img');i.alt='';i.decoding='async';i.loading=eager?'eager':'lazy';i.referrerPolicy='no-referrer';
+ // Fixed GitHub assets have CORS enabled; cache real PNG bytes, not opaque responses.
+ if(pinnedURL(url,'.png'))i.crossOrigin='anonymous';
  const pin=small&&HAS_THUMBNAILS?pinnedURL(url,'.png'):'';
  let preview=Boolean(pin);
  i.onerror=()=>{
@@ -864,6 +874,18 @@ stateHash();refreshFilters();
  try{
   if(!releaseLoader)throw Error('图册校验程序未加载');
   const active=await releaseLoader.load(), got=unpack(active.data.compact);
+  if(!navigator.serviceWorker?.controller){
+   await Promise.race([offlineWorker.then(reg=>{
+    if(!reg||navigator.serviceWorker.controller)return;
+    return new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
+   }),new Promise(resolve=>setTimeout(resolve,800))]);
+  }
+  window.addEventListener('online',async()=>{
+   if(!globalThis.CGCGalleryRelease)return;
+   const next=await globalThis.CGCGalleryRelease.create().load().catch(()=>null);
+   // Reload only after a different complete set has passed every checksum.
+   if(next?.mode===releaseLoader.preferred&&next.manifest.release!==active.manifest.release)location.reload();
+  });
   const notice=$('#notice');
   document.documentElement.dataset.galleryVersion=active.manifest.release;
   document.documentElement.dataset.gallerySource=active.mode;

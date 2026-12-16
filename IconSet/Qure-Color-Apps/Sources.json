@@ -12203,7 +12203,17 @@
         ]
       },
       "catalog_section": "Google",
-      "icon_id": "app-google-earth-dual-theme"
+      "icon_id": "app-google-earth-dual-theme",
+      "store_reference": {
+        "name": "Google Earth",
+        "developer": "Google",
+        "bundle": "com.google.b612",
+        "id": 293622097,
+        "version": "10.129.0",
+        "page": "https://apps.apple.com/us/app/id293622097",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/b2/1d/49b21d4d-19b7-7037-d070-2a1acf35c71a/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "GoogleWaze",
@@ -13110,7 +13120,17 @@
         ]
       },
       "catalog_section": "Google",
-      "icon_id": "app-google-family-link-dual-theme"
+      "icon_id": "app-google-family-link-dual-theme",
+      "store_reference": {
+        "name": "Google Family Link",
+        "developer": "Google",
+        "bundle": "com.google.FamilyLink",
+        "id": 1150085200,
+        "version": "2.110.50721",
+        "page": "https://apps.apple.com/us/app/id1150085200",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/eb/27/bbeb27b7-1838-b54d-699e-8c45e55609ba/logo_family_link_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "GoogleHealthFitbit",
@@ -15608,7 +15628,17 @@
         ],
         "status": "kept-readable-on-both"
       },
-      "icon_id": "app-outlook-dual-theme"
+      "icon_id": "app-outlook-dual-theme",
+      "store_reference": {
+        "name": "Microsoft Outlook",
+        "developer": "Microsoft Corporation",
+        "bundle": "com.microsoft.Office.Outlook",
+        "id": 951937596,
+        "version": "5.2647.0",
+        "page": "https://apps.apple.com/us/app/id951937596",
+        "store": "us",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/43/09/fe430946-d278-144b-6ab1-d1e5c42acfc2/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
+      }
     },
     {
       "app": "MicrosoftEdge",
@@ -31553,7 +31583,17 @@
         ]
       },
       "catalog_section": "AI",
-      "icon_id": "app-coze-dual-theme"
+      "icon_id": "app-coze-dual-theme",
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id6747420043",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/ea/15/9eea15e8-8123-8855-9fc8-6bad3758a69e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "bundle": "com.coze.space.ios",
+        "name": "扣子 - 开启全新 Agent 体验",
+        "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+        "id": 6747420043,
+        "store": "cn",
+        "version": "3.6.1"
+      }
     },
     {
       "app": "Poe",
@@ -48889,6 +48929,16 @@
         "dx_fraction": 0.0,
         "dy_fraction": 0.0,
         "reason": "原透明主体在深浅底小尺寸下偏小；等比适度放大，保留原形、来源和有效留白。"
+      },
+      "store_reference": {
+        "name": "无他相机-怎么拍都好看",
+        "page": "https://apps.apple.com/cn/app/id1061534032",
+        "developer": "Shanghai Benqumark Network Tech Co., Ltd.",
+        "bundle": "com.Benqumark.KuaiMeiKuaiZhuang",
+        "id": 1061534032,
+        "version": "7.5.6",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/b2/72/48b2720c-455b-9171-f77f-ba80cdb3f6f9/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.jpeg/512x512bb.jpg"
       }
     },
     {
@@ -68276,6 +68326,16 @@
         "dx_fraction": 0.0,
         "dy_fraction": 0.0,
         "reason": "原透明主体在深浅底小尺寸下偏小；等比适度放大，保留原形、来源和有效留白。"
+      },
+      "store_reference": {
+        "name": "Glassdoor | Jobs & Careers",
+        "developer": "Glassdoor",
+        "bundle": "com.glassdoor.glassdoor",
+        "id": 589698942,
+        "version": "13.17.0",
+        "page": "https://apps.apple.com/us/app/id589698942",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/14/15/561415c7-493d-19b9-92f9-d2280c5a3261/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "store": "us"
       }
     },
     {
@@ -68698,6 +68758,16 @@
         "dx_fraction": 0.0,
         "dy_fraction": 0.0,
         "reason": "与中国移动有底版和联通、电信的无底版本并排，略放主体，保留蓝绿线条间距。"
+      },
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id583700738",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "bundle": "cn.10086.app",
+        "name": "中国移动（手机营业厅）",
+        "developer": "中移在线",
+        "id": 583700738,
+        "store": "cn",
+        "version": "12.5.9"
       }
     },
     {
@@ -70876,8 +70946,8 @@
       },
       "method": "official-apple-store-artwork",
       "size": 512,
-      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-atour.png",
+      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8837f1828993609345bc450aba601444e0a0d5b8/IconSet/Qure-Color-Apps/Optical/app-atour.png",
       "style": "primary",
       "catalog_section": "旅行与住宿",
       "icon_id": "app-atour",
@@ -70888,7 +70958,20 @@
         494,
         494
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Atour.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Atour.png",
+      "motif_fit": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-atour.png",
+        "scale": 1.1,
+        "dx": 0,
+        "dy": 0,
+        "motif_box": [
+          0.1869747899159664,
+          0.15126050420168066,
+          0.8151260504201681,
+          0.819327731092437
+        ],
+        "reason": "浅深底 24/32 pt 2×/3× 校样中等比放大 10%，改善细字标的可读性，保留留边和品牌原图。"
+      }
     },
     {
       "app": "ChinaSouthern",
@@ -72510,7 +72593,17 @@
         ]
       },
       "catalog_section": "运动与健康",
-      "icon_id": "app-komoot-dual-theme"
+      "icon_id": "app-komoot-dual-theme",
+      "store_reference": {
+        "name": "komoot - hike, bike & run",
+        "developer": "komoot GmbH",
+        "bundle": "de.komoot.berlinbikeapp",
+        "id": 447374873,
+        "version": "2026.49.3",
+        "page": "https://apps.apple.com/us/app/id447374873",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/4f/90/e14f9049-6768-c731-d2fb-45df51436482/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "store": "us"
+      }
     },
     {
       "app": "TideFocus",
