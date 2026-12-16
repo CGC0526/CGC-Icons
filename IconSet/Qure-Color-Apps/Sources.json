@@ -384,16 +384,16 @@
     {
       "section": "云服务与网盘",
       "start": 902,
-      "end": 921,
-      "icons": 20,
-      "apps": 16,
+      "end": 917,
+      "icons": 16,
+      "apps": 14,
       "first": "百度网盘 Baidu Netdisk",
       "last": "AList"
     },
     {
       "section": "VPN 与网络代理",
-      "start": 922,
-      "end": 1005,
+      "start": 918,
+      "end": 1001,
       "icons": 84,
       "apps": 57,
       "first": "Surge · Pulse",
@@ -401,8 +401,8 @@
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1006,
-      "end": 1071,
+      "start": 1002,
+      "end": 1067,
       "icons": 66,
       "apps": 63,
       "first": "剪映",
@@ -410,8 +410,8 @@
     },
     {
       "section": "影视与直播",
-      "start": 1072,
-      "end": 1213,
+      "start": 1068,
+      "end": 1209,
       "icons": 142,
       "apps": 83,
       "first": "哔哩哔哩 Bilibili",
@@ -419,8 +419,8 @@
     },
     {
       "section": "音乐与音频",
-      "start": 1214,
-      "end": 1268,
+      "start": 1210,
+      "end": 1264,
       "icons": 55,
       "apps": 42,
       "first": "网易云音乐",
@@ -428,8 +428,8 @@
     },
     {
       "section": "游戏与动漫",
-      "start": 1269,
-      "end": 1323,
+      "start": 1265,
+      "end": 1319,
       "icons": 55,
       "apps": 48,
       "first": "Steam",
@@ -437,8 +437,8 @@
     },
     {
       "section": "新闻资讯",
-      "start": 1324,
-      "end": 1348,
+      "start": 1320,
+      "end": 1344,
       "icons": 25,
       "apps": 24,
       "first": "今日头条",
@@ -446,8 +446,8 @@
     },
     {
       "section": "阅读与学习",
-      "start": 1349,
-      "end": 1398,
+      "start": 1345,
+      "end": 1394,
       "icons": 50,
       "apps": 46,
       "first": "微信读书",
@@ -455,8 +455,8 @@
     },
     {
       "section": "购物与零售",
-      "start": 1399,
-      "end": 1455,
+      "start": 1395,
+      "end": 1451,
       "icons": 57,
       "apps": 47,
       "first": "淘宝 Taobao",
@@ -464,26 +464,26 @@
     },
     {
       "section": "生活服务",
-      "start": 1456,
-      "end": 1518,
-      "icons": 63,
-      "apps": 59,
+      "start": 1452,
+      "end": 1513,
+      "icons": 62,
+      "apps": 58,
       "first": "美团 Meituan",
       "last": "Life360"
     },
     {
       "section": "通信运营商",
-      "start": 1519,
-      "end": 1554,
-      "icons": 36,
-      "apps": 33,
+      "start": 1514,
+      "end": 1555,
+      "icons": 42,
+      "apps": 37,
       "first": "中国移动",
-      "last": "翼支付 BestPay"
+      "last": "Spark NZ · 新西兰"
     },
     {
       "section": "交通与地图",
-      "start": 1555,
-      "end": 1585,
+      "start": 1556,
+      "end": 1586,
       "icons": 31,
       "apps": 29,
       "first": "高德地图 Amap",
@@ -491,8 +491,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 1586,
-      "end": 1622,
+      "start": 1587,
+      "end": 1623,
       "icons": 37,
       "apps": 36,
       "first": "携程旅行",
@@ -500,8 +500,8 @@
     },
     {
       "section": "运动与健康",
-      "start": 1623,
-      "end": 1659,
+      "start": 1624,
+      "end": 1660,
       "icons": 37,
       "apps": 36,
       "first": "Keep 运动",
@@ -509,8 +509,8 @@
     },
     {
       "section": "天气",
-      "start": 1660,
-      "end": 1668,
+      "start": 1661,
+      "end": 1669,
       "icons": 9,
       "apps": 7,
       "first": "墨迹天气",
@@ -518,10 +518,10 @@
     },
     {
       "section": "金融与支付",
-      "start": 1669,
+      "start": 1670,
       "end": 1719,
-      "icons": 51,
-      "apps": 46,
+      "icons": 50,
+      "apps": 45,
       "first": "支付宝 Alipay",
       "last": "Kalshi"
     },
@@ -43399,181 +43399,6 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/TencentWeiyun.png"
     },
     {
-      "app": "ChinaMobileCloud",
-      "name": "中国移动云盘",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
-      "method": "official-mark-adapted",
-      "treatment": "保留移动云盘蓝色标志，去掉 AI+ 底条；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile-cloud.png",
-      "size": 512,
-      "store_reference": {
-        "name": "中国移动云盘-全民不限速",
-        "page": "https://apps.apple.com/cn/app/id1618137934",
-        "developer": "China Mobile Internet Company Limited",
-        "bundle": "cn.10086.mobileClouds",
-        "id": 1618137934,
-        "version": "13.4.2",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/12/4a/62124a33-ea2f-9950-6cfa-cdcd41da7792/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/100x100bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        320,
-        876
-      ],
-      "campaign_review": {
-        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
-        "reference_page": "https://yun.139.com/",
-        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
-        "reference_description": "official-mark-adapted"
-      },
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%98-%E5%85%A8%E6%B0%91%E4%B8%8D%E9%99%90%E9%80%9F/id1618137934?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "云服务与网盘",
-      "icon_id": "app-china-mobile-cloud",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        16,
-        16,
-        496,
-        496
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png"
-    },
-    {
-      "app": "ChinaMobileCloud",
-      "name": "中国移动云盘 · 透明",
-      "group": "办公工具",
-      "region": "国内",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
-      "store_reference": {
-        "name": "中国移动云盘-全民不限速",
-        "page": "https://apps.apple.com/cn/app/id1618137934",
-        "developer": "China Mobile Internet Company Limited",
-        "bundle": "cn.10086.mobileClouds",
-        "id": 1618137934,
-        "version": "13.4.2",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/12/4a/62124a33-ea2f-9950-6cfa-cdcd41da7792/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/100x100bb.jpg"
-      },
-      "method": "published-primary-native-scale-matte",
-      "size": 512,
-      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
-      "style": "transparent-dual",
-      "brand_source": "https://apps.apple.com/cn/app/id1618137934",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          469,
-          424
-        ],
-        "visibility24": [
-          [
-            1,
-            196
-          ],
-          [
-            1,
-            176
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            322
-          ],
-          [
-            0.982,
-            304
-          ]
-        ]
-      },
-      "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "中国移动云盘",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png",
-        "rendered_area_px": [
-          75,
-          92,
-          437,
-          419
-        ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "contrast_evidence": [
-          [
-            111,
-            0.973,
-            0.964
-          ],
-          [
-            111,
-            0.919,
-            0.694
-          ],
-          [
-            182,
-            1,
-            0.995
-          ],
-          [
-            182,
-            0.901,
-            0.791
-          ]
-        ]
-      },
-      "publisher_reference": {
-        "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png"
-      },
-      "catalog_section": "云服务与网盘",
-      "edge_recheck": {
-        "date": "2026-12-08",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
-        "preview_px": [
-          104,
-          132
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "method": "edge-only-alpha-uncomposite-from-matching-primary",
-        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
-      },
-      "icon_id": "app-china-mobile-cloud-dual-theme"
-    },
-    {
       "app": "Nutstore",
       "name": "坚果云",
       "group": "办公工具",
@@ -43664,182 +43489,6 @@
       },
       "catalog_section": "云服务与网盘",
       "icon_id": "app-115-drive"
-    },
-    {
-      "app": "TianyiCloudDisk",
-      "name": "天翼云盘",
-      "group": "办公工具",
-      "region": "国内",
-      "style": "primary",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
-      "method": "official-mark-adapted",
-      "treatment": "保留天翼云盘彩色云与箭头，去掉 5G／AI 宣传贴标；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tianyi-cloud-disk.png",
-      "size": 512,
-      "store_reference": {
-        "name": "天翼云盘-家庭云•相册共享•云回看",
-        "page": "https://apps.apple.com/cn/app/id507944293",
-        "developer": "天翼数字生活科技有限公司",
-        "bundle": "com.21cn.cloud189",
-        "id": 507944293,
-        "version": "11.1.1",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "frame": {
-        "cornerRadiusRatio": 0.2,
-        "stroke": false,
-        "blur": false
-      },
-      "view_32px": [
-        308,
-        876
-      ],
-      "campaign_review": {
-        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
-        "reference_page": "https://cloud.189.cn/",
-        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
-        "reference_description": "official-mark-adapted"
-      },
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "currency_review": {
-        "date": "2026-12-07",
-        "status": "current-appstore-reference",
-        "evidence": "https://apps.apple.com/cn/app/%E5%A4%A9%E7%BF%BC%E4%BA%91%E7%9B%98-%E5%AE%B6%E5%BA%AD%E4%BA%91-%E7%9B%B8%E5%86%8C%E5%85%B1%E4%BA%AB-%E4%BA%91%E5%9B%9E%E7%9C%8B/id507944293?uo=4",
-        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
-      },
-      "catalog_section": "云服务与网盘",
-      "icon_id": "app-tianyi-cloud-disk",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        16,
-        16,
-        496,
-        496
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png"
-    },
-    {
-      "app": "TianyiCloudDisk",
-      "name": "天翼云盘 · 透明",
-      "group": "办公工具",
-      "region": "国内",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
-      "store_reference": {
-        "name": "天翼云盘-家庭云•相册共享•云回看",
-        "page": "https://apps.apple.com/cn/app/id507944293",
-        "developer": "天翼数字生活科技有限公司",
-        "bundle": "com.21cn.cloud189",
-        "id": 507944293,
-        "version": "11.1.1",
-        "store": "cn",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
-      },
-      "method": "official-1024-native-scale-matte",
-      "size": 512,
-      "treatment": "从官方 1024 px 白底底图重建透明遮罩，沿原有云朵和箭头的高饱和边界分离，清掉原白底染入的内圈残边；保持原尺寸布局和蓝至粉渐变。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
-      "style": "transparent-dual",
-      "brand_source": "https://apps.apple.com/cn/app/id507944293",
-      "dual_theme_review": {
-        "backgrounds": [
-          "#1C1C1E",
-          "#FFFFFF"
-        ],
-        "pixel_sizes": [
-          24,
-          32
-        ],
-        "visible_span": [
-          475,
-          294
-        ],
-        "visibility24": [
-          [
-            1,
-            148
-          ],
-          [
-            0.858,
-            114
-          ]
-        ],
-        "visibility32": [
-          [
-            1,
-            267
-          ],
-          [
-            0.844,
-            204
-          ]
-        ]
-      },
-      "layout_review": {
-        "date": "2026-12-08",
-        "paired_with": "天翼云盘",
-        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png",
-        "rendered_area_px": [
-          64,
-          134,
-          424,
-          357
-        ],
-        "preview_px": [
-          24,
-          32
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ],
-        "contrast_evidence": [
-          [
-            77,
-            1,
-            0.987
-          ],
-          [
-            77,
-            0.74,
-            0.532
-          ],
-          [
-            140,
-            1,
-            0.986
-          ],
-          [
-            140,
-            0.771,
-            0.514
-          ]
-        ]
-      },
-      "publisher_reference": {
-        "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
-        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png"
-      },
-      "catalog_section": "云服务与网盘",
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "clarity_recheck": {
-        "date": "2026-12-08",
-        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
-        "preview_px": [
-          104
-        ],
-        "backgrounds": [
-          "#252527",
-          "#FFFFFF"
-        ]
-      },
-      "icon_id": "app-tianyi-cloud-disk-dual-theme"
     },
     {
       "app": "BaiduCloud",
@@ -67155,31 +66804,6 @@
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/Anjuke-StoreCGC.png"
     },
     {
-      "app": "TLife",
-      "name": "T-Life",
-      "group": "生活服务",
-      "region": "美国",
-      "style": "store-cgc",
-      "source": "https://apps.apple.com/us/app/t-life/id1111876388",
-      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/82/a7/0082a776-787a-8b72-6e6b-e97006f58aa3/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
-      "source_version": "美国区正式版 · 2026-12-14 · 素材 0082a776",
-      "source_sha256": "8d55c0b171bff078ef24235fa4f62f260a0c9a21ff6eba0413e72ca810cbb37c",
-      "method": "store-artwork-cgc-tile",
-      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-t-life.png",
-      "size": 512,
-      "catalog_section": "生活服务",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "icon_id": "app-t-life",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/TLife-StoreCGC.png"
-    },
-    {
       "app": "Starlink",
       "name": "Starlink",
       "group": "生活服务",
@@ -68857,6 +68481,181 @@
       }
     },
     {
+      "app": "ChinaMobileCloud",
+      "name": "中国移动云盘",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留移动云盘蓝色标志，去掉 AI+ 底条；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile-cloud.png",
+      "size": 512,
+      "store_reference": {
+        "name": "中国移动云盘-全民不限速",
+        "page": "https://apps.apple.com/cn/app/id1618137934",
+        "developer": "China Mobile Internet Company Limited",
+        "bundle": "cn.10086.mobileClouds",
+        "id": 1618137934,
+        "version": "13.4.2",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/12/4a/62124a33-ea2f-9950-6cfa-cdcd41da7792/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/100x100bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        320,
+        876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://yun.139.com/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E4%BA%91%E7%9B%98-%E5%85%A8%E6%B0%91%E4%B8%8D%E9%99%90%E9%80%9F/id1618137934?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "通信运营商",
+      "icon_id": "app-china-mobile-cloud",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png"
+    },
+    {
+      "app": "ChinaMobileCloud",
+      "name": "中国移动云盘 · 透明",
+      "group": "通信运营商",
+      "region": "国内",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "store_reference": {
+        "name": "中国移动云盘-全民不限速",
+        "page": "https://apps.apple.com/cn/app/id1618137934",
+        "developer": "China Mobile Internet Company Limited",
+        "bundle": "cn.10086.mobileClouds",
+        "id": 1618137934,
+        "version": "13.4.2",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/12/4a/62124a33-ea2f-9950-6cfa-cdcd41da7792/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/100x100bb.jpg"
+      },
+      "method": "published-primary-native-scale-matte",
+      "size": 512,
+      "treatment": "从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
+      "style": "transparent-dual",
+      "brand_source": "https://apps.apple.com/cn/app/id1618137934",
+      "dual_theme_review": {
+        "backgrounds": [
+          "#1C1C1E",
+          "#FFFFFF"
+        ],
+        "pixel_sizes": [
+          24,
+          32
+        ],
+        "visible_span": [
+          469,
+          424
+        ],
+        "visibility24": [
+          [
+            1,
+            196
+          ],
+          [
+            1,
+            176
+          ]
+        ],
+        "visibility32": [
+          [
+            1,
+            322
+          ],
+          [
+            0.982,
+            304
+          ]
+        ]
+      },
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "中国移动云盘",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png",
+        "rendered_area_px": [
+          75,
+          92,
+          437,
+          419
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            111,
+            0.973,
+            0.964
+          ],
+          [
+            111,
+            0.919,
+            0.694
+          ],
+          [
+            182,
+            1,
+            0.995
+          ],
+          [
+            182,
+            0.901,
+            0.791
+          ]
+        ]
+      },
+      "publisher_reference": {
+        "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/1e/00/651e00a3-a5f4-0088-b4d6-dc5f826ace2f/AppIcon-0-0-1x_U007ephone-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud.png"
+      },
+      "catalog_section": "通信运营商",
+      "edge_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png",
+        "preview_px": [
+          104,
+          132
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "method": "edge-only-alpha-uncomposite-from-matching-primary",
+        "treatment": "以同款原版作为边缘参考，只清理透明边带的残底像素；不改变主体内核、原色及整体大小。"
+      },
+      "icon_id": "app-china-mobile-cloud-dual-theme"
+    },
+    {
       "app": "ChinaUnicom",
       "name": "中国联通 · 官方营业厅",
       "group": "通信运营商",
@@ -68927,6 +68726,68 @@
       },
       "catalog_section": "通信运营商",
       "icon_id": "app-china-unicom"
+    },
+    {
+      "app": "UnicomSmartHome",
+      "name": "联通智家",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
+      "source_page": "https://app.mi.com/details?id=com.woapp.hebei",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 8.9.4 · com.woapp.hebei · 2026-12-16 核对",
+      "source_package": "com.woapp.hebei",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "aa588167a953f42cb7e7edbb3399256c7f13ea962077e7fe4c2f0c335c0f5645",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-smart-home.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-unicom-smart-home"
+    },
+    {
+      "app": "UnicomCloud",
+      "name": "联通云盘",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
+      "source_page": "https://app.mi.com/details?id=com.chinaunicom.bol.cloudapp",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 6.6.0 · com.chinaunicom.bol.cloudapp · 2026-12-16 核对",
+      "source_package": "com.chinaunicom.bol.cloudapp",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "a8b955e62f78d4a38d15ea38d81ead160ff796f148ed991e4f84edcdc44766a5",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-cloud.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-unicom-cloud"
     },
     {
       "app": "ChinaTelecom",
@@ -69006,6 +68867,309 @@
       },
       "catalog_section": "通信运营商",
       "icon_id": "app-china-telecom"
+    },
+    {
+      "app": "XiaoyiSmartHome",
+      "name": "小翼管家",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
+      "source_page": "https://app.mi.com/details?id=com.yueme.itv",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 7.0.1 · com.yueme.itv · 2026-12-16 核对",
+      "source_package": "com.yueme.itv",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "0f5c473050464e1efbdf1e8ac89cba98f0cf0f2af13047b464961239f032d778",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-xiaoyi.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-xiaoyi"
+    },
+    {
+      "app": "TianyiCloudDisk",
+      "name": "天翼云盘",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "primary",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "method": "official-mark-adapted",
+      "treatment": "保留天翼云盘彩色云与箭头，去掉 5G／AI 宣传贴标；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tianyi-cloud-disk.png",
+      "size": 512,
+      "store_reference": {
+        "name": "天翼云盘-家庭云•相册共享•云回看",
+        "page": "https://apps.apple.com/cn/app/id507944293",
+        "developer": "天翼数字生活科技有限公司",
+        "bundle": "com.21cn.cloud189",
+        "id": 507944293,
+        "version": "11.1.1",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "frame": {
+        "cornerRadiusRatio": 0.2,
+        "stroke": false,
+        "blur": false
+      },
+      "view_32px": [
+        308,
+        876
+      ],
+      "campaign_review": {
+        "policy": "只保留常驻标志；以后更新时检查活动、日期、庆典、联名和促销底条。",
+        "reference_page": "https://cloud.189.cn/",
+        "reference_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+        "reference_description": "official-mark-adapted"
+      },
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "currency_review": {
+        "date": "2026-12-07",
+        "status": "current-appstore-reference",
+        "evidence": "https://apps.apple.com/cn/app/%E5%A4%A9%E7%BF%BC%E4%BA%91%E7%9B%98-%E5%AE%B6%E5%BA%AD%E4%BA%91-%E7%9B%B8%E5%86%8C%E5%85%B1%E4%BA%AB-%E4%BA%91%E5%9B%9E%E7%9C%8B/id507944293?uo=4",
+        "note": "现行同平台商店引用仍指向相同素材；保留选定的常驻版与透明适配。"
+      },
+      "catalog_section": "通信运营商",
+      "icon_id": "app-tianyi-cloud-disk",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png"
+    },
+    {
+      "app": "TianyiCloudDisk",
+      "name": "天翼云盘 · 透明",
+      "group": "通信运营商",
+      "region": "国内",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "store_reference": {
+        "name": "天翼云盘-家庭云•相册共享•云回看",
+        "page": "https://apps.apple.com/cn/app/id507944293",
+        "developer": "天翼数字生活科技有限公司",
+        "bundle": "com.21cn.cloud189",
+        "id": 507944293,
+        "version": "11.1.1",
+        "store": "cn",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+      },
+      "method": "official-1024-native-scale-matte",
+      "size": 512,
+      "treatment": "从官方 1024 px 白底底图重建透明遮罩，沿原有云朵和箭头的高饱和边界分离，清掉原白底染入的内圈残边；保持原尺寸布局和蓝至粉渐变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
+      "style": "transparent-dual",
+      "brand_source": "https://apps.apple.com/cn/app/id507944293",
+      "dual_theme_review": {
+        "backgrounds": [
+          "#1C1C1E",
+          "#FFFFFF"
+        ],
+        "pixel_sizes": [
+          24,
+          32
+        ],
+        "visible_span": [
+          475,
+          294
+        ],
+        "visibility24": [
+          [
+            1,
+            148
+          ],
+          [
+            0.858,
+            114
+          ]
+        ],
+        "visibility32": [
+          [
+            1,
+            267
+          ],
+          [
+            0.844,
+            204
+          ]
+        ]
+      },
+      "layout_review": {
+        "date": "2026-12-08",
+        "paired_with": "天翼云盘",
+        "base_artwork_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png",
+        "rendered_area_px": [
+          64,
+          134,
+          424,
+          357
+        ],
+        "preview_px": [
+          24,
+          32
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ],
+        "contrast_evidence": [
+          [
+            77,
+            1,
+            0.987
+          ],
+          [
+            77,
+            0.74,
+            0.532
+          ],
+          [
+            140,
+            1,
+            0.986
+          ],
+          [
+            140,
+            0.771,
+            0.514
+          ]
+        ]
+      },
+      "publisher_reference": {
+        "page": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+        "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk.png"
+      },
+      "catalog_section": "通信运营商",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "clarity_recheck": {
+        "date": "2026-12-08",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/9fd61187175958fb32e5fed9f070346f159610a9/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png",
+        "preview_px": [
+          104
+        ],
+        "backgrounds": [
+          "#252527",
+          "#FFFFFF"
+        ]
+      },
+      "icon_id": "app-tianyi-cloud-disk-dual-theme"
+    },
+    {
+      "app": "TianyiCloudComputer",
+      "name": "天翼云电脑",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
+      "source_page": "https://sj.qq.com/appdetail/com.ctg.itrdc.clouddesk",
+      "source_asset": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
+      "source_platform": "应用宝 · Android 4.1.4",
+      "source_version": "应用宝 · Android 4.1.4 · com.ctg.itrdc.clouddesk · 2026-12-16 核对",
+      "source_package": "com.ctg.itrdc.clouddesk",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "c26798b47f118e048e66bf387afbb7e2096198eb8c46d924e1c9b24be081f520",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-ctyun-desktop.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-ctyun-desktop"
+    },
+    {
+      "app": "BestPay",
+      "name": "翼支付 BestPay",
+      "group": "通信运营商",
+      "region": "国内",
+      "style": "store-cgc",
+      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
+      "source_page": "https://app.mi.com/details?id=com.chinatelecom.bestpayclient",
+      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
+      "source_platform": "小米应用商店 · Android",
+      "source_version": "小米应用商店 · Android 10.98.80 · com.chinatelecom.bestpayclient · 2026-12-16 核对",
+      "source_package": "com.chinatelecom.bestpayclient",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "source_sha256": "3c6e1bf454e14ec24947747bc9e71eff6231684fd42b62011c8423d63e377697",
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-bestpay.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "icon_id": "app-bestpay"
+    },
+    {
+      "app": "Epay",
+      "name": "翼支付",
+      "group": "通信运营商",
+      "region": "国内",
+      "source": "https://apps.apple.com/cn/app/id519952689",
+      "store_reference": {
+        "page": "https://apps.apple.com/cn/app/id519952689",
+        "name": "翼支付",
+        "store": "cn",
+        "id": 519952689,
+        "version": null,
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/c3/4d/00c34dbb-2e7c-1b40-430d-dba100c5eae4/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512Icon.ApSiOS01-100.webp",
+        "developer": "E-surfing Pay Co.,Ltd.",
+        "bundle": "com.esurfingpay.bestpay",
+        "chart_rank": 42,
+        "chart_category": "6015"
+      },
+      "method": "official-apple-store-artwork",
+      "size": 512,
+      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-epay.png",
+      "style": "primary",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-epay",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        18,
+        18,
+        494,
+        494
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Epay.png"
     },
     {
       "app": "ChinaBroadnet",
@@ -69118,6 +69282,31 @@
         488
       ],
       "icon_id": "app-tlife"
+    },
+    {
+      "app": "TLife",
+      "name": "T-Life",
+      "group": "通信运营商",
+      "region": "美国",
+      "style": "store-cgc",
+      "source": "https://apps.apple.com/us/app/t-life/id1111876388",
+      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/82/a7/0082a776-787a-8b72-6e6b-e97006f58aa3/Placeholder.mill/400x400Icon.ApSiOS01-75.webp",
+      "source_version": "美国区正式版 · 2026-12-14 · 素材 0082a776",
+      "source_sha256": "8d55c0b171bff078ef24235fa4f62f260a0c9a21ff6eba0413e72ca810cbb37c",
+      "method": "store-artwork-cgc-tile",
+      "treatment": "保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-t-life.png",
+      "size": 512,
+      "catalog_section": "通信运营商",
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "icon_id": "app-t-life",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/25835bf896a820f3b1077409cb6b1057020007cc/IconSet/Qure-Color-Apps/Icons/TLife-StoreCGC.png"
     },
     {
       "app": "MyRogers",
@@ -69291,41 +69480,6 @@
       }
     },
     {
-      "app": "SmarToneCARE",
-      "name": "数码通 · SmarTone CARE",
-      "group": "通信运营商",
-      "region": "香港",
-      "style": "store-cgc",
-      "catalog_section": "通信运营商",
-      "icon_id": "app-smartone-care",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-smartone-care.png",
-      "size": 512,
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "store_reference": {
-        "page": "https://apps.apple.com/hk/app/id1171031993",
-        "store": "hk",
-        "name": "SmarTone CARE - 您最貼心的賬戶助理",
-        "developer": "SmarTone Mobile Communications Limited",
-        "bundle": "com.smartone.SmarToneCare",
-        "id": 1171031993,
-        "version": "3.1.13",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
-      }
-    },
-    {
       "app": "CSLMobile",
       "name": "csl. · 香港",
       "group": "通信运营商",
@@ -69358,6 +69512,41 @@
         "id": 433378614,
         "version": "7.58",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/0e/ff/310eff42-9570-ef77-2749-93edf5668fd0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "SmarToneCARE",
+      "name": "数码通 · SmarTone CARE",
+      "group": "通信运营商",
+      "region": "香港",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-smartone-care",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-smartone-care.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/hk/app/id1171031993",
+        "store": "hk",
+        "name": "SmarTone CARE - 您最貼心的賬戶助理",
+        "developer": "SmarTone Mobile Communications Limited",
+        "bundle": "com.smartone.SmarToneCare",
+        "id": 1171031993,
+        "version": "3.1.13",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/38/23/cc38238f-950a-b383-4b8f-a6e39cc2d8b2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png"
       }
     },
     {
@@ -69424,6 +69613,76 @@
         "id": 470460379,
         "version": "7.25.8",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/71/57/cf71577c-0761-f8fd-c3da-ff935d087f76/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "SKTelecomTWorld",
+      "name": "SK Telecom · T world",
+      "group": "通信运营商",
+      "region": "韩国",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-sk-t-world",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-sk-t-world.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/kr/app/id428872117",
+        "store": "kr",
+        "name": "T world: SK텔레콤 데이터/요금/혜택 확인",
+        "developer": "SK Telecom",
+        "bundle": "com.sktelecom.miniTworld",
+        "id": 428872117,
+        "version": "6.2.1",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
+      }
+    },
+    {
+      "app": "MyTelkomsel",
+      "name": "Telkomsel · MyTelkomsel",
+      "group": "通信运营商",
+      "region": "印度尼西亚",
+      "style": "store-cgc",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-mytelkomsel",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "method": "publisher-store-launcher-cgc-tile",
+      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mytelkomsel.png",
+      "size": 512,
+      "layout_profile": "CGC-Continuous-Corner-v1",
+      "corner_box": [
+        24,
+        24,
+        488,
+        488
+      ],
+      "store_reference": {
+        "page": "https://apps.apple.com/id/app/id651412430",
+        "store": "id",
+        "name": "MyTelkomsel",
+        "developer": "Telekomunikasi Selular, PT",
+        "bundle": "com.telkomsel.my",
+        "id": 651412430,
+        "version": "9.4.1",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
       }
     },
     {
@@ -69767,231 +70026,6 @@
         "version": "4.0.1",
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/73/79/ae73798e-82e4-b11d-ab52-ee8f01b1c60e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png"
       }
-    },
-    {
-      "app": "SKTelecomTWorld",
-      "name": "SK Telecom · T world",
-      "group": "通信运营商",
-      "region": "韩国",
-      "style": "store-cgc",
-      "catalog_section": "通信运营商",
-      "icon_id": "app-sk-t-world",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-sk-t-world.png",
-      "size": 512,
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "store_reference": {
-        "page": "https://apps.apple.com/kr/app/id428872117",
-        "store": "kr",
-        "name": "T world: SK텔레콤 데이터/요금/혜택 확인",
-        "developer": "SK Telecom",
-        "bundle": "com.sktelecom.miniTworld",
-        "id": 428872117,
-        "version": "6.2.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/b4/43/07b443dd-a6ef-a07c-b442-6c64eee8e752/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
-      }
-    },
-    {
-      "app": "MyTelkomsel",
-      "name": "Telkomsel · MyTelkomsel",
-      "group": "通信运营商",
-      "region": "印度尼西亚",
-      "style": "store-cgc",
-      "catalog_section": "通信运营商",
-      "icon_id": "app-mytelkomsel",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
-      "source_size_px": [
-        1024,
-        1024
-      ],
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。 仅等比缩放并应用运营商专区统一连续圆角；未重绘、未锐化。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mytelkomsel.png",
-      "size": 512,
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "store_reference": {
-        "page": "https://apps.apple.com/id/app/id651412430",
-        "store": "id",
-        "name": "MyTelkomsel",
-        "developer": "Telekomunikasi Selular, PT",
-        "bundle": "com.telkomsel.my",
-        "id": 651412430,
-        "version": "9.4.1",
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png"
-      }
-    },
-    {
-      "app": "UnicomSmartHome",
-      "name": "联通智家",
-      "group": "通信运营商",
-      "region": "国内",
-      "style": "store-cgc",
-      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
-      "source_page": "https://app.mi.com/details?id=com.woapp.hebei",
-      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/072d4840e4ed045de85c2943261daf1bd82f6ec84",
-      "source_platform": "小米应用商店 · Android",
-      "source_version": "小米应用商店 · Android 8.9.4 · com.woapp.hebei · 2026-12-16 核对",
-      "source_package": "com.woapp.hebei",
-      "source_size_px": [
-        512,
-        512
-      ],
-      "source_sha256": "aa588167a953f42cb7e7edbb3399256c7f13ea962077e7fe4c2f0c335c0f5645",
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-smart-home.png",
-      "size": 512,
-      "catalog_section": "通信运营商",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "icon_id": "app-unicom-smart-home"
-    },
-    {
-      "app": "UnicomCloud",
-      "name": "联通云盘",
-      "group": "通信运营商",
-      "region": "国内",
-      "style": "store-cgc",
-      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
-      "source_page": "https://app.mi.com/details?id=com.chinaunicom.bol.cloudapp",
-      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0a1606639b77e4e428f1ddedec78024e26d58bd07",
-      "source_platform": "小米应用商店 · Android",
-      "source_version": "小米应用商店 · Android 6.6.0 · com.chinaunicom.bol.cloudapp · 2026-12-16 核对",
-      "source_package": "com.chinaunicom.bol.cloudapp",
-      "source_size_px": [
-        512,
-        512
-      ],
-      "source_sha256": "a8b955e62f78d4a38d15ea38d81ead160ff796f148ed991e4f84edcdc44766a5",
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-cloud.png",
-      "size": 512,
-      "catalog_section": "通信运营商",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "icon_id": "app-unicom-cloud"
-    },
-    {
-      "app": "XiaoyiSmartHome",
-      "name": "小翼管家",
-      "group": "通信运营商",
-      "region": "国内",
-      "style": "store-cgc",
-      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
-      "source_page": "https://app.mi.com/details?id=com.yueme.itv",
-      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/04f9fd131190a4dcdad6bfe836a661c449dff2375",
-      "source_platform": "小米应用商店 · Android",
-      "source_version": "小米应用商店 · Android 7.0.1 · com.yueme.itv · 2026-12-16 核对",
-      "source_package": "com.yueme.itv",
-      "source_size_px": [
-        512,
-        512
-      ],
-      "source_sha256": "0f5c473050464e1efbdf1e8ac89cba98f0cf0f2af13047b464961239f032d778",
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-xiaoyi.png",
-      "size": 512,
-      "catalog_section": "通信运营商",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "icon_id": "app-xiaoyi"
-    },
-    {
-      "app": "TianyiCloudComputer",
-      "name": "天翼云电脑",
-      "group": "通信运营商",
-      "region": "国内",
-      "style": "store-cgc",
-      "source": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
-      "source_page": "https://sj.qq.com/appdetail/com.ctg.itrdc.clouddesk",
-      "source_asset": "https://pp.myapp.com/ma_icon/0/icon_53909079_1796019724/0",
-      "source_platform": "应用宝 · Android 4.1.4",
-      "source_version": "应用宝 · Android 4.1.4 · com.ctg.itrdc.clouddesk · 2026-12-16 核对",
-      "source_package": "com.ctg.itrdc.clouddesk",
-      "source_size_px": [
-        512,
-        512
-      ],
-      "source_sha256": "c26798b47f118e048e66bf387afbb7e2096198eb8c46d924e1c9b24be081f520",
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-ctyun-desktop.png",
-      "size": 512,
-      "catalog_section": "通信运营商",
-      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "icon_id": "app-ctyun-desktop"
-    },
-    {
-      "app": "BestPay",
-      "name": "翼支付 BestPay",
-      "group": "通信运营商",
-      "region": "国内",
-      "style": "store-cgc",
-      "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
-      "source_page": "https://app.mi.com/details?id=com.chinatelecom.bestpayclient",
-      "source_asset": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/048a3899ef04d4f1cb354539e036d2657c7af3a7a",
-      "source_platform": "小米应用商店 · Android",
-      "source_version": "小米应用商店 · Android 10.98.80 · com.chinatelecom.bestpayclient · 2026-12-16 核对",
-      "source_package": "com.chinatelecom.bestpayclient",
-      "source_size_px": [
-        512,
-        512
-      ],
-      "source_sha256": "3c6e1bf454e14ec24947747bc9e71eff6231684fd42b62011c8423d63e377697",
-      "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "采用发行方在应用商店标注的 Android 启动图；保持标志比例、配色与版式，只等比适配 512 px 画布及连续圆角。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-bestpay.png",
-      "size": 512,
-      "catalog_section": "通信运营商",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        24,
-        24,
-        488,
-        488
-      ],
-      "icon_id": "app-bestpay"
     },
     {
       "app": "Amap",
@@ -75903,40 +75937,6 @@
         496
       ],
       "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Venmo.png"
-    },
-    {
-      "app": "Epay",
-      "name": "翼支付",
-      "group": "金融支付",
-      "region": "国内",
-      "source": "https://apps.apple.com/cn/app/id519952689",
-      "store_reference": {
-        "page": "https://apps.apple.com/cn/app/id519952689",
-        "name": "翼支付",
-        "store": "cn",
-        "id": 519952689,
-        "version": null,
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/c3/4d/00c34dbb-2e7c-1b40-430d-dba100c5eae4/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512Icon.ApSiOS01-100.webp",
-        "developer": "E-surfing Pay Co.,Ltd.",
-        "bundle": "com.esurfingpay.bestpay",
-        "chart_rank": 42,
-        "chart_category": "6015"
-      },
-      "method": "official-apple-store-artwork",
-      "size": 512,
-      "treatment": "使用当前中国区发布者的 App Store 图案和原生圆角，按图标库视觉大小居中；保留官方品牌配色；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-epay.png",
-      "style": "primary",
-      "catalog_section": "金融与支付",
-      "icon_id": "app-epay",
-      "layout_profile": "CGC-Continuous-Corner-v1",
-      "corner_box": [
-        18,
-        18,
-        494,
-        494
-      ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1160a284095ffd9d07bbaab8004ac41671c38f9c/IconSet/Qure-Color-Apps/Icons/Epay.png"
     },
     {
       "app": "Amex",

@@ -3647,28 +3647,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tencent-weiyun.png"
     },
     {
-      "name": "中国移动云盘",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile-cloud.png"
-    },
-    {
-      "name": "中国移动云盘 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png"
-    },
-    {
       "name": "坚果云",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-nutstore.png"
     },
     {
       "name": "115 网盘",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/c47b5627e52072d87ed9acfcd4a341d3fae618f4/IconSet/Qure-Color-Apps/Icons/115Drive.png"
-    },
-    {
-      "name": "天翼云盘",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tianyi-cloud-disk.png"
-    },
-    {
-      "name": "天翼云盘 · 透明",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png"
     },
     {
       "name": "百度智能云",
@@ -5903,10 +5887,6 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-anjuke.png"
     },
     {
-      "name": "T-Life",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-t-life.png"
-    },
-    {
       "name": "Starlink",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-starlink.png"
     },
@@ -6083,6 +6063,14 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-china-mobile-dual-theme.png"
     },
     {
+      "name": "中国移动云盘",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile-cloud.png"
+    },
+    {
+      "name": "中国移动云盘 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/8f12212adba80c128ec7a889f5a4ad34b82841bc/IconSet/Qure-Color-Apps/Icons/ChinaMobileCloud-Dual-Theme.png"
+    },
+    {
       "name": "中国联通 · 官方营业厅",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-china-unicom-hall.png"
     },
@@ -6091,12 +6079,44 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaUnicom.png"
     },
     {
+      "name": "联通智家",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-smart-home.png"
+    },
+    {
+      "name": "联通云盘",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-cloud.png"
+    },
+    {
       "name": "中国电信 · 官方营业厅",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-china-telecom-hall.png"
     },
     {
       "name": "中国电信",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/ChinaTelecom.png"
+    },
+    {
+      "name": "小翼管家",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-xiaoyi.png"
+    },
+    {
+      "name": "天翼云盘",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tianyi-cloud-disk.png"
+    },
+    {
+      "name": "天翼云盘 · 透明",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/115249e9ed1cb732c344bf1205ba91abc788fa65/IconSet/Qure-Color-Apps/Icons/TianyiCloudDisk-Dual-Theme.png"
+    },
+    {
+      "name": "天翼云电脑",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-ctyun-desktop.png"
+    },
+    {
+      "name": "翼支付 BestPay",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-bestpay.png"
+    },
+    {
+      "name": "翼支付",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-epay.png"
     },
     {
       "name": "中国广电营业厅",
@@ -6113,6 +6133,10 @@
     {
       "name": "T-Mobile · T-Life",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-tlife.png"
+    },
+    {
+      "name": "T-Life",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-t-life.png"
     },
     {
       "name": "Rogers · MyRogers",
@@ -6135,12 +6159,12 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-my-hkt.png"
     },
     {
-      "name": "数码通 · SmarTone CARE",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-smartone-care.png"
-    },
-    {
       "name": "csl. · 香港",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-csl-hk.png"
+    },
+    {
+      "name": "数码通 · SmarTone CARE",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-smartone-care.png"
     },
     {
       "name": "My Singtel",
@@ -6149,6 +6173,14 @@
     {
       "name": "StarHub · 新加坡",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-starhub.png"
+    },
+    {
+      "name": "SK Telecom · T world",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-sk-t-world.png"
+    },
+    {
+      "name": "Telkomsel · MyTelkomsel",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mytelkomsel.png"
     },
     {
       "name": "My Vodafone · 英国",
@@ -6189,34 +6221,6 @@
     {
       "name": "Spark NZ · 新西兰",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-spark-nz.png"
-    },
-    {
-      "name": "SK Telecom · T world",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-sk-t-world.png"
-    },
-    {
-      "name": "Telkomsel · MyTelkomsel",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/e3077cbbfbd71d95ed2867cbafed372fbd8b507d/IconSet/Qure-Color-Apps/Continuous/Carriers/app-mytelkomsel.png"
-    },
-    {
-      "name": "联通智家",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-smart-home.png"
-    },
-    {
-      "name": "联通云盘",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-unicom-cloud.png"
-    },
-    {
-      "name": "小翼管家",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-xiaoyi.png"
-    },
-    {
-      "name": "天翼云电脑",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-ctyun-desktop.png"
-    },
-    {
-      "name": "翼支付 BestPay",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/77fac35ffdbfc38feb97247899c1a9d481475235/IconSet/Qure-Color-Apps/Continuous/CarrierDaily/app-bestpay.png"
     },
     {
       "name": "高德地图 Amap",
@@ -6837,10 +6841,6 @@
     {
       "name": "Venmo",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-venmo.png"
-    },
-    {
-      "name": "翼支付",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-epay.png"
     },
     {
       "name": "Amex",
