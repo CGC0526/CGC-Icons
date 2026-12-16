@@ -20590,5 +20590,17 @@
     "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-atour.png",
     "source": "https://apps.apple.com/cn/app/id1113883381",
     "note": "主体自适应前的同款连续圆角。"
+  },
+  "IconSet/Qure-Color-Apps/Adaptive/apps/app-orz3-mini-s-slinks.png": {
+    "blob": "8ff991e0e39b27ef99527b6d1213c796feddc691",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/1b8cacf37cd9e7e395756109e852e27acf11595c/IconSet/Qure-Color-Apps/Adaptive/apps/app-orz3-mini-s-slinks.png",
+    "source": "https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/Alpha/SSlinks.png",
+    "source_manifest_commit": "ad128f9ce84fd7e4a4b4e287e1ecb017a9c6eb9d"
+  },
+  "IconSet/Qure-Color-Apps/Icons/QureColor-ssLinks.png": {
+    "blob": "4c6c044b4f3309b503c2f2eb739271d6d7e6dc2d",
+    "pinned_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-ssLinks.png",
+    "source": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ssLinks.png",
+    "source_manifest_commit": "ad128f9ce84fd7e4a4b4e287e1ecb017a9c6eb9d"
   }
 }

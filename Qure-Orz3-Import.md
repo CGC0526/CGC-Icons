@@ -193,7 +193,7 @@
 | BosLife_1 | BosLife · 字母 · Qure | 网络服务商图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BosLife_1.png) |
 | Catnet | Catnet · Qure | 网络服务商图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Catnet.png) |
 | Renzhe | Renzhe · Qure | 网络服务商图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Renzhe.png) |
-| ssLinks | ssLinks · Qure | 网络服务商图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ssLinks.png) |
+| ssLinks | ssLinks · Qure（历史存档，现用 Orz-3 mini） | 网络服务商图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ssLinks.png) |
 | AGA | 线路 · AGA · Qure | 通用策略图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AGA.png) |
 | AIA | 线路 · AIA · Qure | 通用策略图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/AIA.png) |
 | BGP | 线路 · BGP · Qure | 通用策略图标 | [Qure Color](https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/BGP.png) |
