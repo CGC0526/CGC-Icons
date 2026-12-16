@@ -19,8 +19,12 @@ class FlagSurfaceLight(unittest.TestCase):
         for r in painted:
             with self.subTest(flag=r["name"]):
                 code = r["url"].rsplit("/", 1)[-1].removesuffix(".png")
-                self.assertIn("/QureLight/", r["url"])
-                self.assertIn("/QureOriginal/CA.png", styles[code]["lighting_reference"])
+                if "/QureCommonLight/" in r["url"]:
+                    self.assertTrue(styles[code]["lighting_reference"].endswith("/Qure-Flag-Profile.json"))
+                else:
+                    self.assertIn("/QureLight/", r["url"])
+                    # Keep historical provenance for the already-published version.
+                    self.assertIn("/QureOriginal/CA.png", styles[code]["lighting_reference"])
                 old = load_rgba({"url": styles[code]["pre_lighting_image"]})
                 new = load_rgba(r)
                 self.assertEqual(old.size, new.size)

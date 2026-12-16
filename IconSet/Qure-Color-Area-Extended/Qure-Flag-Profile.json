@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "upstream_revision": "b16b260625f873266f6a6a9b88710132774997b8",
+  "upstream_index": "https://github.com/Koolson/Qure/blob/b16b260625f873266f6a6a9b88710132774997b8/Other/QureColor-Area.json",
+  "samples": [
+    {
+      "code": "AU",
+      "upstream_file": "Australia.png",
+      "sha256": "bcec393a98ad86f2102ad01ffd726bc8f2ba8e974751ec1bc0ed69fc24663e9e",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 4,
+      "chromatic_bands": 9,
+      "outline_difference_px": 12
+    },
+    {
+      "code": "BR",
+      "upstream_file": "Brazil.png",
+      "sha256": "2a1efe60f9eaba024ae161f8ba11f9d301963c3ab65e422140cce8c8bcae7a8a",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 0,
+      "chromatic_bands": 9,
+      "outline_difference_px": 4
+    },
+    {
+      "code": "CA",
+      "upstream_file": "Canada.png",
+      "sha256": "1812eb168ac231c6f13470f9bfe396011fe78cf3c3ce0100fb80251e7ccfe81b",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 9,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "CN",
+      "upstream_file": "China.png",
+      "sha256": "105954406317babeefb5f3a7b5857ac4c797c1c4423a365eb6d2e8caa52d50c1",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 0,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "DE",
+      "upstream_file": "Germany.png",
+      "sha256": "ed33110b8793c3ea1ec7f5775e42d15b1f9828c3650af915a452a59fede75ed6",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 0,
+      "chromatic_bands": 6,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "EG",
+      "upstream_file": "Egypt.png",
+      "sha256": "9c3014cb117052eed5cf31f660be11f4b1e40bd3e55b9d84cd11aa3d7438da95",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 3,
+      "chromatic_bands": 4,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "EU",
+      "upstream_file": "European_Union.png",
+      "sha256": "124fa4a80630de2f5d9b0324a216a7675ca43e79c1a67bbae44538065a9de326",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 0,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "FI",
+      "upstream_file": "Finland.png",
+      "sha256": "0bcbd8958d42af05504355ce1fd901c0d0c2edf195177a5629ebb39619b62e24",
+      "bounds_alpha128": [
+        1,
+        21,
+        143,
+        123
+      ],
+      "neutral_white_bands": 6,
+      "chromatic_bands": 9,
+      "outline_difference_px": 948
+    },
+    {
+      "code": "FR",
+      "upstream_file": "France.png",
+      "sha256": "125372d5f080a1d2138bf411d2c77d62bf31f63fec41a4310127b1ecf86a4bed",
+      "bounds_alpha128": [
+        2,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 9,
+      "chromatic_bands": 9,
+      "outline_difference_px": 116
+    },
+    {
+      "code": "GB",
+      "upstream_file": "United_Kingdom.png",
+      "sha256": "6cfdcbf276e9561321f3a90bef76c4176be0ffa2be0e97fcf954c52b7dbecfdf",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 8,
+      "chromatic_bands": 7,
+      "outline_difference_px": 12
+    },
+    {
+      "code": "HK",
+      "upstream_file": "Hong_Kong.png",
+      "sha256": "eacee82c61b21e7a926b4f393403bf8f783b3109352b7dbd20b6ffd9c0d742c2",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 4,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "IN",
+      "upstream_file": "India.png",
+      "sha256": "1648da7b88fcc1a8a9a5fb71ec40b4aec163c94edddd9f815423373fbf87260d",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 3,
+      "chromatic_bands": 6,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "JP",
+      "upstream_file": "Japan.png",
+      "sha256": "59e351aab014850cd4b2a26fd17ce6a993649fffb44d8956c6635838432e0d82",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 9,
+      "chromatic_bands": 5,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "KR",
+      "upstream_file": "Korea.png",
+      "sha256": "2612736989c0932b9d9057111f00b704aa1f146efcaa2ca853bade05d3f967ab",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 9,
+      "chromatic_bands": 2,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "MO",
+      "upstream_file": "Macao.png",
+      "sha256": "5457e5e243aa61a159f58450345d475f31b94762488a8e63b9e8814f70656977",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 4,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "MY",
+      "upstream_file": "Malaysia.png",
+      "sha256": "070ca981478398e27db32e2b991f66ce18756f66661fe56294a616abdfd24a30",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 4,
+      "chromatic_bands": 7,
+      "outline_difference_px": 4
+    },
+    {
+      "code": "PH",
+      "upstream_file": "Philippines.png",
+      "sha256": "3725adb88cd2c62896e142881054e3fe5e18bee3ec1d068c7187a789d821c9b9",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 7,
+      "chromatic_bands": 9,
+      "outline_difference_px": 4
+    },
+    {
+      "code": "RU",
+      "upstream_file": "Russia.png",
+      "sha256": "5383fb1289e270fe74536b9276961f26a99b01563bbd1e1644dbdd19db4406b4",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 3,
+      "chromatic_bands": 6,
+      "outline_difference_px": 4
+    },
+    {
+      "code": "SG",
+      "upstream_file": "Singapore.png",
+      "sha256": "192249f40299813067a960ad964093a6dbfa965e2509d0b4ddf920eb4a1441cd",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 5,
+      "chromatic_bands": 4,
+      "outline_difference_px": 4
+    },
+    {
+      "code": "TH",
+      "upstream_file": "Thailand.png",
+      "sha256": "012fe927ce23f4926d596d9cada81db8b85e25273674322a622538fc213ba34e",
+      "bounds_alpha128": [
+        1,
+        22,
+        142,
+        122
+      ],
+      "neutral_white_bands": 2,
+      "chromatic_bands": 5,
+      "outline_difference_px": 108
+    },
+    {
+      "code": "TR",
+      "upstream_file": "Turkey.png",
+      "sha256": "7a98258063c32aa1e5c8289e157a51b96906ca2a76968aaac475d28e8efc9dcb",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 3,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "UN",
+      "upstream_file": "United_Nations.png",
+      "sha256": "d54da40d4e1dcfaa3e5cdd4b0e554a376d97e6ad8a92dbfb7c347bd758c4170d",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 7,
+      "chromatic_bands": 9,
+      "outline_difference_px": 0
+    },
+    {
+      "code": "US",
+      "upstream_file": "United_States.png",
+      "sha256": "63d7c028ea38626029cc968ff93ee63eee6672fab1750ccbda1ad1eabebc5f5a",
+      "bounds_alpha128": [
+        1,
+        21,
+        142,
+        122
+      ],
+      "neutral_white_bands": 5,
+      "chromatic_bands": 5,
+      "outline_difference_px": 4
+    }
+  ],
+  "canvas_px": [
+    288,
+    288
+  ],
+  "visible_face_box_alpha128": [
+    3,
+    43,
+    285,
+    245
+  ],
+  "corner_outline_sha256": "d2dba8f12b8a7fee9308908d9e15631bdb59ee320e0c25dca65b68381b6d6051",
+  "lighting": {
+    "positions": [
+      0.05,
+      0.1625,
+      0.275,
+      0.3875,
+      0.5,
+      0.6125,
+      0.725,
+      0.8375,
+      0.95
+    ],
+    "neutral_white_srgb": [
+      244.0,
+      242.0,
+      241.0,
+      239.0,
+      237.0,
+      236.0,
+      233.0,
+      232.0,
+      230.0
+    ],
+    "neutral_sample_counts": [
+      8,
+      13,
+      12,
+      14,
+      11,
+      14,
+      13,
+      12,
+      7
+    ],
+    "chromatic_gain": [
+      1.1666,
+      1.12577,
+      1.08473,
+      1.04166,
+      1.0,
+      0.9583,
+      0.91668,
+      0.87812,
+      0.84189
+    ],
+    "chromatic_sample_counts": [
+      19,
+      17,
+      19,
+      19,
+      20,
+      17,
+      19,
+      16,
+      19
+    ]
+  }
+}
