@@ -1,6 +1,6 @@
 {
   "name": "CGC 应用图标",
-  "description": "Powered by CGC · 更新日期：2026-12-16（分类内常用优先） · 共 4026 个图标（含类别及备选）",
+  "description": "Powered by CGC · 更新日期：2026-12-17（分类内常用优先） · 共 4099 个图标（含类别及备选）",
   "icons": [
     {
       "name": "Apple",
@@ -847,6 +847,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GooglePlay.png"
     },
     {
+      "name": "Google Play 商店 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11739.png"
+    },
+    {
       "name": "Google 翻译",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/GoogleTranslate.png"
     },
@@ -1305,6 +1309,10 @@
     {
       "name": "Google 时钟 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10039.png"
+    },
+    {
+      "name": "Google 播客（Google Podcasts，历史版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11734.png"
     },
     {
       "name": "Microsoft",
@@ -3151,6 +3159,22 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12071.png"
     },
     {
+      "name": "小布助手 / Breeno · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11095.png"
+    },
+    {
+      "name": "OpenClaw for Android（mithun50 第三方封装） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10008.png"
+    },
+    {
+      "name": "Breeno Memory / AI 记忆 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10113.png"
+    },
+    {
+      "name": "梯子AI（TizzyAI） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10189.png"
+    },
+    {
       "name": "微信 WeChat",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-we-chat.png"
     },
@@ -3921,6 +3945,10 @@
     {
       "name": "翎信 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11847.png"
+    },
+    {
+      "name": "OPPO社区 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11101.png"
     },
     {
       "name": "QQ 邮箱",
@@ -5083,6 +5111,38 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11937.png"
     },
     {
+      "name": "小布扫一扫 / Breeno Scan（拍一拍入口） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12052.png"
+    },
+    {
+      "name": "Breeno 指令 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11096.png"
+    },
+    {
+      "name": "ColorOS 翻译 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10077.png"
+    },
+    {
+      "name": "小米智能助理 / App Vault · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10311.png"
+    },
+    {
+      "name": "OnePlus 红外遥控 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11097.png"
+    },
+    {
+      "name": "三星生活助手 / Samsung Assistant · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11868.png"
+    },
+    {
+      "name": "三星智能拖放 / Smart Collection · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11869.png"
+    },
+    {
+      "name": "ColorOS 计算器（镜界第2款） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11865.png"
+    },
+    {
       "name": "百度 Baidu",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Baidu.png"
     },
@@ -5273,6 +5333,18 @@
     {
       "name": "360极速浏览器 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11208.png"
+    },
+    {
+      "name": "Kiwi Browser · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11459.png"
+    },
+    {
+      "name": "Ncrust · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11913.png"
+    },
+    {
+      "name": "小米浏览器 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12044.png"
     },
     {
       "name": "Speedtest by Ookla",
@@ -5507,6 +5579,10 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10654.png"
     },
     {
+      "name": "三星智能管理器（中国版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11093.png"
+    },
+    {
       "name": "百度网盘 Baidu Netdisk",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fdf0264c187697dd56a74ec3437737d79188fb92/IconSet/Qure-Color-Apps/Icons/BaiduNetdisk.png"
     },
@@ -5673,6 +5749,10 @@
     {
       "name": "Transmission BTC · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10357.png"
+    },
+    {
+      "name": "欢太云服务 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11098.png"
     },
     {
       "name": "Surge · Pulse",
@@ -6081,6 +6161,10 @@
     {
       "name": "LetsVPN · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11030.png"
+    },
+    {
+      "name": "EasyConnect HD（平板版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10281.png"
     },
     {
       "name": "剪映",
@@ -6785,6 +6869,22 @@
     {
       "name": "鱼泡水印相机 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11936.png"
+    },
+    {
+      "name": "图叨叨 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10534.png"
+    },
+    {
+      "name": "Tap, Tap · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10303.png"
+    },
+    {
+      "name": "Adobe Photoshop Touch for Phone · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10762.png"
+    },
+    {
+      "name": "小米画布 / HyperOS Canvas · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10257.png"
     },
     {
       "name": "哔哩哔哩 Bilibili",
@@ -7711,6 +7811,22 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11966.png"
     },
     {
+      "name": "JustLive · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10369.png"
+    },
+    {
+      "name": "纯粹直播 / Pure Live · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10374.png"
+    },
+    {
+      "name": "Simple Live · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10373.png"
+    },
+    {
+      "name": "腾讯NOW直播（历史版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10638.png"
+    },
+    {
       "name": "网易云音乐",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-net-ease-music.png"
     },
@@ -8261,6 +8377,10 @@
     {
       "name": "一卒听库 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10115.png"
+    },
+    {
+      "name": "开源听书 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10794.png"
     },
     {
       "name": "Steam",
@@ -9219,6 +9339,38 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11967.png"
     },
     {
+      "name": "掌上道聚城 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11377.png"
+    },
+    {
+      "name": "78动漫 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11301.png"
+    },
+    {
+      "name": "高能英雄 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11014.png"
+    },
+    {
+      "name": "欢乐斗地主 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11449.png"
+    },
+    {
+      "name": "OPPO 小游戏 / Quick game · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10630.png"
+    },
+    {
+      "name": "泰拉瑞亚（心动移动中国版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10306.png"
+    },
+    {
+      "name": "王者荣耀前瞻版（体验服） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11363.png"
+    },
+    {
+      "name": "火山的女儿：再度重逢 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11856.png"
+    },
+    {
       "name": "今日头条",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-toutiao.png"
     },
@@ -9565,6 +9717,10 @@
     {
       "name": "少数派 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11580.png"
+    },
+    {
+      "name": "爱涪陵 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10464.png"
     },
     {
       "name": "微信读书",
@@ -10623,6 +10779,26 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11929.png"
     },
     {
+      "name": "欢太书城 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10290.png"
+    },
+    {
+      "name": "智学网学生端 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10610.png"
+    },
+    {
+      "name": "中国教育发布 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11814.png"
+    },
+    {
+      "name": "新教育教师端 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12046.png"
+    },
+    {
+      "name": "洪恩学堂教师端 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12004.png"
+    },
+    {
       "name": "淘宝 Taobao",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-taobao.png"
     },
@@ -11311,8 +11487,20 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11846.png"
     },
     {
+      "name": "美团经营宝（开店宝旧字标） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11662.png"
+    },
+    {
       "name": "途虎养车商户版 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12133.png"
+    },
+    {
+      "name": "淘宝闪购零售商家版（原饿百零售商家版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10433.png"
+    },
+    {
+      "name": "Samsung Galaxy Shop · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10568.png"
     },
     {
       "name": "美团 Meituan",
@@ -12143,6 +12331,14 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10528.png"
     },
     {
+      "name": "就问律师（公众版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11709.png"
+    },
+    {
+      "name": "就问律师版（律师端） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11710.png"
+    },
+    {
       "name": "中国移动",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-china-mobile.png"
     },
@@ -12465,6 +12661,22 @@
     {
       "name": "移动爱家 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11125.png"
+    },
+    {
+      "name": "中国移动北京（北京移动） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11155.png"
+    },
+    {
+      "name": "中国移动福建（八闽生活） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10672.png"
+    },
+    {
+      "name": "中国移动江苏 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10670.png"
+    },
+    {
+      "name": "ORoaming · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11102.png"
     },
     {
       "name": "高德地图 Amap",
@@ -13607,6 +13819,18 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11220.png"
     },
     {
+      "name": "ColorOS 数字健康 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10287.png"
+    },
+    {
+      "name": "AIME健康 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10895.png"
+    },
+    {
+      "name": "OPPO 健康 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11308.png"
+    },
+    {
       "name": "墨迹天气",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-moji-weather.png"
     },
@@ -14591,6 +14815,34 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11774.png"
     },
     {
+      "name": "中银跨境GO · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10918.png"
+    },
+    {
+      "name": "国寿e店 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10894.png"
+    },
+    {
+      "name": "大连银行手机银行 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10936.png"
+    },
+    {
+      "name": "富掌柜商户版 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10753.png"
+    },
+    {
+      "name": "金玉管家（恒泰证券旧主题） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10909.png"
+    },
+    {
+      "name": "工银融e联 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11174.png"
+    },
+    {
+      "name": "缤纷生活（中国银行信用卡） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11879.png"
+    },
+    {
       "name": "Coinbase",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-coinbase.png"
     },
@@ -15023,6 +15275,26 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11973.png"
     },
     {
+      "name": "ColorOS 远程守护 / Family Care · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10628.png"
+    },
+    {
+      "name": "欢太智能家居 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10631.png"
+    },
+    {
+      "name": "龙湖U享家 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10985.png"
+    },
+    {
+      "name": "三星未成年人模式 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11866.png"
+    },
+    {
+      "name": "水星WiFi · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11705.png"
+    },
+    {
       "name": "丁香医生",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/DingXiangDoctor.png"
     },
@@ -15185,6 +15457,10 @@
     {
       "name": "泰康医生 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10187.png"
+    },
+    {
+      "name": "职业健康培训 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12008.png"
     },
     {
       "name": "GitLab",
@@ -15695,6 +15971,14 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11920.png"
     },
     {
+      "name": "上海交警（历史独立版） · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11064.png"
+    },
+    {
+      "name": "公安一网通办 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10174.png"
+    },
+    {
       "name": "比亚迪汽车",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-byd.png"
     },
@@ -16105,6 +16389,14 @@
     {
       "name": "鸿蒙智行 · 镜界",
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12085.png"
+    },
+    {
+      "name": "比亚迪海洋 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10984.png"
+    },
+    {
+      "name": "安吉星 · 镜界",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10796.png"
     }
   ]
 }

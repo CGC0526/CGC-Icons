@@ -1,4 +1,6 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+策略 · 港澳台媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-HKMTMedia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HKMTMedia.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
+策略 · 流媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-Streaming.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Streaming.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 策略 · 大陆流媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-StreamingCN.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/StreamingCN.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 策略 · 非大陆流媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-Streaming-21-CN.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Streaming%21CN.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 策略 · 流媒体解锁 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-StreamingSE.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/StreamingSE.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
@@ -247,5 +249,3 @@ Cerebras,IconSet/Qure-Color-Apps/Icons/Cerebras.png,公开图源,https://thesvg.
 Civitai,IconSet/Qure-Color-Apps/Icons/Civitai.png,公开图源,https://thesvg.org/icons/civitai/color.svg,,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 CodeGeeX,IconSet/Qure-Color-Apps/Continuous/app-code-gee-x.png,公开图源,https://codegeex.cn/,,采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Groq,IconSet/Qure-Color-Apps/Optical/app-groq-rounded-fit.png,公开图源,https://groq.com/,,采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接；深浅底 24／32 px 同类对照后，主体作等比微调；固定底板、外缘、品牌原色及旧链接。,
-Ideogram,IconSet/Qure-Color-Apps/Optical/Contrast/app-ideogram.png,公开图源,https://thesvg.org/icons/ideogram/mono.svg,固定矢量路径；按图库深浅底对比重新导出,从同款矢量路径重新导出，保留透明外底、标志比例、位置与镂空；仅校准明度与抗锯齿，旧版固定地址保留。,
-Invoke Ai,IconSet/Qure-Color-Apps/Optical/app-invoke-ai.png,发行方素材,https://raw.githubusercontent.com/invoke-ai/InvokeAI/42d523475f50df6ea210338ab9cbb8a21ffcfa3b/docs/public/favicon.svg,InvokeAI · 42d5234 · docs/public/favicon.svg,采用项目文档的黄底黑色官方矢量图标，保留字形、线宽与原配色，统一画布和外缘。,
