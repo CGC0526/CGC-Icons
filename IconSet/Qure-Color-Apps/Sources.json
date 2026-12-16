@@ -68818,9 +68818,9 @@
       "region": "海外",
       "style": "primary",
       "source": "https://apps.apple.com/us/app/id484672289",
-      "method": "store-artwork-adapted",
-      "treatment": "保留官方图形、内部细节与色彩；统一外轮廓圆角，未添加描边或虚化；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-nba.png",
+      "method": "publisher-square-optical-fit;CGC-Continuous-Corner-v1",
+      "treatment": "以美区发行方完整黑色方形原图重新排入标准画布，恢复原图的上下留白；不单独裁切或放大 NBA 标志，不改品牌配色和其他 NBA 版本。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b968ae77031b0b94bbc3d385ea5e0c73dd6afead/IconSet/Qure-Color-Apps/Continuous/Optical/app-nba-official-inset.png",
       "size": 512,
       "store_reference": {
         "name": "NBA: Live Games & Scores",
@@ -68854,7 +68854,38 @@
         496,
         496
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Nba.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/07dfe728193147b567f1052245f44a5487fae179/IconSet/Qure-Color-Apps/Icons/Nba.png",
+      "source_asset": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/4b/26/034b263e-4da7-3d46-d82f-d6d88679ff7d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "source_sha256": "937bf2f313106bd27f21cd1c981ffd0e4649c857ff68d498b9186bd5c74e3873",
+      "source_size_px": [
+        1024,
+        1024
+      ],
+      "layout_review": {
+        "date": "2026-12-16",
+        "previous_image_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-nba.png",
+        "sizes_px": [
+          32,
+          104,
+          150
+        ],
+        "backgrounds": [
+          "#FFFFFF",
+          "#21232B"
+        ],
+        "rendered_area_px": [
+          24,
+          24,
+          488,
+          488
+        ],
+        "emblem_bbox_px": [
+          178,
+          78,
+          334,
+          435
+        ]
+      }
     },
     {
       "app": "Nba",
