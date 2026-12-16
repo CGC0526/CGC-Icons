@@ -72,6 +72,10 @@
     {
       "icon_id": "app-jingjie-icon-11143",
       "reason": "本批仅扩展应用图册，现有 VPN 专库与导入入口不变。"
+    },
+    {
+      "icon_id": "app-jingjie-icon-11030",
+      "reason": "保留应用图册的镜界主题变体，现有 VPN 专库和导入入口维持不变。"
     }
   ],
   "search_aliases": {},

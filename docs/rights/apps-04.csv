@@ -1,4 +1,5 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+Jan,IconSet/Qure-Color-Apps/Icons/Jan.png,第三方图标库,https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/jan.svg,固定提交 a3b1928ca23e,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 LibreChat,IconSet/Qure-Color-Apps/Icons/Librechat.png,公开图源,https://www.librechat.ai/,,采用产品官网当前使用的品牌标志；仅优化透明外缘和画布留白，保留徽记原样。,
 Mistral Vibe,IconSet/Qure-Color-Apps/Icons/MistralVibe.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/f0/05/3ef005f8-74e5-0b51-1e7f-471e8729c914/chat-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg,,旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。；上一版固定链接继续保留。,
 Napster,IconSet/Qure-Color-Apps/Continuous/app-napster.png,App Store,https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/5b/9a/d45b9a2c-5ce2-5ba3-2233-ed4acf4b7050/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg,,以发布者当前商店原图替换旧标，保留原生底板，只整理外圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
@@ -27,6 +28,14 @@ Kimi Claw · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-
 小云雀 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10091.png,第三方图标库,镜界图标,,镜界图标 icon_10091，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 点点 Dots · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10005.png,第三方图标库,镜界图标,,镜界图标 icon_10005，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 灵光 Lingguang · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10083.png,第三方图标库,镜界图标,,镜界图标 icon_10083，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Bixby Voice · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10221.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+DSH Go · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12058.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+DSHBox · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12082.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+纳米AI · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10145.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+秘塔写作猫 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10138.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+三星同传 / Interpreter · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11871.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+光速写作 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12076.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+快问AI · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12071.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
 微信 WeChat,IconSet/Qure-Color-Apps/Continuous/app-we-chat.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/wechat.svg,固定提交 729dbe463529,微信绿底与白色双气泡；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 微信 WeChat · 原始配色,IconSet/Qure-Color-Apps/Icons/WeChat-original.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/wechat.svg,固定提交 729dbe463529,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 微信 WeChat · 渐变底,IconSet/Qure-Color-Apps/Continuous/app-we-chat-tile.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/wechat.svg,固定提交 729dbe463529,底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
@@ -65,6 +74,7 @@ X · 渐变底,IconSet/Qure-Color-Apps/Optical/app-x-tile.png,第三方图标库
 X · Twitter 蓝鸟,IconSet/Qure-Color-Apps/Icons/X-qure-Twitter.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Twitter.png,固定提交 b16b260625f8,以 Qure 原稿修整透明边、视觉中心和视觉大小；不重打品牌字体。,
 X · Qure 银色描线,IconSet/Qure-Color-Apps/Icons/QureColor-X.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/X.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 X · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12051.png,第三方图标库,镜界图标,,镜界图标 icon_12051，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+X（Twitter 旧鸟标） · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11625.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
 Instagram,IconSet/Qure-Color-Apps/Continuous/app-instagram.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/instagram.svg,固定提交 729dbe463529,保留彩虹渐变与镜头；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Instagram · 原始配色,IconSet/Qure-Color-Apps/Icons/Instagram-original.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/instagram.svg,固定提交 729dbe463529,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
 Instagram · 渐变底,IconSet/Qure-Color-Apps/Continuous/app-instagram-tile.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/instagram.svg,固定提交 729dbe463529,底板不重绘 统一硬边圆角不加描边；不改变已定的内部构形。 保留原版渐变、图案与高光；仅以 8 倍面积采样重算透明圆角，去掉外缘振铃；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
@@ -209,6 +219,16 @@ Facebook Lite · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-i
 Flyy for Twitter/X · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10339.png,第三方图标库,镜界图标,,镜界图标 icon_10339，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 WhatsApp Business · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11956.png,第三方图标库,镜界图标,,镜界图标 icon_11956，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 微博国际版 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11611.png,第三方图标库,镜界图标,,镜界图标 icon_11611，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+BePTT · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11840.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+inner · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10211.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+恋爱记 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10511.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+PixShaft · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10777.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+公众号助手 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11399.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+知识星球 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10804.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+恋人空间 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10642.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+小嘀咕 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10884.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+鱼耳 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10835.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
+翎信 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11847.png,第三方图标库,镜界图标,,镜界主题经归属复核；不视为官方图。保持原配色、比例与透明边缘，按 512 px 画布等比调整留白。,镜界图标
 QQ 邮箱,IconSet/Qure-Color-Apps/Continuous/app-qq-mail.png,App Store,https://apps.apple.com/cn/app/id473225145,,以已核实的商店原图或品牌方发布的图案替掉通用线稿；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 QQ 邮箱 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11682.png,第三方图标库,镜界图标,,镜界图标 icon_11682，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 腾讯会议,IconSet/Qure-Color-Apps/Continuous/app-tencent-meeting.png,App Store,https://apps.apple.com/cn/app/id1484048379,,对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
@@ -229,23 +249,3 @@ Thunderbird · 透明,IconSet/Qure-Color-Apps/Icons/Thunderbird-Dual-Theme.png,�
 Webex,IconSet/Qure-Color-Apps/Icons/Webex.png,App Store,https://apps.apple.com/us/app/id833967564,,旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。；上一版固定链接继续保留。,
 Webex · 透明,IconSet/Qure-Color-Apps/Icons/Webex-Dual-Theme.png,App Store,https://apps.apple.com/us/app/id833967564,,从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。,
 Yahoo Mail,IconSet/Qure-Color-Apps/Icons/YahooMail.png,第三方图标库,https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/yahoo-mail.png,固定提交 a3b1928ca23e,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
-Notion Mail,IconSet/Qure-Color-Apps/Icons/NotionMail.png,第三方图标库,https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/notion-mail.svg,固定提交 a3b1928ca23e,逐张计算留白与视觉重心、用抗锯齿透明边缘在 512 px 导出；保留现有构形与画面配色。,
-VooV Meeting,IconSet/Qure-Color-Apps/Continuous/app-voo-v-meeting.png,App Store,https://apps.apple.com/us/app/id1497685373,,保留美国商店的产品图案和原生品牌配色，单独记录与中国区对应产品不同的应用 ID；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
-Jitsi,IconSet/Qure-Color-Apps/Optical/Contrast/app-jitsi.png,公开图源,https://raw.githubusercontent.com/jitsi/jitsi-meet/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/favicon.svg,固定矢量路径；按图库深浅底对比重新导出,用发布方独立山羊标志矢量母版重新输出，保持图案比例、内部留白和透明背景，平衡浅底与深底。旧版固定地址保留。,
-通用邮件 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-Mail.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Mail.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
-华为云会议 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12141.png,第三方图标库,镜界图标,,镜界图标 icon_12141，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-139邮箱 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10814.png,第三方图标库,镜界图标,,镜界图标 icon_10814，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-新浪邮箱 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11271.png,第三方图标库,镜界图标,,镜界图标 icon_11271，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-WPS Office,IconSet/Qure-Color-Apps/Continuous/app-wps.png,App Store,https://apps.apple.com/cn/app/id599852710,,对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
-WPS Office · 透明,IconSet/Qure-Color-Apps/Icons/WPS-Transparent.png,App Store,https://apps.apple.com/cn/app/id599852710,,从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。,
-WPS Office · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11689.png,第三方图标库,镜界图标,,镜界图标 icon_11689，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-Notion,IconSet/Qure-Color-Apps/Icons/Notion.png,第三方图标库,https://raw.githubusercontent.com/simple-icons/simple-icons/729dbe463529b4a7c692443dc9df7de3360736c3/icons/notion.svg,固定提交 729dbe463529,同一透明图标校验浅色和深色；仅提取可在两种底色上清晰使用的标志。原结构不变，采用兼顾两种底色的中性石墨灰。,
-Notion · Qure 立体书页,IconSet/Qure-Color-Apps/Icons/QureColor-Notion.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Notion.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
-Notion · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11672.png,第三方图标库,镜界图标,,镜界图标 icon_11672，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-腾讯文档,IconSet/Qure-Color-Apps/Continuous/app-tencent-docs.png,App Store,https://apps.apple.com/cn/app/id1370780836,,对照已核实的当前 App Store 图案，保留品牌原构形与实际配色。保留应用原生方底和内部图案；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
-腾讯文档 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11647.png,第三方图标库,镜界图标,,镜界图标 icon_11647，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-Obsidian,IconSet/Qure-Color-Apps/Continuous/app-obsidian.png,App Store,https://apps.apple.com/us/app/id1557175442,,按已核对的现行 iPhone App Store 图案修正轮廓和配色；保留官方符号和底色，采用统一圆角；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
-Obsidian · 透明,IconSet/Qure-Color-Apps/Icons/Obsidian-Dual-Theme.png,App Store,https://apps.apple.com/us/app/id1557175442,,从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。,
-Obsidian · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11086.png,第三方图标库,镜界图标,,镜界图标 icon_11086，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
-扫描全能王,IconSet/Qure-Color-Apps/Continuous/app-cam-scanner.png,App Store,https://apps.apple.com/cn/app/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B-%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA-pdf%E5%9B%BE%E7%89%87%E8%BD%AC%E6%96%87%E5%AD%97/id388627783,中国区正式版 · 2026-12-14 · 素材 e4781ca9,保留商店图标的标志、配色及原有版式；只调整可见尺寸、外圈留白、圆角和轻微边缘层次；圆角方底统一 464 px，圆角半径 104 px；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
-扫描全能王 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11379.png,第三方图标库,镜界图标,,镜界图标 icon_11379，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
