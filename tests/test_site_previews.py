@@ -28,6 +28,9 @@ class SitePreviewTests(unittest.TestCase):
             objects.mkdir(parents=True)
             (docs / "gallery-release.js").write_text("// loader")
             (docs / "index.html").write_text(build_site.MARKER)
+            for asset in ("gallery-release.js", "gallery-sw.js", "gallery.webmanifest", "gallery-icon-192.png", "gallery-icon-512.png"):
+                (docs / asset).write_bytes(asset.encode())
+
             rows = {}
             for letter, color in [("a", "red"), ("b", "blue")]:
                 buffer = BytesIO()
@@ -58,6 +61,7 @@ class SitePreviewTests(unittest.TestCase):
                     for letter in ("a", "b")
                 )
                 self.assertNotEqual(a, b)
+                self.assertEqual((dist / 'gallery-sw.js').read_bytes(), b'gallery-sw.js')
                 self.assertIn('content="on"', (dist / "index.html").read_text())
                 latest.return_value = {"b": rows["b"]}
                 stale = root / "stale"

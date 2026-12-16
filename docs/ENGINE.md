@@ -59,6 +59,14 @@ registry.json 的 silhouette 记录 Alpha 至少为 128 的外框、相对偏移
 
 review.json 保留原始 similar 列表。pairReview 先按 32 px 浅深底合并后的 RGB 平均绝对差排序，另记至少一个通道相差超过 24 的像素占比。按同应用、跨应用、地区、跨库分组。自动比较不判定品牌或地理语义，禁止用近似分数自动移除图标。收录总数需要减少时，先申请维护者批准。
 
+## 安装与离线图册
+
+经 HTTPS 或本地 localhost 发布；静态托管须原样提供同路径的
+`gallery-sw.js`（JavaScript MIME）、`gallery.webmanifest` 与两个 PNG 图标。
+首次在线打开并等目录显示后可添加到主屏幕。断网重开会使用上一次完整校验的公开目录，
+并仅显示已缓存的固定图预览（最近写入最多 240 张）。浏览器清理站点数据或收回
+存储空间后需重新在线加载。恢复联网会校验一整套目录，成功后切换；旧固定导入地址不受影响。
+
 ## 视觉索引与拼音
 
 在独立的分析环境安装 ai-edge-litert==2.4.1、pypinyin==0.55.0 及仓库固定依赖。使用 [MediaPipe MobileNet V3 Small 浮点模型](https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite)，脚本会检查模型和源图 SHA-256。先完整构建，再运行以下命令。
@@ -101,3 +109,5 @@ OPENBLAS_NUM_THREADS=1 python scripts/build_discovery.py ../cgc-release /tmp/m.t
 官方核对稿、历史档案、现用 Qure 原图和现用 Qure 风格旗帜分别登记。预检禁止官方平涂或历史款误入现用旗帜列表，有 Qure 原图的地区不能同时发布另一枚旗帜版本。以发布基准运行时单列现用旗帜差异，与 Stable 配置链接影响报告区分。
 
 `scripts/build_discovery.py` 与 `scripts/build_site.py` 支持 `--cache /path/outside/repo`，也可设置 `CGC_DERIVATIVE_CACHE`。缓存按源 PNG 的 SHA-256、尺寸、算法与依赖版本隔离；源文件和缓存内容均校验，损坏就重算。未变化图片复用视觉特征和 WebP 缩略图；相似图排名仍用现行全量特征重排，以免漏掉新图对旧图的影响。普通预检只移除对不上当前图源的过期索引，不运行模型；换图批次用增量命令补齐。完整审计继续用既有发布检查和定期巡检，无需为每枚图开启一条 GitHub 工作流。
+
+真机版本、导入与离线验收请另按 [设备验收清单](DEVICE-ACCEPTANCE.md) 记录。现用条目更新不需要改旧固定链接。

@@ -48,5 +48,17 @@ function testClient(type,storage){
  assert.equal(z.mode,'previous');assert.equal(z.data.snapshots._test,1);
  const damaged=JSON.parse(mock.get(cacheKey));damaged.raw.regions+='x';mock.set(cacheKey,JSON.stringify(damaged));
  await assert.rejects(()=>testClient('failed',store).load(),/完整图册/);
+ const cacheStore=new Map();
+ global.caches={open:async()=>({put:async(k,v)=>cacheStore.set(k,v.clone()),match:async k=>cacheStore.get(k)?.clone()})};
+ const unavailableStorage={getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}};
+ const fromCache=testClient('good',unavailableStorage);
+ assert.equal((await fromCache.load()).commit,fixed);
+ assert.equal((await testClient('failed',unavailableStorage).load()).commit,fixed);
+ const [key,backup]=[...cacheStore][0];
+ const parsed=JSON.parse(await backup.clone().text());
+ parsed.raw.compact+='x';
+ cacheStore.set(key,new Response(JSON.stringify(parsed)));
+ await assert.rejects(()=>testClient('failed',unavailableStorage).load(),/完整图册/);
+ delete global.caches;
  console.log('Gallery release: remote, complete fallback, last verified cache, and corrupt cache passed');
 })().catch(e=>{console.error(e);process.exitCode=1;});
