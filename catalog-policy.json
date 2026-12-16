@@ -76,10 +76,14 @@
     {
       "icon_id": "app-jingjie-icon-11030",
       "reason": "保留应用图册的镜界主题变体，现有 VPN 专库和导入入口维持不变。"
+    },
+    {
+      "icon_id": "app-jingjie-icon-10281",
+      "reason": "保留应用图册的镜界主题变体，现有 VPN 专库和导入入口维持不变。"
     }
   ],
   "search_aliases": {},
-  "apps_updated_on": "2026-12-16",
+  "apps_updated_on": "2026-12-17",
   "identity_version": 1,
   "search_aliases_by_id": {
     "app-nacy-policy": [

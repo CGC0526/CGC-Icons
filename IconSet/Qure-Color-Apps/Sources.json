@@ -276,16 +276,16 @@
     {
       "section": "Google",
       "start": 189,
-      "end": 326,
-      "icons": 138,
-      "apps": 71,
+      "end": 328,
+      "icons": 140,
+      "apps": 72,
       "first": "Google",
-      "last": "Google 时钟 · 镜界"
+      "last": "Google 播客（Google Podcasts，历史版） · 镜界"
     },
     {
       "section": "Microsoft",
-      "start": 327,
-      "end": 464,
+      "start": 329,
+      "end": 466,
       "icons": 138,
       "apps": 50,
       "first": "Microsoft",
@@ -293,8 +293,8 @@
     },
     {
       "section": "通用策略图标",
-      "start": 465,
-      "end": 551,
+      "start": 467,
+      "end": 553,
       "icons": 87,
       "apps": 79,
       "first": "类别 · AI",
@@ -302,8 +302,8 @@
     },
     {
       "section": "地区与地图策略图标",
-      "start": 552,
-      "end": 554,
+      "start": 554,
+      "end": 556,
       "icons": 3,
       "apps": 3,
       "first": "区域选择 · Qure",
@@ -311,8 +311,8 @@
     },
     {
       "section": "网络服务商图标",
-      "start": 555,
-      "end": 655,
+      "start": 557,
+      "end": 657,
       "icons": 101,
       "apps": 92,
       "first": "TAG · Qure",
@@ -320,8 +320,8 @@
     },
     {
       "section": "趣味策略图标",
-      "start": 656,
-      "end": 671,
+      "start": 658,
+      "end": 673,
       "icons": 16,
       "apps": 16,
       "first": "Qure · Qure",
@@ -329,26 +329,26 @@
     },
     {
       "section": "AI",
-      "start": 672,
-      "end": 787,
-      "icons": 116,
-      "apps": 74,
+      "start": 674,
+      "end": 793,
+      "icons": 120,
+      "apps": 78,
       "first": "ChatGPT · 渐变底",
-      "last": "快问AI · 镜界"
+      "last": "梯子AI（TizzyAI） · 镜界"
     },
     {
       "section": "社交与通讯",
-      "start": 788,
-      "end": 980,
-      "icons": 193,
-      "apps": 105,
+      "start": 794,
+      "end": 987,
+      "icons": 194,
+      "apps": 106,
       "first": "微信 WeChat",
-      "last": "翎信 · 镜界"
+      "last": "OPPO社区 · 镜界"
     },
     {
       "section": "邮箱与会议",
-      "start": 981,
-      "end": 1007,
+      "start": 988,
+      "end": 1014,
       "icons": 27,
       "apps": 17,
       "first": "QQ 邮箱",
@@ -356,134 +356,134 @@
     },
     {
       "section": "办公与效率",
-      "start": 1008,
-      "end": 1270,
-      "icons": 263,
-      "apps": 191,
+      "start": 1015,
+      "end": 1285,
+      "icons": 271,
+      "apps": 199,
       "first": "WPS Office",
-      "last": "鱼泡工地记工 · 镜界"
+      "last": "ColorOS 计算器（镜界第2款） · 镜界"
     },
     {
       "section": "浏览器与搜索",
-      "start": 1271,
-      "end": 1318,
-      "icons": 48,
-      "apps": 31,
+      "start": 1286,
+      "end": 1336,
+      "icons": 51,
+      "apps": 34,
       "first": "百度 Baidu",
-      "last": "360极速浏览器 · 镜界"
+      "last": "小米浏览器 · 镜界"
     },
     {
       "section": "开发、网络与安全",
-      "start": 1319,
-      "end": 1376,
-      "icons": 58,
-      "apps": 46,
+      "start": 1337,
+      "end": 1395,
+      "icons": 59,
+      "apps": 47,
       "first": "Speedtest by Ookla",
-      "last": "360手机卫士极速版 · 镜界"
+      "last": "三星智能管理器（中国版） · 镜界"
     },
     {
       "section": "云服务与网盘",
-      "start": 1377,
-      "end": 1418,
-      "icons": 42,
-      "apps": 32,
+      "start": 1396,
+      "end": 1438,
+      "icons": 43,
+      "apps": 33,
       "first": "百度网盘 Baidu Netdisk",
-      "last": "Transmission BTC · 镜界"
+      "last": "欢太云服务 · 镜界"
     },
     {
       "section": "VPN 与网络代理",
-      "start": 1419,
-      "end": 1520,
-      "icons": 102,
-      "apps": 66,
+      "start": 1439,
+      "end": 1541,
+      "icons": 103,
+      "apps": 67,
       "first": "Surge · Pulse",
-      "last": "LetsVPN · 镜界"
+      "last": "EasyConnect HD（平板版） · 镜界"
     },
     {
       "section": "设计、摄影与创作",
-      "start": 1521,
-      "end": 1696,
-      "icons": 176,
-      "apps": 136,
+      "start": 1542,
+      "end": 1721,
+      "icons": 180,
+      "apps": 140,
       "first": "剪映",
-      "last": "鱼泡水印相机 · 镜界"
+      "last": "小米画布 / HyperOS Canvas · 镜界"
     },
     {
       "section": "影视与直播",
-      "start": 1697,
-      "end": 1927,
-      "icons": 231,
-      "apps": 136,
+      "start": 1722,
+      "end": 1956,
+      "icons": 235,
+      "apps": 140,
       "first": "哔哩哔哩 Bilibili",
-      "last": "火龙漫剧 · 镜界"
+      "last": "腾讯NOW直播（历史版） · 镜界"
     },
     {
       "section": "音乐与音频",
-      "start": 1928,
-      "end": 2065,
-      "icons": 138,
-      "apps": 92,
+      "start": 1957,
+      "end": 2095,
+      "icons": 139,
+      "apps": 93,
       "first": "网易云音乐",
-      "last": "一卒听库 · 镜界"
+      "last": "开源听书 · 镜界"
     },
     {
       "section": "游戏与动漫",
-      "start": 2066,
-      "end": 2304,
-      "icons": 239,
-      "apps": 176,
+      "start": 2096,
+      "end": 2342,
+      "icons": 247,
+      "apps": 184,
       "first": "Steam",
-      "last": "盼之账号 · 镜界"
+      "last": "火山的女儿：再度重逢 · 镜界"
     },
     {
       "section": "新闻资讯",
-      "start": 2305,
-      "end": 2391,
-      "icons": 87,
-      "apps": 66,
+      "start": 2343,
+      "end": 2430,
+      "icons": 88,
+      "apps": 67,
       "first": "今日头条",
-      "last": "少数派 · 镜界"
+      "last": "爱涪陵 · 镜界"
     },
     {
       "section": "阅读与学习",
-      "start": 2392,
-      "end": 2655,
-      "icons": 264,
-      "apps": 205,
+      "start": 2431,
+      "end": 2699,
+      "icons": 269,
+      "apps": 210,
       "first": "微信读书",
-      "last": "达美嘉教师端 · 镜界"
+      "last": "洪恩学堂教师端 · 镜界"
     },
     {
       "section": "购物与零售",
-      "start": 2656,
-      "end": 2828,
-      "icons": 173,
-      "apps": 127,
+      "start": 2700,
+      "end": 2875,
+      "icons": 176,
+      "apps": 129,
       "first": "淘宝 Taobao",
-      "last": "途虎养车商户版 · 镜界"
+      "last": "Samsung Galaxy Shop · 镜界"
     },
     {
       "section": "生活服务",
-      "start": 2829,
-      "end": 3035,
-      "icons": 207,
-      "apps": 148,
+      "start": 2876,
+      "end": 3084,
+      "icons": 209,
+      "apps": 150,
       "first": "美团 Meituan",
-      "last": "啄木鸟家庭维修 · 镜界"
+      "last": "就问律师版（律师端） · 镜界"
     },
     {
       "section": "通信运营商",
-      "start": 3036,
-      "end": 3116,
-      "icons": 81,
-      "apps": 64,
+      "start": 3085,
+      "end": 3169,
+      "icons": 85,
+      "apps": 68,
       "first": "中国移动",
-      "last": "移动爱家 · 镜界"
+      "last": "ORoaming · 镜界"
     },
     {
       "section": "交通与地图",
-      "start": 3117,
-      "end": 3233,
+      "start": 3170,
+      "end": 3286,
       "icons": 117,
       "apps": 85,
       "first": "高德地图 Amap",
@@ -491,8 +491,8 @@
     },
     {
       "section": "旅行与住宿",
-      "start": 3234,
-      "end": 3310,
+      "start": 3287,
+      "end": 3363,
       "icons": 77,
       "apps": 56,
       "first": "携程旅行",
@@ -500,17 +500,17 @@
     },
     {
       "section": "运动与健康",
-      "start": 3311,
-      "end": 3401,
-      "icons": 91,
-      "apps": 71,
+      "start": 3364,
+      "end": 3457,
+      "icons": 94,
+      "apps": 74,
       "first": "Keep 运动",
-      "last": "正气 · 镜界"
+      "last": "OPPO 健康 · 镜界"
     },
     {
       "section": "天气",
-      "start": 3402,
-      "end": 3429,
+      "start": 3458,
+      "end": 3485,
       "icons": 28,
       "apps": 22,
       "first": "墨迹天气",
@@ -518,17 +518,17 @@
     },
     {
       "section": "金融与支付",
-      "start": 3430,
-      "end": 3647,
-      "icons": 218,
-      "apps": 173,
+      "start": 3486,
+      "end": 3710,
+      "icons": 225,
+      "apps": 180,
       "first": "支付宝 Alipay",
-      "last": "陕西信合企业银行 · 镜界"
+      "last": "缤纷生活（中国银行信用卡） · 镜界"
     },
     {
       "section": "数字资产",
-      "start": 3648,
-      "end": 3659,
+      "start": 3711,
+      "end": 3722,
       "icons": 12,
       "apps": 7,
       "first": "Coinbase",
@@ -536,26 +536,26 @@
     },
     {
       "section": "智能家居与 NAS",
-      "start": 3660,
-      "end": 3755,
-      "icons": 96,
-      "apps": 65,
+      "start": 3723,
+      "end": 3823,
+      "icons": 101,
+      "apps": 70,
       "first": "米家 Mi Home",
-      "last": "老板食神 · 镜界"
+      "last": "水星WiFi · 镜界"
     },
     {
       "section": "医学与科研",
-      "start": 3756,
-      "end": 3796,
-      "icons": 41,
-      "apps": 37,
+      "start": 3824,
+      "end": 3865,
+      "icons": 42,
+      "apps": 38,
       "first": "丁香医生",
-      "last": "泰康医生 · 镜界"
+      "last": "职业健康培训 · 镜界"
     },
     {
       "section": "开发运维与网络诊断",
-      "start": 3797,
-      "end": 3844,
+      "start": 3866,
+      "end": 3913,
       "icons": 48,
       "apps": 34,
       "first": "GitLab",
@@ -563,21 +563,21 @@
     },
     {
       "section": "政务与公共服务",
-      "start": 3845,
-      "end": 3923,
-      "icons": 79,
-      "apps": 62,
+      "start": 3914,
+      "end": 3994,
+      "icons": 81,
+      "apps": 64,
       "first": "学信网",
-      "last": "公证云 · 镜界"
+      "last": "公安一网通办 · 镜界"
     },
     {
       "section": "智能汽车与充电",
-      "start": 3924,
-      "end": 4026,
-      "icons": 103,
-      "apps": 87,
+      "start": 3995,
+      "end": 4099,
+      "icons": 105,
+      "apps": 89,
       "first": "比亚迪汽车",
-      "last": "鸿蒙智行 · 镜界"
+      "last": "安吉星 · 镜界"
     }
   ],
   "icons": [
@@ -10817,6 +10817,29 @@
       "icon_id": "app-google-play"
     },
     {
+      "app": "GooglePlay",
+      "name": "Google Play 商店 · 镜界",
+      "group": "Google",
+      "region": "全球",
+      "catalog_section": "Google",
+      "icon_id": "app-jingjie-icon-11739",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.android.vending",
+      "source_sha256": "2d7fa7c84887364aaf36c566cbdf75a46a65744e9be97a4fb563d569a3bb9f40",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11739.png"
+    },
+    {
       "app": "GoogleTranslate",
       "name": "Google 翻译",
       "group": "办公工具",
@@ -16169,6 +16192,29 @@
       "source_collection": "镜界图标",
       "artwork_credit": "镜界图标",
       "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md"
+    },
+    {
+      "app": "Android:com.google.android.apps.podcasts",
+      "name": "Google 播客（Google Podcasts，历史版） · 镜界",
+      "group": "Google",
+      "region": "全球",
+      "catalog_section": "Google",
+      "icon_id": "app-jingjie-icon-11734",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.google.android.apps.podcasts",
+      "source_sha256": "84015bdad947567061e64f9e47a96dafc7d3522ebbcdec7ee38ed921da1f5e6d",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11734.png"
     },
     {
       "app": "Microsoft",
@@ -35784,6 +35830,98 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12071.png"
     },
     {
+      "app": "Android:com.heytap.speechassist",
+      "name": "小布助手 / Breeno · 镜界",
+      "group": "AI",
+      "region": "国内",
+      "catalog_section": "AI",
+      "icon_id": "app-jingjie-icon-11095",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.heytap.speechassist",
+      "source_sha256": "63913813e1bf02b1987d54006a9b11d9abe03ff99a4a2526c64a3e862bddd0cb",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11095.png"
+    },
+    {
+      "app": "Android:com.nxg.openclawproot",
+      "name": "OpenClaw for Android（mithun50 第三方封装） · 镜界",
+      "group": "AI",
+      "region": "全球",
+      "catalog_section": "AI",
+      "icon_id": "app-jingjie-icon-10008",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.nxg.openclawproot",
+      "source_sha256": "24612ef78380dbb15a5d70f9b5bae2552eaeee445933ee82d7207b0107f7d808",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10008.png"
+    },
+    {
+      "app": "Android:com.oplus.aimemory",
+      "name": "Breeno Memory / AI 记忆 · 镜界",
+      "group": "AI",
+      "region": "国内",
+      "catalog_section": "AI",
+      "icon_id": "app-jingjie-icon-10113",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.oplus.aimemory",
+      "source_sha256": "d3ddbf38b356f8fd2a01d5943b40d65fc51083210e26c9c60aa891cd9225ecb7",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10113.png"
+    },
+    {
+      "app": "Android:com.baidu.newxbrowser",
+      "name": "梯子AI（TizzyAI） · 镜界",
+      "group": "AI",
+      "region": "国内",
+      "catalog_section": "AI",
+      "icon_id": "app-jingjie-icon-10189",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.baidu.newxbrowser",
+      "source_sha256": "41e3f107084595448ad7a8a9d48276b74a68b7cea73a1901f91892239d0afb4b",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10189.png"
+    },
+    {
       "app": "WeChat",
       "name": "微信 WeChat",
       "group": "社交通讯",
@@ -42460,6 +42598,29 @@
         512
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11847.png"
+    },
+    {
+      "app": "Android:com.oppo.community",
+      "name": "OPPO社区 · 镜界",
+      "group": "社交与通讯",
+      "region": "国内",
+      "catalog_section": "社交与通讯",
+      "icon_id": "app-jingjie-icon-11101",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.oppo.community",
+      "source_sha256": "e60ce3e79efcdc66346ad4bda168b03f262fa893b53a527f0f046455b1d3f998",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11101.png"
     },
     {
       "app": "QQMail",
@@ -51447,6 +51608,190 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11937.png"
     },
     {
+      "app": "Android:com.coloros.ocrscanner",
+      "name": "小布扫一扫 / Breeno Scan（拍一拍入口） · 镜界",
+      "group": "办公与效率",
+      "region": "国内",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-12052",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.coloros.ocrscanner",
+      "source_sha256": "5272c70c89d297cf6d7ff26531212e4555a767cab75fa19b8e4950f0bc26b573",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12052.png"
+    },
+    {
+      "app": "Android:com.coloros.shortcuts",
+      "name": "Breeno 指令 · 镜界",
+      "group": "办公与效率",
+      "region": "国内",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-11096",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.coloros.shortcuts",
+      "source_sha256": "aad3a789101312581200bcf84a11d50103e406b7ef9aff682c25ff8c668a777e",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11096.png"
+    },
+    {
+      "app": "Android:com.coloros.translate",
+      "name": "ColorOS 翻译 · 镜界",
+      "group": "办公与效率",
+      "region": "国内",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-10077",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.coloros.translate",
+      "source_sha256": "bc7594bceff22cd6aea263fc17455caf92fb36a5c7c9dc0303a4f83af15fd7af",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10077.png"
+    },
+    {
+      "app": "Android:com.miui.personalassistant",
+      "name": "小米智能助理 / App Vault · 镜界",
+      "group": "办公与效率",
+      "region": "国内",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-10311",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.miui.personalassistant",
+      "source_sha256": "902eb9b52ebb236027601c34d92bfc2feb81770e84e0201481f77bce2b2b4aa4",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10311.png"
+    },
+    {
+      "app": "Android:com.oplus.consumerIRApp",
+      "name": "OnePlus 红外遥控 · 镜界",
+      "group": "办公与效率",
+      "region": "全球",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-11097",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.oplus.consumerIRApp",
+      "source_sha256": "67e9674c0934d5d5f1d32e9820fdd381b2974ea4c5c7ed6da6e44842b6949006",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11097.png"
+    },
+    {
+      "app": "Android:com.samsung.android.app.sreminder",
+      "name": "三星生活助手 / Samsung Assistant · 镜界",
+      "group": "办公与效率",
+      "region": "国内",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-11868",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.samsung.android.app.sreminder",
+      "source_sha256": "365d1ec5682f0945c62b9fb41d49cfe79b8fdfd500ec4c12076e64d6638c80a4",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11868.png"
+    },
+    {
+      "app": "Android:com.samsung.android.onetouch",
+      "name": "三星智能拖放 / Smart Collection · 镜界",
+      "group": "办公与效率",
+      "region": "全球",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-11869",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.samsung.android.onetouch",
+      "source_sha256": "546a34aeec93939221d07aca34fc2aac2b62479a7e216260f595e29702483322",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11869.png"
+    },
+    {
+      "app": "Android:com.coloros.calculator",
+      "name": "ColorOS 计算器（镜界第2款） · 镜界",
+      "group": "办公与效率",
+      "region": "国内",
+      "catalog_section": "办公与效率",
+      "icon_id": "app-jingjie-icon-11865",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.coloros.calculator",
+      "source_sha256": "840fa15fee76d12a13317a20c267bdca237c72be7f031bc19bd6001226b6b3c7",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11865.png"
+    },
+    {
       "app": "Baidu",
       "name": "百度 Baidu",
       "group": "办公工具",
@@ -52993,6 +53338,75 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11208.png"
+    },
+    {
+      "app": "Android:com.kiwibrowser.browser",
+      "name": "Kiwi Browser · 镜界",
+      "group": "浏览器与搜索",
+      "region": "全球",
+      "catalog_section": "浏览器与搜索",
+      "icon_id": "app-jingjie-icon-11459",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.kiwibrowser.browser",
+      "source_sha256": "4c4b2ecca8a77614ce5d86a752ce3fb20f6c04e582e0602520c9f7321fc96862",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11459.png"
+    },
+    {
+      "app": "Android:com.takahashirinta.ncrust",
+      "name": "Ncrust · 镜界",
+      "group": "浏览器与搜索",
+      "region": "全球",
+      "catalog_section": "浏览器与搜索",
+      "icon_id": "app-jingjie-icon-11913",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.takahashirinta.ncrust",
+      "source_sha256": "46706355897fb05f412bef5d75e02333e2c35c0952b67e0643744af11f45926c",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11913.png"
+    },
+    {
+      "app": "Android:com.android.browser",
+      "name": "小米浏览器 · 镜界",
+      "group": "浏览器与搜索",
+      "region": "国内",
+      "catalog_section": "浏览器与搜索",
+      "icon_id": "app-jingjie-icon-12044",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.android.browser",
+      "source_sha256": "cc6fab2e871d392d04b3646573cba5946bb6876296fb1191481dbc5405e444df",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12044.png"
     },
     {
       "app": "Speedtest",
@@ -54698,6 +55112,29 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10654.png"
     },
     {
+      "app": "Android:com.samsung.android.sm_cn",
+      "name": "三星智能管理器（中国版） · 镜界",
+      "group": "开发、网络与安全",
+      "region": "全球",
+      "catalog_section": "开发、网络与安全",
+      "icon_id": "app-jingjie-icon-11093",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.samsung.android.sm_cn",
+      "source_sha256": "ca04746dcc3fbcbdd302700cd7555f14ac77da30dfd0892b68455005b89582fe",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11093.png"
+    },
+    {
       "app": "BaiduNetdisk",
       "name": "百度网盘 Baidu Netdisk",
       "group": "办公工具",
@@ -56030,6 +56467,29 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10357.png"
+    },
+    {
+      "app": "Android:com.heytap.cloud",
+      "name": "欢太云服务 · 镜界",
+      "group": "办公工具",
+      "region": "国内",
+      "catalog_section": "云服务与网盘",
+      "icon_id": "app-jingjie-icon-11098",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.heytap.cloud",
+      "source_sha256": "2b9bcecdcf8c6b6b9122c5e521f7ca0eb79a027341f9dbcd776eaed0fe92bbab",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11098.png"
     },
     {
       "name": "Surge · Pulse",
@@ -60502,6 +60962,29 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11030.png"
+    },
+    {
+      "app": "Android:com.sangfor.vpn.client.tablet",
+      "name": "EasyConnect HD（平板版） · 镜界",
+      "group": "VPN 与网络代理",
+      "region": "全球",
+      "catalog_section": "VPN 与网络代理",
+      "icon_id": "app-jingjie-icon-10281",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.sangfor.vpn.client.tablet",
+      "source_sha256": "2f487b59d7913269025aacf110ba3739ab716b7f40cbe488dbcf5a17988ddeb6",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10281.png"
     },
     {
       "app": "Jianying",
@@ -65972,6 +66455,98 @@
         512
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11936.png"
+    },
+    {
+      "app": "Android:com.lcw.daodaopic",
+      "name": "图叨叨 · 镜界",
+      "group": "设计、摄影与创作",
+      "region": "国内",
+      "catalog_section": "设计、摄影与创作",
+      "icon_id": "app-jingjie-icon-10534",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.lcw.daodaopic",
+      "source_sha256": "98551d15873054a25d625cf5349dacac807fc714dbfcb7bcc8adc33536363bca",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10534.png"
+    },
+    {
+      "app": "Android:com.kieronquinn.app.taptap",
+      "name": "Tap, Tap · 镜界",
+      "group": "设计、摄影与创作",
+      "region": "全球",
+      "catalog_section": "设计、摄影与创作",
+      "icon_id": "app-jingjie-icon-10303",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.kieronquinn.app.taptap",
+      "source_sha256": "a12997776c23b0b1b50ac546247c8988e861a9996c27c1ba16203d1971734eb4",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10303.png"
+    },
+    {
+      "app": "Android:air.com.adobe.pstouchphone",
+      "name": "Adobe Photoshop Touch for Phone · 镜界",
+      "group": "设计、摄影与创作",
+      "region": "全球",
+      "catalog_section": "设计、摄影与创作",
+      "icon_id": "app-jingjie-icon-10762",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "air.com.adobe.pstouchphone",
+      "source_sha256": "806c2c44751d20392a6b2d95311c3eb000164004fcb36599f5c1b1d9d7e71498",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10762.png"
+    },
+    {
+      "app": "Android:com.miui.creation",
+      "name": "小米画布 / HyperOS Canvas · 镜界",
+      "group": "设计、摄影与创作",
+      "region": "国内",
+      "catalog_section": "设计、摄影与创作",
+      "icon_id": "app-jingjie-icon-10257",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.miui.creation",
+      "source_sha256": "1ef4f8100ef8c0d4bac231f00dc4c4b6a66c787bfa927c498a04c56e8cb901fc",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10257.png"
     },
     {
       "app": "Bilibili",
@@ -73987,6 +74562,98 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11966.png"
     },
     {
+      "app": "Android:com.yj1211.justlive",
+      "name": "JustLive · 镜界",
+      "group": "影视与直播",
+      "region": "全球",
+      "catalog_section": "影视与直播",
+      "icon_id": "app-jingjie-icon-10369",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.yj1211.justlive",
+      "source_sha256": "802fb77f1114ac755e1b6ceea0ea0bc417e22b2b431043283201f270e7f89a0f",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10369.png"
+    },
+    {
+      "app": "Android:com.mystyle.purelive",
+      "name": "纯粹直播 / Pure Live · 镜界",
+      "group": "影视与直播",
+      "region": "全球",
+      "catalog_section": "影视与直播",
+      "icon_id": "app-jingjie-icon-10374",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.mystyle.purelive",
+      "source_sha256": "b5a45681fe180c2c32585a249e549658f2e89a1bf8e4176e3fe932acf4dddc7d",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10374.png"
+    },
+    {
+      "app": "Android:com.xycz.simple_live",
+      "name": "Simple Live · 镜界",
+      "group": "影视与直播",
+      "region": "全球",
+      "catalog_section": "影视与直播",
+      "icon_id": "app-jingjie-icon-10373",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.xycz.simple_live",
+      "source_sha256": "370482e409b756b2296fb5106a385360347473007699e6e1a9ffd439d0c1d8d7",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10373.png"
+    },
+    {
+      "app": "Android:com.tencent.now",
+      "name": "腾讯NOW直播（历史版） · 镜界",
+      "group": "影视与直播",
+      "region": "国内",
+      "catalog_section": "影视与直播",
+      "icon_id": "app-jingjie-icon-10638",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.tencent.now",
+      "source_sha256": "9f2965a448b8266f06d62bac73b986e5d249e267e3a77842f86db2e6cb9f48e8",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10638.png"
+    },
+    {
       "app": "NetEaseMusic",
       "name": "网易云音乐",
       "group": "视频影音",
@@ -78371,6 +79038,29 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10115.png"
+    },
+    {
+      "app": "Android:com.github.eprendre.tingshu",
+      "name": "开源听书 · 镜界",
+      "group": "音乐与音频",
+      "region": "全球",
+      "catalog_section": "音乐与音频",
+      "icon_id": "app-jingjie-icon-10794",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.github.eprendre.tingshu",
+      "source_sha256": "0bb6e2d72d3b58c5f72cfe62b3b040ec228bfa541d071724c74fa25a1b285772",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10794.png"
     },
     {
       "app": "Steam",
@@ -85120,6 +85810,190 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11967.png"
     },
     {
+      "app": "Android:com.tencent.djcity",
+      "name": "掌上道聚城 · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-11377",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.tencent.djcity",
+      "source_sha256": "6611feaa4248ed21ce04729778ec767e05114533779d50fc2217dbc37ad7fbb4",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11377.png"
+    },
+    {
+      "app": "Android:com.lerdong.dm78",
+      "name": "78动漫 · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-11301",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.lerdong.dm78",
+      "source_sha256": "3645baeb4cd3b1f53e8bcbd521d009d74477bc63ba1f4a2069e770b670b7f2bb",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11301.png"
+    },
+    {
+      "app": "Android:com.tencent.tmgp.gnyx",
+      "name": "高能英雄 · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-11014",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.tencent.tmgp.gnyx",
+      "source_sha256": "0f351e9175f57852c2c5c58d0f73c199b1fe2f30a3e3444da60ba6f8b6f02c90",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11014.png"
+    },
+    {
+      "app": "Android:com.qqgame.hlddz",
+      "name": "欢乐斗地主 · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-11449",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.qqgame.hlddz",
+      "source_sha256": "77acf3ab106773b677e3a0ee28d51e6fdbab43c2bf147f9fac670a23a1de44e3",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11449.png"
+    },
+    {
+      "app": "Android:com.oplus.play",
+      "name": "OPPO 小游戏 / Quick game · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-10630",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.oplus.play",
+      "source_sha256": "6807714bef68ce3e0a9a5570f951e569df0f542abfe8fc8a11d90249183c9339",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10630.png"
+    },
+    {
+      "app": "Android:com.xd.terraria",
+      "name": "泰拉瑞亚（心动移动中国版） · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-10306",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.xd.terraria",
+      "source_sha256": "fc517b651bdff6170ead40dcdcab3b1f3dcca256fc47dad7e0555f6cd72b9306",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10306.png"
+    },
+    {
+      "app": "Android:com.tencent.tmgp.sgamece",
+      "name": "王者荣耀前瞻版（体验服） · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-11363",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.tencent.tmgp.sgamece",
+      "source_sha256": "3d45f43eea47625a2605a8dca1733b741b39f40de0bd8d0cde0145b66e5c2f83",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11363.png"
+    },
+    {
+      "app": "Android:com.xd.volcano.tap",
+      "name": "火山的女儿：再度重逢 · 镜界",
+      "group": "游戏与动漫",
+      "region": "国内",
+      "catalog_section": "游戏与动漫",
+      "icon_id": "app-jingjie-icon-11856",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.xd.volcano.tap",
+      "source_sha256": "c52a73938c066506a0e6ce3c9c10b074659c22ba29a2b08f640a47de014bf268",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11856.png"
+    },
+    {
       "app": "Toutiao",
       "name": "今日头条",
       "group": "视频影音",
@@ -87737,6 +88611,29 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11580.png"
+    },
+    {
+      "app": "Android:com.fuling.news",
+      "name": "爱涪陵 · 镜界",
+      "group": "新闻资讯",
+      "region": "国内",
+      "catalog_section": "新闻资讯",
+      "icon_id": "app-jingjie-icon-10464",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.fuling.news",
+      "source_sha256": "e0d79d92f355b4b8c34399fbe61d877f72976e79f4a5b9b033ca6c5d96177414",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10464.png"
     },
     {
       "app": "WeRead",
@@ -95199,6 +96096,121 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11929.png"
     },
     {
+      "app": "Android:com.heytap.book",
+      "name": "欢太书城 · 镜界",
+      "group": "阅读与学习",
+      "region": "国内",
+      "catalog_section": "阅读与学习",
+      "icon_id": "app-jingjie-icon-10290",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.heytap.book",
+      "source_sha256": "7234f03c569c0ff988edf6e1cb3c6cfa4e043be4fe8a8e45296f22844d0bbb29",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10290.png"
+    },
+    {
+      "app": "Android:com.iflytek.elpmobile.student",
+      "name": "智学网学生端 · 镜界",
+      "group": "阅读与学习",
+      "region": "国内",
+      "catalog_section": "阅读与学习",
+      "icon_id": "app-jingjie-icon-10610",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.iflytek.elpmobile.student",
+      "source_sha256": "3f0f2660e826cb3c10c028c15d0abe521ecb7e8938621574c18454569c874683",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10610.png"
+    },
+    {
+      "app": "Android:uni.UNIE56ABED",
+      "name": "中国教育发布 · 镜界",
+      "group": "阅读与学习",
+      "region": "国内",
+      "catalog_section": "阅读与学习",
+      "icon_id": "app-jingjie-icon-11814",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "uni.UNIE56ABED",
+      "source_sha256": "364031b418a96291e7a99140385560358a4d922e2f362802551ec0246ae6cfed",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11814.png"
+    },
+    {
+      "app": "Android:com.jkrm.education.teacher",
+      "name": "新教育教师端 · 镜界",
+      "group": "阅读与学习",
+      "region": "国内",
+      "catalog_section": "阅读与学习",
+      "icon_id": "app-jingjie-icon-12046",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.jkrm.education.teacher",
+      "source_sha256": "0a1fca8cc1df50c59f3f276018e13c0c8405e76c233a233dbeceffab3ab5e320",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12046.png"
+    },
+    {
+      "app": "Android:com.ihuman.classteacher",
+      "name": "洪恩学堂教师端 · 镜界",
+      "group": "阅读与学习",
+      "region": "国内",
+      "catalog_section": "阅读与学习",
+      "icon_id": "app-jingjie-icon-12004",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.ihuman.classteacher",
+      "source_sha256": "f7cbf582111d4b89251de13d413bcc12f958b8007829f303ca3af880ec8c3a75",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12004.png"
+    },
+    {
       "app": "Taobao",
       "name": "淘宝 Taobao",
       "group": "购物出行",
@@ -100237,6 +101249,29 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11846.png"
     },
     {
+      "app": "Android:com.sankuai.meituan.merchant",
+      "name": "美团经营宝（开店宝旧字标） · 镜界",
+      "group": "购物与零售",
+      "region": "国内",
+      "catalog_section": "购物与零售",
+      "icon_id": "app-jingjie-icon-11662",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.sankuai.meituan.merchant",
+      "source_sha256": "6a029b2cacce63e79a0d5122a6b80ff9faff8dd7eca4dce8c6625e4a39645da2",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11662.png"
+    },
+    {
       "app": "Android:cn.tuhu.merchant",
       "name": "途虎养车商户版 · 镜界",
       "group": "购物与零售",
@@ -100258,6 +101293,52 @@
         512
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12133.png"
+    },
+    {
+      "app": "Android:com.baidu.lbs.xinlingshou",
+      "name": "淘宝闪购零售商家版（原饿百零售商家版） · 镜界",
+      "group": "购物与零售",
+      "region": "国内",
+      "catalog_section": "购物与零售",
+      "icon_id": "app-jingjie-icon-10433",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.baidu.lbs.xinlingshou",
+      "source_sha256": "c1ac4407ac68769e3aef30eee60f98e24cf810014e2795121ea1c17294c0bc11",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10433.png"
+    },
+    {
+      "app": "Android:com.samsung.android.galaxy",
+      "name": "Samsung Galaxy Shop · 镜界",
+      "group": "购物与零售",
+      "region": "全球",
+      "catalog_section": "购物与零售",
+      "icon_id": "app-jingjie-icon-10568",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.samsung.android.galaxy",
+      "source_sha256": "855d7af89633ad8974524295aceb474c25e633db2ef9efedecb454c6fff5dfd4",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10568.png"
     },
     {
       "app": "Meituan",
@@ -106106,6 +107187,52 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10528.png"
     },
     {
+      "app": "Android:cn.com.lawchat.android.forpublic",
+      "name": "就问律师（公众版） · 镜界",
+      "group": "生活服务",
+      "region": "国内",
+      "catalog_section": "生活服务",
+      "icon_id": "app-jingjie-icon-11709",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "cn.com.lawchat.android.forpublic",
+      "source_sha256": "70420cf59576abc7cfa2a9dafd93455a8d595123f54c8caed38cfdd1d83a5b5f",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11709.png"
+    },
+    {
+      "app": "Android:com.lawchat.android",
+      "name": "就问律师版（律师端） · 镜界",
+      "group": "生活服务",
+      "region": "国内",
+      "catalog_section": "生活服务",
+      "icon_id": "app-jingjie-icon-11710",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.lawchat.android",
+      "source_sha256": "f7fd5179341f0bfef9e2195116549ee643512486b1870a93b5244cdb080e2025",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11710.png"
+    },
+    {
       "app": "ChinaMobile",
       "name": "中国移动",
       "group": "通信运营商",
@@ -108714,6 +109841,98 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11125.png"
+    },
+    {
+      "app": "Android:com.bmcc.ms.ui",
+      "name": "中国移动北京（北京移动） · 镜界",
+      "group": "通信运营商",
+      "region": "国内",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-jingjie-icon-11155",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.bmcc.ms.ui",
+      "source_sha256": "77edf9803580ac3446f867aa09c9acbb231e40a80b93aff994a60f447072ec2c",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11155.png"
+    },
+    {
+      "app": "Android:qzyd.speed.nethelper",
+      "name": "中国移动福建（八闽生活） · 镜界",
+      "group": "通信运营商",
+      "region": "国内",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-jingjie-icon-10672",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "qzyd.speed.nethelper",
+      "source_sha256": "451870b68f2faa0f221a62fb654ed3f78b47427de4cd0347a9c826817e80427a",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10672.png"
+    },
+    {
+      "app": "Android:com.jsmcc",
+      "name": "中国移动江苏 · 镜界",
+      "group": "通信运营商",
+      "region": "国内",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-jingjie-icon-10670",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.jsmcc",
+      "source_sha256": "e23181f52198f05038826ee5b86fcd5897432a44701a25139b37f66cc67a42dc",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10670.png"
+    },
+    {
+      "app": "Android:com.redteamobile.roaming",
+      "name": "ORoaming · 镜界",
+      "group": "通信运营商",
+      "region": "全球",
+      "catalog_section": "通信运营商",
+      "icon_id": "app-jingjie-icon-11102",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.redteamobile.roaming",
+      "source_sha256": "301b1dbe5260fd9a0482c84ebf57b19b7856bb097e56550b5ec265e1b22b7b94",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11102.png"
     },
     {
       "app": "Amap",
@@ -117204,6 +118423,75 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11220.png"
     },
     {
+      "app": "Android:com.coloros.digitalwellbeing",
+      "name": "ColorOS 数字健康 · 镜界",
+      "group": "运动与健康",
+      "region": "国内",
+      "catalog_section": "运动与健康",
+      "icon_id": "app-jingjie-icon-10287",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.coloros.digitalwellbeing",
+      "source_sha256": "e8e20ae364211fca6d6744411a3971735c6b443dddabfeff60f3f7ddf4ea741d",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10287.png"
+    },
+    {
+      "app": "Android:com.borui.gsjk",
+      "name": "AIME健康 · 镜界",
+      "group": "运动与健康",
+      "region": "国内",
+      "catalog_section": "运动与健康",
+      "icon_id": "app-jingjie-icon-10895",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.borui.gsjk",
+      "source_sha256": "c3d8bf4dc565bed45d91cae31d5e7b24008b3cee5c673823da4dc184bc517562",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10895.png"
+    },
+    {
+      "app": "Android:com.heytap.health",
+      "name": "OPPO 健康 · 镜界",
+      "group": "运动与健康",
+      "region": "国内",
+      "catalog_section": "运动与健康",
+      "icon_id": "app-jingjie-icon-11308",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.heytap.health",
+      "source_sha256": "1f282f53359994ad602539eb8505f94a960225c097eaca59482f3a6141b27f4a",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11308.png"
+    },
+    {
       "app": "MojiWeather",
       "name": "墨迹天气",
       "group": "视频影音",
@@ -124171,6 +125459,167 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11774.png"
     },
     {
+      "app": "Android:com.bocop.cbsp",
+      "name": "中银跨境GO · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-10918",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.bocop.cbsp",
+      "source_sha256": "5068d2b0bb47a88ebe27b75e2f427335245cab9452421fd5520c45c18555e5be",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10918.png"
+    },
+    {
+      "app": "Android:com.chinalife.ehome",
+      "name": "国寿e店 · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-10894",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.chinalife.ehome",
+      "source_sha256": "3d953648758c6cc7d24846cbf9d5d6f6715ae5e3b80d6f9bb6a49131cc4399ed",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10894.png"
+    },
+    {
+      "app": "Android:com.csii.mobile.iap.bodl",
+      "name": "大连银行手机银行 · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-10936",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.csii.mobile.iap.bodl",
+      "source_sha256": "aab049c39d1dd942eb0478066d75111ba195164a15d692d425d19779c4a8259c",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10936.png"
+    },
+    {
+      "app": "Android:com.push.aliyun.fuiou.mobilepush",
+      "name": "富掌柜商户版 · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-10753",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.push.aliyun.fuiou.mobilepush",
+      "source_sha256": "a3c0c773abc35abc153a0dc44ad662d10eb16b56d6309aa12f85a63cb08a298b",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10753.png"
+    },
+    {
+      "app": "Android:com.hexin.plat.android.HengtaiSecurity",
+      "name": "金玉管家（恒泰证券旧主题） · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-10909",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.hexin.plat.android.HengtaiSecurity",
+      "source_sha256": "f88db6001101b8a316e807e01e7dfd44ac7a7afea563746e29f662434b170125",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10909.png"
+    },
+    {
+      "app": "Android:com.icbc.im",
+      "name": "工银融e联 · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-11174",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.icbc.im",
+      "source_sha256": "df412cac2e5d2d877d613836144867c692794195614a5d1bc2e5b80ec197fbe6",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11174.png"
+    },
+    {
+      "app": "Android:com.forms",
+      "name": "缤纷生活（中国银行信用卡） · 镜界",
+      "group": "金融与支付",
+      "region": "国内",
+      "catalog_section": "金融与支付",
+      "icon_id": "app-jingjie-icon-11879",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.forms",
+      "source_sha256": "9aad102ba7b5bd56c6e086f4a4c9f6d811b4e7386a2c8f23eea9fd9a616a20a3",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11879.png"
+    },
+    {
       "app": "Coinbase",
       "name": "Coinbase",
       "group": "数字资产",
@@ -127125,6 +128574,121 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11973.png"
     },
     {
+      "app": "Android:com.coloros.familyguard",
+      "name": "ColorOS 远程守护 / Family Care · 镜界",
+      "group": "智能家居与 NAS",
+      "region": "国内",
+      "catalog_section": "智能家居与 NAS",
+      "icon_id": "app-jingjie-icon-10628",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.coloros.familyguard",
+      "source_sha256": "f5c25bc06be766feddd76a0dba54005054b33e13cbe9d7b5cb4ade1e55dfde9c",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10628.png"
+    },
+    {
+      "app": "Android:com.heytap.smarthome",
+      "name": "欢太智能家居 · 镜界",
+      "group": "智能家居与 NAS",
+      "region": "国内",
+      "catalog_section": "智能家居与 NAS",
+      "icon_id": "app-jingjie-icon-10631",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.heytap.smarthome",
+      "source_sha256": "e9dffb0d19207dc875ec91b17c388e6c1c6496d91c3ecc39f1445a2fae7d9585",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10631.png"
+    },
+    {
+      "app": "Android:com.longfor.app.uhome",
+      "name": "龙湖U享家 · 镜界",
+      "group": "智能家居与 NAS",
+      "region": "国内",
+      "catalog_section": "智能家居与 NAS",
+      "icon_id": "app-jingjie-icon-10985",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.longfor.app.uhome",
+      "source_sha256": "bff7f7a08780fef50655f49c1066a73a987f1aebea246b886b776f6cba3a1143",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10985.png"
+    },
+    {
+      "app": "Android:com.samsung.android.minormode",
+      "name": "三星未成年人模式 · 镜界",
+      "group": "智能家居与 NAS",
+      "region": "全球",
+      "catalog_section": "智能家居与 NAS",
+      "icon_id": "app-jingjie-icon-11866",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.samsung.android.minormode",
+      "source_sha256": "6bbf4841d724bf4ec1bdf7934cb185bb3659e29e39c926aa81dca9466fcb265a",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11866.png"
+    },
+    {
+      "app": "Android:com.mercury.cloudrouter",
+      "name": "水星WiFi · 镜界",
+      "group": "智能家居与 NAS",
+      "region": "国内",
+      "catalog_section": "智能家居与 NAS",
+      "icon_id": "app-jingjie-icon-11705",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.mercury.cloudrouter",
+      "source_sha256": "b6955b8514e6fc1597f7d81fa6b3c3bade3ec63d6a21b259493f5a99b0883c61",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11705.png"
+    },
+    {
       "app": "DingXiangDoctor",
       "name": "丁香医生",
       "group": "医学与科研",
@@ -128282,6 +129846,29 @@
         384
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10187.png"
+    },
+    {
+      "app": "Android:com.huayi.zyjk",
+      "name": "职业健康培训 · 镜界",
+      "group": "医学与科研",
+      "region": "国内",
+      "catalog_section": "医学与科研",
+      "icon_id": "app-jingjie-icon-12008",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.huayi.zyjk",
+      "source_sha256": "e99420263a0d9f5075b4406b2a08c77a8bc4234e338a643866992c9408d8885b",
+      "source_size_px": [
+        512,
+        512
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12008.png"
     },
     {
       "app": "GitLab",
@@ -131676,6 +133263,52 @@
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11920.png"
     },
     {
+      "app": "Android:com.mobi.shtp",
+      "name": "上海交警（历史独立版） · 镜界",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "catalog_section": "政务与公共服务",
+      "icon_id": "app-jingjie-icon-11064",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.mobi.shtp",
+      "source_sha256": "b2701708b46628d63b0a96c44eed5b244e1b4ceffe7f7fa5efc95b313d8ee06a",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11064.png"
+    },
+    {
+      "app": "Android:cn.sinobest.zf",
+      "name": "公安一网通办 · 镜界",
+      "group": "政务与公共服务",
+      "region": "国内",
+      "catalog_section": "政务与公共服务",
+      "icon_id": "app-jingjie-icon-10174",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "cn.sinobest.zf",
+      "source_sha256": "e105fcf9d6382f13b78209e72b6462ea273aa9d819b5368166b12578b0595305",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10174.png"
+    },
+    {
       "app": "BYD",
       "name": "比亚迪汽车",
       "group": "智能汽车与充电",
@@ -134272,6 +135905,52 @@
         512
       ],
       "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/cb7b9fbb9c7d2cb8d4a636758fd0be228c6184e9/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-12085.png"
+    },
+    {
+      "app": "Android:com.byd.sea",
+      "name": "比亚迪海洋 · 镜界",
+      "group": "智能汽车与充电",
+      "region": "国内",
+      "catalog_section": "智能汽车与充电",
+      "icon_id": "app-jingjie-icon-10984",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.byd.sea",
+      "source_sha256": "38b960b7e56b7ea647081442d86b0b7d6d4b9727581cb492419666d26a888078",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10984.png"
+    },
+    {
+      "app": "Android:com.shanghaionstar",
+      "name": "安吉星 · 镜界",
+      "group": "智能汽车与充电",
+      "region": "国内",
+      "catalog_section": "智能汽车与充电",
+      "icon_id": "app-jingjie-icon-10796",
+      "style": "jingjie-theme",
+      "source": "镜界图标",
+      "source_collection": "镜界图标",
+      "artwork_credit": "镜界图标",
+      "source_page": "https://github.com/CGC0526/CGC-Icons/blob/main/docs/artwork/jingjie-icons.md",
+      "method": "theme-visible-bounds-fit",
+      "treatment": "来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。",
+      "size": 512,
+      "source_package": "com.shanghaionstar",
+      "source_sha256": "729ca226beacf22cf4e2579beb56fadbf82dfa92f642715d6f3a4cd76ed025f5",
+      "source_size_px": [
+        384,
+        384
+      ],
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/ce0a4638891945551dfe9c1d691883bceace7800/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10796.png"
     }
   ],
   "vpn_expansion": {

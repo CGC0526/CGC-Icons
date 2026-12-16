@@ -1,4 +1,5 @@
 图标名称,文件路径,来源类型,出处,对应版本,处理说明,署名
+Google Pay,IconSet/Qure-Color-Apps/Continuous/app-google-pay.png,公开图源,https://play.google.com/store/apps/details,,采用 Google Play 印度 UPI 版现行四色图案。Google Wallet 仍单独保留；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。,
 Google Pay · 透明,IconSet/Qure-Color-Apps/Icons/GooglePay-Dual-Theme.png,公开图源,https://play.google.com/store/apps/details,,从现行库主图分离前景；像素位置、主体尺寸和原色不变，不再依赖旧透明款。,
 Google Pay · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11738.png,第三方图标库,镜界图标,,镜界图标 icon_11738，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 Google Wallet,IconSet/Qure-Color-Apps/Reference/app-google-wallet.png,App Store,https://apps.apple.com/us/app/id6761386270,,对照同平台同版本原图，将参考底板整图等比映射到既有底板尺寸；图案相对底板的位置、比例和原定留白不单独调整，保留已核对的外缘。；上一版固定链接继续保留。,
@@ -75,6 +76,7 @@ Google 壁纸 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-i
 Wear OS by Google,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-google-android-wearable-app.png,发行方素材,https://play-lh.googleusercontent.com/YlrVAXGrazL0rHJ0iN7P12eJoO6j06Cf57ZQ6MwpRfx6oOwud7Y9v8EU7VJv41ULNMt6Ty3p59CiJRzD6uFUFQ,,Google LLC · Android com.google.android.wearable.app。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。,
 Wear OS by Google · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11751.png,第三方图标库,镜界图标,,镜界图标 icon_11751，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
 Google 时钟 · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-10039.png,第三方图标库,镜界图标,,镜界图标 icon_10039，保持原图色彩、宽高比与透明轮廓，等比调整画布留白；深浅底校对。,镜界图标
+Google 播客（Google Podcasts，历史版） · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jingjie-icon-11734.png,第三方图标库,镜界图标,,来源为镜界主题，已复核应用身份；保留设计的颜色、比例和轮廓，等比适配本图册画布，不冒充发行方原图。,镜界图标
 Microsoft,IconSet/Qure-Color-Apps/Icons/Microsoft.png,公开图源,https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks,,保留圆角四色布局，外缘与中间十字均为真正透明，不含白底或描边。,
 Microsoft · Qure 经典直角色块,IconSet/Qure-Color-Apps/Icons/QureColor-Microsoft.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Microsoft.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 Windows 11,IconSet/Qure-Color-Apps/Icons/MicrosoftWindows-qure-Windows-11.png,公开图源,https://www.microsoft.com/en-us/windows/windows-11,,采用微软现行 Windows 蓝色四格标志，从官方规范的矢量路径提取。非渐变版；旧版 Windows 透视图案单独保留。,
@@ -247,5 +249,3 @@ Microsoft Edge Beta · 镜界,IconSet/Qure-Color-Apps/Continuous/Jingjie/app-jin
 策略 · 国内 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-Domestic.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Domestic.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 策略 · 海外媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-ForeignMedia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/ForeignMedia.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
 策略 · 国内媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-DomesticMedia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/DomesticMedia.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
-策略 · 港澳台媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-HKMTMedia.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/HKMTMedia.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
-策略 · 流媒体 · Qure,IconSet/Qure-Color-Apps/Icons/QureColor-Streaming.png,第三方图标库,https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/Streaming.png,固定提交 b16b260625f8,保留原图颜色与比例、透明底及有意设计的边缘；修整不可见杂点，按视觉大小与边界安全区等比居中。,
