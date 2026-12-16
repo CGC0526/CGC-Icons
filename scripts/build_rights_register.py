@@ -56,6 +56,8 @@ def public_source(source, method=""):
     if not isinstance(source, str) or not source.strip():
         return "暂无独立来源记录", ""
     normalized = source.strip()
+    if normalized == "镜界图标":
+        return normalized, "第三方图集"
     if normalized in {"暂无独立来源记录", "出处清单中的文字线索"}:
         return normalized, ""
     loc = urlsplit(normalized)
