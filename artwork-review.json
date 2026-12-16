@@ -30945,6 +30945,13 @@
       "reason": "维护者明确指示铁路95306镜界两款只留效果较好的一款；保留白色徽记层次更清楚的镜界主款。现用目录保留「铁路95306 · 镜界」；不删除旧 PNG 或固定地址，不挪用原永久编号。",
       "retired_id": "app-jingjie-icon-10445",
       "replacement_id": "app-jingjie-icon-12096"
+    },
+    "app:NBA APP": {
+      "fingerprint": "e16082a86c096ece937381269f47f19986ad714bc0bfe833b03e394e78a52c1e",
+      "approved_by": "CGC0526",
+      "approved_on": "2026-12-17",
+      "reason": "维护者指定在两枚近似官方 NBA 主图中只留更清楚的一枚。保留精修的国际版 NBA 主图；收起中国版 NBA APP 主图，保留固定链接、中国版镜界和 Qure 经典字标。",
+      "retired_id": "app-store-1089497855"
     }
   }
 }
