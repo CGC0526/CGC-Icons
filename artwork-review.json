@@ -13454,6 +13454,2094 @@
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/04/4b/71044b5d-833b-a26e-3685-4c201e9de823/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
       "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ef0fe9db4b821546e36547b2ba6dc02001e7e71/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
       "note": "ID App Store 651412430 / com.telkomsel.my / 9.4.1。使用对应市场发行方的常驻 App Store 图案，保留官方颜色、字标和背景。已完成浅深底 32／104 px 校样。"
+    },
+    "app:美柚": {
+      "fingerprint": "b57e578e97cb26087f1212d5a1b5bab13b15ed3d9879be3e7ceffee418b178c2",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/5b/c0/605bc042-0f09-061b-0704-bbf4d6eb346d/AppIcon-Release-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 634896669 / com.linggan.xiyou / 9.14.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Kling AI": {
+      "fingerprint": "b169c6f052ed5fee50a17db7fb4b18f82061a294e7155d34d4fb215383852357",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/8e/75/fd8e7569-af02-ecc2-ced7-67b1724ce46a/AppIconKlingabroad-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6738049229 / kling.ai.video.chat / 3.11.20。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Scroll The Bible": {
+      "fingerprint": "6cf937ac380fba279010662357e2fdcf0f19c28c9e02c057059c0912c26bb6db",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/3a/f9/9e3af9bb-bb3a-1613-a99a-3f78eae4739d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6756558351 / com.gabrieljacobson.biblescroll / 1.29。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Health100": {
+      "fingerprint": "28ca517817431b040721a7c8db13a144b452593f44bfc0ce5cd4be0237879c88",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/2c/74/2b2c740d-e6fb-bc69-bf4d-06f243c75ab9/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6760536822 / com.health100.h100.app / 1.20.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Indeed": {
+      "fingerprint": "65b3396c8f2d9d2375760af1853acee5b2cdb0e1215e946dcfdfce9e73b651f2",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/da/05/0eda0593-8774-8a09-bf46-b411adf122b4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 309735670 / com.indeed.JobSearch / 338.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Planet Fitness": {
+      "fingerprint": "e91b2544bbb82cdb0fd3f8eb6a0cc875839abdf60e4b674f796f6f17cf0eb663",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/23/bd/ca23bd90-d3c6-2bf8-e576-ba902bdea672/LogoIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 399857015 / com.planetfitness.lunkinator / 10.0.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:虎扑": {
+      "fingerprint": "e5a1d9d36a8994e2c96f72cb6f54e92c9dc60b7ffc80cb00524c43994c7256e8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/c1/ff/a1c1ffa0-6bc6-436a-a9ba-ac7d0a5243a2/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 906632439 / com.hupu.games.pro / 8.2.77。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:今日水印相机": {
+      "fingerprint": "8179dfbb8514fdeecd541030da35c4e77ac6cdb479c36b8b7ab43cae8edf6df9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/05/97/21059772-bcce-a242-fe06-3cdf11ab79fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1319071502 / com.xhey.XCamera / 3.0.516。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Gauth": {
+      "fingerprint": "695225b196996644d338257d5f8c5fff2e16d1443ddb27d21c825e3ebe656595",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/68/20/e86820b0-b3dc-8e70-afb8-7860232c0dcf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1542571008 / com.gauthmath.intelligence / 2.13.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:GoWish": {
+      "fingerprint": "e0e853f54e3b53c3b75bdf7efa7faa801ea4c3d66740963611a5e4c9b82cada6",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/ae/7b/7eae7ba7-7ab8-f6f1-f3d8-152f9346bf09/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1605170923 / com.gowish.app / 9.3.11。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Sekai": {
+      "fingerprint": "eb6771dbc4a3e060ec837745fa1e0eb97d9992725bdf060d9acd19bd37ab8419",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/3d/40/b43d40dc-cd47-3193-a510-5ff4db04b488/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6504506653 / chat.sekai.app / 1.75.38。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Tin Can": {
+      "fingerprint": "546f935fc67e53b3936ae55e949bf758416d9a8e19c7d5842d5d7b81f149ab58",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b8/df/0db8dfe3-7b82-b83c-c5c9-4eef99148740/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6741686691 / app.tincan / 3.1.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:蚂蚁阿福": {
+      "fingerprint": "56bba47a7a192150bf9ea250fc115ab10c37503d896c5c84ab79d559fa22a850",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/fc/a5/c8fca52e-b17c-7a9d-1246-5b4e075e1bba/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6743828427 / com.antgroup.aijk.iphone / 1.1.90。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Miko": {
+      "fingerprint": "961ad74267f8b009c57067627bf98ef8ef43ec680f6d683c9beb1878e7ca4eac",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/58/cc/1a58cc55-0747-eee3-0e23-e27cba66fdfd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6792616933 / com.lingyueyouchuan.miko / 1.8.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Taco Bell": {
+      "fingerprint": "337924cb92808fc49421a4506717950bfdd856a16e3d2092a0a724b09c9f54af",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/3f/4b/523f4b5d-fa5f-afb1-d93f-0656602f7aec/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 497387361 / com.tacobell.ARgame / 10.8.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Ground News": {
+      "fingerprint": "194f54a23d49416942f181376e0df5d23e3d28b9961f6479a42d3c899de917e8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/fc/11/c9fc1121-4f6a-6773-c563-e6fc641a8400/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1324203419 / com.checkitt / 4.40.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:画世界Pro": {
+      "fingerprint": "115c6cdf5e2f8e911c2a881b270120ee98fa824a8fd7ec0607c7f99dfe5052a8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/e6/b3/d3e6b394-bfd5-a8dd-a162-71b2280b630f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1574797598 / net.huanci.hsjpro / 3.5.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小鹰看看": {
+      "fingerprint": "0d101509e018fe9ffcd2d04ce72553071758d25fa4a94c2666769840fda17963",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0e/28/ad0e2814-156c-9266-db4b-068fbd029c4a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1602054864 / com.okcam.ookcam / 3.0.43。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Gizmo": {
+      "fingerprint": "bcd2fd0c911344c069049f9401007838f98e81e52e082a231a12f0b40c8e8f13",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/3c/fd/e23cfdf3-b567-4df8-8e2a-4c7cb51a669b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1610516671 / io.gonative.ios.xqdyad / 4.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:识典古籍": {
+      "fingerprint": "748204f5b2cce266bb178b7509c6c02eeb0085d99555585e8d84ffae96b72440",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/32/86/203286a9-974a-a75e-8bf4-4c03973e2970/AppIcon-0-0-1x_U007emarketing-0-7-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6740265737 / com.shidianguji.iphone / 5.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小荷AI医生": {
+      "fingerprint": "1ea67d4dd4de42701ede42f2551848e6bf2f8ad5cc29025861a3edb87f618a41",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/a9/30/80a93095-2398-964d-45c1-1998370a0f0d/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6746402600 / com.aurora.xiaohe.AIDoctor / 4.7.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Pocket": {
+      "fingerprint": "6d6aab7b62f506be323631a1364c34fa359f27752c7a4c128bef9e3afb32ce38",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/ad/2c/41ad2cdb-4119-1757-0333-4c4838d240bd/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6761221765 / com.facebook.gizmo / 42.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Hudl": {
+      "fingerprint": "442b237826dc39aec6744c097e210c16bbbd3cea99ba2227909bee99b051011a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/1e/e2/631ee25e-c6f4-cc23-2dc5-610f896c3b05/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 412223222 / com.hudl.modi / 8.62.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:WDRB+WAVE WEATHER": {
+      "fingerprint": "276f9716e891e7749aec25de317dba175d5cdd94dbb8b45e2de524d11b89bc93",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/c9/b0/f3c9b02c-fb3c-c17d-b471-6a79d47473a3/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.jpeg/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 419674635 / com.raycommedia.wave.wsi / 6.4.303。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Chick-fil-A": {
+      "fingerprint": "e81f5de832b64979b8098d3b2d625197ee3f0923a8c82a54898ab712e4dc4fff",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/82/16/898216e3-65bb-d0cd-e844-8167ade6c714/app-icon-release-glass-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 488818252 / com.engauge.Chick-fil-A / 2026.23.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:奥维互动地图": {
+      "fingerprint": "b665a530a76a1ce9c6c8d3e5748a9ace8e5fcc023748f1a07c7150b66116357e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/e1/b3/1ae1b316-e782-af80-5f21-717a36847437/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 505884327 / com.ovital.omapTool / 10.7.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:番茄畅听": {
+      "fingerprint": "316edaf74a34a62e41880b3d45b25d1f7a50f7166ae54472b3b04c9b8f419793",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/94/dc/c294dc97-eb37-dccc-0683-77b5c3943f76/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1508443800 / com.xs.fm / 6.8.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:a-Shell mini": {
+      "fingerprint": "1f969667a188d5a85aa19e1baf84bb2d88c60c298e4306529c5938ef5f08d761",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/68/39/01683927-a2a3-6da2-7417-6127237da11b/AppIcon-mini-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1543537943 / AsheKube.app.a-Shell-mini / 2.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:椰子设计": {
+      "fingerprint": "835eef8a3939f8e639c813bf04864c77b317ca82f27f5ee77eab4be53e1b71ef",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/17/ef/d117efd6-c670-fe59-08ab-e2a127aa7d55/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6736813907 / com.jckj.cocoai / 1.8.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:好职得": {
+      "fingerprint": "20875b7b0cb4c9551c9165528806fc815b21b463251542cb5b7af939da96116e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/c3/90/9bc390a8-0ba4-72f8-93a4-6eecf92099b0/HZD-AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6739698114 / com.sxleiyao.hzd / 1.0.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:懂球帝": {
+      "fingerprint": "515d153b1bcfa151fbd1a86f0e4e57db04e83f7233c7fdc2887ea096d2f5fd89",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/da/7b/31da7b4d-281f-04f9-2116-711fcb99647c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6740233629 / com.data4sports.app / 2.3.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:nosh": {
+      "fingerprint": "e2792a743bfad71a686398acaa020278907d06f7fec63355e9e739360edec8b4",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/aa/49/a3aa499a-893d-c6eb-7493-a84accddd36a/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6760954791 / com.chaochaoshishi.nosh / 1.6.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Bible": {
+      "fingerprint": "c47161f8d60c839c4a657b7d167cb7ba041ebbb95022d2a042f9509ca7911305",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/d6/f4/a1d6f432-dd90-3582-3dff-5c921fa001c2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 282935706 / tv.lifechurch.bible / 11.37.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:MyRadar": {
+      "fingerprint": "a488db651dbf69e6e95b3431a7ebffa59f8f7438715f387bb9b253b79d109e9d",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/b8/13/7cb8134d-9c51-1c4a-c6d7-1fb52de54e3b/MyRadarIOS-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 322439990 / com.fboweb.MyRadar / 7.130.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:ParkMobile": {
+      "fingerprint": "7ef723a38eb5a4556e40cae3ecd2d9c7d80b9836500531703b2d8b355dc4de2b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/51/cd/5a51cdc6-caa8-7151-f5ce-01f2d672cd63/AppIcon-PMUS-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 365399299 / us.parkmobile.ParkMobile / 26.50.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:ParentSquare": {
+      "fingerprint": "a95e4fb781f7b38c27ab71292126a7deb4e6080b3e954f9d3092b16bdcac96c1",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/0b/32/370b322c-ab42-8853-1dd7-4531daf02123/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 908126679 / com.parentsquare.psapp / 2.139。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:NBA APP": {
+      "fingerprint": "e16082a86c096ece937381269f47f19986ad714bc0bfe833b03e394e78a52c1e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/80/5d/64805dc6-987f-6ce0-166f-e38f672b57a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1089497855 / com.tencent.nbagametime / 7.22.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Galatea": {
+      "fingerprint": "a0f0720f8f9560cf45b563be375b39873f65b4c7007db31977ea8ed711fafa4e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/5d/ba/0c5dbab3-8088-4a43-647a-0bd3c2cb75c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1380362212 / org.reactjs.native.Inkitt.App.Colt / 25.0.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Scriptable": {
+      "fingerprint": "59204bb79991c21fc64746cec9202beb8617426f0da941335003caf5d63a7d6d",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/77/c8/0677c844-fccd-98d8-dabd-8606bcdcef56/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1405459188 / dk.simonbs.Scriptable / 1.8.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Spark Driver": {
+      "fingerprint": "c9628727be2e000a6975f68b8155b00322b1a2bd99ea5c2057ec58e6252c69a8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/dd/a5/18dda557-3963-0220-1a1f-9f7ea2b04fb3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1483998235 / com.walmart.sparkdriver / 4.52.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:江苏医保云": {
+      "fingerprint": "c2b073dde9b8b70f8863fba0747b86dffad2eb6b6876e98b71579e38031a1d27",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/ef/d4/62efd455-e172-ae40-7afe-cdc781c35227/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1485186343 / com.yibaotong.apps.ios.JiangSuYiBao / 3.4.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:OnePay": {
+      "fingerprint": "e7eef8633f0cd0a50f92f3db6025fc4f67da3e9c89eacc5564b9b64c8d2ddfe8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/6a/4f/136a4f30-f642-dc86-70be-f927098b0fe1/OnePayAppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1494523953 / com.onefinance.one / 5.105.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Partiful": {
+      "fingerprint": "e0111f2d45b9c6df399215b1dbfabf097ccb75c2fc16ddfabcb2b7b34b4ac975",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/9a/47/759a4717-2403-26a0-9d82-3e9d2b6b088c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1662982304 / com.partiful.partiful / 3.12.11。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Edits": {
+      "fingerprint": "15aeb78fa81aa304a308ff00ef8209b3fd9a32be944affde953f142c387827a9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/85/7c/ff857ca7-271c-d38f-f33f-b755186da2a6/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6738967378 / com.burbn.basel / 459.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Sharespot": {
+      "fingerprint": "0cde0d613c24b6fe322bbf54480705519602fb3190d7be5be7ec36477e38d533",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/89/ee/8f89ee00-8b90-88c2-803e-18beb5c315d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6760799374 / com.romeohazel.sharespot / 1.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:7 Brew Coffee": {
+      "fingerprint": "895b4caebb9f16672b2b9e312058dabd25cb259e2875b528dcb86ed0e8b480fe",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/19/21/211921af-536b-55fe-813a-7d54652ac976/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6762023973 / com.7brew.loyalty.app / 1.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Orca IDE": {
+      "fingerprint": "e56d8372a818b7ddfd6bc432b48b2d3e61662f07f417bb719a44bc793f39789b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/8f/b6/208fb6ac-eb3b-01b9-b57b-ec7e21a09aca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6766130217 / com.stably.orca.mobile / 0.0.77。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Amazon Music": {
+      "fingerprint": "5d76d9e429c260d8655ccf92409fa9d402352239d47f8f7ca0c1aaf66c7fd506",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/28/31/9b2831d5-36cd-f50d-9059-ebc8d746347f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 510855668 / com.amazon.mp3.AmazonCloudPlayer / 26.44.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:WHEE": {
+      "fingerprint": "60cd74f171976e3ff3c25826cc1767f8590e299f59626e07826875d43e56a8bf",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/72/96/e672963d-a9d6-7bb5-afb5-90d6901215c3/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1150322669 / com.meitu.whee / 3.19.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:SmartThings": {
+      "fingerprint": "18b0c1efd3f313183b5b97fe17d2481f73043d47ca2a256db39fbf2b1ef5ad90",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/47/77/e4477749-d5ff-cc4c-84c5-00aef7030bd9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1222822904 / com.samsung.oneconnect4ios / 1.7.53。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Shell": {
+      "fingerprint": "46b199a6df92eb95cae8b2d60fbeaefcc41e7ea164f83922055626f2c8f52066",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/ea/8a/77ea8a6b-89fe-0db2-8e0d-6c60d59a7fd4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1410234033 / com.shell.sitibv.motorist.america / 9.11.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Sydney Health": {
+      "fingerprint": "05298481d2f7541778d0506ba06b5074b25c6ff32894a3dc497469ab445c7491",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/13/14/bd131426-597c-7d1c-42f8-a63dffd32b71/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1463423283 / com.anthem.sydneyhealth / 11.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:抖音来客": {
+      "fingerprint": "0cedb1d76614da5ba08e587c21b68549633589d43584fba15033945709e127af",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/01/04/2b010453-f1ed-6a5f-e5a7-157636873460/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1603172928 / com.bytedance.LifeServiceMerchant / 11.9.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Learna": {
+      "fingerprint": "ce8f594c54eedfc8e3ec8c1c68dbe643aec90d1e5a63aaf7a55bd50e4f228d4c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/01/5b/86015b77-17ad-27b0-06b6-7780de2eefa3/AppIcon-0-0-1x_U007emarketing-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6478287397 / com.codeway.aitutor / 4.4.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:氢离子": {
+      "fingerprint": "c93d4233670810bf31428582ee97d196c4fc3ca719ff8b42c6cc40008aa43be0",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/8a/19/ea8a19db-b712-2d85-f20d-6a631ca702c3/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6738349403 / com.alihealth.aichat / 1.3.16。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:PEOPLE": {
+      "fingerprint": "d8d6a1aa827f6ece2b6999daf587f4b89334178f404c0cbed6c76159ec958a2e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/85/69/7e8569a6-c005-29b2-326a-a30a1162cad6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6740392789 / people.dotdashmdp.com / 3.4.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:FreeDrama": {
+      "fingerprint": "6a736aaa8f5cdf83455a763dd14211b078b6052edf785e2b88375f73e7275db6",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/00/01/e2000135-fc41-ee3a-67e1-8faebe5d1cdd/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6768240254 / com.vlv.kukufm.freedrama / 3.9.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:DFAS myPay": {
+      "fingerprint": "dd430d7a14806273ad1adc0795337279189280a8076fc99bb18ce17aa7389359",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/57/49/375749e0-f4b9-b6eb-fb8a-fe60a6f23251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6800382207 / mil.dfas.mypay / 103.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:恰饭啦": {
+      "fingerprint": "237156f3b4dc302768d9923d485d7e837fa59ebe14c8690c21c099646669edef",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8d/e0/688de08d-743c-386c-600a-88a8ed59cd08/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6815054779 / com.ioio.fooddiary / 1.4.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:AI-HUB": {
+      "fingerprint": "ec10bbe39d52d80c332a87c97c8b96ea6aa9fd045708d787714c13149167ae73",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/b7/a1/85b7a187-1f23-9afb-aea4-ca90043fdf23/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6821681438 / com.dsh.mobile / 1.22。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:QQ浏览器": {
+      "fingerprint": "bfef60f3744beea9cc71cb9e7bfd4277930cc7507418a6629163a1db1bdddfcb",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/e1/ad/2ae1adc4-512b-1828-f432-4ec7fe97208c/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 370139302 / com.tencent.mttlite / 20.9.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:ADP Mobile Solutions": {
+      "fingerprint": "5fedfaaa9133f0d0cc0423d4454eef73c020d6114db3b7f66dfeb1ea11576607",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/72/6e/79726e40-7d8d-c876-933b-446d362e3ddd/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 444553167 / com.adp.adpmobile / 26.50.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:ibis Paint X": {
+      "fingerprint": "3d8ef4674bfe74702499ae6f3a9b5b545cdd9895d585e64937a617fe82c3b412",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/ba/b6/69bab6c1-83f7-fe45-1b26-a3329fede7a4/AppIconX-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 450722833 / jp.ne.ibis.ibisPaintX / 14.1.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:healow": {
+      "fingerprint": "df10677e86eca623ffd155a2f60cd056a24ab53344555b2e5f97c69a6a86bdaa",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/1b/0e/181b0e7e-a7c8-b172-c5cc-0f20a87a2f0c/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 595012291 / com.ecw.Healow / 8.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:两步路": {
+      "fingerprint": "15367b83779a14c19fd1f204cdc2678e4dd17be2d0cff42ea0e4e6ed500c74a8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/f9/31/25f9318f-25ac-9b43-b8a3-f10b0db366ca/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 646277024 / lolaage.2bulu.zhushou / 9.3.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:书旗小说": {
+      "fingerprint": "fcd993857dd8149ccc2e4484379b6b7e0cc8fe94e49b81d2b36be29bb97d1ab8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/88/15/09881566-6b97-f873-c85c-cc1da4e68aac/AppIcon-0-1x_U007epad-0-11-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 733689509 / com.shuqicenter.reader / 5.7.9。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:滑呗": {
+      "fingerprint": "dc8e36c07c524b9a448810ccf57a19f7d53b28ce8db6d9de9d3ea19607764463",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/20/1f/c8201fe3-c647-81b6-5bf8-aafa73ff1045/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1040958847 / com.fenxuekeji.SkiSpeed / 4.3.16。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:酷狗概念版": {
+      "fingerprint": "8167ee3ef94225ec2156a1c1b89d868ae2eade9a5911b335c15bb2c4546c4bba",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/73/93/b3739379-b5c3-aba4-34a9-07579e1fad71/AppIconGlass-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1480205582 / com.kugou.kgyouth / 5.3.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:大学搜题酱": {
+      "fingerprint": "e43c54eee94cecc09a999b7b7404cb1c3321a599ed8d7d360341a1152b043d27",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/83/b6/5083b6a0-0044-21da-ff02-619e9f36c498/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1519166316 / com.zmzx.college.search / 2.71.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:自律茄子": {
+      "fingerprint": "ba8aeaba686705f8a8e83a3a3f22705686e61c61adcfaea8b9fe7494bb404a01",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/66/e5/7666e5b0-4221-e03b-4fb5-9a5d54e708ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6502774426 / com.zestcalorie.calorie / 2.5.14。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:颜究": {
+      "fingerprint": "0bc7d10317c89acaab132a65ea11bff42140a95b23a696b1911e14447715d86e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/d1/b8/dad1b8cd-5846-511d-cb7d-abeeb7f35982/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6503489571 / com.yanzhituibian.cn / 3.0.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:CLIFF": {
+      "fingerprint": "d0f2ea7cd729bc4449c78fcaab61f86e1d5ae2d0b6f4bf99e9f5d9486feef583",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/70/1f/a6701fd4-67ae-b318-86ce-c9202f205226/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6810959713 / com.netty.cliff / 1.0.11。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Fish Pocket": {
+      "fingerprint": "0b580d808aca6a589266dd51452eaa919c883a518032f226ad9cd285dbb452dd",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/b6/9e/68b69eea-367f-36c7-221c-0982bf5b78de/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6830703602 / com.wsw.dsh-ios / 1.2.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:智联招聘": {
+      "fingerprint": "f9700c2a71a266bb2c459c0eddf4711edefbff4b4bacf3aa2c44302d89b688e8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/2f/f5/812ff562-9f93-f8ff-9b6a-fe79239032b7/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 488033535 / cn.com.zhaopin.zhilianzhaopin / 8.16.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:SpotHero": {
+      "fingerprint": "6590f0736b546a8f3927b74c4b1ee7a43cfb8f436091b526642271176f94abab",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/7c/59/b27c593d-795c-3b33-c331-3e2f6b4a2bd8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 499097243 / com.spothero.spothero / 9.2.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:美的美居": {
+      "fingerprint": "f629212815cba81a80bf0728cd03818acab4f902fcf6a5ae798ed03c6712015e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/af/ca/d9afca4f-46f6-29a3-943c-f5befbbd5789/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 948600146 / com.midea.msmart.appstore / 11.7.16。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Cantina": {
+      "fingerprint": "34518b48a6a585f8ac0f99cead3f7247b462088894ea75116a7bebe674beced1",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/34/07/b0340740-3546-e584-5e58-ffe05967ff33/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1018368216 / is.signal.ios / 7.25.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Capital One Shopping": {
+      "fingerprint": "b8cf033624d83a562a95291d48a1ae5ffe64748eea050971a246d97c741a16f8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1089294040 / com.wikibuy.prod.main / 2.169.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:步道乐跑": {
+      "fingerprint": "ba80a132d52f15afea2c41c9f35d14c9773d8a9322e9412eabf85b15a7539ff4",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/42/8a/52428a13-d089-7b7c-98c7-c1df90d21afc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1149253183 / com.lepao.lptiyu / 4.3.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:天文通": {
+      "fingerprint": "151fc0f89de61b7d2ce266e16c1c624b236034910ef670824b450567a0d1d3a2",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/0f/f5/4a0ff58b-6bd0-d18f-32d4-dfc3d712256e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1478601599 / com.knockdream.astronomy / 3.8.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:智慧中小学": {
+      "fingerprint": "478f1d99fe069b3ef950d1a2dce3cf0a52be6f191f3f1121557a2f455dd0e63a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/13/2f/b6132f51-08ca-5d21-5940-42854934916b/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1497477307 / com.class.national / 8.0.17。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:athenaPatient": {
+      "fingerprint": "48cf911627a2eb4c1a38b7b6b48eaba1d6405bf98fae8e1c2eef10900b5496dc",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/f1/90/74f190b1-94cb-44db-75d2-a9c45043d2f7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1644169294 / com.athenahealth.athenaPatient / 1.25.9。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:AR Drawing": {
+      "fingerprint": "06e407d3d3e73cf1017a7fc7cba4188a10fbc614718c0ea6c3353a523ae08236",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/63/2d/9a632d45-ffaa-4eec-2e59-05b05e3cbc1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6448484908 / com.ar.trace.drawing / 6.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:The Pour Over": {
+      "fingerprint": "1a4c0fc5be6a95f7565b2cf6c4ee01d67af75b3278b5112d2e5bb68ea4efbf10",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/82/ff/3382ffc7-3029-c97c-b545-8f392af6a3f6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6752842196 / com.thepourover.news / 7.4.7。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:T3 Code": {
+      "fingerprint": "848e7745fde8a2fd4bba64317ff21b814d02ccc2fc1142382d9e3d646ccec460",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/2c/46/3d2c4627-f40e-c021-3fa5-656126bd252e/app-icon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6787819824 / com.t3tools.t3code / 2.6.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:The Atlantic Magazine": {
+      "fingerprint": "43369e019119c1b6da37fedf752648b36dab4806b27add11b4bcf6d4fe1d4444",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/47/fe/ca47fe93-c8c0-890d-bb78-e8728a69157f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 397599894 / com.rarewire.TheAtlanticNewstand / 8.0.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Duo Mobile": {
+      "fingerprint": "652fa061bd3b81bd398e46f7e3d7460785cd381b7abbe486910b266928c2d067",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/ba/23/beba234f-b087-3a30-b550-432e2cc610c7/AppIconGlass-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 422663827 / com.duosecurity.DuoMobile / 4.128.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:天气通": {
+      "fingerprint": "caa487d80c45687299ebf80bcf10ef2c2119f1c8cca5eae731028d6c46db0e54",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/b1/37/75b137bf-db30-ce8e-5e35-2d7ccd4fa89b/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 458032309 / com.sina.tianqitong / 9.57。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:掌上公交": {
+      "fingerprint": "6dcac2ee63fa82f3df98b76a27bca6c6c302fded84e45eb8728aafd933fc0a79",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/0f/48/990f4841-2d2b-e17f-01a6-2e01a73a849d/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 461317017 / com.sougu.MyBus / 8.2.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:ParkWhiz": {
+      "fingerprint": "8d4872ead859b66d50cf189e4f92034e7fd71117de57427fe7d85d48feb5c002",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/66/ea/9c66eab3-1e5e-78a3-a29e-2aba2e930437/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 595743376 / com.parkwhiz.ParkWhiz / 11.6.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:智行火车票": {
+      "fingerprint": "724b268b4bcb7aa3f5b67846dadc6ef1d3b933bdd9aeb69dcfccb023d606c923",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/cb/5d/04cb5d2c-85cf-fba4-cac8-25580ae73842/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 651323845 / cn.suanya.zhixingHC / 10.27.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:晋江小说阅读": {
+      "fingerprint": "2fcdf8c5098013026d12c021e0d8bd21433898616b46c7b88b226f611c1e727b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/7e/3a/fc7e3a16-f66b-2d89-8076-798b0c81b1a8/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 966807283 / com.jieruitech1.JINGJIANG-iOS / 6.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:方舟健客网上药店": {
+      "fingerprint": "490c4b413638c4724d2cde6e838d41452dfdd240e363ae6dfbcdf8bea1c66501",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/b7/f6/8cb7f674-eb22-cd5b-9d12-f30c927ab6b8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 984804729 / com.jianke.jiankemall / 6.82.20。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:雷速体育": {
+      "fingerprint": "26f584ab41379177a408b1aa675afa6417e088f8f3c9bca9e53a24c740303e86",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/33/25/f133252f-c6b3-bc2b-2dd7-f27dfb7fd556/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1093423753 / com.leisu.sports / 11.2.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:快马日结": {
+      "fingerprint": "0e08a88dd6010b964ad5dac17ae84134a25cc65df6f0dddabdf4d1beb716a889",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/48/a9/8a48a905-ea14-8b61-3c60-4f0a0f3976ca/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1257657087 / com.julanling.axzgz / 5.8.20。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:回森": {
+      "fingerprint": "8ce4a6648edebf52b98297f955ffc132ef01a74dab479ed898a310ae58e6087a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/48/0f/35480fc7-54b7-104d-82d0-079efc922306/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1521225186 / com.kwai.hisense / 3.175.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:超级制图": {
+      "fingerprint": "dc5f79e78048236cab17e172574907f1af025684409e1be3112cee2298bbe8f4",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/50/3f/cd503f92-8504-bfff-f775-b97043b53285/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6754496302 / com.iflytek.ultraplot / 2.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Latent": {
+      "fingerprint": "0185f8854cd8ed5797498895f390b299361e9fdbf35e28601836b8ef2c50c700",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/e7/d3/7de7d335-3635-9c7f-891c-ad424a1c667f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6788947658 / com.eddielou.latent / 1.3.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Snow Day Radar": {
+      "fingerprint": "940e230abe45b28445036030e08d46e1e3b704f6daa9fb5efbb3a1314dfd8c91",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/93/82/8e938229-9d8e-02c6-f767-48889c76ffa1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6832336159 / com.hallenterprises.snowdayradar / 2.1.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:SimplePractice Client Portal": {
+      "fingerprint": "7a263655d8956f51b2e55bdec84e8926c6f1f0370161d8370d7a88feff1cd240",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/84/c3/4284c342-7ac2-ccd2-bebd-1e860f79ac9b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1466793305 / com.simplepractice.clients / 1.16.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Okta Verify": {
+      "fingerprint": "9cadc2c93850bb7d8d991521f59c937beba0c80211548324527c6c54dfdacc45",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/6a/7b/f76a7b43-04f6-7ee9-54a7-660542093a26/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 490179405 / com.okta.mobile / 9.75.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:e高速": {
+      "fingerprint": "22934272e192c50cc96570be6b585e4c8f88b0558a97bdaae7d32a39e80cc5b7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/8e/da/148eda89-1472-f0fd-3ce4-fdd828e1145b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 899396335 / com.sdhsie.westeros.weirwood / 5.10.12。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:中国气象": {
+      "fingerprint": "a5be4ecebe7b08600c057e2a4ea8f893d328d868e837cd8b457d215cf6629592",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/9e/e0/8f9ee085-e3b3-a1d2-968d-375d9546787a/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 942821666 / com.weather.chinaweathernews / 3.2.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Expo Go": {
+      "fingerprint": "89d2f0e1ed3a4eb8ea64365b52e44a30bce80d492969962a176a31d7d1f773c3",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/9a/56/7e9a560d-1546-759c-161c-70fdbf723bc8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 982107779 / host.exp.Exponent / 58.0.9。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Aura Frames": {
+      "fingerprint": "400e47f71bfcb83bc9b2885e70160ec05292c0d97d1fe9ba85bd00f2509d5aa7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/8d/5d/548d5d96-82c4-3f2b-6707-0d99269b26ca/Aura-icon-ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 990062908 / com.pushd.Framelord / 4.12.38。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:VIZIO Remote": {
+      "fingerprint": "a10f3622935d2808c9e20b957b92384cd1883fb3e632efbac5e6d12ede8dcd13",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/02/b5/3e02b5c6-0c89-5ce9-c69c-0c6268557112/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1054033219 / com.vizio.SmartCast / 5.4.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:NFHS Network": {
+      "fingerprint": "d5fc6010a74c17e4ba3ab5ffa6e23f4f322bc1a6f9b8aadc9ae1421c13c91716",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/12/cf/5012cf52-b2f5-503e-39ba-89028d68a201/nfhs-glass-0-0-1x_U007epad-0-1-P3-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1116186798 / com.2048media.nfhsnetwork / 3.6.14。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:直播吧": {
+      "fingerprint": "7c0ed2c165b90bd62bf5fe0dd407ad52629d66d4f5e87e40489c021836bf8de6",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/6d/9f/056d9f9a-6598-ddec-3ca5-7b671a46c4a7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1228058501 / com.zhibo8.tenyears / 7.0.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Stream": {
+      "fingerprint": "e4b53d021fd6d5c7b540b4c1887795250878838675dd58c360a86c69e48e4f10",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/18/cf/ec/18cfec38-3bb2-a06f-fe0f-4a995477379a/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1312141691 / com.fish.stream / 1.0.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:MyLabcorp": {
+      "fingerprint": "e2d10efc04fd9af71100a5176022e1314e64f214adf07e83af38918a0549b704",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/1b/a1/ae1ba1d4-14d5-a97c-f0ce-cce7ba6a76e5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1361264072 / com.labcorp.patientportal / 11.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:解压专家": {
+      "fingerprint": "d473cab7e5ed3f335d8cb979d1cad8ac192a3f75ad0ba1e874729bd0bd17aeb9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/81/ec/af81eca0-1b88-d3e6-730f-f71016ff1234/ZMAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1400133654 / com.jindk.ZipMaster / 6.8.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:喜茶GO": {
+      "fingerprint": "5b5849d96f600eddd98680f2476da1d2298fca8b7dedc74d3e902b1361de8667",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/ef/e1/43efe1bd-41ca-8ccc-eade-b737d9edf5fa/AppIcon-883d6ca2-0-0-1x_U007emarketing-0-8-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1412534170 / com.heytea.heyteago / 4.7.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Drive Weather": {
+      "fingerprint": "0ccdb13320fd632e372e239f1cc2746f62542b599a56197d588935d60dd87dbd",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/9e/64/8a9e64ea-c4bb-e4f7-fc4b-270016608526/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1424517685 / com.driveweather.2018 / 14.7.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:抖店": {
+      "fingerprint": "853b445e0a2389d31cf64396595619bb50eef7a5ddd1e00f6f21a87431a3f584",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/70/b1/d770b1d9-f4eb-0d14-e74a-f43e9ba25cb3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1512943167 / com.ss.ios.merchant / 15.1.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Themify": {
+      "fingerprint": "3fa2738d157ffa755b0c96d9dd2ee3b021595d07b430479d4d4c760f59ac040c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/8a/be/d88abeb6-457a-aa58-b0a7-9d0cb35b7dc7/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1534126062 / aiby.prowidget / 2.31。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:番茄音乐": {
+      "fingerprint": "540241255d6f69d10f5480473432e6ca4d74097b7dfd696cd62a6e85478d272a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/34/3b/18343ba1-cb12-a064-545d-566b8e17eade/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6479289916 / com.fq.music / 6.8.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:江苏预防接种": {
+      "fingerprint": "3ee704058d948b648a3ba18bc32e712956d154a1cbe6fc305b8ca6b7085929a7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/ae/63/16ae637a-7735-723a-4bc2-51b6eda745d4/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6484163377 / cn.app.jsepi.jsyfjz / 1.2.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:earnify": {
+      "fingerprint": "c923272c4df64520bc92b4705a362a9536b78dddb8ba21d768a9e8b5d34af57c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/27/06/38270676-7065-2cd1-28a9-3b280d4b8a79/AppIcon-US-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6502012127 / com.bp.mobile.earnify.us / 5.20.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:TextNow": {
+      "fingerprint": "d22b8e699f093b7aec0c237b55dfa8319c5d2bd05b4cb802851fd4d4b627c8b0",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/75/11/5f7511b0-bb7e-54d6-7451-f1128398d7c3/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 314716233 / com.tinginteractive.usms / 26.50.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Weather & Radar": {
+      "fingerprint": "5ccc0681c48072e177ac5594bd021dd825bcc88a970a4a763bc9986f4ca4dff9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/c3/f3/10c3f34c-c39e-1616-8c4b-c96b0744c651/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 545993260 / de.wetteronline.WetterApp / 2026.23.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:联合早报": {
+      "fingerprint": "c4345ee4a9d34fc4fdec3e8b4933919578abce2203c616b0227ba50e30b1678e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/74/cc/8774cc23-279f-c4bc-4c13-1e9666b15471/AppIconCn-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 586156969 / com.sph.cnd.zaobao.iphone / 7.1.7。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:会玩": {
+      "fingerprint": "2ad943da23c21071bde35be60b4c6986fc70b68c296e0dddd437f12c605afe0a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/09/fc/7709fce9-35ba-c75c-f923-209565b646ff/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 790133739 / com.wepie.wespy / 5.26.39。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:3DBody解剖": {
+      "fingerprint": "c807b8b235ba73c28eadddfbaac1484aeb2bbcb2462c5e0fc5bc60b79ac6ac46",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/78/2e/aa782e16-f73e-7d39-d4d6-c2ed5a613f35/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1003630908 / com.IndexBody.IndexBodySpine / 8.9.61。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:MTA TrainTime": {
+      "fingerprint": "4bcd5dbff4522f861b289f6b4f91b9bcd73c8189cd4ef3116d9133c1bccc3e73",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/83/e9/cd83e94b-fc5f-6ba8-8078-6f88b8c9b696/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1104885987 / com.mta.mobileapp / 10.24.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Amazon Flex": {
+      "fingerprint": "189faa99f7a6c20ab63c7687dd2d48f6bae04944d83774c9aaddb6d3268f4d33",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/fa/67/cdfa6763-8907-3cf7-21ae-305ef9675fd3/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1454725763 / com.amazon.flex.irabbit / 2.617.206。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:鱼泡直聘": {
+      "fingerprint": "e87b68d6ba3ffa06db54b75c129cd19e765f2c455bac5849038056e67392f9d9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/09/a9/1109a9b5-0acb-fb77-6b29-dad421fde8a7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6504617252 / com.tuqiao.easyjob / 9.43.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:OpenCode": {
+      "fingerprint": "8eacfb5b07f43109c6eb4d666ea21b1fa6c5c37471cfc5942f8687dedb7b1670",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/8c/0f/e48c0f7d-0f41-f26e-afd1-6a74d0255d50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6788226734 / ai.opencode.mobilecode / 1.0.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Workday": {
+      "fingerprint": "3aa4ee68357d564aa98b0c4e326cd06c91e4cb784436762272a2bb807b72fdf9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/a5/51/d7a5518d-3dc8-dd35-89fb-71d569eea204/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 316800034 / com.workday.workdayapp / 2026.12.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:车轮": {
+      "fingerprint": "cbea593f891c35566a7265ab66c2a1a70bf4eea2626a05c722682a5c1e40d1db",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/d4/ca/c2d4ca7f-9f71-9a92-0ec8-5169ed5a95e3/AppIcon-1x_U007emarketing-0-6-0-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 578186621 / cn.autopai.violationquery / 10.0.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:onX Hunt": {
+      "fingerprint": "72192f817a70d19a55cab7d0125907b1b329ab30b6a92a6db2a5ae8feed93a57",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/d2/f1/61d2f166-adaf-27ca-c980-b58db62b3463/AppIcon-Hunt-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 672902340 / com.mtmapping.onxhunt / 26.49.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:OpenSnow": {
+      "fingerprint": "356d181c5e538119e3f4afa3de071c82328a2a5aee0767404a5a44a673d077d6",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/1f/ab/401fab9c-66e2-5f38-e297-a691dfc5e760/GlassIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 780890907 / com.opensnow.ios / 8.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Frontier Airlines": {
+      "fingerprint": "849a74fa712274127bb7c062611373a76fdfe9e8b2ea04a9ae1a333c36308613",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/dd/8c/5ddd8c2c-5381-760b-80a2-7e3407b14af2/ProdIcon-0-1x_U007epad-0-1-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1041410548 / com.flyfrontier.ios / 3.8.9。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Rocket Money": {
+      "fingerprint": "6e44364d4a81c086c8a48e9b1467595d7a43885680b42d2aff56cbb82227f783",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/27/68/a82768f9-eeb4-814a-58a5-5493ee507bbf/rocketMoney-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1130616675 / com.truebill.truebillnative / 17.6.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:sportsYou": {
+      "fingerprint": "839943b968319cc90d1ad4fb5538eef6e311e93c8a580659920d4066cfb36442",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/db/e3/0fdbe380-4efa-c8df-1a78-e1bea0b6393c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1186906455 / com.sportsyou.sportsyouapp / 4.12.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Reco Social": {
+      "fingerprint": "a342a51aadc9f59830da58d463088aadcbde33dd5d1ab0a00fad99466d415f6e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/3e/40/dc3e4081-623c-175d-e785-166cee0d4576/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6742024490 / com.recoapp / 1.9.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小麦做题": {
+      "fingerprint": "7aab579ba9afb79faa97dbda6106ebe034056f06e82e0ccfd3c72c41ef1add5f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/56/8a/25568a8b-9755-d435-febb-e7fb4b5d843a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6761357285 / cn.dinice.quiz / 1.0.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Progressive": {
+      "fingerprint": "6519dd4395cd752c72b2b489ae1b37a6147d7a2cc8292119479bdf121c461564",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/c6/4b/d1c64b3c-375c-703e-523e-f573bd3f20bf/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 349731802 / com.progressive.ProgressiveApp / 3.155。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:TouchTunes": {
+      "fingerprint": "73daa207d2a6eb9ba1e72c2e47ef436cad60c3a0f6fd571f23a468085ccad686",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/69/e7/4d69e77f-2244-d2bd-4d90-8f7e3ae27aca/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 378351144 / com.touchtunes.mytouchtunesRD / 4.28.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:The Romp Magazine": {
+      "fingerprint": "ad3e38ee5ccc3eae7d1bf6bdb327b5635a7a8cd663a7a81385f6e2839b9fd900",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/cf/f3/63/cff36310-a419-bf4f-c333-a7d8468e5782/mzl.lgemvydf.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 665880922 / com.therompmagazine.romp / 5.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:中油好客e站": {
+      "fingerprint": "3e3cb14ddb572930a70bb96b8213e8444cb48255412c7f8eba1d3d54ddee3fcb",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/5b/a5/205ba50a-5bd4-5800-f776-dd225f9f27fa/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 687173477 / com.cnpc.iccard.query.app / 3.9.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:滴滴车主": {
+      "fingerprint": "5938cc1b399378fb058e5a029358b74704363964dba068f479d27528f5ec4aff",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/c0/36/17c036f3-86f1-b545-0c3e-c8ef060518d0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 911699257 / com.xiaojukeji.DiSpecialDrivers / 9.4.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:秀动": {
+      "fingerprint": "29fb91b819d738077095ee5e4681b0dd475f1ed1b2259cc951eef6f2b040ff56",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/67/eb/ac67ebbf-bac8-1810-506e-2c716e18b4b9/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 923912459 / com.showstart.taihe / 5.8.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:海尔智家": {
+      "fingerprint": "7aa8d1e2b76175ddd6c672bf9117ff6a6b848f10041a528f38409053cb8b1d3e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/80/b4/9480b481-66e7-b564-b3e1-d62f66eeb023/AppIcon-0-1x_U007epad-0-11-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 982191521 / com.haier.uhome.Uplus / 11.3.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:津医保": {
+      "fingerprint": "5edb3ce62c801b83ac4468049ec3a6b870ff7c9b38b8adc24d186d125cd8d27e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/c2/07/25c20767-976f-5fd5-7af2-19503729a3a6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1288496418 / com.yinhai.tjjyb / 1.7.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:千岛": {
+      "fingerprint": "4d8828d3d3a8b05d7bef0e33e22d7646f945b58bf0d0e888dab09e83d725eb7c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/2e/68/4d2e6856-9480-a9ca-c3fd-fed8e1921df3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1492978492 / tech.echoing.kuril / 6.73.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Metropolis": {
+      "fingerprint": "b5c7a71061ec3950d9b845aec8f35ab4c47712931c110bd0d111cc7619e309ac",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/e3/ff/39e3ff66-dc84-415f-abca-59c3564570e7/MT_Liquid_Glass-0-0-1x_U007ephone-0-1-0-0-GLES2_U002c0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1556970037 / io.metropolis.app / 3.5.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Grok Build": {
+      "fingerprint": "5a83620728568e2ac5e43ec9053e8f154e5395af7d0728811de824a1fdc464b8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/09/d2/4809d27d-d043-9d5a-deab-b14db4187076/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6767085653 / co.anysphere.cursor / 1.23.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Instants, an Instagram app": {
+      "fingerprint": "bf5d99f49cfadf02e4305ffbc02ce8cb93e2f55fb7f033f1443812c67ad2a518",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/b5/34/2ab5341a-5f47-ee4e-d373-d204fd65335b/Prod-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6756442328 / com.burbn.moonshot / 458.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:途虎养车": {
+      "fingerprint": "bb409317f281bdc981d3f9e19c59447d556faf75ebc1a88edb4e44d4f787df98",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/4e/e6/fe4ee69a-1e78-e80a-0e48-5a08014ea640/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 943708006 / tuhu.cn.main / 7.83.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:JBL Headphones": {
+      "fingerprint": "844e3304a473504a6f17368ea6b314d51674d0ea8f5117d098cccbe54d248de0",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/12/e2/d412e271-eae9-a1f7-9f15-e819b35336fa/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1053136947 / com.jbl.Headphones / 5.38.3。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Xfinity": {
+      "fingerprint": "72b2ef80e1f7b97656063d828401c16ae55a077077c6b7c461f18752a67db69c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/58/94/de589412-6233-72e3-51fc-1c50b64f2915/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1178765645 / com.xfinity.digitalhome / 6.17.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:莉景天气": {
+      "fingerprint": "375905419cb3e4dbd9d0b17f183d84df6f73273acc585332784c3886f2145573",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/d8/53/d5d853a4-a58b-af2d-366f-1c1b13a25254/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1516766040 / com.bctec.lijing / 3.0.39。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:悟空浏览器": {
+      "fingerprint": "e5b775b4b428dca9c4facea249f7f5905f441cc39b061a574e65168d6469de01",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/ba/c5/6cbac59e-f82e-fc92-19ed-25b02a499af0/AppIcon-Browser-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6473782436 / com.tt.WukongBrowser / 19.5.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Trusted Traveler": {
+      "fingerprint": "c632ad6516f02de2382356518467b3ef215b27595290abda4dd3e8c6241c39da",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/3f/58/863f58e1-2ad3-655e-011f-693a5e6e7f92/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6761013741 / gov.dhs.cbp.pspd.ttmobile / 1.36.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:萤石云视频": {
+      "fingerprint": "971e4df0060910616325411222d10245e2ae46126e3649368405164bac49136b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/5a/57/925a57ed-11b5-e1eb-e5bd-68cd567312f8/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 571195405 / com.hikvision.videogo / 7.9.9。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:MaxPreps": {
+      "fingerprint": "26119d0ae5edbb7ba3cd42ec1f458a686a917a12caa809798c7df540488500f4",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/b7/1b/8fb71b2a-b135-b360-fd2a-93e8d286f499/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 980665604 / com.maxpreps.MPScoreboard / 6.8.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Blink Home Monitor": {
+      "fingerprint": "895bc07064eeb12399148120af0a572fce5c669705251c8bf336d490f5b4e25f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/2b/c9/3c2bc9ed-b244-3cbf-df52-d75cfd0c9147/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1013961111 / com.immediasemi.ios.blink / 64.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Piano": {
+      "fingerprint": "5736d9c51538969afa33dc9d3a5241164e0bdf2b0199da20be9188d6fbb09e58",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/11/c7/3e11c798-df94-3aaa-c176-fc41ace94792/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1360309966 / com.mwm.piano-app / 3.67.00。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:myQ Garage & Access Control": {
+      "fingerprint": "0c5566bf478fa4ca549bd544cebe1faa5405dc1f568ddc1932373b11d5c2ee45",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/27/a4/9e27a4c6-cfce-eb32-aeea-a9d4864bd780/myQ-new-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 456282559 / com.myliftmaster.myq / 5.328.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Turo": {
+      "fingerprint": "d684c09fc39740fcb37c47c3050ffc4dec1df110ce2ef2d57686fc772dec7ff7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/18/17/75181728-b6c5-bba8-ee3d-6a56c4e88f8d/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 555063314 / com.relayrides.ios.RelayRides / 26.50.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:中国人寿寿险": {
+      "fingerprint": "2111185b0800b6de2a99dce9c1bcc9ada9c932ed16fe7d3acc8e9000eb0bd6ca",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/07/61/660761bb-3bd1-020f-fd87-a3c432bfc765/AppIcon-1x_U007ephone-0-1-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 765577833 / com.e-chinalife.ecssmobile / 3.5.84。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:My Spectrum": {
+      "fingerprint": "e2bd9461927544992cd17fbf4bea81c7f7b16fc71757729741e3bb90b12a8fcc",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/d8/ad/ead8adca-29da-1d6d-5cc4-5cbf34809677/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 942608209 / com.bhn.careapp / 26.24.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:完美钢琴": {
+      "fingerprint": "0875ce8c38f2497428c223b64273717da845e47732d19758db48609f87d27b0f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/f4/02/42f402b1-e999-35b8-cdc2-577545db4a2e/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 942937409 / com.visualmidi.app.perfectpiano.Perfect-Piano / 8.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:TT语音": {
+      "fingerprint": "a9972847c32776ca1a4e516bcdcacdb15edbda8a18b3ea92ff009df8ea64f4d9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/9e/9f/d99e9f66-81c0-0d30-6afd-cb3be70ef820/appicon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1012317813 / com.yiyou.tt / 6.90.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:爱回收": {
+      "fingerprint": "ce053465604451ee0bdecf3ab044b32dd31c543a1cf2b39852de653261710186",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/b8/e0/38b8e01f-701f-4a2c-c4e4-b549c183d362/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1059930957 / com.aihuishou.AiHuiShouApp / 8.8.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:95分": {
+      "fingerprint": "f23081a31cab4cb35168db4fedf87b4fe4a01b01b3e2a5036c6444f30ea10de3",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/4c/e8/0c4ce8a6-db5c-28ad-e039-ce86c0f0e85c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1488709429 / com.chaoxiang.jiuwu / 3.47.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Simply Sing": {
+      "fingerprint": "95f7c33221e06b82eb8450ddce67fe0d87c3992aea4ddbdb7c7892abdaf85623",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/c2/62/31c2624f-c5f4-890a-d8d0-4f2be88d5c62/AppIcon-new-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1592900217 / com.joytunes.Sing / 3.3.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:抖音直播伴侣": {
+      "fingerprint": "c8109fe36a35495b8a51482f168792d204865289eb618b6d7d2fb0cc7e0d66b8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/7f/30/297f3037-1323-0d1e-6192-aa17ad16468c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6478193712 / com.ss.iphone.ugc.aweme.livepro / 41.2.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:DramaWave": {
+      "fingerprint": "1332cc902dd8cb8bd9ddb480022d4ed9d064fdc65f69c0e3797b7fb27034cb80",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/4a/a9/d64aa902-830f-4a54-29d1-daa7226c7944/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6670430706 / com.dramabuzz.app / 2.1.20。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Valid": {
+      "fingerprint": "ec7d41057ce00bf17b41232de3801ff6a1c10d53414a869777d1d2cfa88f0d72",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/99/18/699918be-75db-7326-1878-1d1fca68e36e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6755367062 / Station.Six7 / 1.445。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:GuitarTuna": {
+      "fingerprint": "2fdb09cdce5f648bd64c86ecd297829ce390367c12938e95c7aa578b41a40db8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/b0/45/87b045e6-7811-7554-85eb-442379af6340/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 527588389 / com.ovelin.guitartuna / 7.106.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:他趣": {
+      "fingerprint": "357c8602efc0784fac52fb4d8d6fb44399792d63369962b44d822a8cd75913e7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/71/fd/6671fd9d-3ce0-c63d-a2ea-b52aadb68977/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 539988420 / cn.ishengsheng.xingjiabi / 11.7.20。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:识货": {
+      "fingerprint": "f66b6dda1b8b6c99427e5b67c5d4147a06ec70f488e721c9bbe462fad72bc697",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/42/47/9c4247b3-a090-a1fa-88aa-508169380d99/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 875177200 / com.hupu.shihuo / 8.97.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Bambu Handy": {
+      "fingerprint": "c1e21e3aed4f438c9b46000afb8fb62e3b26700fe5c5b60181be08d266d4ca2a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/80/05/78800594-69fc-c614-fe11-b940b46f553b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1625671285 / bbl.intl.bambulab.com / 4.6.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:status": {
+      "fingerprint": "46cea8587d02e20454a91bde8fdf3d0f250cdff793599ca18c4253c1746be1b7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/69/3d/9c693d7f-daae-a39d-a26b-68371428ccc0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6596771144 / link.socialai.app / 1.9.70。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Forum, a Facebook app": {
+      "fingerprint": "3e46b348cd0c5436991c4e438d6330970898f87c81589a36c670215844b1f16f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/8b/5e/a38b5e5b-169d-0029-74f6-d7dd6008f119/ember-app-icon-05062026-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6758308862 / com.facebook.agora / 37.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:State Farm": {
+      "fingerprint": "fb43b898d837eb669a6a564e47170da78096b6477b435112601634239388b403",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/30/0a/3b300a21-90c2-3f6e-cad6-c015c2979a73/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 318142137 / com.statefarm.mobile.iphone / 10.171.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Etsy": {
+      "fingerprint": "037a517fe206d5e7ab72f9b091ed242669fe9d4d631b432e09dc0488fa7b4627",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/13/81/ff138191-fe1a-e83a-3f7d-ac72d5fc96fe/BOEAppIcon-0-0-1x_U007epad-0-1-0-0-0-0-GLES2_U002c0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 477128284 / com.etsy.etsyforios / 8.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Edjing Mix": {
+      "fingerprint": "bdd4e0f4af7539a8adfbe8d9069969342b0789d5707b4fa3487d7d2953be1467",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/7d/22/857d225c-b601-f7bb-aa0b-235c8071a4dc/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 493226494 / com.edjing.edjingdjturntable / 9.4.13。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:BAND": {
+      "fingerprint": "dca79ca735b743937d4fcd7d25d9baefc9ddc2e53d7addebca69d0cf060ed6dc",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/75/11/c17511d0-9ec5-d295-e75a-fd117a02b5ea/band-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 542613198 / com.nhncorp.m2app / 32.0.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:永辉线上超市": {
+      "fingerprint": "e99d041bd81852b1e4ddc6dd5a6c9b564db952b9e598ed8ab404085b53dfaea9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/6a/d3/2b6ad34c-c567-10e5-04af-62c433396542/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1061504496 / cn.yonghui.hyd / 12.12.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:拍机堂": {
+      "fingerprint": "d1125bdbf32ba3f4bce172757630d646ea6831ccb37ca8b563a57a9534fd5aa3",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/54/e4/c554e47c-0f51-3369-8206-01b93f472234/OPTAppStore-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1369798264 / com.aihuishou.OPTapp.P / 3.52.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:动卡空间": {
+      "fingerprint": "3e5d239f6d9d5aa4562e870fa0d65d9f2bd09538ca60b54df830e1a40b991099",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/9d/51/039d51aa-a12c-1539-4a15-d8f985570831/AppIcon-0-0-1x_U007emarketing-0-9-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 487967179 / com.citicbank.creditspace / 12.1.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:高铁管家": {
+      "fingerprint": "ee87baf7513d9c334349cffa50f5b3c4e9ed95e34c3eaaf6c390570b769477a1",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/23/20/54232064-cda5-3efa-ea44-21af71086179/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 515199321 / com.openet.gtgj / 8.9.8.8。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:SoFi": {
+      "fingerprint": "a76aa8a2e76e43567c12b97b3281f562899862d4e401d0f1d7e77cb20f3be362",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/51/a1/b751a135-6924-6b88-ceb3-db83d8ea068d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1191985736 / com.sofi.mobile / 3.126.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:233乐园": {
+      "fingerprint": "a5a46ec7c5ec576e36911ffd6afd5b7b5662081e6129b261f70ad45f22d893de",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/69/8b/26698ba9-3f07-07bd-3d7b-efcf0a23dca4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1508067856 / com.meta.leyuan / 1.73.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:抖音精选": {
+      "fingerprint": "505ecde345a0655631de234f7e1d223ff6fe1d0d6713e737aea7d5e199254412",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/89/4b/1d894b4d-37a8-53b2-2639-b8fae726afbe/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6444170965 / com.ss.iphone.yumme.video / 41.6.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:灵光": {
+      "fingerprint": "88a1f8c672ee9d98fee06a5351ecd4d00105463e0612e9d2a8dbf14fde1f7789",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/d3/e3/04d3e3c0-d791-d888-4c4e-d9df51c3740c/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6751496092 / com.antgroup.leopard.ios / 2.2.80。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:向日葵远程控制": {
+      "fingerprint": "2b9c76c59e4762528930b367ea9bc2355c8fb331ad38bc93f0bb6b2f45d33e37",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/77/77/f7777776-3d50-500f-e96b-1d01abc10b38/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 551941458 / com.oray.sunlogin.controlclient / 15.6.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:掌上12333": {
+      "fingerprint": "418e004822c59ea9c31455ebb793124c61f05520274b2342fd80de7856da4785",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/3e/78/513e7883-e01a-d6e2-6687-2004ee6ebfc6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 959435187 / com.1233Push / 2.5.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小拉出行司机版": {
+      "fingerprint": "50d038ecfa947b30c848448736b1ae73ec231182bb13ca29d9bd2db1b5e98ef7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/63/1c/9e631c53-c909-e773-c649-0a70cb456cd3/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1572970303 / com.xiaolachuxing.driveri / 1.10.40。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:NovelaPlay": {
+      "fingerprint": "40d0729a93178adc38359f691a1b8166e2ab9d4d07b149c57605f666782c670f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/08/90/8e0890fb-2b54-6472-7a59-8fc83e6905ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6781168884 / so.novelaplay / 1.0.41。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Intuit Credit Karma": {
+      "fingerprint": "5cb6ecf8a9a46eaf911eaa507eb28c375fabc814b9283e4bf55eb84e7c185ac8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/89/af/7f89af6c-cfd8-8c75-e476-133e4afd8a2d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 519817714 / com.creditkarma.mobile / 26.51。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小天才 电话手表": {
+      "fingerprint": "ec70dd3513a0010e96d369deba13e546127860cbf3ec82196f6506b9473c827f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/13/39/6a1339cf-7f7d-2cbc-e98e-bdddb9d83da9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 986217056 / com.xtc.callwatch / 9.49.01。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Empower": {
+      "fingerprint": "1aec1e1fcc2384a9bca7cab56c266adca86ed5f1d68738bf41e380baae1af0d6",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/6b/6f/cd6b6fbd-2aca-0632-8347-1c6649fcaca1/AppIconPassenger-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1454849875 / com.yazam.passenger / 2.16.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小芒": {
+      "fingerprint": "0ac5dd565940dec27429f8fe56b5c58d32ca7b0b3c54fee8567f1fca0c2851f2",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/a9/45/5aa9451c-ce81-44f1-57aa-3cd82ca1c18d/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1540247980 / com.mg.ec / 5.9.9。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Quince": {
+      "fingerprint": "50a8e9ad52d83865afd27e9f077a367a78f24ebc6b831f511569f40dc4699d3a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/9f/e2/ee9fe24e-f56b-9001-6997-0df7d6044643/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6670251421 / com.lastbrand.quince / 1.261208.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:蚂蚁财富": {
+      "fingerprint": "009997760d6fe8a07964ee4d9bdfec094950592c5dca7f45d044892f02cf6126",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/01/17/7e01175f-0fb2-9fb0-6f70-063685cc6f87/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1025628019 / com.antfortune.wealth / 10.23.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Upside": {
+      "fingerprint": "c5abea994d9850cf006933dbbcf2cdc2ef3c61efb8943857055e6e7d0425757c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/4f/0b/274f0b34-bde9-c90c-3a5d-4dc309eddf12/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1099997174 / com.upside-services.consumer / 26.32.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:国家反诈中心": {
+      "fingerprint": "874c6212de9404c3b0b604836c00ec91e4c8440ce0a8403bf7a0b06bce203c81",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/9e/63/b09e6310-8b2a-2292-9559-1897b89bf91a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1552823102 / com.AppStore.NationalFraudCenterHicore / 2.2.7。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Ad It Up": {
+      "fingerprint": "c815f6354ec16793c6015bf130cfdf2183684db1c7d34bfe0fd50b1cba3d35e8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/3e/de/613eded1-1cac-07ea-62c5-59352803694a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6737984094 / com.aditup.play2pay / 2.44.00。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:牵手": {
+      "fingerprint": "ac2e7dd5a74194318c6c9ed2dd2ab7dd43d2864f287d9df8653b8a12fca5de76",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/4f/3a/e44f3a09-8aff-7f4d-e529-52d17a314c8e/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1475216610 / com.yaymedialabs.love / 3.1.4。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Gooh旅记": {
+      "fingerprint": "2b4d8ecec55bff07cb9a82bfc658f7383953ba504559432b81c963c060693944",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/fb/94/30fb9420-7e79-2408-5f71-78b003d122e9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6479474700 / com.ioio.travel / 1.6.5。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:ima": {
+      "fingerprint": "598bf79a23f23fc09951fbdec7c929101739ea433d9477fdc45df91670e41222",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/8c/c3/7f8cc362-05a4-e578-3f58-a343d3b822eb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6737188438 / com.tencent.imaios / 2.6.23。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Priceline": {
+      "fingerprint": "ba19b5cd738876a078fbfc844c2fc5396c4e9baa12f1f7651ed563a77b2947fc",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/e6/db/bee6db33-3c7b-2c07-8363-24bcc0cb7c6f/Standard_App_Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 336381998 / com.priceline.negotiator / 37.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Tuya": {
+      "fingerprint": "b2344165a8a5afe21a971672d66f664534cf7991faae965ed6d67955d75f1c28",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/08/45/d50845a9-1407-41b0-05ec-546e29d2f83b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1034649547 / com.tuya.smart / 7.14.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小豆": {
+      "fingerprint": "ca98b9b54682db8867f9946b2704c9f929fd2e47dc0605314144a99fc5e8e5c8",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/e3/d7/06e3d77a-77a6-7af2-c461-47c2794b1df4/AppIcon-GraceM-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6815582077 / com.bot.doubaom / 16.2.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Smart Home Manager": {
+      "fingerprint": "b359c04a9fe0f4003f26b1ab8f2c41bd516ed249e05c7617ebe66ea07ddc5cb5",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/00/4f/78004f61-e1fe-be61-2f42-b0804b3b4818/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1258654743 / com.att.shm / 2.2610.269。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:VibeShort": {
+      "fingerprint": "67cd9a16b742a6f0d15cb35f9810f36196c546fc9632d190c06d92935fcef58e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/cb/18/a1cb18dc-7037-83a3-475b-39fb062aebf0/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6758667154 / com.vibeshort.visualnovel.ios / 5.0.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:金事通": {
+      "fingerprint": "0c5c6b6ab8cf26f31397d293f38141199eb01474dcf73044fbc65df8044f46bf",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/73/0a/7b730a7f-ffba-88d5-e165-c3174a8f1b69/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1398623713 / com.zkr.xfzappzzl / 3.5.7。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Klook客路旅行": {
+      "fingerprint": "7531bbbedfcf33976f58680c7b31a09258e1a7a76f93505a64e09f6241da958b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/53/07/e0530796-917f-bf74-ec68-51339351238f/AppIcon_CN-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6449272501 / com.klook.klook-cn / 7.59.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:平安金管家": {
+      "fingerprint": "c8151c1b4d60aa9fd30ab4bd1d72f572a7a8cafe4f640d13360908e4f53e996c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/80/c9/4c80c9ea-0fa6-7169-3092-acc7e58236e8/AppIcon-1x_U007emarketing-0-5-0-sRGB-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 549421060 / com.pingan.pars / 10.17.10。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:实时温度计": {
+      "fingerprint": "669bbde883f3dd5d7a5273bb7da9e87c0b82c2a51b44bd6402482e896e11a882",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/aa/9a/f0/aa9af030-f2df-cfaf-4a10-b721677d4e18/AppIcon-0-1x_U007emarketing-0-0-85-220-0-7.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1263326166 / com.vavapps.thermometer / 3.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:中国天气": {
+      "fingerprint": "c1cce580a0ea6d471c667833f0bc4cd70a7f5e51bb9f350a285e31c5b2132376",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/fd/4e/f4fd4ec1-feec-54da-d79c-393f7c5d7978/AppIcon-0-1x_U007ephone-0-6-0-85-220-0.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 457959333 / com.wis.weatherchina / 9.3.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Fetch": {
+      "fingerprint": "d73853b440d1e9cc5bb9e7607340b4082301f0c2e96ac7d23627401fec8fda5f",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/1f/ba/321fba47-ef2f-1b3b-80eb-db5d489a1bc4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1182474649 / com.FetchRewards.HopBeta / 4.72.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:IDMe Authenticator": {
+      "fingerprint": "25090750509983868cbc782c2f7f9fb0c4f02a2db8fd92300a0b800e2964ed24",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/e0/48/aae0484a-449d-2dee-28d1-ebcac867ced4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1446335066 / me.id.auth / 2.2.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:LADDER Strength Training Plans": {
+      "fingerprint": "f81e4faa1f3999c56def5981324dc44baee91192f52729a989e44db48afd721d",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/d5/46/6bd546d3-a8ed-59eb-40fe-f6173683b686/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1502936453 / com.ladder.bootcamp / 4.17.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Tropical Smoothie Cafe": {
+      "fingerprint": "b2d2a59c10ef29fd8b12c6259484461b56e51eade33259e755fcf8926788af3e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/4f/d9/024fd9ec-1501-cac8-dc90-21e014e21f5c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1470030691 / com.tropicalsmoothiecafe.app / 6.8.34。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Janitor": {
+      "fingerprint": "b78dc675574d4715c763b92586f69df3c5b48e493c5e8e8b612ed85bdaeb05a3",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/e4/37/52e43782-91e9-a102-ee96-8c6b6ee31c45/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 6692609366 / com.janitor.ai / 2.8.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Hoopla": {
+      "fingerprint": "16835b3015ce67188d2ebd2cf6161ea1912179e95f19799af90c1771c1183337",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/51/cc/5751cc52-3625-59f5-b8f8-88a945fbfee8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 580643740 / com.hoopladigital.hoopla / 5.1.1。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:Imprint": {
+      "fingerprint": "dc75389fea296e0c2e181c3b5640be346af92feb1d83c40bf7e27d88621d1fe9",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/a3/d2/62a3d267-f018-a26f-40e5-8fe4a68945c0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 1482780647 / com.polywise.weekly / 6.0.15。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:BURGER KING® App": {
+      "fingerprint": "f27421f5d2f2b0bb58503fca57a5376415106d8efb51d25023909b9217cb291e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/a0/e5/70a0e5de-dd42-ecaf-13a2-3b9028817fba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "US App Store 638323895 / com.emn8.mobilem8.native.bkrewards / 7.88.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:哔哩哔哩漫画": {
+      "fingerprint": "546861fd8800073926e72a14c2fd543851285f99bf94f1722f97e7d65039c455",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/2b/56/d92b5628-a072-2743-e46e-4f6850440701/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1426252715 / com.bilibili.bilicomic / 7.8.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:蓝牙调试助手": {
+      "fingerprint": "0266f45bac0d66fa6549099f52fa939ba10ffa987ec263c6bbc50363776dc45a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/83/9c/cc839c04-dd21-8c26-2305-da1dd12eeda1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1536579599 / com.hzjuzhi.bluetooth.assistant / 2.9.6。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:StressWatch": {
+      "fingerprint": "0fb220634bcc48dc4dea5b09ff5af55c13cb3d848a0431b56a03deacddcd6e4b",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/50/f6/7250f616-8d90-be94-4f58-feb9c059c5b8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6444737095 / com.ideation.Stress / 3.4.11。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:iDaily · 每日环球视野": {
+      "fingerprint": "04cede042892d4883b3f91d8bd04183a50aa6ba259fb4456a19de4479968506e",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/a5/cf/eea5cfe5-3f9a-18c6-87e6-5a7227165a85/AppIcon_0-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 506081667 / com.chii.iDailyPortable / 7.0.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:iMuseum · 每日环球展览": {
+      "fingerprint": "c97165f17365d0a86643868b2883ae0812428e52358ad5ebc64504bdb79a36fb",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/84/08/ef8408e4-78ae-39fd-68ea-fafc85640e17/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 897422059 / com.chii.iMuseum / 1.2.2。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:好用翻译": {
+      "fingerprint": "66bc1ab034bdb460177d294c4c06ff25cd20bcb13c05d513115dd534fc6c65e1",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/75/38/65753827-ce22-916a-5a71-522bdd51eb4c/AppIcon-0-0-1x_U007emarketing-0-11-0-P3-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6740013449 / com.hewei.etranslater / 1.3.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:腾讯地图": {
+      "fingerprint": "7b2eb11d14709a9aeef96b008a9d4bdd23d9b03140df2a5cd79863f2b79dcb2a",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/c3/79/fbc379d7-c84d-0548-c538-40258700b4cf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 481623196 / com.tencent.sosomap / 11.9.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:小卡健康": {
+      "fingerprint": "3d84133f03474a3876cfafb6386b6b5e89ec76bdc2bcca1a130230cdd372ed3c",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/5a/42/055a4219-8960-c290-4ff8-7bf0124a16ca/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 6720721188 / com.calai.calmate / 3.1.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:鲨鱼记账": {
+      "fingerprint": "8185cc3fb62b7ab81f70b8fe666617455b13cc29802a654e06df23d4e13bf935",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9c/07/159c0730-5be8-50fb-fd48-b22ac279ff37/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1079718756 / com.yanglei.tally / 5.91。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
+    },
+    "app:CSDN": {
+      "fingerprint": "6e683b635513812b1baafe62fd1e2fed57633ba0984b296fcbeec0123cb02cf7",
+      "status": "user-authorized",
+      "scope": "public-redistribution",
+      "reviewed_on": "2026-12-16",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/27/be/2927be32-65b8-d45a-3a9f-b68e0cd357ab/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/1024x1024bb.png",
+      "evidence": "https://github.com/CGC0526/CGC-Icons/blob/8ad0b2c91c7feea1528afdbd6e37b04c947f4ee6/%E6%8E%88%E6%9D%83%E8%8C%83%E5%9B%B4.md",
+      "note": "CN App Store 1437086352 / net.csdn.CsdnPlus / 6.17.0。保留商店原版的图案、字标和色彩，等比缩放并应用应用库统一连续圆角。"
     }
   },
   "removals": {
