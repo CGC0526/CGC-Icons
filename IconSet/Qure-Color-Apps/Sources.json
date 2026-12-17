@@ -41229,8 +41229,8 @@
       "style": "primary",
       "source": "https://apps.apple.com/cn/app/id1032287195",
       "method": "store-artwork-adapted",
-      "treatment": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。；上一版固定链接继续保留。",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Soul.png",
+      "treatment": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。；上一版固定链接继续保留；只校正内框圆角：沿外轮廓法线保持等距，使用原有描边色彩和厚度，外框 Alpha、中心标识及其比例完全不变。",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/a619a164c2d9b0a3f357d69f18737ad3cd7461b8/IconSet/Qure-Color-Apps/Reference/ParallelInsets/app-soul.png",
       "size": 512,
       "store_reference": {
         "name": "Soul-年轻人的社交元宇宙",
@@ -41265,7 +41265,13 @@
         "mode": "old-frame",
         "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
       },
-      "parallel_frame_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Soul.png"
+      "parallel_frame_reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Soul.png",
+      "inset_frame_review": {
+        "previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Soul.png",
+        "method": "euclidean-distance-frame-registration",
+        "outer_gap_px": 21.127,
+        "review": "保留原图色彩与中心，沿外缘等距校正青色边带与深色面板的交界。"
+      }
     },
     {
       "app": "Soul",

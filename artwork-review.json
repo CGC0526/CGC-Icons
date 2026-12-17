@@ -3045,11 +3045,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Soul": {
-      "fingerprint": "7503092d2f1f2c757a3fb376f2e589f6b75977c1a3dc923451dadb89c6bc49f0",
+      "fingerprint": "9195be25cb43a64d02441638fa6be2d311fe23412eecedfb3cd45433a5ae916d",
       "status": "source-only",
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b2c8db5225e78a80609d28fd276f30a97526abe1/IconSet/Qure-Color-Apps/Icons/Soul.png",
-      "reviewed_on": "2026-12-14",
-      "note": "旧圆角与原有描边或倒角高光成套；恢复原边缘，保留主体、配色和装饰线。"
+      "reviewed_on": "2026-12-18",
+      "note": "只校正内框圆角：沿外轮廓法线保持等距，使用原有描边色彩和厚度，外框 Alpha、中心标识及其比例完全不变。"
     },
     "app:探探": {
       "fingerprint": "9b485ac03b4ebf431d082c009709281c6a45d24dddbcc05f07813f801be28f86",
