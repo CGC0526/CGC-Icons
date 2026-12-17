@@ -51964,7 +51964,7 @@
       "style": "publisher-cgc",
       "source": "https://play-lh.googleusercontent.com/x_Ljwv77Ti6WW9I8fBI_Xxi5xGpyUOyezFRoVgiNuAryF8CQTb94VUxhkNVKlvZeiU-kz3S9TmIe0V3DfFHByg",
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "HootanParsa · Android com.mixplorer.silver。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变。",
+      "treatment": "HootanParsa · Android com.mixplorer.silver。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变；只给现用 PNG 的四个外角应用应用库连续圆角蒙版，不改图案、配色、字标、位置或外接尺寸。",
       "size": 512,
       "source_sha256": "77be82900a9c5a9eeb89049f802ef9cf205c7ef9fdeac015518ece17c3a5edfd",
       "source_package": "com.mixplorer.silver",
@@ -51981,7 +51981,7 @@
         "package": "com.mixplorer.silver",
         "url": "https://play-lh.googleusercontent.com/x_Ljwv77Ti6WW9I8fBI_Xxi5xGpyUOyezFRoVgiNuAryF8CQTb94VUxhkNVKlvZeiU-kz3S9TmIe0V3DfFHByg"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-com-mixplorer-silver.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b66ac8aef6c89570a2f5f980c6524428a3f2c1c7/IconSet/Qure-Color-Apps/Continuous/CornerFix/app-official-android-com-mixplorer-silver.png",
       "plate_scale_review": {
         "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-mixplorer-silver.png",
         "bounds": [
@@ -51991,7 +51991,15 @@
           496
         ],
         "mode": "整图等比、保持内部比例"
-      }
+      },
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-com-mixplorer-silver.png"
     },
     {
       "app": "Android:com.mixplorer.silver",
@@ -98488,7 +98496,7 @@
       "style": "publisher-cgc",
       "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/06d4c2536c773427e08d20c7c9469c8538fc29cf9",
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "北京《财经》杂志社有限公司 · Android com.caijing。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸。",
+      "treatment": "北京《财经》杂志社有限公司 · Android com.caijing。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；只给现用 PNG 的四个外角应用应用库连续圆角蒙版，不改图案、配色、字标、位置或外接尺寸。",
       "size": 512,
       "source_sha256": "082a2d795251d96e26327147578e9f25dd7898334ee28ba6dc05efe574939690",
       "source_package": "com.caijing",
@@ -98505,7 +98513,15 @@
         "package": "com.caijing",
         "url": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/06d4c2536c773427e08d20c7c9469c8538fc29cf9"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-caijing.png"
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b66ac8aef6c89570a2f5f980c6524428a3f2c1c7/IconSet/Qure-Color-Apps/Continuous/CornerFix/app-official-android-com-caijing.png",
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        24,
+        24,
+        487,
+        488
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-caijing.png"
     },
     {
       "app": "Android:com.caijing",
@@ -129434,7 +129450,7 @@
       "style": "publisher-cgc",
       "source": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0302de59cabba458b9535299f8a744559c3900de4",
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "北京市政交通一卡通支付有限公司 · Android cn.com.bmac.nfc。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变。",
+      "treatment": "北京市政交通一卡通支付有限公司 · Android cn.com.bmac.nfc。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变；只给现用 PNG 的四个外角应用应用库连续圆角蒙版，不改图案、配色、字标、位置或外接尺寸。",
       "size": 512,
       "source_sha256": "dd9d2518f2d324a78f445b387f95840611c774a72e5f4afe6f8f2190f1187974",
       "source_package": "cn.com.bmac.nfc",
@@ -129451,7 +129467,7 @@
         "package": "cn.com.bmac.nfc",
         "url": "https://file.market.xiaomi.com/thumbnail/PNG/l512/AppStore/0302de59cabba458b9535299f8a744559c3900de4"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-cn-com-bmac-nfc.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b66ac8aef6c89570a2f5f980c6524428a3f2c1c7/IconSet/Qure-Color-Apps/Continuous/CornerFix/app-official-android-cn-com-bmac-nfc.png",
       "plate_scale_review": {
         "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-cn-com-bmac-nfc.png",
         "bounds": [
@@ -129461,7 +129477,15 @@
           496
         ],
         "mode": "整图等比、保持内部比例"
-      }
+      },
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-cn-com-bmac-nfc.png"
     },
     {
       "app": "Android:cn.com.bmac.nfc",
@@ -136174,7 +136198,7 @@
       "style": "publisher-cgc",
       "source": "https://play-lh.googleusercontent.com/i7ygmq6fovaqdFJYhL8BUJSARA0Z5xqzCFE3rAR7-u7HcZO5lJP8AIZWVR4fU-2RpKHcEx8B5FthcwcFAzsaIiI",
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "OneZeroBit · Android com.mc.amazfit1。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变。",
+      "treatment": "OneZeroBit · Android com.mc.amazfit1。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变；只给现用 PNG 的四个外角应用应用库连续圆角蒙版，不改图案、配色、字标、位置或外接尺寸。",
       "size": 512,
       "source_sha256": "125ebe7ea92beb800aabeb48e46db25f650cb233c97251e5be220d9254402696",
       "source_package": "com.mc.amazfit1",
@@ -136191,7 +136215,7 @@
         "package": "com.mc.amazfit1",
         "url": "https://play-lh.googleusercontent.com/i7ygmq6fovaqdFJYhL8BUJSARA0Z5xqzCFE3rAR7-u7HcZO5lJP8AIZWVR4fU-2RpKHcEx8B5FthcwcFAzsaIiI"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-com-mc-amazfit1.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b66ac8aef6c89570a2f5f980c6524428a3f2c1c7/IconSet/Qure-Color-Apps/Continuous/CornerFix/app-official-android-com-mc-amazfit1.png",
       "plate_scale_review": {
         "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-mc-amazfit1.png",
         "bounds": [
@@ -136201,7 +136225,15 @@
           496
         ],
         "mode": "整图等比、保持内部比例"
-      }
+      },
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-com-mc-amazfit1.png"
     },
     {
       "app": "Android:com.mc.amazfit1",
@@ -148360,7 +148392,7 @@
       "style": "publisher-cgc",
       "source": "https://play-lh.googleusercontent.com/sQz1AAaMP7FUUz6XPJ8TAdQwx8jdcskbaokkQNFDWvHgtd2r92fR-hFRJDd9T_Kt7EINFuSFod3aea_Y9ZAUnSY",
       "method": "publisher-store-launcher-cgc-tile",
-      "treatment": "MOONDROP · Android com.moondroplab.moondrop.moondrop_app。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变。",
+      "treatment": "MOONDROP · Android com.moondroplab.moondrop.moondrop_app。发行者商店在架原图，无活动角标；只调整至 CGC 图册尺寸；现用统一方底由 464 放大至 480 px，四边各留 16 px；保留原图色彩、圆角关系和固定旧地址。整图等比，图案相对底板关系不变；只给现用 PNG 的四个外角应用应用库连续圆角蒙版，不改图案、配色、字标、位置或外接尺寸。",
       "size": 512,
       "source_sha256": "147f7c663270d9da8b898e0424669845741759ac6ea39e6b78c075c4e6b76720",
       "source_package": "com.moondroplab.moondrop.moondrop_app",
@@ -148377,7 +148409,7 @@
         "package": "com.moondroplab.moondrop.moondrop_app",
         "url": "https://play-lh.googleusercontent.com/sQz1AAaMP7FUUz6XPJ8TAdQwx8jdcskbaokkQNFDWvHgtd2r92fR-hFRJDd9T_Kt7EINFuSFod3aea_Y9ZAUnSY"
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-com-moondroplab-moondrop-moondrop-app.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/b66ac8aef6c89570a2f5f980c6524428a3f2c1c7/IconSet/Qure-Color-Apps/Continuous/CornerFix/app-official-android-com-moondroplab-moondrop-moondrop-app.png",
       "plate_scale_review": {
         "from": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/3e87f3d913716333bbecfdec8c0d83af18795b94/IconSet/Qure-Color-Apps/Continuous/Jingjie/app-official-android-com-moondroplab-moondrop-moondrop-app.png",
         "bounds": [
@@ -148387,7 +148419,15 @@
           496
         ],
         "mode": "整图等比、保持内部比例"
-      }
+      },
+      "layout_profile": "CGC-Continuous-Corner-Stencil-v1",
+      "corner_box": [
+        16,
+        16,
+        496,
+        496
+      ],
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-official-android-com-moondroplab-moondrop-moondrop-app.png"
     },
     {
       "app": "Android:com.moondroplab.moondrop.moondrop_app",
