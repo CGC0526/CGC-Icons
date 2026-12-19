@@ -1,5 +1,7 @@
 # Qure Color 与 Orz-3 mini 移植清单
 
+> **历史记录｜非现用目录或许可政策。** 本文保留当时的复核、来源及处理说明，数量、外观和许可表述仅反映该次记录；当前图标目录及许可见[仓库首页](README.md)、[许可范围](授权范围.md)和[逐图出处](docs/rights/README.md)。历史许可与第三方声明仍按适用条款保留。
+
 - [Koolson/Qure Color](https://github.com/Koolson/Qure)：核对 347 张；已同源收录 74 张，已由等效图案或旗帜覆盖、低对比重复或用户指定不恢复的 56 张，本次新增 217 张。
 - [Orz-3 mini 指定索引](https://raw.githubusercontent.com/Orz-3/mini/0e2bab71d8dbe512db9b5e7a9000a5661dd0e327/mini.json)：仅收录这个清单明确列出的 86 张，不含该仓库索引外素材。
 - 原作分别来自 [Koolson/Qure](https://github.com/Koolson/Qure) 与 [Orz-3/mini](https://github.com/Orz-3/mini)；商标归相应权利人。衍生图标仅供个人、非商业学习与策略组使用；不代表对任何服务的验证或推荐。
