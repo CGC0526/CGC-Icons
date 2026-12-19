@@ -4,14 +4,6 @@
 
 为 **Surge 与 Loon** 整理的应用、VPN、策略组与地区旗帜图标。
 
-<p>
-  <img src="Stable/Icons/siri-ai.png" width="42" height="42" alt="Siri AI">
-  <img src="Stable/Icons/google.png" width="42" height="42" alt="Google">
-  <img src="Stable/Icons/emby.png" width="42" height="42" alt="Emby">
-  <img src="Stable/Icons/nacy.png" width="42" height="42" alt="NACY">
-  <img src="Stable/Icons/flag-jp.png" width="42" height="42" alt="日本国旗">
-</p>
-
 <!-- overview:start -->
 ## 图标库
 
