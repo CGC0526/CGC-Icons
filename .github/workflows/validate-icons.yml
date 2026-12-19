@@ -19,7 +19,39 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 50
     steps:
+      - name: Check out classifier and lightweight link inputs
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.python-version
+            /requirements-release.txt
+            /scripts/
+            /tests/test_classify_ci_scope.py
+            /IconSet/Qure-Color-Apps/Sources.json
+            /Flags.json
+            /Stable/
+      - name: Classify changed files (default full)
+        id: scope
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          mode=full
+          script="$RUNNER_TEMP/cgc-scope.py"
+          # Use the base version, not an evaluator added/modified in this PR.
+          if [[ "$BASE_REF" =~ ^[a-f0-9]{40}$ ]] && git show "$BASE_REF:scripts/classify_ci_scope.py" > "$script" 2>/dev/null; then
+            candidate="$(/usr/bin/python3 "$script" "$EVENT" "$BASE_REF" || true)"
+            if [ "$candidate" = notes ]; then mode=notes; fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Test lightweight classification
+        if: steps.scope.outputs.mode == 'notes'
+        run: /usr/bin/python3 -m unittest discover -s tests -p test_classify_ci_scope.py
       - name: Check out the repository
+        if: steps.scope.outputs.mode != 'notes'
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
@@ -65,6 +97,7 @@ jobs:
           /usr/bin/python3 -m venv "$RUNNER_TEMP/cgc-release"
           "$RUNNER_TEMP/cgc-release/bin/python" -m pip install --only-binary=:all: --no-deps -r requirements-release.txt
       - name: Run the same local preflight used before a push
+        if: steps.scope.outputs.mode != 'notes'
         id: stable-preview
         env:
           BASE_REF: ${{ github.event.pull_request.base.sha }}

@@ -23,7 +23,7 @@
 
 - 分享当前图案选「固定版本」；想随维护更新，只对已登记的款选「跟随新版」。两者版本不同的，先在图册对照。三套常用导入地址不变；临时还原旧目录可在图册选固定版本快照。
 - VPN 专库是应用库的精选子集，不重复计入图标总数。
-- [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md) · [使用示例](docs/PUBLIC-EXAMPLES.md)
+- [设计标准](IconSet/Qure-Color-Apps/DESIGN-STANDARD.md) · [维护与发布](MAINTENANCE.md) · [维护工具快速入门](docs/TOOLS-QUICKSTART.md) · [使用示例](docs/PUBLIC-EXAMPLES.md) · [历史文档](docs/HISTORY.md)
 
 </details>
 
