@@ -3745,11 +3745,11 @@
       "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
     },
     "app:Tailscale": {
-      "fingerprint": "c30f62ffb8414bfba1e43e23d03623c7bed634d07cf425c026b0aa970820d95e",
+      "fingerprint": "2ddd63db4b30ca205a7dab14cbe406853b193ec765a63b531c5e9fc31a8c1d1c",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tailscale.png",
-      "reviewed_on": "2026-12-13",
-      "note": "按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tailscale.png",
+      "reviewed_on": "2026-12-24",
+      "note": "与 NACY 对齐，512 px 画布不变，可见轮廓 436→456 px，保持原配色、连续圆角与图形。"
     },
     "app:Proton VPN": {
       "fingerprint": "87fc7368c1d53f0ffa798971bc7ed1e1ed9d3faf31f474796ac0df207ca7be9f",
@@ -29903,6 +29903,20 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/HuggingFace.png",
       "reviewed_on": "2026-12-17",
       "note": "对照浅色和深色背景的小尺寸显示后，仅对原图等比缩放或微调视觉重心；保留轮廓、构形、配色和旧图地址。"
+    },
+    "app:NACY": {
+      "fingerprint": "1f2779507e3c15dc2f85a2768bb03b6dc614f903b8677476fbcd72042c184120",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/NACY-Policy.png",
+      "reviewed_on": "2026-12-24",
+      "note": "保留 456 px 可见边长、原渐变和品牌图形；仅以 8 倍子像素覆盖精修圆角边缘，保留历史链接。"
+    },
+    "app:ZZSJ": {
+      "fingerprint": "2da7e101c8c69a451a4fb3a6b42b7c249d9161eccc6d52e8f7fe00cbdc7ac22e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/ZZSJ-Policy.png",
+      "reviewed_on": "2026-12-24",
+      "note": "保留 456 px 可见边长、原渐变和品牌图形；仅以 8 倍子像素覆盖精修圆角边缘，保留历史链接。"
     }
   },
   "removals": {
