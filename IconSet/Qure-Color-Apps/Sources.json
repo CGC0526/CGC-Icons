@@ -26566,7 +26566,7 @@
       "style": "screenshot-rebuild",
       "source": "用户提供的图标截图（只发布重建 PNG）",
       "method": "vector-contour-rebuild-color-matched",
-      "treatment": "按截图重画图形轮廓和圆角，保留渐变配色、图形内白色统一为 #FFFFFF；去掉外部截图背景，等比居中于 512 px 画布。",
+      "treatment": "按截图重画图形轮廓和圆角，保留渐变配色、图形内白色统一为 #FFFFFF；去掉外部截图背景，等比居中于 512 px 画布。 2026-12-24：保留原渐变、白色标志、圆角弧度与 456 px 可见边长，以 8 倍子像素覆盖精修轮廓抗锯齿。",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -26585,7 +26585,7 @@
           "#FFFFFF"
         ]
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/NACY-Policy.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/560622f5ab4c579bdd54800d12c44cc692e68706/IconSet/Qure-Color-Apps/Icons/NACY-Policy-Refined.png",
       "icon_id": "app-nacy-policy"
     },
     {
@@ -26658,7 +26658,7 @@
       "style": "screenshot-rebuild",
       "source": "用户提供的图标截图（只发布重建 PNG）",
       "method": "vector-contour-rebuild-color-matched",
-      "treatment": "按截图重画图形轮廓和圆角，保留渐变配色、图形内白色统一为 #FFFFFF；去掉外部截图背景，等比居中于 512 px 画布。",
+      "treatment": "按截图重画图形轮廓和圆角，保留渐变配色、图形内白色统一为 #FFFFFF；去掉外部截图背景，等比居中于 512 px 画布。 2026-12-24：保留原渐变、白色标志、圆角弧度与 456 px 可见边长，以 8 倍子像素覆盖精修轮廓抗锯齿。",
       "size": 512,
       "catalog_section": "网络服务商图标",
       "size_review": {
@@ -26677,7 +26677,7 @@
           "#FFFFFF"
         ]
       },
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/ZZSJ-Policy.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/560622f5ab4c579bdd54800d12c44cc692e68706/IconSet/Qure-Color-Apps/Icons/ZZSJ-Policy-Refined.png",
       "icon_id": "app-zzsj-policy"
     },
     {
@@ -63734,7 +63734,7 @@
     },
     {
       "name": "Tailscale",
-      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tailscale.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/560622f5ab4c579bdd54800d12c44cc692e68706/IconSet/Qure-Color-Apps/Continuous/app-tailscale-refined-456.png",
       "app": "Tailscale",
       "style": "primary",
       "group": "VPN 与网络代理",
@@ -63753,7 +63753,7 @@
       },
       "method": "official-store-app-icon",
       "size": 512,
-      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。",
+      "treatment": "保留发布者原始品牌配色、图形和底板；等比缩放并统一外部留白，未添加透明备选；按用户提供的清晰样板统一连续圆角；保留原有底板外接尺寸、品牌配色、主体构图及上一版固定链接。 2026-12-24：按 NACY 实际可见边长从 436 px 等比放大到 456 px，保持 512 px 画布与连续圆角标准。",
       "source_size_px": [
         1024,
         1024
@@ -63762,12 +63762,12 @@
       "icon_id": "app-tailscale",
       "layout_profile": "CGC-Continuous-Corner-v1",
       "corner_box": [
-        38,
-        38,
-        474,
-        474
+        28,
+        28,
+        484,
+        484
       ],
-      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/fca5d9146fb32a0390c18ad2d0319c7b8dc50b40/IconSet/Qure-Color-Apps/Icons/Tailscale.png"
+      "corner_previous_image": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-tailscale.png"
     },
     {
       "name": "Proton VPN",
