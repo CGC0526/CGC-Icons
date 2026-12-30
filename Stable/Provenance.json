@@ -696,6 +696,16 @@
         "date": "2026-12-08",
         "previous_sha": null
       }
+    ],
+    "academic": [
+      {
+        "artifact_sha": "ca4604e460c9957d720f4ad549b708fdde565abf",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg",
+        "note": "本库原创矢量，开放书本与学士帽；蓝色渐变、金色流苏、透明底，24/32/104 px 深浅底验收；没有引用外部品牌图样。",
+        "date": "2026-12-30",
+        "previous_sha": null
+      }
     ]
   }
 }
