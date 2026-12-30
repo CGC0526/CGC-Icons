@@ -29941,6 +29941,75 @@
       "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg",
       "reviewed_on": "2026-12-30",
       "note": "CGC批准的原创学术策略图标；保留可编辑矢量和透明PNG。"
+    },
+    "stable:openai": {
+      "fingerprint": "131b514da8000f7448a5712eb102dad7dbce65d3fb607e01baca9eb49e045ff5",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bcaf0f47b61c248215779c9df38549a798449f3e/IconSet/Qure-Color-Apps/Adaptive/Visual480/apps/app-chat-gpt-qure.png",
+      "reviewed_on": "2026-12-30",
+      "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。"
+    },
+    "stable:bilibili": {
+      "fingerprint": "c581f4d38407fcc81d831f5905fa9cfa25df2c07d4a2236b4a001383a7bfc71e",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Bilibili-pink.png",
+      "reviewed_on": "2026-12-30",
+      "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。"
+    },
+    "stable:download": {
+      "fingerprint": "a1fa743903767b0a97831a355570b8ffa8061b858021a18f18547f7c9f5c13d2",
+      "status": "source-only",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Download.png",
+      "reviewed_on": "2026-12-30",
+      "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。"
+    },
+    "stable:news": {
+      "fingerprint": "62eca4f1dcac34fd94ec4c3f8c74bddd63b4aad59a566f53ab31640061396b0c",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/News.png",
+      "reviewed_on": "2026-12-30",
+      "note": "本库原创矢量，为 Qure 风格策略组设计，透明底；小尺寸深浅底对照；保留可编辑矢量。",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/News.svg"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/News.png": {
+      "fingerprint": "5fd83b0d81d298af6afe9a07b77814447cfe69b6db6bae3af95f0cddf59b0b67",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/News.png",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/News.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "本库原创矢量，为 Qure 风格策略组设计，透明底；小尺寸深浅底对照；保留可编辑矢量。"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/Vector/News.svg": {
+      "fingerprint": "575c5cc9ba56c6cf3cb5e0af1d1107de6e0c928858d782d1ca89070b68b441ec",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/News.svg",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/News.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "本库原创矢量，为 Qure 风格策略组设计，透明底；小尺寸深浅底对照；保留可编辑矢量。"
+    },
+    "stable:shopping": {
+      "fingerprint": "56f9bf98f412b4f86f87592def2aaec8fec31f79f7cda059d392fdba2b7d2a57",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Shopping.png",
+      "reviewed_on": "2026-12-30",
+      "note": "本库原创矢量，为 Qure 风格策略组设计，透明底；小尺寸深浅底对照；保留可编辑矢量。",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/Shopping.svg"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/Shopping.png": {
+      "fingerprint": "07163dfbb3ddb3e0c26fb2fb0b3fdfb27188cdb24b84a96e431e84fe9bbf882d",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Shopping.png",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/Shopping.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "本库原创矢量，为 Qure 风格策略组设计，透明底；小尺寸深浅底对照；保留可编辑矢量。"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/Vector/Shopping.svg": {
+      "fingerprint": "5dd95bf03ce19ac5a306a021804f83e724b8f6de58d47ddef17ede2e74f8851a",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/Shopping.svg",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Vector/Shopping.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "本库原创矢量，为 Qure 风格策略组设计，透明底；小尺寸深浅底对照；保留可编辑矢量。"
     }
   },
   "removals": {

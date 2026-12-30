@@ -297,6 +297,51 @@
       "sha": "ca4604e460c9957d720f4ad549b708fdde565abf"
     },
     {
+      "id": "openai",
+      "name": "OpenAI · Qure 青绿经典",
+      "path": "Stable/Icons/openai.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/openai.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bcaf0f47b61c248215779c9df38549a798449f3e/IconSet/Qure-Color-Apps/Adaptive/Visual480/apps/app-chat-gpt-qure.png",
+      "source_type": "repository-pinned",
+      "sha": "c396c940c65d8ccf01bd38198d1673be7d465c3e"
+    },
+    {
+      "id": "bilibili",
+      "name": "Bilibili · 粉色电视标识",
+      "path": "Stable/Icons/bilibili.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/bilibili.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Bilibili-pink.png",
+      "source_type": "repository-pinned",
+      "sha": "6ff79bc67e65f071917d1a20200db270010dae9f"
+    },
+    {
+      "id": "download",
+      "name": "类别 · Download 下载",
+      "path": "Stable/Icons/download.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/download.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/bbe92674511803d0771c0d26ed9d5a584ffb8663/IconSet/Qure-Color-Apps/Icons/QureColor-Download.png",
+      "source_type": "repository-pinned",
+      "sha": "d1634f1c59fb252b0356bd6503ecd09c999b40c5"
+    },
+    {
+      "id": "news",
+      "name": "类别 · News 海外新闻与宏观财经",
+      "path": "Stable/Icons/news.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/news.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/News.png",
+      "source_type": "repository-pinned",
+      "sha": "af0e4d8c97a391d3cf115f7d18a94a04f3218d94"
+    },
+    {
+      "id": "shopping",
+      "name": "类别 · Shopping 海外购物与海淘",
+      "path": "Stable/Icons/shopping.png",
+      "url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/main/Stable/Icons/shopping.png",
+      "pinned_url": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4f75305af96ea3c217ac5423da3cb75f477a66fd/IconSet/Qure-Color-Apps/Categories/Shopping.png",
+      "source_type": "repository-pinned",
+      "sha": "b9a53543a1695fb9aef6c66476673e6a89653e7c"
+    },
+    {
       "id": "conference",
       "name": "类别 · 会议",
       "path": "Stable/Icons/conference.png",
