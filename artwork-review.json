@@ -29957,12 +29957,12 @@
       "note": "CGC 2026-12-30 明确选择青蓝色闭眼微笑的小电视标识。沿用库内既有 Qure 原图固定版本，逐字节一致；背景保持透明，保留原粉色图及固定地址。"
     },
     "stable:download": {
-      "fingerprint": "e6e78d9693082e0981385393ed97bd8f535e95f28cb4abe5ea24ea247975c0a8",
+      "fingerprint": "aa04c21e572e4e4a7683d25678e05004751060136f06b9433728864db99edb38",
       "status": "project-owned",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/63b3ba2f5a8dde4ce7a2ebfb757d38b1412d9b51/IconSet/Qure-Color-Apps/Categories/Download-D.png",
-      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/63b3ba2f5a8dde4ce7a2ebfb757d38b1412d9b51/IconSet/Qure-Color-Apps/Categories/Download-D.png",
-      "reviewed_on": "2026-12-30",
-      "note": "CGC 2026-12-30 审阅 D 版预览并明确通过。本库原创设计生成的 512×512 透明 PNG，保存已批准的精确字节并发布；不重绘、不缩放、不调色。旧 Qure 下载图继续保留原固定地址。"
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4d5f1612d8958875c8189d229f9d2a9a5511eb4b/IconSet/Qure-Color-Apps/Categories/Download-D-Large.png",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4d5f1612d8958875c8189d229f9d2a9a5511eb4b/IconSet/Qure-Color-Apps/Categories/Download-D-Large.png",
+      "reviewed_on": "2026-12-31",
+      "note": "CGC 2026-12-31 明确同意放大版预览。沿用蓝色文件夹、白纸及白箭头设计，主体占宽约91%，批准预览1254px按既有512px规范等比例重采样并去除元数据；不另行改变内容比例或配色。旧D及Qure原图固定链接保留。"
     },
     "stable:news": {
       "fingerprint": "62eca4f1dcac34fd94ec4c3f8c74bddd63b4aad59a566f53ab31640061396b0c",
@@ -30019,6 +30019,14 @@
       "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/63b3ba2f5a8dde4ce7a2ebfb757d38b1412d9b51/IconSet/Qure-Color-Apps/Categories/Download-D.png",
       "reviewed_on": "2026-12-30",
       "note": "CGC 2026-12-30 审阅 D 版预览并明确通过。本库原创设计生成的 512×512 透明 PNG，保存已批准的精确字节并发布；不重绘、不缩放、不调色。旧 Qure 下载图继续保留原固定地址。"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/Download-D-Large.png": {
+      "fingerprint": "89e952e0f4e0b1c94db0f21c1081a3a1e9d0685ac8a80d9e572273685df44cd0",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4d5f1612d8958875c8189d229f9d2a9a5511eb4b/IconSet/Qure-Color-Apps/Categories/Download-D-Large.png",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4d5f1612d8958875c8189d229f9d2a9a5511eb4b/IconSet/Qure-Color-Apps/Categories/Download-D-Large.png",
+      "reviewed_on": "2026-12-31",
+      "note": "CGC 2026-12-31 明确同意放大版预览。沿用蓝色文件夹、白纸及白箭头设计，主体占宽约91%，批准预览1254px按既有512px规范等比例重采样并去除元数据；不另行改变内容比例或配色。旧D及Qure原图固定链接保留。"
     }
   },
   "removals": {

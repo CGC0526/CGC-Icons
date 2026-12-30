@@ -751,6 +751,14 @@
         "note": "CGC 2026-12-30 审阅 D 版预览并明确通过。本库原创设计生成的 512×512 透明 PNG，保存已批准的精确字节并发布；不重绘、不缩放、不调色。旧 Qure 下载图继续保留原固定地址。",
         "date": "2026-12-30",
         "previous_sha": "d1634f1c59fb252b0356bd6503ecd09c999b40c5"
+      },
+      {
+        "artifact_sha": "95af9db7b5ca4f7105b072b7ef8dcd3ed066f32f",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/4d5f1612d8958875c8189d229f9d2a9a5511eb4b/IconSet/Qure-Color-Apps/Categories/Download-D-Large.png",
+        "note": "CGC 2026-12-31 明确同意放大版预览。沿用蓝色文件夹、白纸及白箭头设计，主体占宽约91%，批准预览1254px按既有512px规范等比例重采样并去除元数据；不另行改变内容比例或配色。旧D及Qure原图固定链接保留。",
+        "date": "2026-12-31",
+        "previous_sha": "105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e"
       }
     ],
     "news": [

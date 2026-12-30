@@ -126,6 +126,22 @@ def approved_download_d_replacement(base, raw_png_diff):
     return base == _CGC_DOWNLOAD_D_BASE and raw_png_diff == _CGC_DOWNLOAD_D_RAW
 
 
+# One-time CGC-approved visual scale revision (2026-12-31). The approved
+# preview was normalized to the existing 512px Stable size; both paths must
+# contain the same exact normalized bytes. No general PNG exception.
+_CGC_DOWNLOAD_SCALE_BASE = "7fdc09da841f7c3ce778bb19540114d25e5da7f3"
+_CGC_DOWNLOAD_SCALE_RAW = (
+    b":000000 100644 0000000000000000000000000000000000000000 "
+    b"95af9db7b5ca4f7105b072b7ef8dcd3ed066f32f A\0IconSet/Qure-Color-Apps/Categories/Download-D-Large.png\0"
+    b":100644 100644 105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e "
+    b"95af9db7b5ca4f7105b072b7ef8dcd3ed066f32f M\0Stable/Icons/download.png\0"
+)
+
+
+def approved_download_scale_replacement(base, raw_png_diff):
+    return base == _CGC_DOWNLOAD_SCALE_BASE and raw_png_diff == _CGC_DOWNLOAD_SCALE_RAW
+
+
 def verify_existing_png_protection(base, *, root=ROOT):
     """Retain existing PNG protection except each exact immutable approval receipt."""
     modified = run_git("diff", "--no-renames", "--diff-filter=MDT",
@@ -141,6 +157,9 @@ def verify_existing_png_protection(base, *, root=ROOT):
         return
     if approved_download_d_replacement(base, raw):
         print("CGC0526 2026-12-30 one-time approval: exact Download D source and Stable PNG.", flush=True)
+        return
+    if approved_download_scale_replacement(base, raw):
+        print("CGC0526 2026-12-31 one-time approval: exact Download enlarged PNG.", flush=True)
         return
     raise ValueError("Existing PNG changed. Obtain owner approval before release: "
                      + modified.decode("utf-8", "replace")[:600])
