@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from release_preflight import (asset_paths, verify_asset_stage,
                                approved_bilibili_blue_replacement,
                                approved_download_d_replacement,
+                               approved_download_scale_replacement,
                                verify_existing_png_protection)
 from check_release_links import LinkRejected
 
@@ -94,6 +95,25 @@ class ReleasePreflightTests(unittest.TestCase):
         ):
             with self.subTest(raw=raw):
                 self.assertFalse(approved_download_d_replacement(base, raw))
+
+    def test_download_scale_approval_is_exact(self):
+        base = "7fdc09da841f7c3ce778bb19540114d25e5da7f3"
+        old = b"105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e"
+        new = b"95af9db7b5ca4f7105b072b7ef8dcd3ed066f32f"
+        added = (b":000000 100644 " + b"0"*40 + b" " + new +
+                 b" A\0IconSet/Qure-Color-Apps/Categories/Download-D-Large.png\0")
+        modified = b":100644 100644 " + old + b" " + new + b" M\0Stable/Icons/download.png\0"
+        expected = added + modified
+        self.assertTrue(approved_download_scale_replacement(base, expected))
+        self.assertFalse(approved_download_scale_replacement("1"*40, expected))
+        self.assertFalse(approved_download_d_replacement(base, expected))
+        for raw in (b"", added, modified, modified + added,
+                    expected.replace(old,b"1"*40), expected.replace(new,b"2"*40,1),
+                    expected.replace(b"Download-D-Large.png",b"other.png"),
+                    expected.replace(b"Stable/Icons/download.png",b"Stable/Icons/bilibili.png"),
+                    expected.replace(b" M\0",b" D\0"), expected + added,
+                    expected.replace(b"100644 100644",b"100644 100755")):
+            self.assertFalse(approved_download_scale_replacement(base, raw))
 
     def test_existing_png_protection_still_allows_new_assets(self):
         self.add_file("IconSet/new.png", make_png())
