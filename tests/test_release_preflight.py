@@ -9,7 +9,9 @@ from unittest.mock import Mock
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from release_preflight import asset_paths, verify_asset_stage
+from release_preflight import (asset_paths, verify_asset_stage,
+                               approved_bilibili_blue_replacement,
+                               verify_existing_png_protection)
 from check_release_links import LinkRejected
 
 
@@ -44,6 +46,55 @@ class ReleasePreflightTests(unittest.TestCase):
         self.git("add", ".")
         self.git("commit", "-qm", "asset candidate")
         return self.git("rev-parse", "HEAD")
+
+    def test_bilibili_approval_is_exact_one_time_receipt(self):
+        base = "f3ba8953631556f7c06fe97b59394289cb61223a"
+        old = b"6ff79bc67e65f071917d1a20200db270010dae9f"
+        new = b"d4dc2d451bffd20a79b81f2c0d1981abaf1260f6"
+        expected = b":100644 100644 " + old + b" " + new + b" M\0Stable/Icons/bilibili.png\0"
+        self.assertTrue(approved_bilibili_blue_replacement(base, expected))
+        self.assertFalse(approved_bilibili_blue_replacement("1"*40, expected))
+        for raw in (
+            b"", expected.replace(old, b"1"*40), expected.replace(new, b"2"*40),
+            expected.replace(b"bilibili.png", b"openai.png"),
+            expected.replace(b" M\0", b" D\0"), expected.replace(b" M\0", b" T\0"),
+            expected.replace(b" M\0", b" R100\0"), expected.replace(b"100644 100644", b"100644 100755"),
+            expected + b":000000 100644 " + b"0"*40 + b" " + new + b" A\0IconSet/other.png\0",
+            expected + expected.replace(b"bilibili.png", b"other.png"),
+        ):
+            with self.subTest(raw=raw):
+                self.assertFalse(approved_bilibili_blue_replacement(base, raw))
+
+    def test_existing_png_protection_still_allows_new_assets(self):
+        self.add_file("IconSet/new.png", make_png())
+        self.commit()
+        verify_existing_png_protection(self.base, root=self.root)
+
+    def test_existing_png_protection_still_rejects_unapproved_modify(self):
+        self.add_file("Stable/Icons/bilibili.png", make_png())
+        base = self.commit()
+        self.add_file("Stable/Icons/bilibili.png", make_png(color="#123456"))
+        self.commit()
+        with self.assertRaisesRegex(ValueError, "Existing PNG changed"):
+            verify_existing_png_protection(base, root=self.root)
+
+    def test_existing_png_protection_still_rejects_unapproved_delete(self):
+        self.add_file("Stable/Icons/bilibili.png", make_png())
+        base = self.commit()
+        (self.root / "Stable/Icons/bilibili.png").unlink()
+        self.commit()
+        with self.assertRaisesRegex(ValueError, "Existing PNG changed"):
+            verify_existing_png_protection(base, root=self.root)
+
+    def test_existing_png_protection_still_rejects_unapproved_type_change(self):
+        self.add_file("Stable/Icons/bilibili.png", make_png())
+        base = self.commit()
+        p = self.root / "Stable/Icons/bilibili.png"
+        p.unlink()
+        p.symlink_to("../../Flags.json")
+        self.commit()
+        with self.assertRaisesRegex(ValueError, "Existing PNG changed"):
+            verify_existing_png_protection(base, root=self.root)
 
     def test_asset_stage_is_offline_until_explicitly_verified(self):
         path = "IconSet/Qure-Color-Area-Extended/Regional/new-测试.png"

@@ -29950,11 +29950,11 @@
       "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。"
     },
     "stable:bilibili": {
-      "fingerprint": "c581f4d38407fcc81d831f5905fa9cfa25df2c07d4a2236b4a001383a7bfc71e",
+      "fingerprint": "1580cea7a6c7d22c3f43240ba240011c694530a807fbd02d983e233a81ff63ff",
       "status": "source-only",
-      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Bilibili-pink.png",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/994b0b37eb002f97c8d34c398b4fbc61c4ad97af/IconSet/Qure-Color-Apps/Icons/Bilibili-qure-bilibili.png",
       "reviewed_on": "2026-12-30",
-      "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。"
+      "note": "CGC 2026-12-30 明确选择青蓝色闭眼微笑的小电视标识。沿用库内既有 Qure 原图固定版本，逐字节一致；背景保持透明，保留原粉色图及固定地址。"
     },
     "stable:download": {
       "fingerprint": "a1fa743903767b0a97831a355570b8ffa8061b858021a18f18547f7c9f5c13d2",
