@@ -725,6 +725,14 @@
         "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。",
         "date": "2026-12-30",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "d4dc2d451bffd20a79b81f2c0d1981abaf1260f6",
+        "kind": "third-party",
+        "reference": "https://raw.githubusercontent.com/Koolson/Qure/b16b260625f873266f6a6a9b88710132774997b8/IconSet/Color/bilibili.png",
+        "note": "CGC 2026-12-30 明确选择青蓝色闭眼微笑的小电视标识。沿用库内既有 Qure 原图固定版本，逐字节一致；背景保持透明，保留原粉色图及固定地址。",
+        "date": "2026-12-30",
+        "previous_sha": "6ff79bc67e65f071917d1a20200db270010dae9f"
       }
     ],
     "download": [

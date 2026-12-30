@@ -91,6 +91,40 @@ def committed_base(base):
         raise ValueError("The supplied main commit is not a local ancestor of HEAD; fetch or rebase first.") from None
 
 
+# One-time, explicitly authorized CGC0526 artwork replacement (2026-12-30).
+# The pre-approval main commit, exact regular-file mode, M status, path and
+# both blob IDs are bound here. It cannot authorize any subsequent baseline,
+# additional PNG, deletion, rename, type/mode change, or different image.
+# All existing stable provenance, artwork and public-pin checks still run.
+_CGC_BILIBILI_BLUE_BASE = "f3ba8953631556f7c06fe97b59394289cb61223a"
+_CGC_BILIBILI_BLUE_RAW = (
+    b":100644 100644 6ff79bc67e65f071917d1a20200db270010dae9f "
+    b"d4dc2d451bffd20a79b81f2c0d1981abaf1260f6 M\0Stable/Icons/bilibili.png\0"
+)
+
+
+def approved_bilibili_blue_replacement(base, raw_png_diff):
+    """Accept only the single, exact already-approved replacement."""
+    return base == _CGC_BILIBILI_BLUE_BASE and raw_png_diff == _CGC_BILIBILI_BLUE_RAW
+
+
+def verify_existing_png_protection(base, *, root=ROOT):
+    """Retain the existing PNG protection except the single immutable receipt above."""
+    modified = run_git("diff", "--no-renames", "--diff-filter=MDT",
+                       "--name-only", base, "HEAD", "--", ":(icase)*.png", root=root)
+    if not modified:
+        return
+    # Include all PNG changes, not just existing modifications, so the receipt
+    # cannot be used to slip any other PNG into its publication.
+    raw = run_git("diff", "--no-renames", "--raw", "--no-abbrev", "-z",
+                  base, "HEAD", "--", ":(icase)*.png", root=root)
+    if approved_bilibili_blue_replacement(base, raw):
+        print("CGC0526 2026-12-30 one-time approval: exact Bilibili blue Stable PNG.", flush=True)
+        return
+    raise ValueError("Existing PNG changed. Obtain owner approval before release: "
+                     + modified.decode("utf-8", "replace")[:600])
+
+
 def asset_paths(diff):
     parts = diff.split(b"\0")
     if parts[-1:] != [b""] or len(parts) % 2 != 1:
@@ -181,13 +215,7 @@ def main():
             for step in CHECKS:
                 call(*step)
             if args.base_ref:
-                # New assets are fine. Replacing any existing PNG needs an
-                # explicit owner-reviewed change to the protection policy.
-                modified = run_git("diff", "--no-renames", "--diff-filter=MDT",
-                                   "--name-only", args.base_ref, "HEAD", "--", ":(icase)*.png")
-                if modified:
-                    raise ValueError("Existing PNG changed. Obtain owner approval before release: "
-                                     + modified.decode("utf-8", "replace")[:600])
+                verify_existing_png_protection(args.base_ref)
                 flags = load(ROOT, FLAGS)["icons"]
                 check_regional_transition(
                     json.loads(run_git("show", f"{args.base_ref}:{FLAGS}"))["icons"],
