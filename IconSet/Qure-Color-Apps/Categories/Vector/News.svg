@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9CC8E7"/><stop offset="1" stop-color="#5B87C1"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E0EBF1"/></linearGradient>
+    <linearGradient id="banner" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#58A5D8"/><stop offset="1" stop-color="#4279C3"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAD183"/><stop offset="1" stop-color="#E9A14F"/></linearGradient>
+  </defs>
+  <rect x="15" y="11" width="74" height="77" rx="8" transform="rotate(8 52 49.5)" fill="url(#back)"/>
+  <path fill="url(#paper)" d="M14 13h61l10 10v55a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8V21a8 8 0 0 1 8-8Z"/>
+  <path fill="#B7D0DF" d="M75 13v10h10Z"/>
+  <rect x="15" y="24" width="58" height="12" rx="3" fill="url(#banner)"/>
+  <rect x="15" y="43" width="24" height="23" rx="3" fill="url(#accent)"/>
+  <path fill="none" stroke="#809FB9" stroke-width="4.5" stroke-linecap="round" d="M48 46h24M48 56h24M48 66h24M17 76h54"/>
+  <path fill="#F4F8FB" d="m18 62 7-11 5 5 4-4 3 10Z"/>
+</svg>
