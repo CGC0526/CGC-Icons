@@ -29917,6 +29917,30 @@
       "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/661e397171fc9ce7f602f778983a1ef7bfa806f2/IconSet/Qure-Color-Apps/Icons/ZZSJ-Policy.png",
       "reviewed_on": "2026-12-24",
       "note": "保留 456 px 可见边长、原渐变和品牌图形；仅以 8 倍子像素覆盖精修圆角边缘，保留历史链接。"
+    },
+    "stable:academic": {
+      "fingerprint": "9e71426ff9bbdda299626082be45bc57fe23aaf97eb8571142b1a3c11c866b0c",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Academic.png",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "CGC批准的原创学术策略图标；保留可编辑矢量和透明PNG。"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/Academic.png": {
+      "fingerprint": "0547451eb632cdc29616a135b3bb985c4ab7bfc1d2de77d99e08a9076100bb10",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Academic.png",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "CGC批准的原创学术策略图标；保留可编辑矢量和透明PNG。"
+    },
+    "archive:IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg": {
+      "fingerprint": "1c57ecf6de2a588e20a06fb4e38faf6749bdd35f51b1d6577df0fa539346e569",
+      "status": "project-owned",
+      "source": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg",
+      "evidence": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/f89b84f93ee6a6060bc6f49556584b09552a0883/IconSet/Qure-Color-Apps/Categories/Vector/Academic.svg",
+      "reviewed_on": "2026-12-30",
+      "note": "CGC批准的原创学术策略图标；保留可编辑矢量和透明PNG。"
     }
   },
   "removals": {

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#64B8E5"/><stop offset="1" stop-color="#417CC3"/></linearGradient>
+    <linearGradient id="cap" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#709ACD"/><stop offset="1" stop-color="#344E89"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9E9F1"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#FFD77E"/><stop offset="1" stop-color="#F2A74B"/></linearGradient>
+  </defs>
+  <!-- Open book: blue cover, white pages, central spine. -->
+  <path fill="url(#cover)" d="M7 49 Q7 44 12 43 Q33 38 50 51 Q67 38 88 43 Q93 44 93 49 V84 Q93 89 88 88 Q67 84 50 94 Q33 84 12 88 Q7 89 7 84Z"/>
+  <path fill="url(#paper)" d="M12 47 Q33 42 48 54 V86 Q32 77 12 81Z"/>
+  <path fill="#EFF6F6" d="M52 54 Q69 42 88 47 V81 Q68 77 52 86Z"/>
+  <path fill="none" stroke="#80A5BE" stroke-width="2.7" stroke-linecap="round" d="M19 59 Q30 57 40 62 M19 68 Q30 66 40 71 M60 62 Q70 57 81 59 M60 71 Q70 66 81 68"/>
+  <!-- Mortarboard with rounded silhouette and a readable gold tassel. -->
+  <path fill="#344B7E" d="M30 29 V39 Q30 45 35 47 Q50 53 65 47 Q70 45 70 39 V29Z"/>
+  <path fill="url(#cap)" d="M9 27 L48 8 Q50 7 52 8 L91 27 Q94 28.5 91 30 L52 49 Q50 50 48 49 L9 30 Q6 28.5 9 27Z"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M51 27 L82 39 V50"/>
+  <path fill="url(#gold)" d="M82 48 Q85 48 86 52 L88 59 Q88.5 61 86 61 H78 Q75.5 61 76 59 L78 52 Q79 48 82 48Z"/>
+  <circle cx="50.5" cy="27.2" r="3.5" fill="#FFD77E"/>
+</svg>
