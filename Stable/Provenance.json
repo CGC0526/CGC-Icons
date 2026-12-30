@@ -743,6 +743,14 @@
         "note": "沿用本库已发布的现有图标固定版本，未作任何字节修改；24/32/104 px 深浅底核验。保留原来源与授权记录。",
         "date": "2026-12-30",
         "previous_sha": null
+      },
+      {
+        "artifact_sha": "105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e",
+        "kind": "repository-original",
+        "reference": "https://raw.githubusercontent.com/CGC0526/CGC-Icons/63b3ba2f5a8dde4ce7a2ebfb757d38b1412d9b51/IconSet/Qure-Color-Apps/Categories/Download-D.png",
+        "note": "CGC 2026-12-30 审阅 D 版预览并明确通过。本库原创设计生成的 512×512 透明 PNG，保存已批准的精确字节并发布；不重绘、不缩放、不调色。旧 Qure 下载图继续保留原固定地址。",
+        "date": "2026-12-30",
+        "previous_sha": "d1634f1c59fb252b0356bd6503ecd09c999b40c5"
       }
     ],
     "news": [

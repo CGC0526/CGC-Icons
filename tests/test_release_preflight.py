@@ -11,6 +11,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from release_preflight import (asset_paths, verify_asset_stage,
                                approved_bilibili_blue_replacement,
+                               approved_download_d_replacement,
                                verify_existing_png_protection)
 from check_release_links import LinkRejected
 
@@ -64,6 +65,35 @@ class ReleasePreflightTests(unittest.TestCase):
         ):
             with self.subTest(raw=raw):
                 self.assertFalse(approved_bilibili_blue_replacement(base, raw))
+
+    def test_download_d_approval_binds_source_and_stable_to_one_base(self):
+        base = "cdb67c3233a432ba6365b795762c796de9f27673"
+        old = b"d1634f1c59fb252b0356bd6503ecd09c999b40c5"
+        new = b"105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e"
+        added = (b":000000 100644 " + b"0"*40 + b" " + new +
+                 b" A\0IconSet/Qure-Color-Apps/Categories/Download-D.png\0")
+        modified = b":100644 100644 " + old + b" " + new + b" M\0Stable/Icons/download.png\0"
+        expected = added + modified
+        self.assertTrue(approved_download_d_replacement(base, expected))
+        self.assertFalse(approved_download_d_replacement("1"*40, expected))
+        self.assertFalse(approved_download_d_replacement("f3ba8953631556f7c06fe97b59394289cb61223a", expected))
+        self.assertFalse(approved_bilibili_blue_replacement(base, expected))
+        for raw in (
+            b"", added, modified, modified + added,
+            expected.replace(old, b"1"*40),
+            expected.replace(new, b"2"*40, 1),
+            added + modified.replace(new, b"3"*40),
+            expected.replace(b"Download-D.png", b"Download-other.png"),
+            expected.replace(b"Stable/Icons/download.png", b"Stable/Icons/bilibili.png"),
+            expected.replace(b" A\0", b" M\0"), expected.replace(b" M\0", b" D\0"),
+            expected.replace(b" M\0", b" T\0"), expected.replace(b" M\0", b" R100\0"),
+            expected.replace(b"000000 100644", b"000000 100755"),
+            expected.replace(b"100644 100644", b"100644 100755"),
+            expected + added.replace(b"Download-D.png", b"extra.png"),
+            expected + modified.replace(b"download.png", b"other.png"),
+        ):
+            with self.subTest(raw=raw):
+                self.assertFalse(approved_download_d_replacement(base, raw))
 
     def test_existing_png_protection_still_allows_new_assets(self):
         self.add_file("IconSet/new.png", make_png())
