@@ -108,8 +108,26 @@ def approved_bilibili_blue_replacement(base, raw_png_diff):
     return base == _CGC_BILIBILI_BLUE_BASE and raw_png_diff == _CGC_BILIBILI_BLUE_RAW
 
 
+# A second one-time, explicitly authorized CGC0526 replacement (2026-12-30).
+# Only the exact D-version source addition and corresponding Stable replacement
+# are permitted; both are the same approved bytes. Earlier receipts retain
+# their original, immutable base and cannot be reused for this publication.
+_CGC_DOWNLOAD_D_BASE = "cdb67c3233a432ba6365b795762c796de9f27673"
+_CGC_DOWNLOAD_D_RAW = (
+    b":000000 100644 0000000000000000000000000000000000000000 "
+    b"105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e A\0IconSet/Qure-Color-Apps/Categories/Download-D.png\0"
+    b":100644 100644 d1634f1c59fb252b0356bd6503ecd09c999b40c5 "
+    b"105bb87b7f7a7aa33f0ea9a249cfe6bd53e8b91e M\0Stable/Icons/download.png\0"
+)
+
+
+def approved_download_d_replacement(base, raw_png_diff):
+    """Accept only the exact source and Stable D-version approval receipt."""
+    return base == _CGC_DOWNLOAD_D_BASE and raw_png_diff == _CGC_DOWNLOAD_D_RAW
+
+
 def verify_existing_png_protection(base, *, root=ROOT):
-    """Retain the existing PNG protection except the single immutable receipt above."""
+    """Retain existing PNG protection except each exact immutable approval receipt."""
     modified = run_git("diff", "--no-renames", "--diff-filter=MDT",
                        "--name-only", base, "HEAD", "--", ":(icase)*.png", root=root)
     if not modified:
@@ -120,6 +138,9 @@ def verify_existing_png_protection(base, *, root=ROOT):
                   base, "HEAD", "--", ":(icase)*.png", root=root)
     if approved_bilibili_blue_replacement(base, raw):
         print("CGC0526 2026-12-30 one-time approval: exact Bilibili blue Stable PNG.", flush=True)
+        return
+    if approved_download_d_replacement(base, raw):
+        print("CGC0526 2026-12-30 one-time approval: exact Download D source and Stable PNG.", flush=True)
         return
     raise ValueError("Existing PNG changed. Obtain owner approval before release: "
                      + modified.decode("utf-8", "replace")[:600])
